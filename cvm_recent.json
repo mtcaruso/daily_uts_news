@@ -1,6 +1,24 @@
 {
-  "last_updated": "2026-11-28T07:59:33.361492-03:00",
+  "last_updated": "2026-11-28T15:40:35.615379-03:00",
   "items": [
+    {
+      "cnpj_short": "01732-9",
+      "empresa_nome": "ENGIE BRASIL ENERGIA S.A.",
+      "categoria": "Assembleia",
+      "tipo": "AGE",
+      "especie": "Mapa Sintético de Votação ConsolidadoMapa Sintético Consolidado",
+      "data_referencia": "20261130 30/11/2026 09:00",
+      "data_entrega": "20261128 28/11/2026 11:56",
+      "status": "Ativo",
+      "versao": "1",
+      "modalidade": "AP",
+      "assunto": "Mapa Sintético de Votação Consolidado",
+      "protocolo": "1594634",
+      "link_pdf": "https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1594634",
+      "empresa_label": "Engie",
+      "codigo_cvm": "17329",
+      "first_seen": "2026-11-28T18:40:25.919800"
+    },
     {
       "cnpj_short": "00243-7",
       "empresa_nome": "AXIA ENERGIA S.A.",
