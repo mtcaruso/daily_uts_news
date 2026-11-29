@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28T20:59:52.447061-03:00",
+  "last_updated": "2026-11-29T02:49:54.931741-03:00",
   "items": [
     {
       "cnpj_short": "01732-9",
@@ -5958,42 +5958,6 @@
       "empresa_label": "Alupar",
       "codigo_cvm": "21490",
       "first_seen": "2026-10-30T16:03:20.738838"
-    },
-    {
-      "cnpj_short": "02025-7",
-      "empresa_nome": "TRANSMISSORA ALIANÇA DE ENERGIA ELÉTRICA S.A.",
-      "categoria": "Assembleia",
-      "tipo": "AGE",
-      "especie": "eleição de 02 (dois) membros do Conselho de Administração da Companhia;; caracterização da independência do candidato para o cargo de membro independente do Conselho de Administração.Proposta da Administração",
-      "data_referencia": "20261123 23/11/2026 11:00",
-      "data_entrega": "20261029 29/10/2026 20:45",
-      "status": "Ativo",
-      "versao": "1",
-      "modalidade": "AP",
-      "assunto": "eleição de 02 (dois) membros do Conselho de Administração da Companhia;; caracterização da independência do candidato para o cargo de membro independente do Conselho de Administração.",
-      "protocolo": "1581905",
-      "link_pdf": "https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1581905",
-      "empresa_label": "Taesa",
-      "codigo_cvm": "20257",
-      "first_seen": "2026-10-30T02:56:12.498644"
-    },
-    {
-      "cnpj_short": "02025-7",
-      "empresa_nome": "TRANSMISSORA ALIANÇA DE ENERGIA ELÉTRICA S.A.",
-      "categoria": "Assembleia",
-      "tipo": "AGE",
-      "especie": "eleição de 02 (dois) membros do Conselho de Administração da Companhia; caracterização da independência do candidato para o cargo de membro independente do Conselho de Administração.Edital de Convocação",
-      "data_referencia": "20261123 23/11/2026 11:00",
-      "data_entrega": "20261029 29/10/2026 20:41",
-      "status": "Ativo",
-      "versao": "1",
-      "modalidade": "AP",
-      "assunto": "eleição de 02 (dois) membros do Conselho de Administração da Companhia; caracterização da independência do candidato para o cargo de membro independente do Conselho de Administração.",
-      "protocolo": "1581904",
-      "link_pdf": "https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1581904",
-      "empresa_label": "Taesa",
-      "codigo_cvm": "20257",
-      "first_seen": "2026-10-30T02:56:12.498631"
     }
   ]
 }
