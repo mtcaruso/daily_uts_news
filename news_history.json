@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T17:10:17.331454-03:00",
+  "last_updated": "2026-11-29T17:40:32.400914-03:00",
   "items": {
     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZnFicU5TSE1lRHBOdEhyZHpHaFN5eUpkMDlzRDUxdDAxNjN3aEtxNlY3bVU2NDZKRGFIMW81bTNzMjROWDZmQi1hSkxYUGVRN2pnb3ZCNFk1Rzk3R2wyeU1CUEJLeEI1eS0xVGJwZ0dxcEY1M2djY3FCczRISnlYeFJfV1ZJY0d4ZUo1X01Ca252djVFazltYUY3WVcyMzVybkMycVpweG1LTDV3ZmZjd2xyOFdtbkxjY0hPVUpKTURUUdIB0AFBVV95cUxQYUo3Vk5IYTFGcXNwak1kdmFDaWZ4eGh5ZjFJZVhOMklvQmNPc3lMUV94a3VEU1dWaDRrcW0za1U2MUZMbjB0VjFvSnB0NXNnTmQyTlMySU9RX2pKZGRkbXJPekhDai1MVzdsTWt3ZDg3ZG53NnFJNWd0RkRpaHB5Mk9ELTBRWEdJZFFUdXBJdWRVUUZxZWs5RHNVM3BZcWdNaGNqaFRERG84dExPUzROVDJFWFdoMC1sc1hqQnRBZHBHeldsZ0lIUEJlVUpqeUt2?oc=5": {
       "title": "Copel aprova R$ 21,1 bi em investimentos para o ciclo de 2027 a 2030 - Valor Econômico",
@@ -6019,7 +6019,15 @@
       "source": "",
       "added_at": "2026-11-29T17:10:17.031044-03:00",
       "error": "no_article",
-      "attempts": 1
+      "attempts": 2
+    },
+    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNa2RLODBOSDdYYTlQNVVpVWtpaXdNUjd0bTZIQ1dJcDF5Rmo0bTA0MWJGc2NxZUNUc3ZfRnFRVVhxeU9KZHYyc0xOc3dTSkN4aERKNE1jVDZOZFhGcHFNdmZOcVFyb0tXdENYRkZPMjQ2TUMtQUFlY1I4UTBtNGZaNE9YeGpRSjBRUl9scWRIcmszZG5ObEpEMEJMNXZ1NHJ6SkNuQ0JJOWIwOWpLdF90YVd5Rk5Ud05vOHpPSWxkS1ZCR0RZYW5STkc0QVBRM3NTWHNXQ0FB?oc=5": {
+      "title": "Carros elétricos mais pesados exigem outra categoria de CNH? Veja as regras - Estadão",
+      "summary": "Motoristas com Carteira Nacional de Habilitação (CNH) na categoria B já podem dirigir determinados veículos elétricos e híbridos com Peso Bruto Total (PBT) de até 4.250 kg. A mudança veio com a Lei nº 15.503, sancionada sem vetos em 14 de setembro de 2026, que alterou o Código de Trânsito Brasileiro (CTB).",
+      "source": "",
+      "added_at": "2026-11-29T17:40:32.394426-03:00",
+      "summary_source": "extractive",
+      "reresume_attempts": 1
     }
   }
 }
