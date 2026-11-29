@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T11:39:15.153329-03:00",
+  "last_updated": "2026-11-29T18:55:53.364957-03:00",
   "items": [
     {
       "cnpj_short": "01732-9",
@@ -5886,78 +5886,6 @@
       "empresa_label": "Energisa",
       "codigo_cvm": "15253",
       "first_seen": "2026-10-31T00:03:51.210384"
-    },
-    {
-      "cnpj_short": "01553-9",
-      "empresa_nome": "NEOENERGIA S.A.",
-      "categoria": "Comunicado ao Mercado",
-      "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
-      "especie": "Leilão Transmissão - Lotes 1 e 7 -",
-      "data_referencia": "20261030 30/10/2026",
-      "data_entrega": "20261030 30/10/2026 17:33",
-      "status": "Ativo",
-      "versao": "1",
-      "modalidade": "AP",
-      "assunto": "Leilão Transmissão - Lotes 1 e 7",
-      "protocolo": "1582322",
-      "link_pdf": "https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1582322",
-      "empresa_label": "Neoenergia",
-      "codigo_cvm": "15539",
-      "first_seen": "2026-10-30T20:43:14.337985"
-    },
-    {
-      "cnpj_short": "00382-4",
-      "empresa_nome": "CIA PAULISTA DE FORCA E LUZ",
-      "categoria": "Assembleia",
-      "tipo": "AGE",
-      "especie": "Declaração de DividendosAta",
-      "data_referencia": "20261030 30/10/2026 10:05",
-      "data_entrega": "20261030 30/10/2026 17:14",
-      "status": "Ativo",
-      "versao": "1",
-      "modalidade": "AP",
-      "assunto": "Declaração de Dividendos",
-      "protocolo": "1582319",
-      "link_pdf": "https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1582319",
-      "empresa_label": "CPFL Energia",
-      "codigo_cvm": "3824",
-      "first_seen": "2026-10-30T20:43:36.934717"
-    },
-    {
-      "cnpj_short": "00243-7",
-      "empresa_nome": "AXIA ENERGIA S.A.",
-      "categoria": "Comunicado ao Mercado",
-      "tipo": "Aquisição/Alienação de Participação Acionária Relevante",
-      "especie": "Declaração de Aquisição de Participação Acionária Relevante",
-      "data_referencia": "20261030 30/10/2026",
-      "data_entrega": "20261030 30/10/2026 17:02",
-      "status": "Ativo",
-      "versao": "1",
-      "modalidade": "AP",
-      "assunto": "",
-      "protocolo": "1582311",
-      "link_pdf": "https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1582311",
-      "empresa_label": "Eletrobras",
-      "codigo_cvm": "2437",
-      "first_seen": "2026-10-30T20:42:34.607070"
-    },
-    {
-      "cnpj_short": "02149-0",
-      "empresa_nome": "ALUPAR INVESTIMENTO S/A",
-      "categoria": "Comunicado ao Mercado",
-      "tipo": "Aquisição/Alienação de Participação Acionária Relevante",
-      "especie": "Declaração de Aquisição de Participação Acionária Relevante",
-      "data_referencia": "20261030 30/10/2026",
-      "data_entrega": "20261030 30/10/2026 09:10",
-      "status": "Ativo",
-      "versao": "1",
-      "modalidade": "AP",
-      "assunto": "",
-      "protocolo": "1581977",
-      "link_pdf": "https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1581977",
-      "empresa_label": "Alupar",
-      "codigo_cvm": "21490",
-      "first_seen": "2026-10-30T16:03:20.738838"
     }
   ]
 }
