@@ -1,30 +1,6 @@
 {
-  "last_updated": "2026-11-30T04:55:29.706444-03:00",
+  "last_updated": "2026-11-30T20:19:03.379079-03:00",
   "items": {
-    "noticia_2026_olimpiada-nacional-de-eficiencia-energetica-2026-esta-com-inscricoes-abertas": {
-      "type": "noticia",
-      "title": "Olimpíada Nacional de Eficiência Energética 2026 está com inscrições abertas",
-      "date": "03/06/2026",
-      "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/olimpiada-nacional-de-eficiencia-energetica-2026-esta-com-inscricoes-abertas",
-      "summary": "A ANEEL, via Programa de Eficiência Energética (PEE), abriu as inscrições para a 5ª edição da Olimpíada Nacional de Eficiência Energética (ONEE) 2026, com o objetivo de conscientizar sobre o uso sustentável de energia. A competição, coordenada pelo Instituto Abradee e com o **Grupo Equatorial** como proponente, envolve **48 distribuidoras** de energia de todos os estados, buscando reunir mais de **660 mil** estudantes do ensino fundamental e médio. As inscrições são gratuitas e vão de **8 de junho a 15 de setembro**.",
-      "added_at": "2026-06-03T14:06:13.515899"
-    },
-    "noticia_2026_tomada-de-subsidios-recebe-sugestoes-para-atualizar-base-de-dados-para-o-proret": {
-      "type": "noticia",
-      "title": "Tomada de Subsídios recebe sugestões para atualizar base de dados para o PRORET",
-      "date": "03/06/2026",
-      "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/tomada-de-subsidios-recebe-sugestoes-para-atualizar-base-de-dados-para-o-proret",
-      "summary": "A **ANEEL** abriu a Tomada de Subsídios 012/2026 para coletar sugestões e aprimorar a base de dados usada no cálculo dos custos operacionais regulatórios das distribuidoras de energia. O prazo final para contribuições é **30 de junho**, visando as Revisões Tarifárias de **2027** e a atualização dos anexos do PRORET.",
-      "added_at": "2026-06-03T14:06:16.127473"
-    },
-    "pauta_14762": {
-      "type": "pauta_rd",
-      "title": "PAUTA DO 9º CIRCUITO DELIBERATIVO PÚBLICO ORDINÁRIO DA DIRETORIA DE 2026",
-      "date": "09/06/2026",
-      "link": "https://www2.aneel.gov.br/aplicacoes_liferay/noticias_area/dsp_detalheNoticia.cfm?idNoticia=14762&idAreaNoticia=425",
-      "summary": "- **Leilão nº 2/2026-ANEEL**: Homologação e adjudicação dos produtos de potência termelétrica e hidrelétrica do **LRCAP 2026**.\n- **Leilão nº 3/2026-ANEEL**: Homologação e adjudicação dos produtos de potência termelétrica do **LRCAP 2026** (Óleo e Biodiesel).\n- **RGE Sul Distribuidora de Energia S.A. – RGE**: Requerimento para afastamento da cobrança de PIU e ADCEUST por ultrapassagens de MUST em março de 2024.\n- **Goyaz Transmissão de Energia S.A.**: Recurso contra negativa de excludente de responsabilidade por atraso na operação comercial e isenção de desconto na receita (PVA) do **Contrato de Concessão nº 23/2018-ANEEL**.\n- **Enel Distribuição Ceará – Enel CE**: Pedido de reconsideração contra a **Resolução Homologatória nº 3.574/2026** que homologou o Reajuste Tarifário Anual de 2026.",
-      "added_at": "2026-06-03T18:29:17.780918"
-    },
     "noticia_2026_aneel-divulga-plano-de-desenvolvimento-da-distribuicao-2013-pdd-2026": {
       "type": "noticia",
       "title": "ANEEL divulga Plano de Desenvolvimento da Distribuição – PDD 2026",
@@ -2201,6 +2177,20 @@
       "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/audiencia-publica-discute-prioridades-na-aplicacao-do-6o-plano-anual-de-aplicacao-de-recursos-do-procel",
       "summary": "A **ANEEL** discutiu o 6º Plano Anual de Aplicação de Recursos do Procel, com foco em priorizar projetos mais maduros para reduzir o tempo de execução. O plano prevê um orçamento de **R$ 279,99 milhões** para o ciclo **2026/2027**, com **R$ 217,97 milhões** destinados a projetos finalísticos e ações transversais.",
       "added_at": "2026-11-26T23:47:10.554369-03:00"
+    },
+    "partic_mme_cp_243": {
+      "type": "partic_mme_cp",
+      "title": "Consulta Pública MME nº 243",
+      "date": null,
+      "link": "https://consultas-publicas.mme.gov.br/home/consulta/243",
+      "summary": "Avaliação da flexibilidade operativa - Metodologia e métricas",
+      "added_at": "2026-11-30T20:19:02.878792-03:00",
+      "objeto": "Avaliação da flexibilidade operativa - Metodologia e métricas",
+      "deadline": "11/01/2027",
+      "start_date": "27/11/2026",
+      "fonte": "MME",
+      "sei_processo": "48340.004797/2026-37",
+      "first_seen": "2026-11-30T20:19:02.878815-03:00"
     }
   }
 }
