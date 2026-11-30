@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T13:46:16.534319-03:00",
+  "last_updated": "2026-11-30T14:13:17.240721-03:00",
   "items": {
     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZnFicU5TSE1lRHBOdEhyZHpHaFN5eUpkMDlzRDUxdDAxNjN3aEtxNlY3bVU2NDZKRGFIMW81bTNzMjROWDZmQi1hSkxYUGVRN2pnb3ZCNFk1Rzk3R2wyeU1CUEJLeEI1eS0xVGJwZ0dxcEY1M2djY3FCczRISnlYeFJfV1ZJY0d4ZUo1X01Ca252djVFazltYUY3WVcyMzVybkMycVpweG1LTDV3ZmZjd2xyOFdtbkxjY0hPVUpKTURUUdIB0AFBVV95cUxQYUo3Vk5IYTFGcXNwak1kdmFDaWZ4eGh5ZjFJZVhOMklvQmNPc3lMUV94a3VEU1dWaDRrcW0za1U2MUZMbjB0VjFvSnB0NXNnTmQyTlMySU9RX2pKZGRkbXJPekhDai1MVzdsTWt3ZDg3ZG53NnFJNWd0RkRpaHB5Mk9ELTBRWEdJZFFUdXBJdWRVUUZxZWs5RHNVM3BZcWdNaGNqaFRERG84dExPUzROVDJFWFdoMC1sc1hqQnRBZHBHeldsZ0lIUEJlVUpqeUt2?oc=5": {
       "title": "Copel aprova R$ 21,1 bi em investimentos para o ciclo de 2027 a 2030 - Valor Econômico",
@@ -5931,7 +5931,7 @@
       "source": "",
       "added_at": "2026-11-28T21:17:44.736233-03:00",
       "error": "no_article",
-      "attempts": 2
+      "attempts": 3
     },
     "https://news.google.com/rss/articles/CBMipAFBVV95cUxORXkxNVllSkIxZU80NFRnRDVPdUFhQW52U21iUXZEeW1XZEN3em8wMjRqeE5CTG4yUHBGSU05ektSS0hvRmxEbzdNZ0wtQlNFbTFybDhjWUpZQ1RKUkZNNGxmbENMVThuR0JwVkV0cHIxVGE3ZjA3MFJ1VXdSOVdOb3RCcUZtZVhBQm9ldTUtaUhYNGdkRm5OanVXaDdQaXRleVh6aw?oc=5": {
       "title": "O que a Folha pensa: Novo tarifaço de Trump revela um presidente acuado - Folha de S.Paulo",
@@ -6438,6 +6438,40 @@
       "summary": "O Ministério de Minas e Energia (MME) propôs uma consulta pública para definir métricas e avaliar a flexibilidade operativa do sistema elétrico brasileiro. A proposta, elaborada pela EPE, visa medir a capacidade do sistema de acompanhar variações de oferta e demanda, utilizando indicadores como a probabilidade de déficits (LOFP) e a magnitude média dos déficits (EFS).",
       "source": "",
       "added_at": "2026-11-30T13:46:16.524110-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMi_AFBVV95cUxONnVaWjQzM1VIblZRZGxFa1VHZlhnbExsSFJ0N3NBMmctOXN3WW5nNEdmX3hvYlJIcUdQYThDQWJ0S2ZneldkQndxYUx1NWNKcmVmQ0lWcjItMHFNR0NDeG1BWXZvc1k2a2doNHBTZVhRQVpNbFhFRjFfX05Uc3VBQzNJVDdnTV9Ob3kzVU5WT0FQQ08wSWExVUpjVFExbHVUVGU5ZUMwZkE2c3l3bXRBRUpsSXN4UVJCNG85NjRwNkRkUzN2bzNjWGVRaVh2QmRUak9tS2dKNWZQZmJwZzB3UV92UDhPeEg0ZGZwY0duSlRkWXhsVDRwTWFJYVI?oc=5": {
+      "title": "Lendário Mercedes C 111 vai a leilão pela primeira vez - Estadão",
+      "summary": null,
+      "source": "",
+      "added_at": "2026-11-30T14:13:12.111073-03:00",
+      "error": "no_article",
+      "attempts": 1
+    },
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNVNxbDNFbFZFbGNWcjlWX1FnaTFCUXRnWDRKTmY2dTBWN2wxc0kzOVBVMjZDTUJXanR6RDhpTy1iTnJjcFZ6UXQ4SWNuZ1RtN0lrbU9KcmY1M0hESVJ6UzJ5Q1F2eFcwNFBUMVd6ZlNaYnJPd0s0QnpaTzgxbHpJTnpfeXFxbml2WWFWaFdoV1RPWWNVcWc?oc=5": {
+      "title": "Cemig avança em projetos de armazenamento - CanalEnergia",
+      "summary": null,
+      "source": "",
+      "added_at": "2026-11-30T14:13:15.699877-03:00",
+      "error": "no_article",
+      "attempts": 1
+    },
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObklwQUJvQWZRVEpaS2RnelVoTzloWG1iLUZSMlAySFV3eHA0NzF3RmZjaldOZ2FnZUhseUNSTW8yUy0zZ2w4Y1hQQnNYNzVjMlJVZXBVai1LMXlOajZHcVRZdnU4XzRXOWJwTUtLUkVuWDU5T0JOakowWWpWMi1UcDFtXy1paXM0ZDVMQmFYNjN1T2VjVE5wczVzck5vWEJSV0NRb2RqSmI1Z1hqZE90c2F5eTJEOWtNeENLYXlPODNNQWhQMk1tYdIB1wFBVV95cUxQMmxEc2Vva2dRMTZlZ01ZaXpDOHZHclBTREZUNmx6Zl93QUQtcEttSDNZbW9pVHphcUlvVFI0NF96Yk5ZZC1nZzZ5NnJ5U2d0MnRPM0ptUmVNdVNKTjZDN3VwZUp3UXUtWG0tbE9MZjdXUU85dnY5SEc1RklKbnRIWHNTUzlNWnp6RmhUZ3hmS2luenoxaGFkemdoVUd3d3lrbmVqT3lLUDlHdC1xaDJ5VUl4YXBSckNqTklLbVVESFllTURDWTg3dTFNSWZBMzYxQVBHNlU1SQ?oc=5": {
+      "title": "Hospital de Kiev investe em autonomia energética em meio a ataques da Rússia - Valor Econômico",
+      "summary": "Um hospital em Kiev está investindo em autonomia energética com geradores, painéis solares e um poço de água para garantir o atendimento médico durante apagões causados por ataques russos. A medida visa assegurar a continuidade de cirurgias e tratamentos, mesmo em situações de emergência.",
+      "source": "",
+      "added_at": "2026-11-30T14:13:17.233242-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMiwgJBVV95cUxONXdXUC1VSFE3X0RoX2lkM0J6elBicThoX0VpZ2dhTEIyMmUzVkRPVUl6OG5tSVlTb3ZEVUJucU5lczlsVEFwUHI5aGhYd3pSQ0ZPdm1BQmdiaW5rV3JadHJxLWpQMUZTYjZoakoyQi1YblRsSHNjNkdiZk04bkZxNWlCMjdDZjIxQklhc0FOUnlLSndZZ0lJMmVwSzYzSkVlb19sbXpSUkxPSzBjaFpENEtPLXB0bWRPMGlXb1dtX2NKWGFXLWE2czFWdHlKR0NLM1JQaXBrSjl5b3dLU0RqZEZITmZyRFk1RW5tT2hUcmVnTWxpcXJ1b3ZnRXBfY0hEdUM2YjJGLXBNTDQ2SnNMUHRXbkxab0RWT1FsUE12S0pyX09LcmtvSjI0ZjlGOFB2dUZLY19aRGV0RXlmMDdNRDRB?oc=5": {
+      "title": "Distribuidoras de energia usam planos de investimento para absorver custos após eventos climáticos severos - Valor Econômico",
+      "summary": "Distribuidoras de energia como **Copel** e **CPFL Energia** utilizam planos de investimento e reforçam a resiliência de suas redes para absorver custos de eventos climáticos extremos. A **Aneel** afirma que esses gastos emergenciais são riscos operacionais das empresas, enquanto investimentos de longo prazo são gradualmente incluídos nas revisões tarifárias.",
+      "source": "",
+      "added_at": "2026-11-30T14:13:17.233276-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQlRMRml3RExPR2M1cEF6blJCU3dZT3VmeVhrTkhBQzNBcjR2S2l4Wmh4bWxMZG9ZQkJraXJ5Mkd1UVVJTzZ6ZWFqa3QxOWFIRm16ZUxYYV9Eb2pmT2c1dlF1YW5BMHhGT1c2QmZiQVNoUFE5ejNxWk9xRzc5NEJMY3p3a1Q4ZF9ZY1NPTFdmM2xqVWVORE1DMWYxLW9SRUpBbHpVWGJMQU13VWpJWlB0VkhNWnlzcTF6TExXMzlWZ212dw?oc=5": {
+      "title": "Painel S.A.: Rui Costa articula, mas Minas e Energia pode seguir com Silveira - Folha de S.Paulo",
+      "summary": "O senador eleito **Rui Costa** (PT) articula para assumir o Ministério de Minas e Energia, mas o atual ministro **Alexandre Silveira** (PSD) tem expectativa de permanência no cargo. O presidente **Lula** (PT) prefere que Costa assuma sua cadeira no Senado para fortalecer a base governista.",
+      "source": "",
+      "added_at": "2026-11-30T14:13:17.233282-03:00"
     }
   }
 }
