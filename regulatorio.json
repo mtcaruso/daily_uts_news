@@ -1,23 +1,23 @@
 {
- "gerado_em": "2026-11-29T23:52:42-03:00",
+ "gerado_em": "2026-11-30T00:08:07-03:00",
  "fontes": {
   "ANEEL": {
    "ok": false,
-   "lido_em": "2026-11-29T23:52:42-03:00",
+   "lido_em": "2026-11-30T00:08:07-03:00",
    "listagem_pc": "2026-11-27T23:37:06.764612-03:00",
    "erro": "ANEEL · DOU Seção 3: busca do DOU de 25/11: 502 Server Error: Bad Gateway for url: https://www.in.gov; ANEEL · notícias: lista de notícias vazia (gov.br fora ou layout mudou?)"
   },
   "MME": {
    "ok": true,
-   "lido_em": "2026-11-29T23:52:42-03:00"
+   "lido_em": "2026-11-30T00:08:07-03:00"
   },
   "ARSESP": {
    "ok": true,
-   "lido_em": "2026-11-29T23:52:42-03:00"
+   "lido_em": "2026-11-30T00:08:07-03:00"
   },
   "ARSAE": {
    "ok": true,
-   "lido_em": "2026-11-29T23:52:42-03:00"
+   "lido_em": "2026-11-30T00:08:07-03:00"
   },
   "Pauta ANEEL": {
    "ok": false,
@@ -32,7 +32,7 @@
   },
   "Projetos MME": {
    "ok": true,
-   "lido_em": "2026-11-29T23:52:42-03:00"
+   "lido_em": "2026-11-30T00:08:07-03:00"
   },
   "TCU": {
    "ok": true,
@@ -40,214 +40,6 @@
   }
  },
  "consultas": [
-  {
-   "id": "aneel-ts-031-2026",
-   "orgao": "ANEEL",
-   "tipo": "Tomada de Subsídios",
-   "sigla": "TS",
-   "numero": "031/2026",
-   "tema": "Definição de limites de continuidade DEC e FEC para a Dcelt Distribuidora Catarinense de Energia Elétrica S/A.",
-   "inicio": "2026-10-01",
-   "fim": "2026-10-30",
-   "situacao": "encerrada",
-   "setor": "energia",
-   "link": "https://antigo.aneel.gov.br/tomadas-de-subsidios",
-   "docs": [],
-   "fonte": "listagem"
-  },
-  {
-   "id": "aneel-ts-032-2026",
-   "orgao": "ANEEL",
-   "tipo": "Tomada de Subsídios",
-   "sigla": "TS",
-   "numero": "032/2026",
-   "tema": "Estabelecimento dos limites de continuidade DEC e FEC para a Empresa Força e Luz João Cesa LTDA (EFLJC).",
-   "inicio": "2026-10-01",
-   "fim": "2026-10-30",
-   "situacao": "encerrada",
-   "setor": "energia",
-   "link": "https://antigo.aneel.gov.br/tomadas-de-subsidios",
-   "docs": [],
-   "fonte": "listagem"
-  },
-  {
-   "id": "aneel-ts-033-2026",
-   "orgao": "ANEEL",
-   "tipo": "Tomada de Subsídios",
-   "sigla": "TS",
-   "numero": "033/2026",
-   "tema": "Estabelecimento dos limites de continuidade DEC e FEC para a Energisa Sul-Sudeste.",
-   "inicio": "2026-10-01",
-   "fim": "2026-10-30",
-   "situacao": "encerrada",
-   "setor": "energia",
-   "link": "https://antigo.aneel.gov.br/tomadas-de-subsidios",
-   "docs": [],
-   "fonte": "listagem"
-  },
-  {
-   "id": "aneel-ts-034-2026",
-   "orgao": "ANEEL",
-   "tipo": "Tomada de Subsídios",
-   "sigla": "TS",
-   "numero": "034/2026",
-   "tema": "Estabelecimento dos limites de continuidade DEC e FEC para a Pacto Energia PR (2027-2031).",
-   "inicio": "2026-10-01",
-   "fim": "2026-10-30",
-   "situacao": "encerrada",
-   "setor": "energia",
-   "link": "https://antigo.aneel.gov.br/tomadas-de-subsidios",
-   "docs": [],
-   "fonte": "listagem"
-  },
-  {
-   "id": "aneel-cp-035-2026",
-   "orgao": "ANEEL",
-   "tipo": "Consulta Pública",
-   "sigla": "CP",
-   "numero": "035/2026",
-   "tema": "Definição de critérios e metodologia para extensão de prazo de concessões de geração hidrelétrica, visando amortização de investimentos e aproveitamento ótimo do potencial hidráulico, conforme § 7º do art. 26 da Lei nº 9.427/1996.",
-   "inicio": "2026-10-01",
-   "fim": "2026-10-30",
-   "situacao": "encerrada",
-   "setor": "energia",
-   "link": "https://antigo.aneel.gov.br/consultas-publicas",
-   "docs": [],
-   "fonte": "listagem"
-  },
-  {
-   "id": "aneel-ts-035-2026",
-   "orgao": "ANEEL",
-   "tipo": "Tomada de Subsídios",
-   "sigla": "TS",
-   "numero": "035/2026",
-   "tema": "Estabelecimento dos limites de continuidade DEC e FEC da Neoenergia Brasília para 2027-2031.",
-   "inicio": "2026-10-01",
-   "fim": "2026-10-30",
-   "situacao": "encerrada",
-   "setor": "energia",
-   "link": "https://antigo.aneel.gov.br/tomadas-de-subsidios",
-   "docs": [],
-   "fonte": "listagem"
-  },
-  {
-   "id": "aneel-ts-036-2026",
-   "orgao": "ANEEL",
-   "tipo": "Tomada de Subsídios",
-   "sigla": "TS",
-   "numero": "036/2026",
-   "tema": "Estabelecimento dos limites de continuidade DEC e FEC da Energisa Minas Rio (EMR) para 2027-2031.",
-   "inicio": "2026-10-01",
-   "fim": "2026-10-30",
-   "situacao": "encerrada",
-   "setor": "energia",
-   "link": "https://antigo.aneel.gov.br/tomadas-de-subsidios",
-   "docs": [],
-   "fonte": "listagem"
-  },
-  {
-   "id": "aneel-ts-037-2026",
-   "orgao": "ANEEL",
-   "tipo": "Tomada de Subsídios",
-   "sigla": "TS",
-   "numero": "037/2026",
-   "tema": "Estabelecimento dos limites de continuidade DEC e FEC para a CHESP. Definição de metas de qualidade para a distribuidora.",
-   "inicio": "2026-10-01",
-   "fim": "2026-10-30",
-   "situacao": "encerrada",
-   "setor": "energia",
-   "link": "https://antigo.aneel.gov.br/tomadas-de-subsidios",
-   "docs": [],
-   "fonte": "listagem"
-  },
-  {
-   "id": "aneel-cp-038-2026",
-   "orgao": "ANEEL",
-   "tipo": "Consulta Pública",
-   "sigla": "CP",
-   "numero": "038/2026",
-   "tema": "Reforma Tributária (EC 132/2023, LC 214/2025) e seus impactos nas Bases de Remuneração das concessionárias de energia elétrica.",
-   "inicio": "2026-10-21",
-   "fim": "2026-10-30",
-   "situacao": "encerrada",
-   "setor": "energia",
-   "link": "https://antigo.aneel.gov.br/consultas-publicas",
-   "docs": [],
-   "fonte": "listagem"
-  },
-  {
-   "id": "aneel-ts-038-2026",
-   "orgao": "ANEEL",
-   "tipo": "Tomada de Subsídios",
-   "sigla": "TS",
-   "numero": "038/2026",
-   "tema": "Estabelecimento dos limites de continuidade DEC e FEC para a Copel Distribuição S.A. (COPEL-DIS).",
-   "inicio": "2026-10-01",
-   "fim": "2026-10-30",
-   "situacao": "encerrada",
-   "setor": "energia",
-   "link": "https://antigo.aneel.gov.br/tomadas-de-subsidios",
-   "docs": [],
-   "fonte": "listagem"
-  },
-  {
-   "id": "aneel-cp-039-2026",
-   "orgao": "ANEEL",
-   "tipo": "Consulta Pública",
-   "sigla": "CP",
-   "numero": "039/2026",
-   "tema": "Adequação de contratos de geração, comercialização e encargos setoriais à reforma tributária (EC 132/2023 e LC 214/2025).",
-   "inicio": "2026-10-21",
-   "fim": "2026-10-30",
-   "situacao": "encerrada",
-   "setor": "energia",
-   "link": "https://antigo.aneel.gov.br/consultas-publicas",
-   "docs": [],
-   "fonte": "listagem"
-  },
-  {
-   "id": "aneel-ts-039-2026",
-   "orgao": "ANEEL",
-   "tipo": "Tomada de Subsídios",
-   "sigla": "TS",
-   "numero": "039/2026",
-   "tema": "Estabelecimento dos limites de continuidade DEC e FEC para a EFLUL.",
-   "inicio": "2026-10-01",
-   "fim": "2026-10-30",
-   "situacao": "encerrada",
-   "setor": "energia",
-   "link": "https://antigo.aneel.gov.br/tomadas-de-subsidios",
-   "docs": [],
-   "fonte": "listagem"
-  },
-  {
-   "id": "mme-cp-233",
-   "orgao": "MME",
-   "tipo": "Consulta Pública",
-   "sigla": "CP",
-   "numero": "233",
-   "tema": "Proposta de diretrizes para o tratamento das outorgas de geração de energia hidrelétrica de que trata a Lei nº 12.783, de 11 de janeiro de 2013.",
-   "inicio": "2026-09-23",
-   "fim": "2026-10-30",
-   "situacao": "encerrada",
-   "setor": "energia",
-   "area": "SNTEP/DPOG",
-   "link": "https://consultas-publicas.mme.gov.br/",
-   "docs": [
-    {
-     "k": "mme15946",
-     "t": "PORTARIA SNTEP/MME Nº 3.234, DE 18 DE SETEMBRO DE 2026"
-    },
-    {
-     "k": "mme15947",
-     "t": "SEI 1313248 Nota Tecnica 39"
-    },
-    {
-     "k": "mme15983",
-     "t": "Portaria SNTEP MME Nº 3.253, de 22 de outubro de 2026 - Prorrogação"
-    }
-   ]
-  },
   {
    "id": "aneel-ts-042-2026",
    "orgao": "ANEEL",
