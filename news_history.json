@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T23:41:48.092983-03:00",
+  "last_updated": "2026-11-30T07:01:51.264095-03:00",
   "items": {
     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZnFicU5TSE1lRHBOdEhyZHpHaFN5eUpkMDlzRDUxdDAxNjN3aEtxNlY3bVU2NDZKRGFIMW81bTNzMjROWDZmQi1hSkxYUGVRN2pnb3ZCNFk1Rzk3R2wyeU1CUEJLeEI1eS0xVGJwZ0dxcEY1M2djY3FCczRISnlYeFJfV1ZJY0d4ZUo1X01Ca252djVFazltYUY3WVcyMzVybkMycVpweG1LTDV3ZmZjd2xyOFdtbkxjY0hPVUpKTURUUdIB0AFBVV95cUxQYUo3Vk5IYTFGcXNwak1kdmFDaWZ4eGh5ZjFJZVhOMklvQmNPc3lMUV94a3VEU1dWaDRrcW0za1U2MUZMbjB0VjFvSnB0NXNnTmQyTlMySU9RX2pKZGRkbXJPekhDai1MVzdsTWt3ZDg3ZG53NnFJNWd0RkRpaHB5Mk9ELTBRWEdJZFFUdXBJdWRVUUZxZWs5RHNVM3BZcWdNaGNqaFRERG84dExPUzROVDJFWFdoMC1sc1hqQnRBZHBHeldsZ0lIUEJlVUpqeUt2?oc=5": {
       "title": "Copel aprova R$ 21,1 bi em investimentos para o ciclo de 2027 a 2030 - Valor Econômico",
@@ -5521,7 +5521,7 @@
       "source": "",
       "added_at": "2026-11-27T16:46:22.140201-03:00",
       "error": "no_article",
-      "attempts": 2
+      "attempts": 3
     },
     "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWFN5SDJJbXFzbG1PVDlEOFdvam44Ym1FSzVkSmxFUlpKN1N1Yi1MUlo1WEpCN0FOOHZSV1hTeFV5T0Ryb1BGR2c4VTY2dV9NeFFjVXZ3NkQwU3IybGF1S1NsYVlMSzlhbkxtZlpwNjBLbjNZV2N2VXRRSE1LUEFROTFoYjFOQ0VsQldNc21SM01ycWhLcDl2bUQzZ0ZfY3B1SS1HcU1pbw?oc=5": {
       "title": "Energisa apura causas do desligamento de linha no Pará - CanalEnergia",
@@ -6039,13 +6039,131 @@
       "source": "",
       "added_at": "2026-11-29T21:12:06.463914-03:00",
       "error": "no_article",
-      "attempts": 5
+      "attempts": 6
     },
     "https://news.google.com/rss/articles/CBMipAFBVV95cUxQX0pxWDNRNFpJVlA5VlY3ZEMzR3R6NXN0Vk1raGJVeC1reGpFdnYxNkJULVZzSHI0R3JDTHo3TnVPTXBXWk9LdzB4RkRMWDlKN2NYblYzTkVXZDhpWlBYbEJTOHB6RTFablhtVGNxLUtVM1NNVThSRERFYjBIRVRYTWwzOFZpaF9mYVVkNDBIQ0NiUEJIRS1TQlk3Y3JzX3E3TEYxQw?oc=5": {
       "title": "Como os impostos afetam os preços do carro elétrico no Brasil? - Estadão",
       "summary": "O texto não contém informações sobre impostos e preços de carros elétricos no Brasil. O conteúdo aborda notícias sobre transporte de açúcar, futebol (Brasileirão) e uma notícia sobre o ator Fábio Assunção.",
       "source": "",
       "added_at": "2026-11-29T22:11:01.542250-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMigwJBVV95cUxNTV9kU1NjV1QzMm5SSTVKSHhseExjcDRod0tZZV9sQm1MZVJwZGhRZ0R2b1RyVTRtNVJZdVZmWjdWNnpwN2o4X1BDT3hnazhFWmxiSHNXRHduM0h1UWpDdDFvbl9pYm5IQWtwcHl5NndweDFNbnRYQS1mNVpVV3JmYkY1aXNoOXprTkRwQWhVczFSTmVXTzcxZkJDcEZiT2lSbkkxZE9QdExTMV9iajdvLVM0ZWlOeEVETDlVMFVjclhCVjZBbmtCMElidnhfQzJxb0dYRHpoQi1fbWpHaE9kb2Q4RWcwYnBrT2VfV2FSNVZvSWUxUDFvMEgtWHliYVlvYTAw0gGSAkFVX3lxTE5KTjVZaU9qWWRrYWFyNGhBRlhoQTlqTTA1clNGV09FTGtBYmRLMnRmWDhxbmhYbWkwamk3eWFjZjZMWU1sQnBoRTZiNWZVVmZoYkxidk4xeUpEa0NqaFBhdTlLOG1lMFJlY1dGeU9kNDVxWE5iWXZDTzl3YmVMcFo2dzIzcjM3MzVJTF9tWG1OUUFpR01DbC05Y2RLS0dOSWVjVnd1UnZzcldTX055RjEzZFNxOWFhYms0VkZxZGlzV3lNemNSWV9YZ2lZYVNjWlUtbzZ3YXJXV0tqZ3NWbUtnN3BMMXkwSmlJbXc3Z2tRejdxdzhhYUh6NmY0a0VVVnhfVGtvckZrdS1HbDhwLXVsZnc?oc=5": {
+      "title": "Tarifa cara é obstáculo para medidor inteligente de energia - Valor Econômico",
+      "summary": null,
+      "source": "",
+      "added_at": "2026-11-30T07:01:00.023938-03:00",
+      "error": "no_article",
+      "attempts": 1
+    },
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeGNXTF9wTlkyRzBpUDhjTDV3bGJES2k5Q0dRdXdIVGhYWG5KSXI3elpQRkxZVy1CVlVCTm9rTkM1TkRQWTFaX3dZMGxSZ1VpUDRxanVXSHlyNHF1cDltaC0ycEdrV2t6WWVQUExSZUx0cjNfSUo3N2hSU25aSXU3Y180RngxYWJPSDdOMkFFWnZpVlNpZ20weDFLN0x2eUdIMlJ6S0E3MFBvMTDSAbABQVVfeXFMT1ZzVjJ0TVFFUy1Rc3VRRkltRXlIdzVNOExYRXZKTERxbFlHOHpJNEJXY1EwT3RnblNjQkx3Y3FVQU1LMHEyMEtzTkRFYkR3U2xQelgwQldmLUJhVEdtcDgzNnkyRmVNOS11NGpsSWhfTUZXZk1nU1dEdFpTNjR5WTk3S014ZG1SalJpVDlvR1B2ZGxjX0MxZHpwQ1IzeWtBZnB0WWxLaEFPZzdGQU9iWjA?oc=5": {
+      "title": "Mudanças da matriz energética em tempos de super El Niño - Estado de Minas",
+      "summary": null,
+      "source": "",
+      "added_at": "2026-11-30T07:01:28.819624-03:00",
+      "error": "no_article",
+      "attempts": 1
+    },
+    "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNOF9GUUhnQWdtUl94WV9ISUYyU1dYbUVfT0ZhRXNkU0x3VzBUS3ZONDFvOUlvUGRuVWFpRjFNNjJnWkVuYm5sRk5ieHYzX25LZlctNnlWdlY3dGc0ekEtRzZkazBhdEJQcE4tZExhQkRhdGZubWtRNlllNFVNV0hfRWZCTGdxVmtERUtiMW01ZkdvOHNDMmJpTk1ZR2hGS3ZPQmVpSjVQSWtkXzlWOEt2VVUzTFZZdUI1Y2NpY1pTb3ZRa3pOU0RGZVRNRkpmR3E1b3JqUFNqN3gwQUQ1OWNOUU5aYS1BSFFM?oc=5": {
+      "title": "Elétricos têm fila para recarga nos estacionamentos dos shoppings - Valor Econômico",
+      "summary": "Shoppings centers no Brasil estão instalando mais pontos de recarga para veículos elétricos, com 460 eletropostos em 390 locais. A **Allos** expandiu sua rede **Karg** para 262 vagas, visando 600 em dois anos, e investiu em energia limpa (**94%** em 2025) e reúso hídrico. O **Prudenshopping** reduziu custos de gás em **45%** com biometano, e o **Boulevard Shopping Londrina** economizou mais de **R$ 661 mil** com tratamento de água.",
+      "source": "",
+      "added_at": "2026-11-30T07:01:31.573594-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdE8waDF2bjM5MlIxaE5CcHVpWm5PVmhvUXcwSjRTNUl2cGJiMkEtaWhDaXdMOTBtbl9seE9Rb0pabDVVQmFwaGZzZHZWWFdLa3UzVUdvaGNyR0M1dmg3TDBZS3RyN2tuUi1zd2ZJSVk0WFI2ZFNWS0dNMXRGeWwxMWYtRmR1Y1FWU2lUa1lVdE1sdjYtRHNHSjRvUHMwZkhrTk9PMFpCd05Yb2VxbXZJV0xSdzEzUkFqM3F5VElkbHVuWTJOb2NvbDVnNGp6MFN2RGFqVVBpMjVJRTdjaDBSNERB0gHwAUFVX3lxTFBQc0hJd3FEUjZCRl8yU0Z1SklfbV9UN1JSXy1ENTAtNVR2aUVRcXhBMlptTjRJWjJxVWM0UGpGTEc2TDlkVjUtc0Y1ZEpSRldRUG82VXNRNDhHbHdDWlpMdl9zWW9OS0xQUVZYSWR6R0pRUU56T1NwSFlkdVpqR2FSb2pYU3BUQVdvcTY3bUdwVW9IYWJoSDFRcy1wNF9LQWFjMnotelYxVEVwdVZ6VTYtYzZSTWJyTVIzdkpQS2RhZktGNmZ4TjhFQmhpQ28tbzMzaGJzQ0tVSXdXVkM1bHpjMUNRWDItNWg2RTRKM2o3cg?oc=5": {
+      "title": "Eve acelera seu projeto de aeronave elétrica de emissão zero - Valor Econômico",
+      "summary": "A **Eve Air Mobility**, spin-off da Embraer, avança em seu projeto de aeronave elétrica de emissão zero (eVTOL). Com financiamento de **R$ 1,49 bilhão** do **BNDES** e **R$ 90 milhões** da **Finep**, a empresa já realizou mais de 70 voos de teste e possui 2.700 pré-pedidos. A certificação e início de produção estão previstos para **2028**.",
+      "source": "",
+      "added_at": "2026-11-30T07:01:31.573636-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZlBnNVZJT3JubVVXb1Q3M0xpcjZIUTdmWGJTenNmWS1fa1pFeFpqSDhqdklTc19laU1aRHl5NFduTGJJZzlWOWNXbWhaSWZBdkZ2NEFOSHJIY2NwalZsclpYTThXdTJpSU1JZWRtRnpRU1IxWUl6UUlTdHltdU5Lckp4T0hLa1ZhUlRMa0pQdm9aY21DRl9kblNTc21lcW1uZElnd0xJa0hIZEhwNlN1djNBSk5ick5VWTQzRnQySDBvT2xHMDFhZDFuM3ppQ1RwRDgzajlodFVXVlI2ckU3LW9QblNNQU1lYzJhREJvd9IB_gFBVV95cUxQLXRCSklYeXZOSTFOX2NWM01TUzlNNTNxOVFtRUR3YWdXWkRpZTVQdWd4OVgyTEtRYWVHNnh5REVVYm5HV0hLX01nbU1YNGozSGxzUzV4Z1ZWMTJVU29QeDJQTDltc3hSNGJoanRBdGQtVTJJLUpjME1xUVR4RVBBXzZ6SFhJZDBsbVIyTjh0bnpNdDhUa2NkdkctRmRnbHg3TW5kejhwRWd2SHdhNVhWMklwa293aEtoSnN6SmpzdEh2NzRsaHJGS3k1M3kwM29XcHFvZU9BRkF3bUluU1FFY2JTa0Rfdkd4dkc0NGstNVl1SWNGdzg5cHJnbmNEdw?oc=5": {
+      "title": "Tráfego de dados ganha força com energia limpa e eficiência energética - Valor Econômico",
+      "summary": "As operadoras de telecomunicações **TIM**, **Vivo** e **Claro** intensificam o uso de energia limpa e eficiência energética para suportar o aumento do tráfego de dados. **TIM** e **Vivo** já utilizam **100%** de fontes renováveis, enquanto a **Claro** alcança **82%**. A **TIM** lidera em geração distribuída com 135 usinas e melhorou a ecoeficiência em **129%** desde 2019.",
+      "source": "",
+      "added_at": "2026-11-30T07:01:31.573647-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNelVESzY4T3hfTzZkb1plczBpR1ZVMUNnZVlza05ydFdlU2xIRFJuZkZ2bkZpRDJHZU5JeDN2UDBGbTZ1LXBRQzlIcjB6RllSVG5VdXdGS2pndHVGLVdMcnQ2bzVuYkpLTnR6SFNNYk1KQ002bjBmWC1VQmdDYW1BNFFydVhBUU9KWUhvWTluOHhqRGdnbXhIeVhrTHhkaW1iY3ZFVDdBaGgyVnZHdXJqRFg1V1FteXM5dkZGQ2Q5bzJSWDdVWkZZTEk2S2l4LTFGaGxucW9IQ00yRWFydEV1SDNWZmN0Ym9raGVvTlFn0gH8AUFVX3lxTE9kWjlVOHBmR0tsVHM4ZGp1S3lDd1ctTzBzUlJYSDgxdmF4YnVIZjA4SERBNklxTzVHUjVEcGF4bFlRRTUwenppNDRhbmpoWTZTbFFNQ0kzZ0ZBNjZrSDNZODRrdHMzbUxWWUUwQ1A5eGZTQUI0S1Y2Smx6ODZsQ3YxNnpvdm9ud1U2a0doTXlhZUxBUGpTeVBHcXFST0oyVnhONlNTdEw3WFdIRUdnMl93ZTZjTU1pbnJ0d0VvWjN6VGExdUNmZGVSSGI3U01FNW1xeEUxUW0xbjJBamptSlpaaXJvZ2dYdFV3amRqazRoakRDOXFUMTRfVGpXdg?oc=5": {
+      "title": "Biometano, biodiesel e elétricos ganham espaço entre veículos de carga - Valor Econômico",
+      "summary": "Veículos de carga no Brasil exploram alternativas ao diesel como biometano, biodiesel (B100) e elétricos, apesar de desafios de custo e infraestrutura. A **VWCO** testa caminhões com B100, e a **Scania** opera unidades com 100% biodiesel no Mato Grosso, investindo **R$ 6 bilhões** até 2028. Caminhões a gás e biometano têm isenção de IPVA até **2029**.",
+      "source": "",
+      "added_at": "2026-11-30T07:01:31.573655-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMigAJBVV95cUxQMllkeVAwdl95M2paWEV2WWJNTDZfZHFBbHpKLTQ0d0NTVnhKZFBZR1VpR2Y0SDRzNXlOdTlUbV9kVU1BSjZQTlFBWGJoTHJDd3pUTldNX1ZFM2gxZmJzNEo5dFpUQWdQb1NNQXduNkQyRU1HRFpRejBvUzNvbjNmZzUzXzhYTHdVa2pjeWxjT1Rrd2JValRDeUdJU05pNWp5dFNUT2xraUxuZWlCNjdTVTRFYmlzaG5yVmtaMlI4QXRtLUhyTkFTaENWcGR6QlVRVk56SU5Yc095LWdPX0VjeldmSGFOWmN5cVgxLTFfMnlhNTBWY0tBZFN2bDl3UU40?oc=5": {
+      "title": "Usinas reversíveis ganham espaço nos planos das geradoras | Energia - geração, transmissão e distribuição - Valor Econômico",
+      "summary": "Usinas hidrelétricas reversíveis ganham espaço nos planos de geradoras para integrar fontes renováveis variáveis como solar e eólica. A **Amur** estuda um projeto de **5,2 MW** em Santa Catarina, com investimento de **R$ 65 milhões**, visando operar em **2032**. A **Copel** tem um projeto de **2,2 GW** na usina de Segredo (PR), com capacidade de **20 horas** de armazenamento.",
+      "source": "",
+      "added_at": "2026-11-30T07:01:31.573660-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMi0AJBVV95cUxOT0xEZ3RqbVkxdFBLWnBRSHA0YU5sVXAzczNNRUVFZkh2WjhQVnhmcDdrZ0FSeTFjTy1obkg5aEVJb2RMSVZBN2w0WGxQdDByZkJLTk51WkJ4N1pORGoxaDdSaUg4MjEtRzc1UXZOTVZKU3NVdFI2Z2N2SmhCcHNsTzZpSXdxb2tWWXBENG5yZEpZcVlqYVR2Wmo2RERMZTVoODk3YmplZnlRTVZOYzliQjVHOGxHazJqMXpYRFJCZTRBMnBjTUV4c2JtNTZlT3Bic1p4SEVicktpMEo1Z0VDbWl6Y1Z6Z2xjdGdpUDNzUmxha1pfVDN2WTlrOVRiVnM5bmd0OVRDWWc1TlRHaFdiZko0VUNZeW9HeEVaMzlwSUVvMldfc3FDWU5aZkhuR2Z0RmtnX1NwOEQ1Z09QUmdqdDRmRWJlOENFQ1NyQnAzUC0?oc=5": {
+      "title": "Distribuidoras de energia usam planos de investimento para absorver custos após eventos climáticos severos - Valor Econômico",
+      "summary": "Distribuidoras de energia estão usando planos de investimento para absorver custos de eventos climáticos severos, como os ocorridos no Sul e Sudeste. A **Aneel** afirma que esses gastos são riscos operacionais, enquanto investimentos em resiliência serão gradualmente incluídos nas revisões tarifárias. Exemplos incluem a **Copel** trocando mais de **5,7 mil postes** e a **CPFL Paulista** com **58 torres** derrubadas.",
+      "source": "",
+      "added_at": "2026-11-30T07:01:38.410545-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOQ09wT3BZQVRTNEtQcXlWU0dnbWZQM0E4SURLQkowdmdpdWhFbGlMc2hQM1NNeGpVR0x2Rmg3dFozS3pGNHJsWnpHYjI3ckV4ZVN4QU54VERHcXU3aHRva3BaQkdON2R4YjVhSktPMVNRUFlxZ3Z0Y0F4RTZiNEE0UmhtSldIdjdqc1Jtd2I1YVo3aGxQbDJ0UTNSVlJVcTJUY1lEdi1PVTJWbGxBejVya0ZITG5JOEVPVmFhckFTdVJnMVZJV01NcHUzMUNJamxCakVxQkZLRmxoUmNnUEM4eFFZUjl0dXUxTWZxSzF1WQ?oc=5": {
+      "title": "Dilema sobre Angra 3 é bilionário | Energia - geração, transmissão e distribuição - Valor Econômico",
+      "summary": "A conclusão da usina nuclear de **Angra 3** exige um aporte adicional de mais de **R$ 20 bilhões**, sendo que mais de **65%** das obras físicas já estão concluídas. Especialistas defendem que abandonar o projeto seria mais custoso do que finalizá-lo, citando prejuízos de **R$ 21 bilhões** diretos e a necessidade de geração firme. A decisão está com o Conselho Nacional de Política Energética até **junho de 2027**.",
+      "source": "",
+      "added_at": "2026-11-30T07:01:38.410588-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNWndQTDRvWnRlRjRSNTl4WHZMekZ4OVBhcUdsRnZBZEs3R1hrM1ozU2pKZ1ZtTTFHejVWMFRDOHNQcjZUR3Rud0FLYVJ3eGxlcnNITkRaSTdiNm5TaGIxVG02VWxKQm05clFtV3VlMlE1ZHBCTGxYZ20wYTJnd1NnZTZ5bmpuX19qdk1Wc0NSZHE3bjJKV3pzWm5RNDB3U3BNNWRCV0FMV3ZKTHY1TXVMN3BfUF9Rc3I0Nmpua0FiWUJ4blF4QV8xNlJsZVRJVVh6ZFVzMUhNd2FOUGwxYjNMM1Vjby1mT3hqWXBROA?oc=5": {
+      "title": "Brasil tenta equilibrar o sistema elétrico | Energia - geração, transmissão e distribuição - Valor Econômico",
+      "summary": "O Brasil busca equilibrar seu sistema elétrico, com mais de **85%** de fontes renováveis, para garantir segurança sem cortar geração solar e eólica. O desafio é a intermitência dessas fontes, exigindo potência de hidrelétricas e termelétricas, e futuramente baterias. A **Aneel** reordenou os cortes de geração (curtailment) e discute a restrição da microgeração distribuída, com a **Absolar** argumentando que isso fere a Lei **14.300/2022**.",
+      "source": "",
+      "added_at": "2026-11-30T07:01:38.410598-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMigwJBVV95cUxQaVJteVVKdGJfa1oxUERVbXE0WlpuSzcwMjdtaVpjSmxDV3M2SV85YzVjUU9fSmFoRTE4NlFjUG81NVRId3RObnNxZXVqVFJ3NUZPUXlQWTR5M0ZOYmpxVEFLVmJ4SGIycF83T1RqbVdYS2lWRlBwdnd5bjNPZV91QUlndkU4aENaQ2t0MXVfczZjUXRKTk9sY3V4RzFLYUh1VlpZRUhodnctenE4LWtBQmktalczYVZiWlQ2RkJCSG9xdEVYalhhMlYwZU9LZk41eWwxOHROenc0WUxjTTBqLWd1UktFQlROeDF4VUx2SExWTk5DYkt3OTRlOXRJZVQtY21B0gGSAkFVX3lxTFBVS3RqMzNBbkhzVlRQU01rQkszNXF0R3lVcWhIdldRQVpSZkp6WU0yZkwyWi02RHFweUR2NnFlUlFuclA3cGx5UFRpY1lkQ1RKQWk3Yy1FSFR4NmNqdThWWXNoT0JzYmRVdWlVR0x1MF9zMHpwcWFtamFHVjFiSDlkZVZjVnZhclJJRmNrb1VnNlNsZ1lCZFNFRGo4dUJ2UWk2QmhTd2NJM0tNYVZNcVNRYmJUWC01MkE2STd0OVNVczFBUFNaMUwxVmRrak1JTGd2LTVVNGtJY19ZSGp3MG4tVXJMdkJ0R2JnTWpKOWp3ZVZyTXNKRzkxdFRvZlp4WWlkMVd5YmJUOW9xajNZOUxVZ3c?oc=5": {
+      "title": "Modernização da rede elétrica irá receber R$ 104 bi até 2030 - Valor Econômico",
+      "summary": "A modernização da rede elétrica brasileira receberá **R$ 104 bilhões** entre **2026 e 2030**, representando **40%** dos investimentos totais das distribuidoras. Tecnologias como sensores, medidores inteligentes e IA permitirão identificar falhas rapidamente e automatizar manobras. A **Copel** já possui **2 milhões** de medidores inteligentes e a **Cemig** utiliza drones e IA para manutenção.",
+      "source": "",
+      "added_at": "2026-11-30T07:01:38.410604-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMiigJBVV95cUxQSUJRekZvcnhpd2ZNX0p4OFVyNUV5a3lWaXUyeHk3TVVrTFFWUFRmRlc4b0tMMEwwQmpENFZzTUpCWVJUS19lcG5XcVl4RnVmUTlvSlc2Y2xEWk55b0NNMS1Ub0V3eFhCS3d0WXJWSDBsMngtZ2lJTDFwWXhOa1I0UW9wbWhIeFBHaTJqVlFWVl8zSnRERG9QMmUxbEdRTU4wT2Q1aXdMWVhkUjZVNzNDNnp0dFUwOV9qT2FhTzBzdXhSZ3FVSGNjc05teTgtY0duMEJ1UktCWkxqTGlaUnk4MjMzVU5MTUZ1Z2xJZm5oWDY2eDFYUHctRzRFM0xyTFJUZGNEc29wNkdod9IBmAJBVV95cUxOd3M1OVNuaXc3NHhSWlpnb1haLU94U2FVTHo4ZWRGMTM2dmJiSjVZZ3B6SGg2bGZRS0JJa0ZjNjc4eTZ6RWV6aDJtbWlrTkdSM1BKS3B4dl94UmNyRGNDR3h6eE5LazRHTG9HNm5SNnN4dEJMTC1jc09wVU5xc1p6Z05panVndXlKSjZyR2ozZ21CZUlacmlyT1JRZXE1ZVJiT2JLZmZqTzFJZXJRZnp0b2xTbDlBQXN1WkFlTXlYZ3NubFpuc1NMTzZiRkQwWGtBWGVkd3lKYXppRGdteGJLUERneXMzbTdHZTRLWWVYekZTMi1JdGdFOGFqaWZBOGhuY3NZSnJfMWpwMDBvZUV1QkdtQ0ZDMHFV?oc=5": {
+      "title": "Licenciamento e questões fundiárias impactam projetos de energia - Valor Econômico",
+      "summary": "Licenciamento e questões fundiárias impactam projetos de transmissão de energia, com mais de **R$ 50 bilhões** previstos para leilões em **2027**. As obras podem levar cerca de cinco anos para entrar em operação devido aos ciclos de licenciamento e negociações com proprietários. A Lei Geral do Licenciamento Ambiental (Lei **15.190**) e a Licença Ambiental Especial (LAE) buscam agilizar o processo.",
+      "source": "",
+      "added_at": "2026-11-30T07:01:38.410611-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMijwJBVV95cUxOREhMbUFFdU43NmlGNHVJcXVfX0l6MXpsTGx1LUJ0eXA3WTRURUNPcUFFSFJ3Nks1Q3NvYW15WVhaRjNQY2EzNDgzV2x6UU15aW9zRkU3X1lVMy1sclBfOUtsOU1aMDNURThZNTZ5azhySTVrcFpXZ01Ld2pJLTNiRWFjWWQ0am5lbGctYXcyQVRERE9keHNDU24zR0ZNa2pVM3R6V3cybGtFSjZvWGl1YWdzZG9VM2ZQYWFzUmh0ZnlyUTZWWGtselB5cXQ2aG50QzVwTm5LeV9kZTFRcTNjWFJwWWo5TEVmUllLc2RrN1hCcnR2VU11QXdfZXc4elNkdFI5ZVVibklmR3JnUWFJ0gGeAkFVX3lxTE9xdVl6QlRrMFYxM2YxUnhrVklIcVJIVkNWcVRDdE1nUUVvaW9tOE1XZVBDNzJfZ19iaDZKdU5xVFNZTklYVWFPX3Q0T1FyRWhycEhUc2lOOUROb1lfNmZYTFBFdzZNRVFoZHhhdkE0Z2FjZFNUSjVsSWN2ZUREcHVPN2JrMTZfWEhCZGNtbzdpQ1dIOFNadWdOUHpJaTBCTVZlSDhsRmc0Tkt2b1pLNm9BZHNLLTZBTVN6NzFIR3BkSnpVZDlpeHhHR210SFRNQjIzclJuTlRlbTlMbVp0RjFmeU5wN2Z3ZFZFMVFfZjZxdHRIbllzSW9NVDk3anctc1BZaWZ4eEhHaVJ2Qnhpdm9WNW1RMW5JcTEtN1Rqc0E?oc=5": {
+      "title": "Energia solar tem novo impulso como solução para consumo instantâneo - Valor Econômico",
+      "summary": "A energia solar está ganhando força com sistemas isolados ou híbridos (com baterias) para consumo instantâneo, impulsionada pela redução de custos e restrições na rede. Empresas como **SIG** e **Carrefour** estão adotando a tecnologia, com o **Carrefour** investindo mais de **R$ 100 milhões** em **54 lojas** para gerar **38 MWp**, visando economia de **20% a 30%** na conta de luz.",
+      "source": "",
+      "added_at": "2026-11-30T07:01:45.547633-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMilgJBVV95cUxONmJkVExfVkdCSURDcndwX1lOakw0WVBuWENJcGVMcUFObEJOVE1pM1lqMHFMa1ZjdGpRRkx4ODRCZ1VzbVY0NUZDZG54U3BRTVZicGJuVG9DQ05XUVJkNGhXcWZRV0lic3J1VXVFQlhXSkNMcElEQWNYa3RrZlpTYmJhYzRXUzN2UFdOMGpVT2NFbE9Oal9HY1JuRVd0NExXVVdDOUU4aHA3ZkVpanpXN2hIUTBzVlhHYWZ6YmktSnl5NGxzbXVfa1pod0k5anVCbVFKLWF3bklzS2hlOW5hd0tpMUVXbzNrUUVYNHRBbnlXZTlqX2UtbnJGU1I3bXB2NWZNN3pEOTFseUhUMHRjOTVoUFFLQdIBlgJBVV95cUxONmJkVExfVkdCSURDcndwX1lOakw0WVBuWENJcGVMcUFObEJOVE1pM1lqMHFMa1ZjdGpRRkx4ODRCZ1VzbVY0NUZDZG54U3BRTVZicGJuVG9DQ05XUVJkNGhXcWZRV0lic3J1VXVFQlhXSkNMcElEQWNYa3RrZlpTYmJhYzRXUzN2UFdOMGpVT2NFbE9Oal9HY1JuRVd0NExXVVdDOUU4aHA3ZkVpanpXN2hIUTBzVlhHYWZ6YmktSnl5NGxzbXVfa1pod0k5anVCbVFKLWF3bklzS2hlOW5hd0tpMUVXbzNrUUVYNHRBbnlXZTlqX2UtbnJGU1I3bXB2NWZNN3pEOTFseUhUMHRjOTVoUFFLQQ?oc=5": {
+      "title": "Transmissoras precisam reforçar rede para operar com segurança - Valor Econômico",
+      "summary": "Transmissoras de energia precisam reforçar a rede com investimentos de **R$ 1,5 bilhão** em compensadores síncronos e outras tecnologias para operar com segurança, devido ao aumento da geração renovável e ao fluxo de energia menos linear. O país deixou de aproveitar cerca de **20%** da energia eólica e solar em **2025**, com perda estimada em **R$ 6,5 bilhões**. Um novo bipolo, com mais de **2,5 mil km** e custo superior a **R$ 20 bilhões**, está previsto para **2027**.",
+      "source": "",
+      "added_at": "2026-11-30T07:01:45.547675-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMikgJBVV95cUxQUjRhWVUtX1RSWm1DampoS3kxYnN1TWhyU21lWVhGTHFYTXNmUlJjTGVIVk1EamFiTEtRSUxLVGRxeGdEdHNoeW9vbU1MZjNLRGtmTEdUa3RINjFnNG5MdkY0OUNMeVpwbUhUV05uRWU0cUdncGlUVURIdGg0TE9LMjgtUlNBaUF4d3QtZVBhNE9FX043SFF0dzZoTVV4VVZyQUJkMFliTnFwTlY1bkgwWGZlc1BPM3doSnZjYXpjZWNxR0duc0VEWEtFYkVodHkyUmd3Z1BOcEVkX0xyLVRIcUd3ZU9CanppcnV6U2RWaHY3TnRnS3lYOU9RTDFNbk5Ob3VOXzFzVV9WaW1tMzM1VnRn0gGgAkFVX3lxTFA4R1RoSUtsVjVJVUpxVWVrLUt2aXBvZ3VaSlpGYThtT210dk5uYl9jU1hsUGstYURJTjVnRy1fLWlLTFE3Z2s2WW04d21qc3hDb24zZHN4Rkd1VkNqTk1hM3RJcmdVQkh1d2x3bDhlVjhCYnlRMUV4dkllV0YteWNzYjFKWFI3NENVb1NLMklIQ1ZHOXVRWDFuUDJ1MHdxMEJJcUNoREJjZHg4a0F6YWE4Q01LVXFIMTNoSWZyVVZjSUZGV1ltd2lwM3hnRktBelRDOFhGT29JTnRkOTgydkpZR0RPRXN5NmZZM3p4UW5LQzZKT2V1cDBBN1U5ZUo3djdGRy1oTTRpa1VDSXJ4cTNpT0VKQzcxWlRVaUV3bWFqVg?oc=5": {
+      "title": "Eletrificação da economia demanda mais investimentos de distribuidoras - Valor Econômico",
+      "summary": "A eletrificação da economia, com veículos elétricos e data centers, exige que as distribuidoras invistam mais em modernização e automação, totalizando **R$ 258 bilhões** até **2030**. A micro e minigeração distribuída (MMGD) já soma **55 GW**, com risco de apagões em **18 Estados** devido à sobrecarga. A **Neoenergia** planeja investir **R$ 50 bilhões** entre **2026** e **2030**.",
+      "source": "",
+      "added_at": "2026-11-30T07:01:45.547685-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMinAJBVV95cUxOZVI5T3M4UjZjX0hackxJdHZycTQtODVVSjVIazZyQnVxV3ZLNHZCX3VHWVFFVlU0T3FaRDhPS01vVWlFSDFlZE9uUWlJcnYwenlYSmNiZE0yeVFjMmV2N0QyZ1FWVndqWEpjQlZfaG56X1AzZ1R3UGNack5oaVhBNEtKMnA5WGdmUmY5YVo2b09tbktfZHNFSjZvRzVYUU1xa21pN1BrdEZnUzl3VXNhTHFkZ2RqbEt5S1Vyb25JX2NRd2liZDhpZFp2eWRRNi1oUmE3U09MeUVhdXBrQkpoaEVhcVM2OTU0M2x4d2RHNENHb3diRjh1WnBES1BvSlVXbVpOb3dkYlBnMzJ3THNCWDU1ZEJDcWRHVVZYeNIBnAJBVV95cUxOZVI5T3M4UjZjX0hackxJdHZycTQtODVVSjVIazZyQnVxV3ZLNHZCX3VHWVFFVlU0T3FaRDhPS01vVWlFSDFlZE9uUWlJcnYwenlYSmNiZE0yeVFjMmV2N0QyZ1FWVndqWEpjQlZfaG56X1AzZ1R3UGNack5oaVhBNEtKMnA5WGdmUmY5YVo2b09tbktfZHNFSjZvRzVYUU1xa21pN1BrdEZnUzl3VXNhTHFkZ2RqbEt5S1Vyb25JX2NRd2liZDhpZFp2eWRRNi1oUmE3U09MeUVhdXBrQkpoaEVhcVM2OTU0M2x4d2RHNENHb3diRjh1WnBES1BvSlVXbVpOb3dkYlBnMzJ3THNCWDU1ZEJDcWRHVVZYeA?oc=5": {
+      "title": "Hidrelétricas reversíveis podem funcionar como 'baterias hidráulicas' - Valor Econômico",
+      "summary": "Hidrelétricas reversíveis estão recebendo um novo ciclo de investimentos para modernização e ampliação, funcionando como 'baterias hidráulicas' para o sistema elétrico. Projetos como os da **Copel** (Segredo e Foz do Areia) e **Engie** (Jaguara) somarão cerca de **2,9 GW** de capacidade, com aportes de aproximadamente **R$ 10,9 bilhões**. A **Copel** investirá **R$ 1,3 bilhão** em Foz do Areia e **R$ 3,6 bilhões** em Segredo.",
+      "source": "",
+      "added_at": "2026-11-30T07:01:45.547692-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMipwJBVV95cUxQZzcxZlJzaC1vN1FBeXkzTS13S1VVYTRacnk4azd2bmdpbVlfd3lfQS11cGxqcER0eU9VSHY4Qm13cUNSd2hFencwd3JFLURFUlUyaVlaa3JYRnNBZDNuTHEyV3lrLVptZGU3ZlRoczJSMWFEcF9zSVlLS1M0LUtZbEtyWXF5eFM0OXVlbGEwX2x5X0hodnVNelZmX3o0NjVoVDdyWjd1aGtTYUItMGVNVWZyeEpDa3UwTDU0cm1UeVBjX3p0REFhVks2RXc5MS1oWC0tS0p5VkNWZGhaazh0eThPMmt5M2dWcmNwZkMwaFNOckxfRzZ0VHVjcVdQMWFnV3ByREs2S3V3YXNTbGZrakRkYjVUWFhlWGhlbTU5MGhuRkJiVktZ0gGnAkFVX3lxTFBnNzFmUnNoLW83UUF5eTNNLXdLVVVhNFpyeThrN3ZuZ2ltWV93eV9BLXVwbGpwRHR5T1VIdjhCbXdxQ1J3aEV6dzB3ckUtREVSVTJpWVprclhGc0FkM25McTJXeWstWm1kZTdmVGhzMlIxYURwX3NJWUtLUzQtS1lsS3JZcXl4UzQ5dWVsYTBfbHlfSGh2dU16VmZfejQ2NWhUN3JaN3Voa1NhQi0wZU1VZnJ4SkNrdTBMNTRybVR5UGNfenREQWFWSzZFdzkxLWhYLS1LSnlWQ1ZkaFprOHR5OE8ya3kzZ1ZyY3BmQzBoU05yTF9HNnRUdWNxV1AxYWdXcHJESzZLdXdhc1NsZmtqRGRiNVRYWGVYaGVtNTkwaG5GQmJWS1k?oc=5": {
+      "title": "Compartilhamento de recursos dá ganho de escala a distribuidoras de energia - Valor Econômico",
+      "summary": "Distribuidoras de energia buscam ganhos de escala através do compartilhamento de recursos operacionais e tecnológicos, com investimentos previstos de cerca de **R$ 260 bilhões** entre **2026** e **2030**. Empresas como **Neoenergia** e **Energisa** integram centros de operação e sistemas de gestão (ADMS) para otimizar atendimento e reduzir custos, além de compartilhar equipes e materiais em contingências.",
+      "source": "",
+      "added_at": "2026-11-30T07:01:45.547698-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMijwJBVV95cUxNRjVIWlZpTWdJTVBXdnBrN1JMYlQyZDN3ZWpDc0lVdWg1c0pNYUpCYVRKcEN0TlJDWkVQRWR1aWI4Njh6b3RQY2pYbHNZejVyOTJzblNpWktzQjhyelQ1aUZza28tcmZzYlV6LTZScF82SWlCcWEyQTlfbE90R2p6TVZ5bXhYcVRNejVoVDdSRXBOb3otNC03OHV5ZC1IeF9yNlA3aTlMUkVpZlEyc2d3alFIc2ZUV1JqMWZhODhlT0N0QkprQWlzbTZBUzNhanVrd1BTb2lIcnlnMHJxU1N1amhGR29BT2pjYlVuVnJZakx4b3laWVFyQk5ST0xXS0dIa3FrWk4tWkwyS05KUnE40gGPAkFVX3lxTE1GNUhaVmlNZ0lNUFd2cGs3UkxiVDJkM3dlakNzSVV1aDVzSk1hSkJhVEpwQ3ROUkNaRVBFZHVpYjg2OHpvdFBjalhsc1l6NXI5MnNuU2laS3NCOHJ6VDVpRnNrby1yZnNiVXotNlJwXzZJaUJxYTJBOV9sT3RHanpNVnlteFhxVE16NWhUN1JFcE5vei00LTc4dXlkLUh4X3I2UDdpOUxSRWlmUTJzZ3dqUUhzZlRXUmoxZmE4OGVPQ3RCSmtBaXNtNkFTM2FqdWt3UFNvaUhyeWcwcnFTU3VqaEZHb0FPamNiVW5WcllqTHhveVpZUXJCTlJPTFdLR0hrcWtaTi1aTDJLTkpScTg?oc=5": {
+      "title": "Plataforma de petróleo pode alavancar usina eólica no mar - Valor Econômico",
+      "summary": "O setor de eólica offshore no Brasil pode ser impulsionado por projetos de hidrogênio verde e eletrificação de plataformas de petróleo. O **Ibama** tem 59 projetos em análise, com potencial de **134,26 GW** e investimentos estimados entre **R$ 1,41 trilhão** e **R$ 3,36 trilhões**. A **Petrobras** e a **Equinor** estão entre as empresas com projetos em andamento, aguardando regulamentação da **Lei 15.097/2025** e a criação de regras pelo **Ministério de Minas e Energia**.",
+      "source": "",
+      "added_at": "2026-11-30T07:01:51.256494-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdENOV3pCb01iQ2RMRUM5bEJOTkNfZnZLdzFFX0kzTjBfWkR4V2V1WnpQMENnTHRpMGpubExfbjkzTk1RdnlNV0twWnJpLWl2QUNVRjRBSEI1ZVJLQXpkMWJiR212clFUbkVNaVg3d3lMTGxNbTVCWDZhMHZ5dFd0VEM4WF85ZXFRRU9Kd01Bd2hCU2xDUGx2Zk1qc1ppYjRxU3hWMkl2V2ZvVFlONGJBRnQ3dHVqRlRIZDZueWVpNkdGQ08wUjFybjFGcjlhdExZcloyeXNkem9BZmpQ?oc=5": {
+      "title": "China acelera mercado nacional de eletricidade e amplia uso de energia limpa - c-level.folha.uol.com.br",
+      "summary": "A **China** está finalizando a criação de um mercado nacional unificado de eletricidade, com o objetivo de otimizar o uso de energia limpa e aumentar a competitividade. O governo de Xi Jinping planeja que **70%** do consumo de eletricidade seja negociado pelo mercado até **2030**, e que **metade** da energia venha de fontes limpas a partir do mesmo ano. O volume de eletricidade comercializada atingiu **6,6 trilhões de kWh** no ano passado, com um aumento de quase **20%** nos primeiros oito meses de 2026.",
+      "source": "",
+      "added_at": "2026-11-30T07:01:51.256535-03:00"
     }
   }
 }
