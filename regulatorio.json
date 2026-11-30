@@ -1,23 +1,23 @@
 {
- "gerado_em": "2026-11-30T12:17:57-03:00",
+ "gerado_em": "2026-11-30T12:33:42-03:00",
  "fontes": {
   "ANEEL": {
    "ok": false,
-   "lido_em": "2026-11-30T12:17:57-03:00",
+   "lido_em": "2026-11-30T12:33:42-03:00",
    "listagem_pc": "2026-11-30T04:55:29.706444-03:00",
    "erro": "ANEEL · DOU Seção 3: busca do DOU de 25/11: 502 Server Error: Bad Gateway for url: https://www.in.gov; ANEEL · notícias: lista de notícias vazia (gov.br fora ou layout mudou?)"
   },
   "MME": {
    "ok": true,
-   "lido_em": "2026-11-30T12:17:57-03:00"
+   "lido_em": "2026-11-30T12:33:42-03:00"
   },
   "ARSESP": {
    "ok": true,
-   "lido_em": "2026-11-30T12:17:57-03:00"
+   "lido_em": "2026-11-30T12:33:42-03:00"
   },
   "ARSAE": {
    "ok": true,
-   "lido_em": "2026-11-30T12:17:57-03:00"
+   "lido_em": "2026-11-30T12:33:42-03:00"
   },
   "Pauta ANEEL": {
    "ok": false,
@@ -32,7 +32,7 @@
   },
   "Projetos MME": {
    "ok": true,
-   "lido_em": "2026-11-30T12:17:57-03:00"
+   "lido_em": "2026-11-30T12:33:42-03:00"
   },
   "TCU": {
    "ok": true,
@@ -799,6 +799,34 @@
    "link": "https://antigo.aneel.gov.br/consultas-publicas",
    "docs": [],
    "fonte": "listagem"
+  },
+  {
+   "id": "mme-cp-243",
+   "orgao": "MME",
+   "tipo": "Consulta Pública",
+   "sigla": "CP",
+   "numero": "243",
+   "tema": "Proposta de metodologia e métricas para avaliação da flexibilidade operativa do Sistema Interligado Nacional",
+   "inicio": "2026-11-27",
+   "fim": "2027-01-11",
+   "situacao": "aberta",
+   "setor": "energia",
+   "area": "SNTEP/DPOG",
+   "link": "https://consultas-publicas.mme.gov.br/",
+   "docs": [
+    {
+     "k": "mme26045",
+     "t": "Nota Técnica EPE/DEE/SGR/095/2026"
+    },
+    {
+     "k": "mme26046",
+     "t": "Nota Tecnica nº 271-2026-DPOG-SNTEP"
+    },
+    {
+     "k": "mme26047",
+     "t": "Portaria n 3268-2026"
+    }
+   ]
   },
   {
    "id": "aneel-cp-043-2026",
@@ -2894,6 +2922,18 @@
    "ref": "mme-cp-239",
    "detectado": true,
    "visto_em": "2026-11-30T11:13:17-03:00"
+  },
+  {
+   "uid": "f69dab9e16ef",
+   "dia": "2026-11-27",
+   "hora": null,
+   "orgao": "MME",
+   "tipo": "aberta",
+   "titulo": "CP 243 aberta",
+   "detalhe": "Proposta de metodologia e métricas para avaliação da flexibilidade operativa do Sistema Interligado Nacional · contribuições até 11/01",
+   "link": "https://consultas-publicas.mme.gov.br/",
+   "ref": "mme-cp-243",
+   "visto_em": "2026-11-30T12:33:42-03:00"
   },
   {
    "uid": "02ea18e5c3bd",
