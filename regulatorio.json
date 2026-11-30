@@ -1,23 +1,23 @@
 {
- "gerado_em": "2026-11-30T10:56:14-03:00",
+ "gerado_em": "2026-11-30T11:13:17-03:00",
  "fontes": {
   "ANEEL": {
    "ok": false,
-   "lido_em": "2026-11-30T10:56:14-03:00",
+   "lido_em": "2026-11-30T11:13:17-03:00",
    "listagem_pc": "2026-11-30T04:55:29.706444-03:00",
    "erro": "ANEEL · DOU Seção 3: busca do DOU de 25/11: 502 Server Error: Bad Gateway for url: https://www.in.gov; ANEEL · notícias: lista de notícias vazia (gov.br fora ou layout mudou?)"
   },
   "MME": {
    "ok": true,
-   "lido_em": "2026-11-30T10:56:14-03:00"
+   "lido_em": "2026-11-30T11:13:17-03:00"
   },
   "ARSESP": {
    "ok": true,
-   "lido_em": "2026-11-30T10:56:14-03:00"
+   "lido_em": "2026-11-30T11:13:17-03:00"
   },
   "ARSAE": {
    "ok": true,
-   "lido_em": "2026-11-30T10:56:14-03:00"
+   "lido_em": "2026-11-30T11:13:17-03:00"
   },
   "Pauta ANEEL": {
    "ok": false,
@@ -32,7 +32,7 @@
   },
   "Projetos MME": {
    "ok": true,
-   "lido_em": "2026-11-30T10:56:14-03:00"
+   "lido_em": "2026-11-30T11:13:17-03:00"
   },
   "TCU": {
    "ok": true,
@@ -594,6 +594,21 @@
    ]
   },
   {
+   "id": "aneel-ts-040-2026",
+   "orgao": "ANEEL",
+   "tipo": "Tomada de Subsídios",
+   "sigla": "TS",
+   "numero": "040/2026",
+   "tema": "Alteração do Submódulo 7.10 — Implantação e Análise do Sistema de Registro de Perturbações dos Procedimentos de Rede. Busca subsídios para aprimorar o registro e análise de perturbações na rede elétrica.",
+   "inicio": "2026-10-21",
+   "fim": "2026-12-04",
+   "situacao": "aberta",
+   "setor": "energia",
+   "link": "https://antigo.aneel.gov.br/tomadas-de-subsidios",
+   "docs": [],
+   "fonte": "listagem"
+  },
+  {
    "id": "mme-cp-239",
    "orgao": "MME",
    "tipo": "Consulta Pública",
@@ -601,7 +616,7 @@
    "numero": "239",
    "tema": "Proposta de diretrizes para a elaboração do Plano de Outorgas de Transmissão de Energia Elétrica (POTEE) do Ministério de Minas e Energia (MME), desde a concepção dos Estudos de Planejamento da Transmissão até a realização dos Leilões para a Ampliação dos Sistemas de Transmissão, bem como para a autorização de Reforços e Melhorias em Instalações de Transmissão existentes.",
    "inicio": "2026-10-29",
-   "fim": "2026-11-30",
+   "fim": "2026-12-10",
    "situacao": "aberta",
    "setor": "energia",
    "area": "SNTEP/DPOTI",
@@ -622,23 +637,16 @@
     {
      "k": "mme16006",
      "t": "04 Memoria Calculo AHP Nota Tecnica 80 AIR"
+    },
+    {
+     "k": "mme26039",
+     "t": "05 SEI 1347900 Nota Tecnica 91"
+    },
+    {
+     "k": "mme26040",
+     "t": "06 Publicação DOU"
     }
    ]
-  },
-  {
-   "id": "aneel-ts-040-2026",
-   "orgao": "ANEEL",
-   "tipo": "Tomada de Subsídios",
-   "sigla": "TS",
-   "numero": "040/2026",
-   "tema": "Alteração do Submódulo 7.10 — Implantação e Análise do Sistema de Registro de Perturbações dos Procedimentos de Rede. Busca subsídios para aprimorar o registro e análise de perturbações na rede elétrica.",
-   "inicio": "2026-10-21",
-   "fim": "2026-12-04",
-   "situacao": "aberta",
-   "setor": "energia",
-   "link": "https://antigo.aneel.gov.br/tomadas-de-subsidios",
-   "docs": [],
-   "fonte": "listagem"
   },
   {
    "id": "mme-cp-242",
@@ -2848,6 +2856,32 @@
  ],
  "pauta_aberturas": [],
  "eventos": [
+  {
+   "uid": "477b9b8ad5cd",
+   "dia": "2026-11-30",
+   "hora": "11:13",
+   "orgao": "MME",
+   "tipo": "prazo",
+   "titulo": "CP 239: prazo prorrogado",
+   "detalhe": "30/11 → 10/12 · Proposta de diretrizes para a elaboração do Plano de Outorgas de Transmissão de Energia Elétrica (POTEE) do Ministério de Minas e Energia (MME), desde a concepção dos Estudos de Planejamento da Transmissão até a realização dos Leilões para a Ampliação dos Sistemas de Transmissão, bem como para a autorização de Reforços e Melhorias em Instalações de Transmissão existentes.",
+   "link": "https://consultas-publicas.mme.gov.br/",
+   "ref": "mme-cp-239",
+   "detectado": true,
+   "visto_em": "2026-11-30T11:13:17-03:00"
+  },
+  {
+   "uid": "30fea0b8c653",
+   "dia": "2026-11-30",
+   "hora": "11:13",
+   "orgao": "MME",
+   "tipo": "documento",
+   "titulo": "CP 239: 2 documentos novos",
+   "detalhe": "05 SEI 1347900 Nota Tecnica 91 · 06 Publicação DOU",
+   "link": "https://consultas-publicas.mme.gov.br/",
+   "ref": "mme-cp-239",
+   "detectado": true,
+   "visto_em": "2026-11-30T11:13:17-03:00"
+  },
   {
    "uid": "02ea18e5c3bd",
    "dia": "2026-11-25",
