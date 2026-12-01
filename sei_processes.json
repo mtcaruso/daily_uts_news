@@ -629,7 +629,7 @@
     "documento_count": 493,
     "processo": "48500.032821/2025-67",
     "tipo": "Leilão de Geração: Reserva de Capacidade",
-    "last_check_at": "2026-12-01T19:18:02.236555-03:00",
+    "last_check_at": "2026-12-01T19:30:40.320110-03:00",
     "last_andamentos_top10": [
       {
         "datahora": "26/11/2026 11:59",
@@ -1338,7 +1338,7 @@
     "documento_count": 15,
     "processo": "48500.906080/2022-16",
     "tipo": "Regulação da Geração: Normatização",
-    "last_check_at": "2026-12-01T19:18:19.831997-03:00",
+    "last_check_at": "2026-12-01T19:30:57.921342-03:00",
     "last_andamentos_top10": [
       {
         "datahora": "22/05/2026 15:54",
@@ -1565,7 +1565,7 @@
     "documento_count": 31,
     "processo": "48500.902708/2024-76",
     "tipo": "Regulação da Geração: Tratativas sobre Programas e Contas Setoriais",
-    "last_check_at": "2026-12-01T19:18:37.504086-03:00",
+    "last_check_at": "2026-12-01T19:31:15.520862-03:00",
     "last_andamentos_top10": [
       {
         "datahora": "15/12/2025 18:59",
@@ -2054,10 +2054,10 @@
       "3b6d0240376f"
     ],
     "andamento_count": 281,
-    "documento_count": 146,
+    "documento_count": 147,
     "processo": "48500.904885/2020-63",
     "tipo": "Regulação da Geração: Normatização",
-    "last_check_at": "2026-12-01T08:59:38.170351-03:00",
+    "last_check_at": "2026-12-01T19:31:34.046126-03:00",
     "last_andamentos_top10": [
       {
         "datahora": "24/11/2026 11:33",
@@ -2121,6 +2121,16 @@
       }
     ],
     "last_documentos_top10": [
+      {
+        "protocolo": "0520006",
+        "tipo": "Memorando 417",
+        "data": "01/12/2026",
+        "data_inclusao": "01/12/2026",
+        "unidade": "SCE",
+        "link": null,
+        "unidade_nome": "Superintendência de Concessões, Permissões e Autorizações dos Serviços de Energia Elétrica",
+        "restrito": true
+      },
       {
         "protocolo": "0507537",
         "tipo": "Despacho de Distribuição de Processo",
@@ -2208,16 +2218,6 @@
         "data_inclusao": "26/06/2026",
         "unidade": "SGE - PUBLICAÇÃO",
         "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzOacSCOrVMVIctdZ0RKHZ4KUsm-kWjZl1kw-irH-9_QKE5HKnj4z5UnA5CcEH0nKuk5bXdxDdMQ4SOwwjvpg2QP",
-        "unidade_nome": "(Somente encaminhamento de processos para publicação de atos oficiais)",
-        "restrito": false
-      },
-      {
-        "protocolo": "0389916",
-        "tipo": "Termo de Cancelamento de Documento",
-        "data": "25/06/2026",
-        "data_inclusao": "25/06/2026",
-        "unidade": "SGE - PUBLICAÇÃO",
-        "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzPUSvW1QVDJZ8kXQlRZr8w3ll2X8zgLw2hHGWDC39YKXwrDV9dOeKdrGGFalBuRQWKrdvpeFEPmQhdZoSJyNUU0",
         "unidade_nome": "(Somente encaminhamento de processos para publicação de atos oficiais)",
         "restrito": false
       }
@@ -2368,7 +2368,8 @@
       "0506455",
       "0506024",
       "0506959",
-      "0507537"
+      "0507537",
+      "0520006"
     ]
   },
   {
@@ -2691,7 +2692,7 @@
     ],
     "andamento_count": 308,
     "documento_count": 238,
-    "last_check_at": "2026-12-01T08:59:42.182628-03:00",
+    "last_check_at": "2026-12-01T19:31:53.162329-03:00",
     "last_andamentos_top10": [
       {
         "datahora": "12/11/2026 10:55",
@@ -3142,7 +3143,7 @@
     ],
     "andamento_count": 9,
     "documento_count": 10,
-    "last_check_at": "2026-12-01T08:59:44.762328-03:00",
+    "last_check_at": "2026-12-01T19:32:03.540465-03:00",
     "last_andamentos_top10": [
       {
         "datahora": "09/11/2026 11:24",
@@ -3389,7 +3390,7 @@
     ],
     "andamento_count": 63,
     "documento_count": 72,
-    "last_check_at": "2026-12-01T19:20:42.051271-03:00",
+    "last_check_at": "2026-12-01T19:32:14.308734-03:00",
     "last_andamentos_top10": [
       {
         "datahora": "26/11/2026 16:23",

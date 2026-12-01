@@ -9534,6 +9534,16 @@
   "tipo": "Regulação da Geração: Normatização",
   "documentos": [
    {
+    "protocolo": "0520006",
+    "tipo": "Memorando 417",
+    "data": "01/12/2026",
+    "data_inclusao": "01/12/2026",
+    "unidade": "SCE",
+    "link": null,
+    "unidade_nome": "Superintendência de Concessões, Permissões e Autorizações dos Serviços de Energia Elétrica",
+    "restrito": true
+   },
+   {
     "protocolo": "0507537",
     "tipo": "Despacho de Distribuição de Processo",
     "data": "16/11/2026",
