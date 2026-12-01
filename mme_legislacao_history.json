@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T07:15:29.861993-03:00",
+  "last_updated": "2026-12-01T08:04:59.444291-03:00",
   "items": {
     "portarias_portaria-mme-n-1-2026": {
       "category": "portarias",
@@ -5895,6 +5895,35 @@
       "added_at": "2026-11-27T08:12:41.943734-03:00",
       "summarized_at": "2026-11-27T08:12:57.829467-03:00",
       "notify_skipped": "pessoal"
+    },
+    "portarias_portaria-gm-mme-n-125-2026": {
+      "category": "portarias",
+      "label": "Portaria MME",
+      "slug": "portaria-gm-mme-n-125-2026",
+      "title": "Portaria GM/MME nº 125/2026",
+      "url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-gm-mme-n-125-2026.pdf/view",
+      "pdf_url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-gm-mme-n-125-2026.pdf",
+      "date_modified": "01/12/2026",
+      "ementa": "Dispensa, a pedido, ADRIELLY GOMES DA SILVA, matrícula SIAPE nº 1488409, da Função Comissionada Executiva de Assistente da Assessoria Especial de Coordenação Estratégica e Conselhos Governamentais, código FCE 2.07, a partir de 30 de novembro de 2026.",
+      "summary": "Dispensa **ADRIELLY GOMES DA SILVA** da Função Comissionada Executiva de Assistente da Assessoria Especial de Coordenação Estratégica e Conselhos Governamentais, a partir de **30/11/2026**.",
+      "added_at": "2026-12-01T08:04:39.227558-03:00",
+      "summarized_at": "2026-12-01T08:04:50.395443-03:00",
+      "notify_skipped": "pessoal"
+    },
+    "portarias_portaria-mme-n-183-2026": {
+      "category": "portarias",
+      "label": "Portaria MME",
+      "slug": "portaria-mme-n-183-2026",
+      "title": "Portaria MME nº 183/2026",
+      "url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-mme-n-183-2026.pdf/view",
+      "pdf_url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-mme-n-183-2026.pdf",
+      "date_modified": "01/12/2026",
+      "ementa": "Altera a Portaria MME nº 72, de 26 de maio de 2026.",
+      "summary": null,
+      "added_at": "2026-12-01T08:04:39.227558-03:00",
+      "summarized_at": null,
+      "error": "summarize_failed_or_skipped",
+      "notified_at": "2026-12-01T08:04:59.444091-03:00"
     }
   },
   "first_run_done": true
