@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T21:45:29.801090-03:00",
+  "last_updated": "2026-11-30T22:15:52.291226-03:00",
   "items": {
     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZnFicU5TSE1lRHBOdEhyZHpHaFN5eUpkMDlzRDUxdDAxNjN3aEtxNlY3bVU2NDZKRGFIMW81bTNzMjROWDZmQi1hSkxYUGVRN2pnb3ZCNFk1Rzk3R2wyeU1CUEJLeEI1eS0xVGJwZ0dxcEY1M2djY3FCczRISnlYeFJfV1ZJY0d4ZUo1X01Ca252djVFazltYUY3WVcyMzVybkMycVpweG1LTDV3ZmZjd2xyOFdtbkxjY0hPVUpKTURUUdIB0AFBVV95cUxQYUo3Vk5IYTFGcXNwak1kdmFDaWZ4eGh5ZjFJZVhOMklvQmNPc3lMUV94a3VEU1dWaDRrcW0za1U2MUZMbjB0VjFvSnB0NXNnTmQyTlMySU9RX2pKZGRkbXJPekhDai1MVzdsTWt3ZDg3ZG53NnFJNWd0RkRpaHB5Mk9ELTBRWEdJZFFUdXBJdWRVUUZxZWs5RHNVM3BZcWdNaGNqaFRERG84dExPUzROVDJFWFdoMC1sc1hqQnRBZHBHeldsZ0lIUEJlVUpqeUt2?oc=5": {
       "title": "Copel aprova R$ 21,1 bi em investimentos para o ciclo de 2027 a 2030 - Valor Econômico",
@@ -6635,7 +6635,7 @@
       "source": "",
       "added_at": "2026-11-30T18:47:39.626876-03:00",
       "error": "no_article",
-      "attempts": 7
+      "attempts": 8
     },
     "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVl9NQWJlUEhmMWtHQ0ZRVWtHNUg0c2ZwUzJjb1FvajJiQUwwSUtJbE9qYWFMMTZ5NnB2Y2xXVTdOQ2tEeG9kRFBCV1NxRVlaZ1hpWFhLSEdQUS02c2kzUk1tN2pQVEJXbGFueXRseHYta0FyYVpTTFBWSWpLTlkyTlo3UnJ3NHVyVTgyLXNkWXhuY181cVJDV284MmlEc3o1cHdOWGxkYnZNeG5sSm50dnEyX1hfRC11czlqOUM2Q3pKRTBVMF9Eb2ZtUDU?oc=5": {
       "title": "Zanin nega medida cautelar contra regra para custeio no leilão de baterias | Empresas - Valor Econômico",
@@ -6717,7 +6717,19 @@
       "source": "",
       "added_at": "2026-11-30T21:45:29.500575-03:00",
       "error": "no_article",
-      "attempts": 1
+      "attempts": 2
+    },
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcHM5YkMybEJtSkU0d2xVc001dEExdVVVSnNBejNnUW9vUmN5X3ZTNjhmUVdhOTNSSV9Kem54ajQ4eTRTaUNOckl3ODJ0Qm02dWZGSi0wZkpDRkdRSnRLdmNTRkZlVzdwVWVjSTZmMGdNbXpEWEM4cU9oMHFUUktwMFdFRGhtSGhMNEpRc1VCRzNBOTB5RkZYREpwc1BPX2RtNkR1VFJIS1hFZ2M?oc=5": {
+      "title": "Conselho da Cemig aprova indicação de Otto Levy para presidir a companhia - O Fator",
+      "summary": "O Conselho de Administração da **Cemig** aprovou a indicação de Otto Levy para presidir a companhia, com efeitos a partir de 6 de janeiro de 2027. A escolha foi feita pelo governador eleito Cleitinho Azevedo e formalizada no governo Mateus Simões. Levy, com experiência técnica e no setor público/privado, substitui o atual comando.",
+      "source": "",
+      "added_at": "2026-11-30T22:15:52.280758-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaUNxT3pQQWtNQkQ3QmVhU2VTUVhUUzlLZU9maGdtblFCZk5vc241OFI0REF2UEtoNzZvSUkzdGNqMldCNi1aZ2FyeE8tZWtoOHZkeHVOMzhrajZEb0JsN0NyemxXN1pEYkg4VVVnWWtKS2Y1clR4VEU0T0hORkxpMmFyRUlrdW03dXZBS0tPTmRUeEluMm1DajdrNEtLLXdHZjY1REJoT0JwcGNhVDZmUmF0NUk?oc=5": {
+      "title": "Comerciantes trabalham em lojas sem banheiro próprio, mas condomínio bloqueia acesso ao sanitário comum e Justiça manda liberar a entrada - Estado de Minas",
+      "summary": "Comerciantes de um edifício em Águas Claras (DF), cujas lojas não possuem banheiros próprios, tiveram o acesso ao sanitário comum bloqueado pela administração. A Justiça do DF determinou a liberação do acesso, multando a associação em **R$ 500** por dia (limitado a **R$ 5 mil**) em caso de descumprimento, para lojistas, funcionários e clientes.",
+      "source": "",
+      "added_at": "2026-11-30T22:15:52.280793-03:00"
     }
   }
 }
