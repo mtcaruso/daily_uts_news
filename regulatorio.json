@@ -1,23 +1,23 @@
 {
- "gerado_em": "2026-11-30T23:59:25-03:00",
+ "gerado_em": "2026-12-01T00:14:55-03:00",
  "fontes": {
   "ANEEL": {
    "ok": false,
-   "lido_em": "2026-11-30T23:59:25-03:00",
+   "lido_em": "2026-12-01T00:14:55-03:00",
    "listagem_pc": "2026-11-30T20:19:03.379079-03:00",
    "erro": "ANEEL · DOU Seção 3: busca do DOU de 25/11: 502 Server Error: Bad Gateway for url: https://www.in.gov; ANEEL · notícias: lista de notícias vazia (gov.br fora ou layout mudou?)"
   },
   "MME": {
    "ok": true,
-   "lido_em": "2026-11-30T23:59:25-03:00"
+   "lido_em": "2026-12-01T00:14:55-03:00"
   },
   "ARSESP": {
    "ok": true,
-   "lido_em": "2026-11-30T23:59:25-03:00"
+   "lido_em": "2026-12-01T00:14:55-03:00"
   },
   "ARSAE": {
    "ok": true,
-   "lido_em": "2026-11-30T23:59:25-03:00"
+   "lido_em": "2026-12-01T00:14:55-03:00"
   },
   "Pauta ANEEL": {
    "ok": false,
@@ -32,7 +32,7 @@
   },
   "Projetos MME": {
    "ok": true,
-   "lido_em": "2026-11-30T23:59:25-03:00"
+   "lido_em": "2026-12-01T00:14:55-03:00"
   },
   "TCU": {
    "ok": true,
@@ -551,7 +551,7 @@
    "tema": "Aprimoramento do Módulo 3 do PRODIST para requisitos de observabilidade, operabilidade e controlabilidade de REDs, incluindo AIR para interoperabilidade do parque existente.",
    "inicio": "2026-09-10",
    "fim": "2026-11-30",
-   "situacao": "aberta",
+   "situacao": "encerrada",
    "setor": "energia",
    "link": "https://antigo.aneel.gov.br/consultas-publicas",
    "docs": [],
@@ -566,7 +566,7 @@
    "tema": "Coleta de contribuições para subsidiar a elaboração de diagnóstico nacional sobre a infraestrutura de recarga de veículos elétricos e sua integração às redes de energia elétrica.",
    "inicio": "2026-10-23",
    "fim": "2026-11-30",
-   "situacao": "aberta",
+   "situacao": "encerrada",
    "setor": "energia",
    "area": "SNTEP/DEMOB",
    "link": "https://consultas-publicas.mme.gov.br/",
@@ -4264,18 +4264,6 @@
    "titulo": "Curtailment - Inclusão de EVT: Memória",
    "detalhe": "GAB - APOIO · 48500.900375/2019-83",
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzPdCVGxL6A1g7771iQKjvgE6dxXnkjcEocYZg2X5z-Uuc0GmPSdstKIM4P4hS1E28ALWWflpNMkn_3904jWqeI7",
-   "ref": "sei:sei_a3c744a071",
-   "visto_em": "2026-11-10T17:27:11-03:00"
-  },
-  {
-   "uid": "954a57b822d2",
-   "dia": "2026-09-01",
-   "hora": null,
-   "orgao": "SEI",
-   "tipo": "documento",
-   "titulo": "Curtailment - Inclusão de EVT: Memória",
-   "detalhe": "GAB - APOIO · 48500.900375/2019-83",
-   "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzO1B1-3L7yOCovhVwSTgppC2OnykTdp15oXoQGsBr8pMNgQPdqiFParC0B2BDjcVXX8YfGxeKxBinkI5rj-jw4B",
    "ref": "sei:sei_a3c744a071",
    "visto_em": "2026-11-10T17:27:11-03:00"
   }
