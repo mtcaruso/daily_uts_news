@@ -1,23 +1,23 @@
 {
- "gerado_em": "2026-12-01T19:27:09-03:00",
+ "gerado_em": "2026-12-01T19:42:28-03:00",
  "fontes": {
   "ANEEL": {
    "ok": false,
-   "lido_em": "2026-12-01T19:27:09-03:00",
-   "listagem_pc": "2026-12-01T19:17:58.789246-03:00",
+   "lido_em": "2026-12-01T19:42:28-03:00",
+   "listagem_pc": "2026-12-01T19:30:21.555971-03:00",
    "erro": "ANEEL · DOU Seção 3: busca do DOU de 25/11: 502 Server Error: Bad Gateway for url: https://www.in.gov"
   },
   "MME": {
    "ok": true,
-   "lido_em": "2026-12-01T19:27:09-03:00"
+   "lido_em": "2026-12-01T19:42:28-03:00"
   },
   "ARSESP": {
    "ok": true,
-   "lido_em": "2026-12-01T19:27:09-03:00"
+   "lido_em": "2026-12-01T19:42:28-03:00"
   },
   "ARSAE": {
    "ok": true,
-   "lido_em": "2026-12-01T19:27:09-03:00"
+   "lido_em": "2026-12-01T19:42:28-03:00"
   },
   "Pauta ANEEL": {
    "ok": false,
@@ -27,11 +27,11 @@
   },
   "SEI": {
    "ok": true,
-   "lido_em": "2026-12-01T19:20:42.051271-03:00"
+   "lido_em": "2026-12-01T19:32:14.308734-03:00"
   },
   "Projetos MME": {
    "ok": true,
-   "lido_em": "2026-12-01T19:27:09-03:00"
+   "lido_em": "2026-12-01T19:42:28-03:00"
   },
   "TCU": {
    "ok": true,
@@ -935,7 +935,7 @@
    "numero": "48500.032821/2025-67",
    "tipo": "Leilão de Geração: Reserva de Capacidade",
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?wt7h6hFBI_9S3DJjGLl0dpQiiSEQL4RcICP821UP_Zu3te9Mz8pMgdSFPXZPRHsDc8jMQ17erGYJfOcrc-boqx36eC8gk5R8M9ege_5_uteiv5bhHCUJRjHAMcTv0Bn_",
-   "lido_em": "2026-12-01T19:18:02.236555-03:00",
+   "lido_em": "2026-12-01T19:30:40.320110-03:00",
    "documentos": [
     {
      "data": "2026-11-27",
@@ -1212,7 +1212,7 @@
    "numero": "48500.906080/2022-16",
    "tipo": "Regulação da Geração: Normatização",
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?0TxMIY7suxqYeS0_-bnQRzBgPmJAHdOAenqaRd0Bw6N_JHI13VRarriyPP9VduBLW_dPwMCTHY8Ir2IGWKTLaMN8JVK-1-UHcPawEitVkiuoC9E-UYoeXKJRnr7olPMl",
-   "lido_em": "2026-12-01T19:18:19.831997-03:00",
+   "lido_em": "2026-12-01T19:30:57.921342-03:00",
    "documentos": [
     {
      "data": "2025-04-17",
@@ -1435,7 +1435,7 @@
    "numero": "48500.902708/2024-76",
    "tipo": "Regulação da Geração: Tratativas sobre Programas e Contas Setoriais",
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?z3-naSmpl6_63qczD0vsEegOjw-LCorm020SWqclP62HKAZ52m_NOA3XovV2mCyVF59RvlCdEV6BmAE9PzKZ4gs20sfR2gPdfywmn7_Dcd203eFbMe5fksCoDMrWWXQs",
-   "lido_em": "2026-12-01T19:18:37.504086-03:00",
+   "lido_em": "2026-12-01T19:31:15.520862-03:00",
    "documentos": [
     {
      "data": "2025-12-09",
@@ -1640,8 +1640,17 @@
    "numero": "48500.904885/2020-63",
    "tipo": "Regulação da Geração: Normatização",
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?z3-naSmpl6_63qczD0vsEegOjw-LCorm020SWqclP62HKAZ52m_NOA3XovV2mCyVF59RvlCdEV6BmAE9PzKZ4qCnRIGB4NqjaOt7Lc-WVtAaTTMdlrs4ML5ibbixneIs",
-   "lido_em": "2026-12-01T08:59:38.170351-03:00",
+   "lido_em": "2026-12-01T19:31:34.046126-03:00",
    "documentos": [
+    {
+     "data": "2026-12-01",
+     "tipo": "Memorando 417",
+     "unidade": "SCE",
+     "unidade_nome": "Superintendência de Concessões, Permissões e Autorizações dos Serviços de Energia Elétrica",
+     "protocolo": "0520006",
+     "link": null,
+     "anexado": false
+    },
     {
      "data": "2026-11-16",
      "tipo": "Despacho de Distribuição de Processo",
@@ -1721,15 +1730,6 @@
      "unidade_nome": "(Somente encaminhamento de processos para publicação de atos oficiais)",
      "protocolo": "0391612",
      "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzOacSCOrVMVIctdZ0RKHZ4KUsm-kWjZl1kw-irH-9_QKE5HKnj4z5UnA5CcEH0nKuk5bXdxDdMQ4SOwwjvpg2QP",
-     "anexado": false
-    },
-    {
-     "data": "2026-06-25",
-     "tipo": "Termo de Cancelamento de Documento",
-     "unidade": "SGE - PUBLICAÇÃO",
-     "unidade_nome": "(Somente encaminhamento de processos para publicação de atos oficiais)",
-     "protocolo": "0389916",
-     "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzPUSvW1QVDJZ8kXQlRZr8w3ll2X8zgLw2hHGWDC39YKXwrDV9dOeKdrGGFalBuRQWKrdvpeFEPmQhdZoSJyNUU0",
      "anexado": false
     }
    ],
@@ -1907,7 +1907,7 @@
      "decisao": "A Diretoria, por unanimidade, decidiu: (i) instaurar Segunda Fase da Consulta Pública nº 39/2023, pelo prazo de 50 (cinquenta) dias, no período entre 12 de dezembro de 2024 a 30 de janeiro de 2025, com vistas a colher contribuições para a minuta de Resolução Normativa para a regulação do Armazenamento de Energia Elétrica, incluindo Usinas Hidrelétricas Reversíveis- e (ii) determinar que a Superin…"
     }
    ],
-   "n_documentos": 146,
+   "n_documentos": 147,
    "n_andamentos": 281,
    "grupo": "Geração e transmissão"
   },
@@ -1917,7 +1917,7 @@
    "numero": "48500.900375/2019-83",
    "tipo": "Participação Pública: Consulta Pública",
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?z3-naSmpl6_63qczD0vsEegOjw-LCorm020SWqclP62HKAZ52m_NOA3XovV2mCyVF59RvlCdEV6BmAE9PzKZ4jrRCBX9KJd_Tc-8HyV58im8HRB2Hv-NnlX3gLH-XUWs",
-   "lido_em": "2026-12-01T08:59:42.182628-03:00",
+   "lido_em": "2026-12-01T19:31:53.162329-03:00",
    "documentos": [
     {
      "data": "2026-10-26",
@@ -2356,7 +2356,7 @@
    "numero": "48500.906028/2021-89",
    "tipo": "Regulação da Distribuição: Normatização",
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?0TxMIY7suxqYeS0_-bnQRzBgPmJAHdOAenqaRd0Bw6N_JHI13VRarriyPP9VduBLW_dPwMCTHY8Ir2IGWKTLaN6NHXuybNjmzn1mz8xjJSyHR82t8tMUza3olNQUCsE9",
-   "lido_em": "2026-12-01T08:59:44.762328-03:00",
+   "lido_em": "2026-12-01T19:32:03.540465-03:00",
    "documentos": [
     {
      "data": "2026-11-09",
@@ -2534,7 +2534,7 @@
    "numero": "48500.900599/2019-95",
    "tipo": "Gestão Tarifária: Distribuição - Revisão Tarifária Extraordinária - RTE",
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?0TxMIY7suxqYeS0_-bnQRzBgPmJAHdOAenqaRd0Bw6N_JHI13VRarriyPP9VduBLW_dPwMCTHY8Ir2IGWKTLaPCpQ_Wr8Tb55r3U3cZ2Bj0SN_mEwLi9QuIM2TEhkL08",
-   "lido_em": "2026-12-01T19:20:42.051271-03:00",
+   "lido_em": "2026-12-01T19:32:14.308734-03:00",
    "documentos": [
     {
      "data": "2026-11-26",
@@ -2883,6 +2883,18 @@
  ],
  "pauta_aberturas": [],
  "eventos": [
+  {
+   "uid": "805a1137f3ae",
+   "dia": "2026-12-01",
+   "hora": null,
+   "orgao": "SEI",
+   "tipo": "documento",
+   "titulo": "Armazenamento de Energia (regulação SRG — base das CPs 39/2023 e 2/2025): Memorando 417",
+   "detalhe": "SCE · 48500.904885/2020-63",
+   "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?z3-naSmpl6_63qczD0vsEegOjw-LCorm020SWqclP62HKAZ52m_NOA3XovV2mCyVF59RvlCdEV6BmAE9PzKZ4qCnRIGB4NqjaOt7Lc-WVtAaTTMdlrs4ML5ibbixneIs",
+   "ref": "sei:armazenamento-904885-2020",
+   "visto_em": "2026-12-01T19:42:28-03:00"
+  },
   {
    "uid": "0e2a66644c08",
    "dia": "2026-11-30",
