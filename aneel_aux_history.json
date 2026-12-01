@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T08:59:22.749831-03:00",
+  "last_updated": "2026-12-01T12:51:23.551298-03:00",
   "items": {
     "noticia_2026_aneel-divulga-plano-de-desenvolvimento-da-distribuicao-2013-pdd-2026": {
       "type": "noticia",
@@ -2215,6 +2215,22 @@
       "link": "https://www2.aneel.gov.br/aplicacoes_liferay/noticias_area/dsp_detalheNoticia.cfm?idNoticia=14842&idAreaNoticia=425",
       "summary": "- **Equatorial Piauí**: Reajuste Tarifário Anual, processo nº **48500.030974/2025-70**.\n- **Tarifa Social de Energia Elétrica**: Prorrogação de prazo para regularização cadastral, processo nº **48500.017955/2025-58**.\n- **Angra 1 e 2**: Definição do rateio de custos e geração via Consulta Pública nº **37/2025**.\n- **Tarifas de Distribuição**: Modernização com Tarifas Horárias para baixa tensão (grupo B), Consulta Pública nº **46/2025**.\n- **Reforma Tributária**: Análise de impactos nas concessionárias e contratos regulados, Consultas Públicas nº **38/2026** e **39/2026**.",
       "added_at": "2026-12-01T08:59:22.249226-03:00"
+    },
+    "noticia_2026_aneel-aprova-reajuste-das-tarifas-da-equatorial-piaui": {
+      "type": "noticia",
+      "title": "ANEEL aprova reajuste das tarifas da Equatorial Piauí",
+      "date": "01/12/2026",
+      "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-aprova-reajuste-das-tarifas-da-equatorial-piaui",
+      "summary": "A **ANEEL** aprovou o reajuste tarifário anual da **Equatorial Piauí**, com efeito médio de **6,70%** para os consumidores. Os novos índices entram em vigor a partir de **2 de dezembro**, impactando cerca de **1,6 milhão de unidades consumidoras** no Piauí.",
+      "added_at": "2026-12-01T12:51:17.921999-03:00"
+    },
+    "noticia_2026_cotas-de-custeio-e-energia-eletrica-do-proinfa-para-2027-sao-definidas-pela-aneel": {
+      "type": "noticia",
+      "title": "Cotas de custeio e energia elétrica do Proinfa para 2027 são definidas pela ANEEL",
+      "date": "01/12/2026",
+      "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/cotas-de-custeio-e-energia-eletrica-do-proinfa-para-2027-sao-definidas-pela-aneel",
+      "summary": "A **ANEEL** definiu as cotas de custeio do **Proinfa** para 2027 em **R$ 5,07 bilhões**, com redução de 3,09% em relação a 2026, impactando **geradores** e a **CCEE**. O programa, que envolve a **ENBPar** e 127 usinas, visa ampliar fontes renováveis e diversificar o setor elétrico.",
+      "added_at": "2026-12-01T12:51:23.050997-03:00"
     }
   }
 }
