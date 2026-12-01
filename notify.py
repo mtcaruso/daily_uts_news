@@ -125,6 +125,42 @@ def _send_telegram(title, message, click=None, retries=2, env="TELEGRAM_CHAT_ID"
     return any_ok
 
 
+def send_telegram_privado(title, message, click=None, retries=3) -> bool:
+    """SÓ o Telegram do dono, título em negrito (DOU, a pedido em 01/12/2026): sem
+    ntfy, WhatsApp, grupo ou canal. Grupos e canais têm chat id negativo e são
+    pulados mesmo que estejam no TELEGRAM_CHAT_ID. Respeita o limite de envio
+    (429/retry_after): um dia cheio manda dezenas de mensagens em sequência."""
+    token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
+    chat_ids = [c for c in _chat_ids("TELEGRAM_CHAT_ID") if not c.startswith(("-", "@"))]
+    if not token or not chat_ids:
+        print("::warning::Telegram privado: sem token ou sem chat privado no TELEGRAM_CHAT_ID")
+        return False
+    esc = lambda s: s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+    text = f"<b>{esc(title)}</b>\n{esc(message)}"
+    if click:
+        text += f"\n{esc(click)}"
+    url = f"https://api.telegram.org/bot{token}/sendMessage"
+    any_ok = False
+    for chat_id in chat_ids:
+        payload = {"chat_id": chat_id, "text": text, "parse_mode": "HTML", "disable_web_page_preview": True}
+        for attempt in range(retries):
+            espera = 1.5 * (attempt + 1)
+            try:
+                r = requests.post(url, json=payload, timeout=10)
+                if r.status_code == 200:
+                    any_ok = True
+                    break
+                if r.status_code == 429:
+                    espera = min(60, int((r.json().get("parameters") or {}).get("retry_after", 5)) + 1)
+                print(f"[notify/telegram] privado HTTP {r.status_code}: {(r.text or '')[:100]}", file=sys.stderr)
+            except Exception as e:
+                # sem str(e): a URL do erro de conexão traz o token do bot
+                print(f"[notify/telegram] privado tentativa {attempt+1}: {type(e).__name__}", file=sys.stderr)
+            time.sleep(espera)
+    time.sleep(1.1)  # ~1 msg/s por chat
+    return any_ok
+
+
 def _wa_clean(s: str) -> str:
     """Sanitiza variável de template do WhatsApp (Meta proíbe newline/tab/4+ espaços)."""
     return " ".join((s or "").split())[:1000]

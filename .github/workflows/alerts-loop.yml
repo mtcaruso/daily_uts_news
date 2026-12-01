@@ -57,6 +57,9 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           # canal dos colegas: só os alertas regulatórios (notify.send(equipe=True))
           TELEGRAM_TEAM_CHAT_ID: ${{ secrets.TELEGRAM_TEAM_CHAT_ID }}
+          # conta do INLABS (Imprensa Nacional), para as mensagens do DOU no Telegram
+          INLABS_EMAIL: ${{ secrets.INLABS_EMAIL }}
+          INLABS_PASSWORD: ${{ secrets.INLABS_PASSWORD }}
         run: |
           set +e  # o runner usa bash -e: um erro avulso não pode matar a corrente
           # Mesmo esquema do cvm_fast: pull --rebase -X theirs antes e depois
@@ -91,6 +94,10 @@ jobs:
               python alerts.py --consultas || echo "::warning::alerts.py --consultas falhou"
             fi
             publish "Update alerts state" alerts_state.json
+            # DOU Seção 1 (MME + ANEEL), só no Telegram do dono: 1 mensagem por ato. Sai
+            # sozinho se não há o que fazer; até 12 atos por ciclo (~1min de resumos).
+            timeout 240 python dou_telegram.py || echo "::warning::dou_telegram.py falhou"
+            publish "Update DOU Telegram state" dou_telegram_state.json
             # Monitor Regulatório (site/, GitHub Pages): consultas, processos SEI e
             # linha do tempo num JSON só, a cada 15min, depois do ciclo completo.
             if [ "$full" = 1 ]; then
