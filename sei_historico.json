@@ -4,6 +4,36 @@
   "tipo": "Leilão de Geração: Reserva de Capacidade",
   "documentos": [
    {
+    "protocolo": "0516916",
+    "tipo": "Recibo",
+    "data": "26/11/2026",
+    "data_inclusao": "27/11/2026",
+    "unidade": "GAB IV - GNSJ",
+    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzMuwHh8-LbZHopbaXaaa3izQUe0JbZquyThIMDRlHDwsspZ18ucBNdSJ8Vgj6ewXfLhzJ6Mb2Z6l7AaYW9XE3MS",
+    "unidade_nome": "Gabinete de Assessoramento ao Diretor Gentil Nogueira de Sá Junior",
+    "restrito": false
+   },
+   {
+    "protocolo": "0514643",
+    "tipo": "Extrato da Decisão da Diretoria",
+    "data": "26/11/2026",
+    "data_inclusao": "26/11/2026",
+    "unidade": "SGE - PUBLICAÇÃO",
+    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzMstuPfiqrP0o08PMI2YtnY1xT5MQfFpg7NJPg6zBB4S5Fc9h1CX88TC0E2q3pI93Xikni1AY8kd5RslKZicmoe",
+    "unidade_nome": "(Somente encaminhamento de processos para publicação de atos oficiais)",
+    "restrito": false
+   },
+   {
+    "protocolo": "0514921",
+    "tipo": "Extrato da Decisão da Diretoria",
+    "data": "26/11/2026",
+    "data_inclusao": "26/11/2026",
+    "unidade": "SGE - PUBLICAÇÃO",
+    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzMIrY1CH-p9G0PR3nHw2whU4T1ZMM_hORMor7sf0ZgbxaYH6GPFR4HXSMaXXtcpGEVy24KfuHF-XR3niuHFYpit",
+    "unidade_nome": "(Somente encaminhamento de processos para publicação de atos oficiais)",
+    "restrito": false
+   },
+   {
     "protocolo": "0514117",
     "tipo": "Aviso de Homologação e Adjudicação",
     "data": "24/11/2026",
@@ -4905,6 +4935,36 @@
    }
   ],
   "andamentos": [
+   {
+    "datahora": "26/11/2026 11:59",
+    "unidade": "CPL",
+    "descricao": "Processo recebido na unidade",
+    "hash": "35fbba4d9696"
+   },
+   {
+    "datahora": "26/11/2026 11:43",
+    "unidade": "CPL",
+    "descricao": "Processo remetido pela unidade SEL",
+    "hash": "5a317b60d00a"
+   },
+   {
+    "datahora": "26/11/2026 11:43",
+    "unidade": "SEL",
+    "descricao": "Processo recebido na unidade",
+    "hash": "c51072bfd66a"
+   },
+   {
+    "datahora": "26/11/2026 10:36",
+    "unidade": "SEL",
+    "descricao": "Processo remetido pela unidade SGE - PUBLICAÇÃO",
+    "hash": "2c0cbe486b42"
+   },
+   {
+    "datahora": "26/11/2026 10:36",
+    "unidade": "CPL",
+    "descricao": "Processo remetido pela unidade SGE - PUBLICAÇÃO",
+    "hash": "ce6cec17fb63"
+   },
    {
     "datahora": "24/11/2026 12:33",
     "unidade": "SGE - PUBLICAÇÃO",
@@ -17026,14 +17086,34 @@
   "tipo": "Gestão Tarifária: Distribuição - Revisão Tarifária Extraordinária - RTE",
   "documentos": [
    {
+    "protocolo": "0516360",
+    "tipo": "Anexo",
+    "data": "26/11/2026",
+    "data_inclusao": "26/11/2026",
+    "unidade": "STR",
+    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzO2fRT1UTQQzMQ7AAZlFhJNuC7MAX8-_ESTYZenpMP62-oR_xUARY5GaUHeqJn3HPUj3SADHipXc9-lkjAHEivP",
+    "unidade_nome": "Superintendência de Gestão Tarifária e Regulação Econômica",
+    "restrito": false
+   },
+   {
+    "protocolo": "0516357",
+    "tipo": "Anexo",
+    "data": "26/11/2026",
+    "data_inclusao": "26/11/2026",
+    "unidade": "STR",
+    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzPz9baHQVl3QJVfyoEg0Ro4P4Wjs35XcZTgR0MIxpP-Za7YUa3KoQOHRJej-eClOlm65DPaVGHndmOAVnm_-CXW",
+    "unidade_nome": "Superintendência de Gestão Tarifária e Regulação Econômica",
+    "restrito": false
+   },
+   {
     "protocolo": "0515503",
     "tipo": "Anexo",
     "data": "25/11/2026",
     "data_inclusao": "25/11/2026",
     "unidade": "STR",
-    "link": null,
+    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzONw7hwBx1t0k1LYbdu3MKiqb4dVPdAlvGO2FPKknmCkaWG3E2S-i3xkYlrodVT7aIGzAjG1sAJ8TmOTQiq-rgL",
     "unidade_nome": "Superintendência de Gestão Tarifária e Regulação Econômica",
-    "restrito": true
+    "restrito": false
    },
    {
     "protocolo": "0515508",
@@ -17041,9 +17121,9 @@
     "data": "25/11/2026",
     "data_inclusao": "25/11/2026",
     "unidade": "STR",
-    "link": null,
+    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzNwnT_R_oHRcEDtJnMGS7lbOQIP0aJpFrqGZbkjD0vKZiJrc6sJRWs0_XVR91K_ZhyAYE21ncCxdZsQ3yqxFFL2",
     "unidade_nome": "Superintendência de Gestão Tarifária e Regulação Econômica",
-    "restrito": true
+    "restrito": false
    },
    {
     "protocolo": "0515513",
@@ -17051,9 +17131,9 @@
     "data": "25/11/2026",
     "data_inclusao": "25/11/2026",
     "unidade": "STR",
-    "link": null,
+    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzNgldYRMS1fLznE1Z-v9SizE0yQ5FfFwAx-e6KvoOqX8TzyiSXVpsZDc-TzfKZjtllX8jMyHCwVv8kBqxuFnBA3",
     "unidade_nome": "Superintendência de Gestão Tarifária e Regulação Econômica",
-    "restrito": true
+    "restrito": false
    },
    {
     "protocolo": "0515515",
@@ -17061,9 +17141,9 @@
     "data": "25/11/2026",
     "data_inclusao": "25/11/2026",
     "unidade": "STR",
-    "link": null,
+    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzMAb3EXtZpaMMja1cZTdnb8rJqG72QP26wg_8sjyHkyBFXrvZiMd6lPqKY9gFV3-TEp2rsSTF51GSiDtSLmpxnO",
     "unidade_nome": "Superintendência de Gestão Tarifária e Regulação Econômica",
-    "restrito": true
+    "restrito": false
    },
    {
     "protocolo": "0515518",
@@ -17071,9 +17151,9 @@
     "data": "25/11/2026",
     "data_inclusao": "25/11/2026",
     "unidade": "STR",
-    "link": null,
+    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzOtqG7XLlsebk7Qe3N_AxiN9LJGdXqax0L8Gd-lTmna9g8zYhTpYwdAEuH0lOMJNXiTNDoCLmPLVtbRYJSPtsjX",
     "unidade_nome": "Superintendência de Gestão Tarifária e Regulação Econômica",
-    "restrito": true
+    "restrito": false
    },
    {
     "protocolo": "0515520",
@@ -17081,19 +17161,9 @@
     "data": "25/11/2026",
     "data_inclusao": "25/11/2026",
     "unidade": "STR",
-    "link": null,
+    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzOAyV1qL3AS_FyHoOdyS_SdXtJKmJrid9D-znnnBwDak7DOiBjd_ZlPVzhrswhniAiyTw0X3iQdRHMkTy0zis45",
     "unidade_nome": "Superintendência de Gestão Tarifária e Regulação Econômica",
-    "restrito": true
-   },
-   {
-    "protocolo": "0515722",
-    "tipo": "Anexo",
-    "data": "25/11/2026",
-    "data_inclusao": "25/11/2026",
-    "unidade": "STR",
-    "link": null,
-    "unidade_nome": "Superintendência de Gestão Tarifária e Regulação Econômica",
-    "restrito": true
+    "restrito": false
    },
    {
     "protocolo": "0513968",
@@ -17101,9 +17171,9 @@
     "data": "24/11/2026",
     "data_inclusao": "24/11/2026",
     "unidade": "STR",
-    "link": null,
+    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzO6aHBRa3tJQJ29k6CzF8jnnUKq1UNeRuMPgA6wWYCh0abtDGDw-HagB_BfPcffscl9mdyipD7Iz0i0sjg4zLHs",
     "unidade_nome": "Superintendência de Gestão Tarifária e Regulação Econômica",
-    "restrito": true
+    "restrito": false
    },
    {
     "protocolo": "0513970",
@@ -17111,9 +17181,9 @@
     "data": "24/11/2026",
     "data_inclusao": "24/11/2026",
     "unidade": "STR",
-    "link": null,
+    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzPoUPOcT2b4c3g9C7KRIVfqmNyw99L5-1TcQteJMnYGnQnsfnfFLJx_rNU9-hUTQdN8bBpFd4p2-4wIjnm8e9eS",
     "unidade_nome": "Superintendência de Gestão Tarifária e Regulação Econômica",
-    "restrito": true
+    "restrito": false
    },
    {
     "protocolo": "0513053",
@@ -17131,9 +17201,9 @@
     "data": "18/11/2026",
     "data_inclusao": "18/11/2026",
     "unidade": "STR",
-    "link": null,
+    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzOwdy1Mxm3YH4RI2x89JJ-3K9JXcXqMJnaJoEQ66mUn2bYdgNW6yZ4grB9doI_bSNyVCJziNTq8LV9XAPt-LqHA",
     "unidade_nome": "Superintendência de Gestão Tarifária e Regulação Econômica",
-    "restrito": true
+    "restrito": false
    },
    {
     "protocolo": "0509982",
@@ -17141,9 +17211,9 @@
     "data": "18/11/2026",
     "data_inclusao": "18/11/2026",
     "unidade": "STR",
-    "link": null,
+    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzMlRbXitHISGJN6IqbbJZ1iBpuRhV56YFNr_V6_zD5fXce6smL0rgKJKrrhpLL6mntnReztz36-RLXIZFidx5Ox",
     "unidade_nome": "Superintendência de Gestão Tarifária e Regulação Econômica",
-    "restrito": true
+    "restrito": false
    },
    {
     "protocolo": "0509264",
@@ -17737,6 +17807,24 @@
    }
   ],
   "andamentos": [
+   {
+    "datahora": "26/11/2026 16:23",
+    "unidade": "STR",
+    "descricao": "Conclusão do processo na unidade",
+    "hash": "8f4fd3f958c5"
+   },
+   {
+    "datahora": "26/11/2026 16:05",
+    "unidade": "STR",
+    "descricao": "Reabertura do processo na unidade",
+    "hash": "6407b302259b"
+   },
+   {
+    "datahora": "26/11/2026 11:36",
+    "unidade": "STR",
+    "descricao": "Conclusão do processo na unidade",
+    "hash": "f904a702b53a"
+   },
    {
     "datahora": "24/11/2026 11:08",
     "unidade": "STR",

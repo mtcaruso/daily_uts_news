@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T20:19:03.379079-03:00",
+  "last_updated": "2026-12-01T08:59:22.749831-03:00",
   "items": {
     "noticia_2026_aneel-divulga-plano-de-desenvolvimento-da-distribuicao-2013-pdd-2026": {
       "type": "noticia",
@@ -2191,6 +2191,30 @@
       "fonte": "MME",
       "sei_processo": "48340.004797/2026-37",
       "first_seen": "2026-11-30T20:19:02.878815-03:00"
+    },
+    "noticia_2026_dezembro-tera-bandeira-tarifaria-verde": {
+      "type": "noticia",
+      "title": "Dezembro terá bandeira tarifária verde",
+      "date": "27/11/2026",
+      "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/dezembro-tera-bandeira-tarifaria-verde",
+      "summary": "A **ANEEL** anunciou que a bandeira tarifária em **dezembro de 2026** será **verde**, sem custo adicional para os consumidores. Isso se deve às boas condições de geração de energia no país, com reservatórios cheios e menor necessidade de acionar termelétricas.",
+      "added_at": "2026-12-01T08:59:11.396724-03:00"
+    },
+    "noticia_2026_webinar-especialistas-apresentaram-resultados-de-estudos-sobre-modernizacao-tarifaria": {
+      "type": "noticia",
+      "title": "Webinar: Especialistas apresentaram resultados de estudos sobre modernização tarifária",
+      "date": "27/11/2026",
+      "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/webinar-especialistas-apresentaram-resultados-de-estudos-sobre-modernizacao-tarifaria",
+      "summary": "A **ANEEL** apresentou resultados de estudos sobre modernização tarifária, com foco em custos da rede com geração distribuída (**Cemig**) e tarifação para eletromobilidade (**UFSM**). O projeto da **Cemig** prevê conclusão em **fevereiro de 2029**, enquanto a **UFSM** analisou experiências internacionais.",
+      "added_at": "2026-12-01T08:59:16.689362-03:00"
+    },
+    "pauta_14842": {
+      "type": "pauta_rd",
+      "title": "PAUTA DA 24ª REUNIÃO PÚBLICA ORDINÁRIA DA DIRETORIA DE 2026",
+      "date": "01/12/2026",
+      "link": "https://www2.aneel.gov.br/aplicacoes_liferay/noticias_area/dsp_detalheNoticia.cfm?idNoticia=14842&idAreaNoticia=425",
+      "summary": "- **Equatorial Piauí**: Reajuste Tarifário Anual, processo nº **48500.030974/2025-70**.\n- **Tarifa Social de Energia Elétrica**: Prorrogação de prazo para regularização cadastral, processo nº **48500.017955/2025-58**.\n- **Angra 1 e 2**: Definição do rateio de custos e geração via Consulta Pública nº **37/2025**.\n- **Tarifas de Distribuição**: Modernização com Tarifas Horárias para baixa tensão (grupo B), Consulta Pública nº **46/2025**.\n- **Reforma Tributária**: Análise de impactos nas concessionárias e contratos regulados, Consultas Públicas nº **38/2026** e **39/2026**.",
+      "added_at": "2026-12-01T08:59:22.249226-03:00"
     }
   }
 }

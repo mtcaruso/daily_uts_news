@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T08:04:59.444291-03:00",
+  "last_updated": "2026-12-01T09:00:32.951252-03:00",
   "items": {
     "portarias_portaria-mme-n-1-2026": {
       "category": "portarias",
@@ -5922,8 +5922,8 @@
       "summary": null,
       "added_at": "2026-12-01T08:04:39.227558-03:00",
       "summarized_at": null,
-      "error": "summarize_failed_or_skipped",
-      "notified_at": "2026-12-01T08:04:59.444091-03:00"
+      "notified_at": "2026-12-01T08:04:59.444091-03:00",
+      "error": "summarize_failed_or_skipped"
     }
   },
   "first_run_done": true

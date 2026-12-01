@@ -1,6 +1,24 @@
 {
-  "last_updated": "2026-12-01T01:00:13.947664-03:00",
+  "last_updated": "2026-12-01T09:00:55.122525-03:00",
   "items": [
+    {
+      "cnpj_short": "01444-3",
+      "empresa_nome": "CIA SANEAMENTO BASICO EST SAO PAULO",
+      "categoria": "Fato Relevante",
+      "tipo": "-",
+      "especie": "Reajuste Tarifário 2027 -",
+      "data_referencia": "20261201 01/12/2026",
+      "data_entrega": "20261201 01/12/2026 06:49",
+      "status": "Ativo",
+      "versao": "1",
+      "modalidade": "AP",
+      "assunto": "Reajuste Tarifário 2027",
+      "protocolo": "1595213",
+      "link_pdf": "https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1595213",
+      "empresa_label": "Sabesp",
+      "codigo_cvm": "14443",
+      "first_seen": "2026-12-01T09:00:53.253053"
+    },
     {
       "cnpj_short": "00245-3",
       "empresa_nome": "CIA ENERGETICA DE MINAS GERAIS - CEMIG",
