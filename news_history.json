@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T08:03:03.501963-03:00",
+  "last_updated": "2026-12-01T08:33:32.461689-03:00",
   "items": {
     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZnFicU5TSE1lRHBOdEhyZHpHaFN5eUpkMDlzRDUxdDAxNjN3aEtxNlY3bVU2NDZKRGFIMW81bTNzMjROWDZmQi1hSkxYUGVRN2pnb3ZCNFk1Rzk3R2wyeU1CUEJLeEI1eS0xVGJwZ0dxcEY1M2djY3FCczRISnlYeFJfV1ZJY0d4ZUo1X01Ca252djVFazltYUY3WVcyMzVybkMycVpweG1LTDV3ZmZjd2xyOFdtbkxjY0hPVUpKTURUUdIB0AFBVV95cUxQYUo3Vk5IYTFGcXNwak1kdmFDaWZ4eGh5ZjFJZVhOMklvQmNPc3lMUV94a3VEU1dWaDRrcW0za1U2MUZMbjB0VjFvSnB0NXNnTmQyTlMySU9RX2pKZGRkbXJPekhDai1MVzdsTWt3ZDg3ZG53NnFJNWd0RkRpaHB5Mk9ELTBRWEdJZFFUdXBJdWRVUUZxZWs5RHNVM3BZcWdNaGNqaFRERG84dExPUzROVDJFWFdoMC1sc1hqQnRBZHBHeldsZ0lIUEJlVUpqeUt2?oc=5": {
       "title": "Copel aprova R$ 21,1 bi em investimentos para o ciclo de 2027 a 2030 - Valor Econômico",
@@ -5863,7 +5863,7 @@
       "source": "",
       "added_at": "2026-11-28T14:19:13.183970-03:00",
       "error": "no_article",
-      "attempts": 2
+      "attempts": 3
     },
     "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQUptVGd1TXBwNlU4Ti04SlVDLWJZckZsY0M1S3VmMkNCNXJ2cU9BaFd4bFNqU3Ntc2JJQk1oRVR6elFtS2NJOENwZmJ1dGU4M3Ytb09LVHBMN3FqdExjRmMwTTFFekNsU1pOaVlUbE4yTEdfZVJGUFdNQV9ELXVSdWZBb1l5TVFkZXZtT3g0ZXFpRkhBaHdsYlVGbmhKNGxPWUh4NUd4dlJYNVR1LXZCVTd6R3kxYnRCZlNONm83QzJFWmZVRzR3VmpYendIVmtWU2dKaWhObFNicDVUZUlQM2lvcWfSAeQBQVVfeXFMUEFKbVRndU1wcDZVOE4tOEpVQy1iWXJGbGNDNUt1ZjJDQjVydnFPQWhXeGxTalNzbXNiSUJNaEVUenpRbUtjSThDcGZidXRlODN2LW9PS1RwTDdxanRMY0ZjME0xRXpDbFNaTmlZVGxOMkxHX2VSRlBXTUFfRC11UnVmQW9ZeU1RZGV2bU94NGVxaUZIQWh3bGJVRm5oSjRsT1lIeDVHeHZSWDVUdS12QlU3ekd5MWJ0QmZTTjZvN0MyRVpmVUc0d1ZqWHp3SFZrVlNnSmloTmxTYnA1VGVJUDNpb3Fn?oc=5": {
       "title": "Aneel mantém bandeira verde e contas de luz seguem sem cobrança adicional em dezembro - Valor Econômico",
@@ -6697,7 +6697,7 @@
       "source": "",
       "added_at": "2026-11-30T20:44:39.856493-03:00",
       "error": "no_article",
-      "attempts": 4
+      "attempts": 5
     },
     "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1OGJUVnJpTkJpRzJXUnQ2a0J0QXN0U1hNWlRxSlk1ajdtTGNOdmwwRkdEa1h0eEo5ekh5ZEtPTjFfWmJMUmh3V3lnQ2dkdHdVUW9hamtaMDlvekhpcU9BYjN4M1FmZTlQWFV6WW9oVGM2bGNkbkdabXg0eXlXLW8?oc=5": {
       "title": "Rui Costa articula, mas Minas e Energia pode seguir com Silveira - UOL",
@@ -6717,7 +6717,7 @@
       "source": "",
       "added_at": "2026-11-30T21:45:29.500575-03:00",
       "error": "no_article",
-      "attempts": 6
+      "attempts": 7
     },
     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcHM5YkMybEJtSkU0d2xVc001dEExdVVVSnNBejNnUW9vUmN5X3ZTNjhmUVdhOTNSSV9Kem54ajQ4eTRTaUNOckl3ODJ0Qm02dWZGSi0wZkpDRkdRSnRLdmNTRkZlVzdwVWVjSTZmMGdNbXpEWEM4cU9oMHFUUktwMFdFRGhtSGhMNEpRc1VCRzNBOTB5RkZYREpwc1BPX2RtNkR1VFJIS1hFZ2M?oc=5": {
       "title": "Conselho da Cemig aprova indicação de Otto Levy para presidir a companhia - O Fator",
@@ -6880,6 +6880,24 @@
       "summary": "O **ONS** lançou ferramenta em código aberto para simular cortes de geração eólica e solar (**curtailment**) em médio prazo. A ferramenta permite detalhar restrições por subsistema, fonte e hora, e o **ONS** também disponibilizou projeções probabilísticas e dados históricos atualizados.",
       "source": "",
       "added_at": "2026-12-01T08:03:03.493879-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZEZ1amJ6dlRuQ09wR0pBWXM5YnhraUNWWmFQMUJGNDhWZUlrVkpDTlJ5elV0ZlhfWmplLXgyS2pxUVZ0clBLczV6cy1oVzRadmxJeXBUOVBJTHNOdGdadG91Z2owanpqUndYQ0xfbGtrMWlWcWR5TWlzcmI1T0FzSjllQ1lPV2F4YlNZc2owcGxtSER4MUk2aUdROElBMUxSLXcxM1ZUWDVNX0RzczQteXFCWjllbGJwTWVvZ3MwclY2dWR2clZBMm03c2tPSGpncjl0WUtVMTRuZnfSAeoBQVVfeXFMUERQS0d3Yk9JSlJCY3AwLU5OUFhYRFcwWHVyZlN1eWt6VU02YkhwTjd6ZEtsa0xIWV9QdkVwME85b3ZkYnpjcVdYZmhFZzlJRWhuV0NUazVWbkZKRGExVGNkQkxzX0ttYmV0UVdDT0lLUmtNNEpCQUVLNG5KTXlXMEhrSmduaVpTZnVWbm5qWHRYb21GREpIQi1fblNuZXdkb2c2N2xqcnRMb0tkaTVhNXlNc2dhWDFLVmN0ZFBlVFFQNzlaV2d2a1Zrbld5R0VvejkwMTMwZFBhYlZIYTM3LVNSNGE4Nng2VV9B?oc=5": {
+      "title": "Agenda de empresas: Vale realiza evento com investidores em NY; Sabesp anuncia reajuste - Valor Econômico",
+      "summary": "A **Vale** realizará seu evento anual com investidores, o Vale Day, em Nova York, para discutir flexibilidade no negócio de minério de ferro e expansão na área de cobre, anunciando novas metas de produção.",
+      "source": "",
+      "added_at": "2026-12-01T08:33:32.453087-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNYWUxYVZDNTZMX2NRMXBjeGxsZ29rNTY5cHRLdlhxUTh5NDc3R0V6MXNLTWtjSy1qb2xGc2NTMHY2ZGYtcXIyQ1NpclpXTWFlLWJMSE1GQUFfMlBEZkRDcmVqS0Z2QTlKS1RJdEZEOTNSampjclhUVXhfaVM0RU9sOGU0LV9UTS04YUhwSHNydnoxRk5DdXpLQmo1QV9XbzZKSmJvUWI2dzFoa0tBV3ROVlEtdk9lcW9TcHR3UHdpQ1MwaTZldnRhUGVrZlhsOUdaRWfSAeABQVVfeXFMT1FNQnM0YzU4eVktdTBYMm1nWnRMdmtSVXRjQkd2TTFtd3A0WjFReGZQWUtTNVRoaGFEMmozdnFFVElnZGg5SUIzVmYzN3E4cXZHSTI3VG92QWs3ZWRuVU9WY1dCamNmNkU4aHl3ZTdKX1JMTVNLWWF3ci1XOFduTVZ4bk5UU0FtbUFXVENoLUNlOFlKTVFXUlAwenVldDlHRFd1YkxUXzg5SEFUMXZTOElDbTJLV0RnRk8tSWFiRkdjM2VWRC1nVXdXVF9JcVlGVU41Nmk1ZkJQT0xsM01IdWY?oc=5": {
+      "title": "Governo de SP dá subsídio de R$ 4 bi para conter efeito de reajuste de 21% da Sabesp - Valor Econômico",
+      "summary": "O Governo de SP concederá um subsídio de **R$ 4 bilhões** para a **Sabesp**, privatizada em julho de 2024, a fim de mitigar o reajuste tarifário de aproximadamente 21%. O aumento efetivo na conta de água será de **6,2%**, com a diferença sendo coberta pelo Estado via FAUSP a partir de 1º de janeiro de 2027.",
+      "source": "",
+      "added_at": "2026-12-01T08:33:32.453127-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOXEweDl4eW1YaXFpRktlZ2pBcU9QTjd4dTR2ZDEwRTVISWlaYWdOOGpRVk8wRWQyU3hxRjNCaDd3dzRQdU5TNEZ0ZkFCOVZ6aTU3NnJvLVVTYmRFS2FWMWpjdjFqY2JTa3M1eHAyYWtWX2ZELXVxRExuUlNWbFdMNlJ1anIxOHZwUzFhWDRqc0ZWV2FqMy13R0RBQk9ncE3SAZ8BQVVfeXFMTjlxMHg5eHltWGlxaUZLZWdqQXFPUE43eHU0dmQxMEU1SElpWmFnTjhqUVZPMEVkMlN4cUYzQmg3d3c0UHVOUzRGdGZBQjlWemk1NzZyby1VU2JkRUthVjFqY3YxamNiU2tzNXhwMmFrVl9mRC11cURMblJTVmxXTDZSdWpyMTh2cFMxYVg0anNGVldhajMtd0dEQUJPZ3BN?oc=5": {
+      "title": "Conta de água da Sabesp terá reajuste; veja valores - Estadão",
+      "summary": "A conta de água e esgoto da **Sabesp** terá um aumento de **6,2%** para consumidores em 376 municípios paulistas a partir de 1º de janeiro de 2027. O Governo de SP subsidiará parte do reajuste, utilizando **R$ 4 bilhões** do Fundo de Apoio à Universalização do Saneamento no Estado (FAUSP) para manter a tarifa abaixo do que seria cobrado se a companhia permanecesse estatal.",
+      "source": "",
+      "added_at": "2026-12-01T08:33:32.453136-03:00"
     }
   }
 }
