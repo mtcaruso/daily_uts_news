@@ -1,0 +1,80 @@
+name: Teste INLABS (temporário, apagar)
+
+# Só testa: login no INLABS, download da edição e contagem de atos. Não envia
+# mensagem, não commita e não imprime credencial.
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/teste-inlabs.yml"]
+
+permissions:
+  contents: read
+
+jobs:
+  teste:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests
+      - name: Testa
+        env:
+          INLABS_EMAIL: ${{ secrets.INLABS_EMAIL }}
+          INLABS_PASSWORD: ${{ secrets.INLABS_PASSWORD }}
+        run: |
+          cat > "$RUNNER_TEMP/teste.py" <<'PY'
+          import collections, io, os, re, sys, zipfile
+          sys.path.insert(0, os.getcwd())
+          from xml.etree import ElementTree as ET
+          import requests
+          import dou_telegram as d
+
+          def nota(t):
+              print("::notice::" + str(t).replace("\r", " ").replace("\n", " ")[:900])
+
+          nota(f"secrets preenchidos: email={bool(os.environ.get('INLABS_EMAIL'))} senha={bool(os.environ.get('INLABS_PASSWORD'))}")
+          try:
+              s = d._login()
+              nota("LOGIN OK")
+          except d.FonteFora as e:
+              nota(f"LOGIN FALHOU: {str(e)[:120]}")
+              sys.exit(0)
+          except Exception as e:
+              nota(f"LOGIN ERRO DE REDE: {type(e).__name__}")
+              sys.exit(0)
+          for dia in ("2026-12-01", "2026-11-30"):
+              for secao in d.SECOES:
+                  try:
+                      z = d._baixar(s, dia, secao)
+                  except Exception as e:
+                      nota(f"{dia} {secao}: {type(e).__name__} {str(e)[:150]}")
+                      continue
+                  if z is None:
+                      nota(f"{dia} {secao}: 404 (sem edição)")
+                      continue
+                  zf = zipfile.ZipFile(io.BytesIO(z))
+                  xmls = [n for n in zf.namelist() if n.lower().endswith(".xml")]
+                  atos = d.parse_zip(z)
+                  f = collections.Counter(d.fonte(a) for a in atos)
+                  nota(f"{dia} {secao}: {len(z)//1024} KB, {len(xmls)} XMLs, atos MME/ANEEL={len(atos)} {dict(f)}; "
+                       f"sem título={sum(a['titulo'] == 'Ato sem título' or a['titulo'] == a['tipo'] for a in atos)}, "
+                       f"sem texto={sum(not a['texto'] for a in atos)}, sem link={sum(not a['link'] for a in atos)}, "
+                       f"tam. texto máx={max([len(a['texto']) for a in atos] or [0])}")
+                  if xmls and secao == "DO1" and dia == "2026-12-01":
+                      r = ET.fromstring(zf.read(xmls[0]))
+                      art = r.find(".//article")
+                      nota(f"formato: raiz={r.tag} atributos={sorted(art.attrib) if art is not None else None} "
+                           f"body={[c.tag for c in art.find('body')] if art is not None and art.find('body') is not None else None}")
+                      org = collections.Counter()
+                      for n in xmls:
+                          a = ET.fromstring(zf.read(n)).find(".//article")
+                          if a is not None and "minas e energia" in (a.get("artCategory") or "").lower():
+                              org["/".join(a.get("artCategory").split("/")[:2])] += 1
+                      nota(f"órgãos sob Minas e Energia: {dict(org)}")
+                  for a in atos[:14]:
+                      nota(f"{dia} {secao}: {d.cabecalho(a)} | {a['orgao'].split('/')[-1][:50]} | {len(a['texto'])} car. | {a['link'][:110]}")
+          PY
+          python "$RUNNER_TEMP/teste.py"
