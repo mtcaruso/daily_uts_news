@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T12:51:23.551298-03:00",
+  "last_updated": "2026-12-01T19:17:58.789246-03:00",
   "items": {
     "noticia_2026_aneel-divulga-plano-de-desenvolvimento-da-distribuicao-2013-pdd-2026": {
       "type": "noticia",
@@ -2231,6 +2231,38 @@
       "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/cotas-de-custeio-e-energia-eletrica-do-proinfa-para-2027-sao-definidas-pela-aneel",
       "summary": "A **ANEEL** definiu as cotas de custeio do **Proinfa** para 2027 em **R$ 5,07 bilhões**, com redução de 3,09% em relação a 2026, impactando **geradores** e a **CCEE**. O programa, que envolve a **ENBPar** e 127 usinas, visa ampliar fontes renováveis e diversificar o setor elétrico.",
       "added_at": "2026-12-01T12:51:23.050997-03:00"
+    },
+    "noticia_2026_agencia-mantem-multas-no-valor-total-superior-a-r-6-milhoes-por-interrupcao-de-energia-no-pais-em-2023": {
+      "type": "noticia",
+      "title": "Agência mantém multas no valor total superior a R$ 6 milhões por interrupção de energia no país em 2023",
+      "date": "01/12/2026",
+      "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/agencia-mantem-multas-no-valor-total-superior-a-r-6-milhoes-por-interrupcao-de-energia-no-pais-em-2023",
+      "summary": "A **ANEEL** manteve multas superiores a **R$ 6 milhões** a **34 centrais geradoras** por interrupção de energia em 25 estados e DF em 15/08/2023. Os recursos negados incluem penalidades para usinas eólicas e fotovoltaicas, com destaque para a **Vale S/A** e centrais no RN e SP.",
+      "added_at": "2026-12-01T19:17:42.939494-03:00"
+    },
+    "noticia_2026_luz-do-povo-familias-tem-ate-30-de-abril-de-2027-para-regularizar-o-cadastro": {
+      "type": "noticia",
+      "title": "Luz do Povo: famílias têm até 30 de abril de 2027 para regularizar o cadastro",
+      "date": "01/12/2026",
+      "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/luz-do-povo-familias-tem-ate-30-de-abril-de-2027-para-regularizar-o-cadastro",
+      "summary": "A **ANEEL** estendeu o prazo para **2,7 milhões de famílias** regularizarem o cadastro da Tarifa Social de Energia Elétrica até **30 de abril de 2027**. O custo estimado da extensão é de até **R$ 550 milhões**, a ser custeado pela **CDE**.",
+      "added_at": "2026-12-01T19:17:47.978179-03:00"
+    },
+    "noticia_2026_agencia-aprova-sistematica-de-rateio-do-custo-e-de-geracao-das-usinas-angra-1-e-angra-2": {
+      "type": "noticia",
+      "title": "Agência aprova sistemática de rateio do custo e de geração das usinas Angra 1 e Angra 2",
+      "date": "01/12/2026",
+      "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/agencia-aprova-sistematica-de-rateio-do-custo-e-de-geracao-das-usinas-angra-1-e-angra-2",
+      "summary": "A **ANEEL** definiu a sistemática de rateio do custo e geração de **Angra 1 e Angra 2** entre os usuários do **SIN**, exceto os de baixa renda. As novas regras, que entram em vigor retroativamente a **1º de janeiro de 2026**, foram aprovadas após consulta pública e ajustam o pagamento à **Eletronuclear**.",
+      "added_at": "2026-12-01T19:17:53.164495-03:00"
+    },
+    "noticia_2026_premio-aneel-de-inovacao-tera-regulamento-aprimorado-apos-contribuicoes-da-sociedade": {
+      "type": "noticia",
+      "title": "Prêmio ANEEL de Inovação terá regulamento aprimorado após contribuições da sociedade",
+      "date": "01/12/2026",
+      "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/premio-aneel-de-inovacao-tera-regulamento-aprimorado-apos-contribuicoes-da-sociedade",
+      "summary": "A **ANEEL** aprimorou o regulamento do Prêmio ANEEL de Inovação, com foco em **distribuidoras de energia** e outros agentes do setor. A próxima edição ocorrerá em **2027**, avaliando resultados de **2025 e 2026**, e poderá conceder até **20 premiações**.",
+      "added_at": "2026-12-01T19:17:58.288255-03:00"
     }
   }
 }
