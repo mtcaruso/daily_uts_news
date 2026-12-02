@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02T08:01:27.616312-03:00",
+  "last_updated": "2026-12-02T08:31:44.569652-03:00",
   "items": {
     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZnFicU5TSE1lRHBOdEhyZHpHaFN5eUpkMDlzRDUxdDAxNjN3aEtxNlY3bVU2NDZKRGFIMW81bTNzMjROWDZmQi1hSkxYUGVRN2pnb3ZCNFk1Rzk3R2wyeU1CUEJLeEI1eS0xVGJwZ0dxcEY1M2djY3FCczRISnlYeFJfV1ZJY0d4ZUo1X01Ca252djVFazltYUY3WVcyMzVybkMycVpweG1LTDV3ZmZjd2xyOFdtbkxjY0hPVUpKTURUUdIB0AFBVV95cUxQYUo3Vk5IYTFGcXNwak1kdmFDaWZ4eGh5ZjFJZVhOMklvQmNPc3lMUV94a3VEU1dWaDRrcW0za1U2MUZMbjB0VjFvSnB0NXNnTmQyTlMySU9RX2pKZGRkbXJPekhDai1MVzdsTWt3ZDg3ZG53NnFJNWd0RkRpaHB5Mk9ELTBRWEdJZFFUdXBJdWRVUUZxZWs5RHNVM3BZcWdNaGNqaFRERG84dExPUzROVDJFWFdoMC1sc1hqQnRBZHBHeldsZ0lIUEJlVUpqeUt2?oc=5": {
       "title": "Copel aprova R$ 21,1 bi em investimentos para o ciclo de 2027 a 2030 - Valor Econômico",
@@ -7695,11 +7695,11 @@
     },
     "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWC11NjJCMnAySkNSRklUS0t6WEFJYzl3c2hOX25IdGZKMmNudlRrOFM2MVlaZ2pRU1NqUU9nWHR5RHdCdFpLQ2lIMnhQTlhFSG1LeGNqNWNxOFl6bE1ZTUpuTlRfYW4wQzJWbWZxUUFuX205Y3V6M1E0Qm84d2FPbDdXOWY0Yjg4S1MtWTdEc3hkQlJmemFZTDNKTdIBqgFBVV95cUxOa1FFQ3dINGRxNDQxdWZkMUlFdUJMRlF6eDJQb0dIQ0Z0SWt4c3NsTGNPUG5NV2VjaG4wYUNWZGY2Q2x6bll3M3pnakxVbnh6a1Z1eER3blcwQXlnSk80NWw1bkZ5R0d3Z3c1eXBzaEp6RlBCZFBMNmxIZmVRMDJ6TFhzaVFoSjN6M2pWbEEybk8tVXI5b3VVQnZtMllzWEh5bWIwQ3JfWVFpdw?oc=5": {
       "title": "Sabesp terá R$ 4 bi por reajuste menor - Valor Econômico",
-      "summary": "O governo paulista dará um subsídio de R$ 4 bilhões à Sabesp para amenizar o salto de 21,6% nas tarifas da companhia. Com isso, o reajuste na conta de água será de 6,2% a partir de janeiro.",
+      "summary": null,
       "source": "",
       "added_at": "2026-12-02T07:31:09.612623-03:00",
-      "summary_source": "extractive",
-      "reresume_attempts": 1
+      "error": "no_article",
+      "attempts": 1
     },
     "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYmlxNWVkUEZkbjA5SjAtWUVJckhqeEVhSElYcWpFSjRtVWZ6RmJqV0k1Y1h1aHNmQ0otZ0VqcU5EODBZczhSVEdxMEN4a0pQTTUzQTZSb2pSZ1kxMDZLOVd0eUVlUWw1MTZKZmcybTJVR01TVFROSWdOZ21XbnhvN0s5RTRwdzlEdnV5cjQxTUZlZGw2NXpTNXE5ZUdsNEZVNGQ0SEhqOEhRYks0NmduMDkzdEM3VWJhSEUycdIBvAFBVV95cUxNYmlxNWVkUEZkbjA5SjAtWUVJckhqeEVhSElYcWpFSjRtVWZ6RmJqV0k1Y1h1aHNmQ0otZ0VqcU5EODBZczhSVEdxMEN4a0pQTTUzQTZSb2pSZ1kxMDZLOVd0eUVlUWw1MTZKZmcybTJVR01TVFROSWdOZ21XbnhvN0s5RTRwdzlEdnV5cjQxTUZlZGw2NXpTNXE5ZUdsNEZVNGQ0SEhqOEhRYks0NmduMDkzdEM3VWJhSEUycQ?oc=5": {
       "title": "Subsídio de R$ 4 bi limita alta de tarifas da Sabesp - Valor Econômico",
@@ -7712,6 +7712,20 @@
       "summary": "O Ministério de Minas e Energia (MME) é alvo de disputa entre o atual ministro **Alexandre Silveira** e **Rui Costa**, ex-ministro da Casa Civil, para a próxima gestão de Lula. A pasta é considerada estratégica para políticas de minerais críticos e controle do setor energético, com o nome de **Eduardo Braga** também sendo citado.",
       "source": "",
       "added_at": "2026-12-02T08:01:27.603761-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUWRPaDFmUThxVkp5dWRuQVdsR2dmdUdzZTNrME9BNV9HQjZHUmpGYUZ4WFU2QUswQi1PcTNSU21kWWFfZ0lTbHJNcFZIWFNEb2RPSjl6SGJXZmdEVXM2a2JhcVY1cnRCMGNRNE9jaU43NmpFMjdMSkRFanVzREIzeVpXYWNVN2t3Q3R3ME9kY28zZElHVVNJNnlnaThfMnM?oc=5": {
+      "title": "Hidrovia do Paraguai: Brasil quer destravar acordo e negocia tarifas - Agência iNFRA",
+      "summary": null,
+      "source": "",
+      "added_at": "2026-12-02T08:31:43.603378-03:00",
+      "error": "no_article",
+      "attempts": 1
+    },
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZ25MSEY4dHJYelhLUzNsVXhGRkJmRGVqQzNxdU8zVXVBOGxRakxId1dwVWV5eHRvdUduWGRKaC0xTHVwS3gtU0V5Qnhva1VUdzlFQlktR0cwYmxaa2IzMmdfaTE3dW1iVDJhbFVYMUpsS3M0N00xRE5mZXdmbVhnUGEwTUlJOVFUbTYyOU5FLVVrTG82RU5SU2hObzhvd1Y5ZjBieElFeHo?oc=5": {
+      "title": "Aneel realiza primeiro leilão de baterias do país - Valor Econômico",
+      "summary": "A **Aneel** realizou o primeiro leilão de sistemas de armazenamento via baterias para o SIN, com projetos exigindo conteúdo nacional e outros sem restrições. Os projetos contratados, com potência mínima de **30 MW** e contratos de **15 anos**, devem iniciar operação em agosto de **2028**. A disputa ocorre em meio a questionamentos sobre quem arcará com os custos, com geradores buscando rateio entre consumidores.",
+      "source": "",
+      "added_at": "2026-12-02T08:31:44.557387-03:00"
     }
   }
 }
