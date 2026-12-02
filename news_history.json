@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02T08:31:44.569652-03:00",
+  "last_updated": "2026-12-02T09:02:27.658931-03:00",
   "items": {
     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZnFicU5TSE1lRHBOdEhyZHpHaFN5eUpkMDlzRDUxdDAxNjN3aEtxNlY3bVU2NDZKRGFIMW81bTNzMjROWDZmQi1hSkxYUGVRN2pnb3ZCNFk1Rzk3R2wyeU1CUEJLeEI1eS0xVGJwZ0dxcEY1M2djY3FCczRISnlYeFJfV1ZJY0d4ZUo1X01Ca252djVFazltYUY3WVcyMzVybkMycVpweG1LTDV3ZmZjd2xyOFdtbkxjY0hPVUpKTURUUdIB0AFBVV95cUxQYUo3Vk5IYTFGcXNwak1kdmFDaWZ4eGh5ZjFJZVhOMklvQmNPc3lMUV94a3VEU1dWaDRrcW0za1U2MUZMbjB0VjFvSnB0NXNnTmQyTlMySU9RX2pKZGRkbXJPekhDai1MVzdsTWt3ZDg3ZG53NnFJNWd0RkRpaHB5Mk9ELTBRWEdJZFFUdXBJdWRVUUZxZWs5RHNVM3BZcWdNaGNqaFRERG84dExPUzROVDJFWFdoMC1sc1hqQnRBZHBHeldsZ0lIUEJlVUpqeUt2?oc=5": {
       "title": "Copel aprova R$ 21,1 bi em investimentos para o ciclo de 2027 a 2030 - Valor Econômico",
@@ -7695,11 +7695,9 @@
     },
     "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWC11NjJCMnAySkNSRklUS0t6WEFJYzl3c2hOX25IdGZKMmNudlRrOFM2MVlaZ2pRU1NqUU9nWHR5RHdCdFpLQ2lIMnhQTlhFSG1LeGNqNWNxOFl6bE1ZTUpuTlRfYW4wQzJWbWZxUUFuX205Y3V6M1E0Qm84d2FPbDdXOWY0Yjg4S1MtWTdEc3hkQlJmemFZTDNKTdIBqgFBVV95cUxOa1FFQ3dINGRxNDQxdWZkMUlFdUJMRlF6eDJQb0dIQ0Z0SWt4c3NsTGNPUG5NV2VjaG4wYUNWZGY2Q2x6bll3M3pnakxVbnh6a1Z1eER3blcwQXlnSk80NWw1bkZ5R0d3Z3c1eXBzaEp6RlBCZFBMNmxIZmVRMDJ6TFhzaVFoSjN6M2pWbEEybk8tVXI5b3VVQnZtMllzWEh5bWIwQ3JfWVFpdw?oc=5": {
       "title": "Sabesp terá R$ 4 bi por reajuste menor - Valor Econômico",
-      "summary": null,
+      "summary": "O governo paulista destinará **R$ 4 bilhões** à **Sabesp** via subsídio do Fundo de Apoio à Universalização do Saneamento, criado em **2024** com a privatização, para mitigar o reajuste tarifário. Com isso, o aumento na conta de água será de **6,2%** a partir de janeiro, em vez do salto original de **21,6%**.",
       "source": "",
-      "added_at": "2026-12-02T07:31:09.612623-03:00",
-      "error": "no_article",
-      "attempts": 1
+      "added_at": "2026-12-02T07:31:09.612623-03:00"
     },
     "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYmlxNWVkUEZkbjA5SjAtWUVJckhqeEVhSElYcWpFSjRtVWZ6RmJqV0k1Y1h1aHNmQ0otZ0VqcU5EODBZczhSVEdxMEN4a0pQTTUzQTZSb2pSZ1kxMDZLOVd0eUVlUWw1MTZKZmcybTJVR01TVFROSWdOZ21XbnhvN0s5RTRwdzlEdnV5cjQxTUZlZGw2NXpTNXE5ZUdsNEZVNGQ0SEhqOEhRYks0NmduMDkzdEM3VWJhSEUycdIBvAFBVV95cUxNYmlxNWVkUEZkbjA5SjAtWUVJckhqeEVhSElYcWpFSjRtVWZ6RmJqV0k1Y1h1aHNmQ0otZ0VqcU5EODBZczhSVEdxMEN4a0pQTTUzQTZSb2pSZ1kxMDZLOVd0eUVlUWw1MTZKZmcybTJVR01TVFROSWdOZ21XbnhvN0s5RTRwdzlEdnV5cjQxTUZlZGw2NXpTNXE5ZUdsNEZVNGQ0SEhqOEhRYks0NmduMDkzdEM3VWJhSEUycQ?oc=5": {
       "title": "Subsídio de R$ 4 bi limita alta de tarifas da Sabesp - Valor Econômico",
@@ -7715,17 +7713,81 @@
     },
     "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUWRPaDFmUThxVkp5dWRuQVdsR2dmdUdzZTNrME9BNV9HQjZHUmpGYUZ4WFU2QUswQi1PcTNSU21kWWFfZ0lTbHJNcFZIWFNEb2RPSjl6SGJXZmdEVXM2a2JhcVY1cnRCMGNRNE9jaU43NmpFMjdMSkRFanVzREIzeVpXYWNVN2t3Q3R3ME9kY28zZElHVVNJNnlnaThfMnM?oc=5": {
       "title": "Hidrovia do Paraguai: Brasil quer destravar acordo e negocia tarifas - Agência iNFRA",
-      "summary": null,
+      "summary": "O Brasil busca destravar com o Paraguai e a Bolívia o acordo para a concessão da Hidrovia do Paraguai, negociando tarifas e responsabilidades. O principal impasse é a definição da tarifa de pedágio e sua regulação, com o Paraguai buscando maior controle sobre os valores e o Brasil defendendo a modelagem atual para garantir a navegabilidade do trecho de **600 km**.",
       "source": "",
-      "added_at": "2026-12-02T08:31:43.603378-03:00",
-      "error": "no_article",
-      "attempts": 1
+      "added_at": "2026-12-02T08:31:43.603378-03:00"
     },
     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZ25MSEY4dHJYelhLUzNsVXhGRkJmRGVqQzNxdU8zVXVBOGxRakxId1dwVWV5eHRvdUduWGRKaC0xTHVwS3gtU0V5Qnhva1VUdzlFQlktR0cwYmxaa2IzMmdfaTE3dW1iVDJhbFVYMUpsS3M0N00xRE5mZXdmbVhnUGEwTUlJOVFUbTYyOU5FLVVrTG82RU5SU2hObzhvd1Y5ZjBieElFeHo?oc=5": {
       "title": "Aneel realiza primeiro leilão de baterias do país - Valor Econômico",
       "summary": "A **Aneel** realizou o primeiro leilão de sistemas de armazenamento via baterias para o SIN, com projetos exigindo conteúdo nacional e outros sem restrições. Os projetos contratados, com potência mínima de **30 MW** e contratos de **15 anos**, devem iniciar operação em agosto de **2028**. A disputa ocorre em meio a questionamentos sobre quem arcará com os custos, com geradores buscando rateio entre consumidores.",
       "source": "",
       "added_at": "2026-12-02T08:31:44.557387-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdFFkdHV0YzMtNGRYLU5HWVQwalhsSUE5cVpVb1FnMUtzcm53MFYxYVVUSnZHZUZ3aWVGd0xqcXBUUlNDTlI3TjV2b3VXNzB5bmtNWHBPclhzNjh0em9KdEZPVnFjRTVZQWNZaFltYy1odGVVY0JTX2xycE5VdS1lSms0eHQ3ZTB0bnhtaHE2a1B3QlZZMWY0aUFrSDBCUmFfV2d2dm13b2o0VHBLbWVUb2NKR0xRc0XSAbcBQVVfeXFMTnRRZHR1dGMzLTRkWC1OR1lUMGpYbElBOXFaVW9RZzFLc3JudzBWMWFVVEp2R2VGd2llRndManFwVFJTQ05SN041dm91VzcweW5rTVhwT3JYczY4dHpvSnRGT1ZxY0U1WUFjWWhZbWMtaHRlVWNCU19scnBOVXUtZUprNHh0N2UwdG54bWhxNmtQd0JWWTFmNGlBa0gwQlJhX1dndnZtd29qNFRwS21lVG9jSkdMUXNF?oc=5": {
+      "title": "Aneel realiza primeiro leilão de baterias do país - Valor Econômico",
+      "summary": null,
+      "source": "",
+      "added_at": "2026-12-02T09:02:00.021889-03:00",
+      "error": "no_article",
+      "attempts": 1
+    },
+    "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOUWtIUXZFTFc0dHBUdS11UmtTei1JSklXczMwdkZCR2t3QTlZZVdPSV9uSHQ1YW82eDRnMFFzb1d2RXJkajFkS09UTU5TMlRiNDdjU0Vid2I0cW02eHM1azB6a09pX2JFTlY2OGpGenlhZkNMd3FvSHZsdFVuWjRhcldKRFFNY0Z2TXRiZEQyTDdZbUtUU2psQ05XWGJBVFNydm9lTFB3TFdDdG80VmpkODVYM3ZkektwdGZJQ050TmtEMGdJYkhyMWNrSWNIc3h6aThsNlVHcmI1UDdl0gHcAUFVX3lxTE5Ra0hRdkVMVzR0cFR1LXVSa1N6LUlKSVdzMzB2RkJHa3dBOVllV09JX25IdDVhbzZ4NGcwUXNvV3ZFcmRqMWRLT1RNTlMyVGI0N2NTRWJ3YjRxbTZ4czVrMHprT2lfYkVOVjY4akZ6eWFmQ0x3cW9Idmx0VW5aNGFyV0pEUU1jRnZNdGJkRDJMN1ltS1RTamxDTldYYkFUU3J2b2VMUHdMV0N0bzRWamQ4NVgzdmR6S3B0ZklDTnROa0QwZ0liSHIxY2tJY0hzeHppOGw2VUdyYjVQN2U?oc=5": {
+      "title": "Aneel define regras para adequar contratos do setor elétrico à reforma tributária - Valor Econômico",
+      "summary": null,
+      "source": "",
+      "added_at": "2026-12-02T09:02:03.391206-03:00",
+      "error": "no_article",
+      "attempts": 1
+    },
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOW50M2ZBS3M5ckNzazBtaTdqeUJobm9tQW0xS29hY1dIazhwZlhNREkxX0wtS19yRHZfdVdCeDB6T0pfRTRrUWU5MDJqdlpuS0VGc2s5R2VxOUI5clhfZWROdTlwaU1wdzh1WFlyaDRwYnJXX0RCQjZaNnhhZ0RQdGNaTGpoaVVLZDMySGt0eGF1dDZFZVA4RTBOd3BNdDdERHlWU3lWYTBOaHptSTJr?oc=5": {
+      "title": "Brasil realiza hoje seu primeiro leilão de baterias; entenda como funciona - MegaWhat",
+      "summary": null,
+      "source": "",
+      "added_at": "2026-12-02T09:02:19.251508-03:00",
+      "error": "no_article",
+      "attempts": 1
+    },
+    "https://news.google.com/rss/articles/CBMizgFBVV95cUxOYTdMbWNqV2tETzBLWU5YZ3dDOTdzLWdtYXoyaHpoY3RQT0dGV1hXWTFlRkhodENPeXdMUHRSNG5abnVCUmU5WkJmSzh2M1J1RHdGYi1ORzVnREFjazc4bExWMUhWa3ZMN0h3X0cwcWxkMkFyUVJ2THdTZzV3X3dJdmJ0a095ZWlUdFVqMFcwOExlWG1wZ011S0R3ZV9XZEE3ekhEZU1fUUI2aTJqaWlQSmh1eTQ3TG5RX3BWWjQwUDNUVFMyRWVSNGc3cUlEQdIB3AFBVV95cUxQRi1jTkJmd0dmbG9ITG95UWUtMm1EMlFMRXluWm9nb203ekZpTGo5VVlJSXpLcEF5OTV2RVQwQVpseXBaN1BpUXIxZDhwbGZDVlNtRHNUZE1sLUZlQjZSbTFxQ2syWmVMcVhYUUFHd2Q5Zmtkb0hNMjdMOTFlbGFJOUlGVTBfSkxDdXA5YVhEOW94dGlkVFczN3dYMFJjbzRfdEtSSkk5a1FxeTkzYXc4U21RVi1oanBjVjFpNFdxXzk5ZTlPOXk2NW56RnlMeENKT0s5MzY3RnFaRzJH?oc=5": {
+      "title": "Aneel homologa reajuste médio de 6,70% para Equatorial Piauí - Valor Econômico",
+      "summary": "A **Aneel** homologou um reajuste tarifário médio de **6,70%** para a **Equatorial Piauí**, válido a partir de 2 de outubro. O reajuste impactará clientes de baixa tensão em **6,29%** e de alta tensão em **8,50%**, com a empresa reconhecendo **R$ 449,9 milhões** em pleitos anteriores.",
+      "source": "",
+      "added_at": "2026-12-02T09:02:21.291469-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaFlONW1vSTdlLTludTloMm1QNF9RQ3BrX1NGdVgtS0YzbXB5dndSbzVSd29oRmc0YWI4RXlSWjRUQlo0UVZVdFFvMm5YRE5WdWRVOC1jWUs4Ym82aG40Uk5GWjdUTzhaZ3g0VV92SFE4LXFsWlhMZHNTWkJqQ2lEekdHN1Z5U21sNVVZTHA5VTVsYWpVV0hCcnlRYS1mRzl4ejVqYXZ2WUhJelcxQWdLdjBDblVRb25BbGFYQmNWbzBUeHQzdjdZTjR0X08xMlYyb1E3T1k2WWhYZmvSAdsBQVVfeXFMTWhZTjVtb0k3ZS05bnU5aDJtUDRfUUNwa19TRnVYLUtGM21weXZ3Um81UndvaEZnNGFiOEV5Ulo0VEJaNFFWVXRRbzJuWEROVnVkVTgtY1lLOGJvNmhuNFJORlo3VE84Wmd4NFVfdkhROC1xbFpYTGRzU1pCakNpRHpHRzdWeVNtbDVVWUxwOVU1bGFqVVdIQnJ5UWEtZkc5eHo1amF2dllISXpXMUFnS3YwQ25VUW9uQWxhWEJjVm8wVHh0M3Y3WU40dF9PMTJWMm9RN09ZNlloWGZr?oc=5": {
+      "title": "Enel perde recurso e multa de R$ 16 milhões aplicada pela Aneel é é mantida - Valor Econômico",
+      "summary": "A **Enel** perdeu um recurso no TRF1 e a multa de **R$ 16 milhões** aplicada pela **Aneel** foi mantida. A penalidade refere-se a irregularidades na apuração de indicadores de qualidade e continuidade do fornecimento de energia elétrica, com a AGU defendendo a legalidade da atuação da agência.",
+      "source": "",
+      "added_at": "2026-12-02T09:02:21.291520-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPenFkUXB0ZFctYVh2YmxYTGRreFlLLU5iNm9HTkJQTDhUeDNKU1QydlhGSlRmbllrTWo3emp2UUtWN3dKU2lIWW1Sb1dnVTJxX3BOX0stcG13d2VtTG5xZWdXNVZwaGxSaXFmZkFKeHJNUUF0N29uSkJiYnp2M1pub3lveG9WNzFzRV9Fam9ONEJQTnM1Y0NjQjFXYzJ1bld1dkVoWFp1SnJPZE5rTG9ydnBjZS02bTZYLXdFYU95c1VxeUpfWGJyMjI1WWFTSG9r0gHQAUFVX3lxTE96cWRRcHRkVy1hWHZibFhMZGt4WUstTmI2b0dOQlBMOFR4M0pTVDJ2WEZKVGZuWWtNajd6anZRS1Y3d0pTaUhZbVJvV2dVMnFfcE5fSy1wbXd3ZW1MbnFlZ1c1VnBobFJpcWZmQUp4ck1RQXQ3b25KQmJienYzWm5veW94b1Y3MXNFX0Vqb040QlBOczVjQ2NCMVdjMnVuV3V2RWhYWnVKck9kTmtMb3J2cGNlLTZtNlgtd0VhT3lzVXF5Sl9YYnIyMjVZYVNIb2s?oc=5": {
+      "title": "EDP descarta participação em leilão de baterias do governo federal - Valor Econômico",
+      "summary": "A **EDP** informou que não participará do leilão de baterias da **Aneel**, previsto para iniciar em agosto de **2028**, devido à falta de clareza no regramento do pagamento do encargo. O leilão visa contratar sistemas de armazenamento por 15 anos, mas enfrenta questionamentos judiciais sobre o rateio dos custos.",
+      "source": "",
+      "added_at": "2026-12-02T09:02:21.291529-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMi8AFBVV95cUxObTFfY0IwUVZoWndUTk1XS3pKMi0tLUtsRWlfNHpBc3owbDlqZFpWZ3ljcGhoY2hRaVNjazdERnhxclVBLW1fVVI5V0dVTl9fcmF2RHBfNlNGRVkzQ2JORktyQ2NjWGpSYmhzNTRPSWJZNE5hcGZvRjB1VzJCUm1GZ0ppeEdIc21ObkpTU3dGTERmamlXbmxuMVZOWTFXb1h6dnNYTTVrZktLNlRpRGNlYUFPYnpqT3hFcjNJMnR6XzZqNWZOanBmREVSQzJZYUhFTzlMeFVDeU1OZklMaVVuWnZDcndpMG1OeXhrdXRFUTLSAfABQVVfeXFMTm0xX2NCMFFWaFp3VE5NV0t6SjItLS1LbEVpXzR6QXN6MGw5amRaVmd5Y3BoaGNoUWlTY2s3REZ4cXJVQS1tX1VSOVdHVU5fX3JhdkRwXzZTRkVZM0NiTkZLckNjY1hqUmJoczU0T0liWTROYXBmb0YwdVcyQlJtRmdKaXhHSHNtTm5KU1N3RkxEZmppV25sbjFWTlkxV29YenZzWE01a2ZLSzZUaURjZWFBT2J6ak94RXIzSTJ0el82ajVmTmpwZkRFUkMyWWFIRU85THhVQ3lNTmZJTGlVblp2Q3J3aTBtTnl4a3V0RVEy?oc=5": {
+      "title": "Aneel prorroga prazo para famílias regularizarem cadastro e manterem desconto na conta de luz - Valor Econômico",
+      "summary": "A **Aneel** prorrogou o prazo para famílias da Tarifa Social regularizarem o cadastro e manterem o desconto na conta de luz até **30 de abril de 2027**. Cerca de **2,7 milhões** de famílias ainda apresentam pendências, e a prorrogação tem um custo estimado de **R$ 550 milhões** para a CDE.",
+      "source": "",
+      "added_at": "2026-12-02T09:02:21.291536-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMigAJBVV95cUxOZG1UZjQtMG4xWE84NWx6emZLM2VHc2t1VHF2RFBBbWQyaVd0OTVBdFZ0bG9lVUNmWVVLRnpZXzFyY3JKZUcySUxDQzUzbzhBZWhfNEhkTUZLQVhuNjF4cUkydHFnMW5SdG5ENlk4TmdMUFVSMHhmUXdHZ2VWeDBlMnBGZnlKYVJuS1Y0Q2ZhMFRYdGt0MmRoRzB4MDJfc25OTkhYUHZ6UVVnOTN1TTdWYUt5Rmh5a3RHN0plS3R1TDVNZ1dta2VjYXdudmgzTzIxbWRfdGRacU5vM25NYzJaQzdWbDRxQjF6RzZLRE0yNzE5ZnE4d19XdmJGRlJpYTBS0gGAAkFVX3lxTE5kbVRmNC0wbjFYTzg1bHp6ZkszZUdza3VUcXZEUEFtZDJpV3Q5NUF0VnRsb2VVQ2ZZVUtGellfMXJjckplRzJJTENDNTNvOEFlaF80SGRNRktBWG42MXhxSTJ0cWcxblJ0bkQ2WThOZ0xQVVIweGZRd0dnZVZ4MGUycEZmeUphUm5LVjRDZmEwVFh0a3QyZGhHMHgwMl9zbk5OSFhQdnpRVWc5M3VNN1ZhS3lGaHlrdEc3SmVLdHVMNU1nV21rZWNhd252aDNPMjFtZF90ZFpxTm8zbk1jMlpDN1ZsNHFCMXpHNktETTI3MTlmcTh3X1d2YkZGUmlhMFI?oc=5": {
+      "title": "Entenda como subsídio estatal de R$ 4 bi limita a alta da conta da Sabesp para o consumidor a 6,2% - Valor Econômico",
+      "summary": "O governo de São Paulo vai subsidiar **R$ 4 bilhões** para limitar o aumento da conta de água da **Sabesp** a **6,2%**, em vez dos **21,6%** previstos. O subsídio, pago pelo Fundo de Apoio à Universalização do Saneamento no Estado de São Paulo (Fausp), visa cobrir a diferença entre a tarifa de equilíbrio e a cobrada do consumidor, com os novos valores valendo a partir de 1º de janeiro de 2027.",
+      "source": "",
+      "added_at": "2026-12-02T09:02:27.647708-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdmVRcjdMOFgyZ0h2SjJxTmVCWDFWU2cwWUFvT3FKMGxzX1RFT21BQ0dUSGJZOTdwOHp4bVVRTGREMlhPS3FCM195OFBoNldyY21WeENQcnl4NnhqVVBBVTdKaXlheGdMaUdBb210QTFMWjlBZnRYTUJfMGhod1QxRmZCMXFnQVJ0dG1tQzBfMFh0aS1lLVB6dnRxNkZfS3FiM0xkVFhEVjRETWZnbkVrYUFwc0YzVk10eXRwVGlPSXVPSUdPcVYwenQ5TDEybUU5WmVlb005dlFOTnZzaXdn0gHfAUFVX3lxTFB2ZVFyN0w4WDJnSHZKMnFOZUJYMVZTZzBZQW9PcUowbHNfVEVPbUFDR1RIYlk5N3A4enhtVVFMZEQyWE9LcUIzX3k4UGg2V3JjbVZ4Q1ByeXg2eGpVUEFVN0ppeWF4Z0xpR0FvbXRBMUxaOUFmdFhNQl8waGh3VDFGZkIxcWdBUnR0bW1DMF8wWHRpLWUtUHp2dHE2Rl9LcWIzTGRUWERWNERNZmduRWthQXBzRjNWTXR5dHBUaU9JdU9JR09xVjB6dDlMMTJtRTlaZWVvTTl2UU5OdnNpd2c?oc=5": {
+      "title": "Aneel adia decisão sobre cobrança de energia com preços diferentes ao longo do dia - Valor Econômico",
+      "summary": "A **Aneel** adiou a decisão sobre a implementação da Tarifa Hora Certa, que cobraria energia com preços diferentes por horário de consumo. Representantes de distribuidoras e de geração distribuída pediram alterações na proposta, como prazos e critérios de enquadramento, levando a diretora Ludimila Lima da Silva a retirar o processo de pauta para análise.",
+      "source": "",
+      "added_at": "2026-12-02T09:02:27.647749-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTng0d2ZuY09wU0FmNEtTRzlXY3o4dFVFR1MtaXZ1bk1zSHplVVo5bTBrWmc2RE9QLU95UmlxMjBMSWxzeElDUG1sMHd2cWxRbll3alItOXZpd2Z5VHdJanZERzlGaVlBWjVnb3I1bnNJalV3ZWVaS1l6VWZhYjFEUTlqcXVSZ2ExS1M2NEFGeDFTcjFNbExr0gGcAUFVX3lxTE1MVW9FVm04bFV6bXA3UTJhclJKcHAzM05KaXM3SDdxaFVtbW5vMzlXeEYzV2Y1Y212MEN5N0Y4SFpXNUprN0RpbHkybC0xZ04xdURnd0RISm9KY3lnZWdDSWNacGJJOTFtaEVJVWlzLUdCMkh4dU9la1lyWHloYVo5Wm5ra3NqdHltMnhlLWw3aGlqTHlsdGtRc2VYOA?oc=5": {
+      "title": "Leilão de baterias promete competição, mesmo com ausências e incertezas sobre custos - Estadão",
+      "summary": "O leilão de reserva de capacidade para sistemas de armazenamento em baterias, marcado para 2 de dezembro, promete alta competição apesar de desistências como a da **EDP**. A incerteza sobre o custeio dos contratos, que a lei determina ser arcado por geradoras, é o principal ponto de discórdia, com discussões judiciais e no Congresso em andamento.",
+      "source": "",
+      "added_at": "2026-12-02T09:02:27.647759-03:00"
     }
   }
 }
