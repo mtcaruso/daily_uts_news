@@ -1,23 +1,22 @@
 {
-  "last_run": "2026-12-03T08:02:07.671348-03:00",
+  "last_run": "2026-12-03T08:25:21.402873-03:00",
   "source_counts": {
-    "Valor": 20,
+    "Valor": 23,
     "Pipeline": 1,
     "Brazil Journal": 1,
-    "Folha": 14,
-    "Estadão": 18,
+    "Folha": 19,
+    "Estadão": 22,
     "Agência Infra": 13,
     "O Fator": 0,
-    "Estado de Minas": 2,
-    "Canal Energia": 21,
-    "Megawhat": 22
+    "Estado de Minas": 3,
+    "Canal Energia": 22,
+    "Megawhat": 23
   },
-  "all_items_total": 112,
+  "all_items_total": 127,
   "pending_count": 7,
-  "done": 2,
+  "done": 5,
   "pruned": 0,
   "fetch_fail_reasons": {
-    "resolve_failed": 3,
     "paywall_or_short": 2
   }
 }
