@@ -1,134 +1,6 @@
 {
-  "last_updated": "2026-12-03T13:32:46.641344-03:00",
+  "last_updated": "2026-12-03T13:55:44.655960-03:00",
   "items": {
-    "https://news.google.com/rss/articles/CBMirwFBVV95cUxNa1JVQUQ4cGxqVV9aLVB1RXlZNW9uWC1XMlFJUHRZZm5pN2pWSnZDN0l2ZG5KbFp0anVZREFOMXp6ME9HdmlVZHkzSmoxRndJTlJxMFhENmoxbXZJc19EU0JxVFRwTGlJbG1lUEcyMTdhVU1ROTZ0MjJiVmtwb3NFUGdYZjg1N3pRZWowSjhaX1Zpb01yZzYySjlWUjVaSlItM2pQcHVkRjg3elk4bEE4?oc=5": {
-      "title": "As tarifas destroem o comércio global e matam a inovação, diz Nobel de Economia - Estadão",
-      "summary": null,
-      "source": "",
-      "added_at": "2026-11-19T13:33:27.122684-03:00",
-      "error": "no_article",
-      "attempts": 8
-    },
-    "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdzNDQ0JMUV8ybU1COVgycG9KVjNLVU03U3pjWW1DZEtUem0yRDJZOF9lMW12S0paQkJOeC03bi1WM2tVWDJJTGlBakJ0eGVZdkszOXJFZ3l0WVVLZG1qbXZkMmdPZm1HSzJuTmtZN256VTNXMWNuY3pfU1FCOFdrOUs1RzB6WmhhcHVkdjZiN21UUHNwX3dZT1BUMEsxU2picXpJUFRPNEVPeVdLWHlKVTR2NHV4MDZBenNXTEdUSFpBYnFRZ1RJ?oc=5": {
-      "title": "Quadro de Van Gogh bate recorde em leilão e é vendido por US$ 190 milhões - Estadão",
-      "summary": null,
-      "source": "",
-      "added_at": "2026-11-19T13:33:34.881506-03:00",
-      "error": "no_article",
-      "attempts": 8
-    },
-    "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQThpQWlYM0VsdV9xakNhcXV0UlFwZEJucDhZM2tieHl4Ti1xM0dscC02OW1YRzhyZGhsQlNwWS0zb1M1WTBqOVplbVlkNFVoQmRhU1RXNkp4by1UakF6eTR5eWc5REthQnVPenpBdDlnbjVRcVBEVk5VX2czV3BObFJ0VjJJNzJmeUVsclBUV016M1JST0NCMTE2NTgzd1NDaGxqTUZ0Q0RuMnJI?oc=5": {
-      "title": "Opinião | Carro de leilão: oportunidade ou dor de cabeça? - Estadão",
-      "summary": null,
-      "source": "",
-      "added_at": "2026-11-19T13:33:46.166919-03:00",
-      "error": "no_article",
-      "attempts": 8
-    },
-    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVkNPdG9VZlczbnB4RURCT2FZc24zNHpacmk4S1ZvR1RJMEt6NzcwT2VOd1hBLXFUU0lBMVpJNFRZWlZucnJoUTY0ZnY2MjFvZUFndlV1ZWsyY2Z2Y3VuTzFhTFd4bHFIanRua1Vndkh0ZG9tTkh4X2lHcXVGVF95ZUcwVkRpcjhoTjBXQlhfaU8zQWFyeldWWkk5akhGbVJSandFb19LaUh2NTloUDdBS2pFMGd2blJzRXQwV1JBcDNjLUnSAdIBQVVfeXFMT0pfQWlnQ3BBanptRG1RVElsQ2JnUGF5QlVvczltWWgyREVRRDdtSU1MZDE4YzhfLXhuZ21DdjN4YTVtR3lZYlIwTk9UclFod0lOM194dmw2dWw3UUhnQnhwM29neGh1d3poWU9tMlo1T0gyRE11dDRwSDktOHpHOFdmM21MR3JZaUhDRVAwTkVfWDJlUGx0YmF4a0h5eDlfZkZRb0NYX1FYaXQtblp3VFpwOXZzVmFLVHJLbUthekFUX2pKRmdBcDZDSWl5UlFldUdR?oc=5": {
-      "title": "Risco migra para a renda fixa após leilão do BC e juros futuros disparam - Valor Econômico",
-      "summary": "Risco migra para a renda fixa após leilão do BC e juros futuros disparam Dinâmica do pregão já não era positiva, em meio à persistente incerteza e mal-estar do mercado acerca dos rumos da economia e, em especial, da política fiscal, no quarto mandato do presidente Lula Os juros futuros operam fortemente estressados na tarde desta quinta-feira (19), após o Banco Central realizar um leilão de US$ 1…",
-      "source": "",
-      "added_at": "2026-11-19T13:38:00.993907-03:00",
-      "summary_source": "extractive",
-      "reresume_attempts": 3
-    },
-    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWDVmUFpNcWdDXzVrbW9FWDA1UklMV3A5ZkE5TWVJU1FmdEd1bmNubVh5aV9tU1dZbThkSkx4Q2FQOEV6Wm80bF9BSUtkTkk3cHltcHN2Nm5vR3RHTVZOcC1TRVBLbERxVGMtbEp6UVJ2cVpzRHl3S0wyUHRTZ0tLdzh5MHY5NUpKUmd3SnZhZHZvU1BnQ2JoUnM0RzlKcE43eDJ1NGEwUFRFTFNtd0UwdEJvWVdaZHlwMDYw0gHKAUFVX3lxTE5lWVByb2p6SVVvX1NKZVJFVW05VEV3bm9hZnhXbWlzTzVqV2NyUTRZUXVoYkE3VmI2Q0lvQ0IwZ2I3YjVHN0NSWUhodnc1eDBGeTd3eDczakQxSVFyVVZXUEJyVFZXaUJMR0ZtajYzLVVDcmFfLUxqdlNXUFR5cUVZUnBkQnRVWlY3WEpmVDVxWXZDcnN4My1TbjFmM2IwdUFaU05pSHNpdHZLSGZpUTNBZGRHLVVnUTMtN3dFelM2T2tlTHZIcUI4Wnc?oc=5": {
-      "title": "Dólar segue acima de R$ 5,90 mesmo após BC vender US$ 1 bilhão em leilão extraordinário - Valor Econômico",
-      "summary": "Dólar segue acima de R$ 5,90 mesmo após BC vender US$ 1 bilhão em leilão extraordinário O mal-estar com as perspectivas econômicas do país dá mais tração à saída de recursos, mesmo em um ambiente internacional mais ameno hoje O dólar à vista exibe mais um dia de alta firme frente ao real, na sexta sessão seguida de apreciação, com os agentes financeiros ainda cautelosos por causa das incertezas…",
-      "source": "",
-      "added_at": "2026-11-19T13:38:00.994885-03:00",
-      "summary_source": "extractive",
-      "reresume_attempts": 3
-    },
-    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSG9HQWRWcVFTeVFzUDgwZlFreVB2U1Q1dzdiaFpENl9yaGpaWDFsN1lydTRmUzE3NkZXNVNCQTJBQkhlY1VWQ21PdXcxNWg0Sm96cUZoYkNhajdEQVdVYVZRSk01b0tqQ1FQUzZQLUlqMnBMNUJyemN4NjlEU1l5dkJ3MV9RRmppMDVhNjlEQnRaT2VkVklQX0xSWWZ4aHA1dHJFeEExelQtMk9xNzdFN3BSaG04bUxY0gHHAUFVX3lxTE5MU1NHbFJnNElpU09LdWZvb1RFMmJzeklmQlhGREtibEdRY0xUc0VHQm9uQm4yYUMxdkEtRTdfalhkcFp0aDBYbzJfcExpcWUwcDdBUkdDU0xneVotRXJmdlhwOW93a1VuVE94d0k5LUU0TjRDenlmME0wdVBVSVFmTjRHNHl4Z2VsNjR4OTAxQURMOF9fdWdETXNkZVN3OWdDQ3JpOHhaZDBEOWdKQzB2UG1vejNyY0xzbGd3d011RWdVTFdPSHM?oc=5": {
-      "title": "BC vende US$ 1 bilhão no mercado à vista em leilão extraordinário - Valor Econômico",
-      "summary": "BC vende US$ 1 bilhão no mercado à vista em leilão extraordinário Atuação ocorre em momento de estresse no mercado de câmbio O Banco Central anunciou que vendeu US$ 1 bilhão em leilão extraordinário no mercado à vista nesta quinta-feira. Foram aceitas cinco propostas à taxa de corte de 5,860000.",
-      "source": "",
-      "added_at": "2026-11-19T13:38:00.995067-03:00",
-      "summary_source": "extractive",
-      "reresume_attempts": 3
-    },
-    "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQd250LUVYRXdPWF9jekQ1Sk0yQnRPRWZ6OXU0c29lV25raGx6cU5WMUpXVUpma21ydklNd1FwU2dvV3dtRW9vTVhqNTNRT1duX1VqSG1HeVhrcUhKRUo0cEtQNUNva3JSMlpxTnV5WWNRV01DOXNEbnpqVVFhOFNjSGdiaXNZZ2g3aVBDcHBHUTVRZXBsTG1pX1h4WlBIX0lwelZTMDRXZVlkeDRZdXFXOXdsTkNaS1NxSXYwa2ltNHJZNUUyejhrVWhsaWE1MXRXUzVuRnhBallRcWw3S2ZVOXZGWjlhVTFOYmxUVGhhS05jOVZ1eFE?oc=5": {
-      "title": "Painel: Diretor da Aneel é questionado por Nunes sobre Enel e diz que vai liberar voto sobre caducidade em breve - Folha de S.Paulo",
-      "summary": "O diretor-presidente da Aneel (Agência Nacional de Energia Elétrica), Sandoval Feitosa, foi cobrado pelo prefeito de São Paulo, Ricardo Nunes (MDB), em tom amistoso, sobre o processo de caducidade da Enel, em um evento na noite desta quarta-feira (18). \"A imprensa está me cobrando aqui, quando você vai liberar o processo da Enel?\", perguntou Nunes a Feitosa, durante jantar do Grupo Voto, num…",
-      "source": "",
-      "added_at": "2026-11-19T13:38:01.007276-03:00",
-      "summary_source": "extractive",
-      "reresume_attempts": 3
-    },
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWUw1aTAyb0o1LXA2bUNJU3k0TzU2dXoxX3JBajJ6VzhiU1NjaF9QalRJTjJ6SFJYS2JOendqazZnUUxtNXZCdU1nMDh5UE1PLWM5RlA3Q0M2WHB0QVVZaGNoOUNzNkJvdDhsVlVFOEdCWVQ4TFctSlN1OWJpNW0tbENmTmlsNTJwclA5c1hZUndXVmRrUHBQLTNVT3REVE1jZUHSAacBQVVfeXFMTWVNRlBtYTBod2h0Vk1NLUhNdkl3dFV4ZUpNQm1RQW5xeDRKUVU1dV81clNFdU1oOWpBZ2tZcF82RncxaE5jTXJQaHVLSFpnN0kwMVJyVkhiTEdKbHhsMGF0TmlJazBQZl9DMVgxNm1xRG9LN0ltc3RXdVdDYXZGZUlwSFpuaDJFbWJ3Y2hDdjZtX19aWVB0TzVPU2tFdkpKdm11aFZMOFU?oc=5": {
-      "title": "Carro de leilão: oportunidade ou dor de cabeça? - Estadão",
-      "summary": "Você encontra um carro com preço atraente e descobre que ele tem passagem por leilão. Vale a pena comprar?",
-      "source": "",
-      "added_at": "2026-11-19T13:38:01.008588-03:00",
-      "summary_source": "extractive",
-      "reresume_attempts": 3
-    },
-    "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeC1VWWJYeXNhYVVnazV4cXctLW1xUzlDNzh4NFEwRjYzVFhockNYNzdIQ0VWZlN4dFN5VHdCNmpQd1VscU8wRjRaM0w1bWJsVENuNVZOdTktRG5QZ2JQcWxXaFNZUVdaSzlnMFNqVDlmV0xHaFRxa1F6VUxfbTFEcVAtR2tlUnZMWnNobXJGX3JFcU9STVl6UW1SSjJGUDJkZTBvY3pmV0FLLTdp?oc=5": {
-      "title": "Copel tem 9 GW de projetos de reversíveis e já se prepara para novo LRCAP - Agência iNFRA",
-      "summary": "Geraldo Campos Jr., da Agência iNFRA* A Copel (Companhia Paranaense de Energia) anunciou nesta quinta-feira (19) uma carteira de sete projetos de usinas hidrelétricas reversíveis que somam 9 GW (gigawatts). A intenção do grupo é disputar os futuros leilões de armazenamento com esses empreendimentos.",
-      "source": "",
-      "added_at": "2026-11-19T13:38:01.021923-03:00",
-      "summary_source": "extractive",
-      "reresume_attempts": 3
-    },
-    "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQVB0VG1mZVFnMlJrc3RSWDRPRmhnN1VaU19LZEVZQUVGQ2l2c2dKcVFkQ1hKd2xlYjlBTXZxTU00Sk5sY2p2a3ZoeWFfUnBBUHVCaklldW1qc3p4STJXWlE0NkRuaUxFNXZ1VjJMTi1YMDJJYmFlbXZCcWIzYWxkbmZZMVpQS19IbXl4Tg?oc=5": {
-      "title": "Copel anuncia R$ 21,1 bilhões em investimentos até 2030 - Agência iNFRA",
-      "summary": "Geraldo Campos Jr., da Agência iNFRA* A Copel (Companhia Paranaense de Energia) anunciou nesta quinta-feira (19) seu novo plano de investimentos, com previsão de aplicar R$ 21,1 bilhões entre 2027 e 2030. O montante representa um aumento de 18,5% em comparação com o pacote anterior (2026 a 2030), que era de R$ 17,8 bilhões.",
-      "source": "",
-      "added_at": "2026-11-19T13:38:01.022247-03:00",
-      "summary_source": "extractive",
-      "reresume_attempts": 3
-    },
-    "https://news.google.com/rss/articles/CBMiswFBVV95cUxOb0NGRGZyRE05bERUXzdPbmFSY1NNVEVybkprWkZuV1JmUjNSRXpNN1BnVW02MVNoSGJRZWtidWVLVW1ickZqVnZwUWcwelRrWHRZaXF5aDNNSU00aWdVR3k1N1MyWVlNaUxHMTRzd3U5ZjJqYXNjUHFQRzk3OFMyazZMOXRsdmhIWE9yXy16OVFnbzJYXzdha1JsSUM0T2llU3hERUVWTW9zSDdEVGM3Z19vWQ?oc=5": {
-      "title": "Reservatórios do Sul caem 0,2 p.p. e operam com 81,3% da capacidade - CanalEnergia",
-      "summary": "Reservatórios do Sul caem 0,2 p.p. e operam com 81,3% da capacidade.",
-      "source": "",
-      "added_at": "2026-11-19T13:38:01.023338-03:00",
-      "summary_source": "extractive",
-      "reresume_attempts": 3
-    },
-    "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYUdsMTNxY0xhaS1ITmJ3RHIyVThSNHdydGprdnBSZzc4LWRHdmVvakR5cVBtWkVpN2NHSE95VDNwMkR0NmRVNHNmeDZ3R1J0VFR3YjlDWTRlWEh2NG5OX180ckRZQjBiVnc4UGFCMkVLSUQ3NXpTbWdGc01Fa2xJczFZX2hfd2xNbjFmOHEwUFRRMWRqN0xjak5tZHM5aWh2NDBHcHFYalROcXhLZTByVDdibTI?oc=5": {
-      "title": "Senado aprova lei do compartilhamento de postes que vai a sanção - CanalEnergia",
-      "summary": "Senado aprova lei do compartilhamento de postes que vai a sanção. Relator do PL de compartilhamento dos postes implantou dois ajustes ao projeto aprovado na Câmara dos deputados.",
-      "source": "",
-      "added_at": "2026-11-19T13:38:01.036365-03:00",
-      "summary_source": "extractive",
-      "reresume_attempts": 3
-    },
-    "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeDBCajdCUk03TXlNdGJqT3l3aGFLUGtpU1l2cGJpMi03RW9nY3hZNU0wM0NKZ09OV1BRbUxDS29KLV9CNmFsQW9WcG9xZGducTdseTJMTVB1Z0hIaktVNS1sWWhvOXRmdTVZU2FGVVg5THhaQ29YRmFFYlJXUGdadXFqRjdycE9MSUdWUnpXZjNvV0M0Q2RDdW43RU9UVmwtZFJPZUc1VjNyTGliSkx3WllsNXpxbzhXUjFfSA?oc=5": {
-      "title": "Brasil mira na COP dinheiro para projetos ligados a minerais críticos - CanalEnergia",
-      "summary": "Brasil mira na COP dinheiro para projetos ligados a minerais críticos. Enquanto as conferências do clima das Nações Unidas ainda tentam resolver questões antigas, como a dependência global dos combustíveis fósseis, novos",
-      "source": "",
-      "added_at": "2026-11-19T13:38:01.036570-03:00",
-      "summary_source": "extractive",
-      "reresume_attempts": 3
-    },
-    "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVUhBRnBQdlNOb3YzR0YwaktuSkJVQmlwWlk2ZldMdlFiVVhsazF1NWVhSDVtVjNIMEZZbWdaeGJ6SF9FT1hzRld3cXpoRGVKYXpfOE5zcXg0QWo0V1VrMGx5Ql81Rm1ZZHd4dEUtT0lSVnFjRnBuUWJsSkplUy1ZVzBjVHg3S2l4ajVYUEJDMVVzVHRVWmhacXl0VmNmbkxLaGhPS1NsMG9WLUlHR0J6cFpzVVM?oc=5": {
-      "title": "Crise no Oriente Médio pode acelerar transição energética global, diz IEA - MegaWhat",
-      "summary": "A crise energética provocada pelo conflito no Oriente Médio e pelas restrições ao transporte de combustíveis pelo Estreito de Ormuz pode acelerar mudanças estruturais no setor energético global, com maior diversificação das fontes de suprimento, expansão das energias renováveis e da energia nuclear e avanço da eletrificação. A avaliação é da Agência Internacional de Energia (IEA, na sigla em…",
-      "source": "",
-      "added_at": "2026-11-19T13:38:01.049952-03:00",
-      "summary_source": "extractive",
-      "reresume_attempts": 3
-    },
-    "https://news.google.com/rss/articles/CBMiowFBVV95cUxQR1NCZGlWTHp4UUh5NTUwSTBvSEpDVW5NUDNJR1Rnd09tY3E1TnJUZ3MtQXRLaks4bHJ6am9ubkp3UDJWYmpEYUVVRS1mUlE4XzJVREFlNTM3MHY4TzFrMzRrR2VTUWM1V29veUE0bGtFckwzY3ZtT2FVMThicWRWTTlGaXlTVFBoUEotQWltRWdfS0g2SHpwRGNEdURrN18xVm9z?oc=5": {
-      "title": "Energia impulsiona corrida global dos data centers - MegaWhat",
-      "summary": "Por: Gustavo Estrella* A inteligência artificial deixou de ser apenas uma tendência tecnológica para se tornar uma força concreta de transformação econômica. Por trás dessa revolução, existe uma infraestrutura crítica que tem ganhado protagonismo recentemente: os data centers.",
-      "source": "",
-      "added_at": "2026-11-19T13:38:01.050588-03:00",
-      "summary_source": "extractive",
-      "reresume_attempts": 3
-    },
-    "https://news.google.com/rss/articles/CBMirAFBVV95cUxNd3F0MG9xa2YzUms1R0JpbE96TjNxbU04eExMY05ycXJyMUFScXVGZ1dnZEJ4TFBHcGNhaXp2dHhYUno4UHFLSkxPOGhqX2c0emNwVWI1bUhTWktKaDZUWkpnMzlrRXZPcVY4ZlFfY0pyRHBuTVFZYTJVNEZDbnQwUEQwWlZTU3dQUHlWNEJETTVJRVlhdEJxUnJZYW04SVRya1BRM3hqUS1iRUZZ?oc=5": {
-      "title": "Senado aprova regras para postes que divergem de proposta da Aneel - MegaWhat",
-      "summary": "O Senado aprovou nesta quarta-feira, 18 de novembro, o projeto de lei (PL) nº 3.220/2019, que estabelece novas regras para o compartilhamento de postes entre distribuidoras de energia elétrica e empresas de telecomunicações, e que segue para sanção presidencial. O texto permite que as concessionárias continuem explorando comercialmente a infraestrutura, em modelo diferente daquele que vinha sendo…",
-      "source": "",
-      "added_at": "2026-11-19T13:38:01.064546-03:00",
-      "summary_source": "extractive",
-      "reresume_attempts": 3
-    },
     "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTmF6YXUzazlHd2NOeE04aVo4cy1TekVxU1B4enFpZ3BCUjc3R2t1cUdGdDAydklqZW5ueDR4ZmMzbi1xb0IycW83VlVxWEhZdElSSGZUamYydXV4UUsxcDlXWUFFVE5fSjRZMVZ5M043RWZveno0SkJTanQ1OGk1ay1TV3ZBNExOSVoxelBhek1EbE9pYnVEaHVOd211X2stNHRKNmFKWjVMei1BZG1oeUZZVWt1alEtUm51S2xxdWRWWXZQRzd3UnItMXVrRy1jb3fSAeABQVVfeXFMTmtCRTBIY05fTWRPU0lYNTNVM1NVdV9LM0xTM2FkNmRzTnllM1RNSWhVbExYQjFHOF9yUWQzR09ONnhYYWpLZnBPemxaV2ZVSmZwV3NJbEd0Y0t1RnBKM3h0LWZua3hZZ2Vha29xS3ZxWWxhMjZjWE1BY2tDQWxlaEdiY2tNa2tWNG9zMDBNS3FKQmdidGZRejUwbXd1Tnh4T2RoX1JDRWYtWTVJYW45eldCWjdfVVZvNGJsY1lJOGZIbmNfaDVmMmNGRDhLU2FZMDhkeUU0TXVkc0RjaWFxdm0?oc=5": {
       "title": "Estamos prontos para fusões e aquisições que gerem valor à companhia, diz Copel - Valor Econômico",
       "summary": "Estamos prontos para fusões e aquisições que gerem valor à companhia, diz Copel Segundo o comando, a companhia, privatizada em 2023, está pronta para um novo ciclo de crescimento. Antes do evento, a empresa anunciou investimentos de mais de R$ 20 bilhões até 2030 presidente da Copel, Daniel Slaviero, afirmou, nesta quinta-feira (19), que a companhia está pronta para realizar operações de fusões e…",
@@ -5963,7 +5835,7 @@
       "source": "",
       "added_at": "2026-12-01T10:35:19.219697-03:00",
       "error": "no_article",
-      "attempts": 5
+      "attempts": 6
     },
     "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQlFMR3lfN1NBc2t1T2tiUERROVFGTFdscGZHdkUtSUNkT0NRTGNtNnpHT3FYR1lJTG92aUUwaFlOdk1kNlpHb1hRSzdBa2U3b2VWYzFXdGJVdUFBdWp1T1BnQ3NkMUIzRXZydWdIZTZYdHFQVDhzcHI4VUdmRnVkTmdyV0hkbG1xcEI1OU9veWE0am80Z0kwVTE0bGd0VnhOMl9KTmdtMml1ZVVDc1ZKSlo4aDRpZ2RGNk12QzJpM2ZFUkdn0gHTAUFVX3lxTE1SME9uYWRsaG1KSkdBM3JITHd5U2RvM2pxV3hMZWx2cmFSczdfVmhlYWROX3RLUW5ZTVZxeVNsVHFYeXFTWFhVNFc4aF8xS0ZtRGRCcHVnTWdPYmM5R25uZS1qYUF0Zk56WVduV1RmRFh6RlVrZG9NelQ2UWJoU2xPLTg3bG43cVI3Z0VYYXFRTDRpM2VpVVdPM1hpUmRPVFp6OG4waUJfTG9qLTdYVnVDcGpDcDVyR0ZKSFE1VnJpbGNUY0JXeTNJYW1HM0ZTbkNMcEE?oc=5": {
       "title": "Consumo de energia elétrica cresce pelo 6o mês consecutivo - Valor Econômico",
@@ -7615,7 +7487,7 @@
       "source": "",
       "added_at": "2026-12-03T10:28:08.679855-03:00",
       "error": "no_article",
-      "attempts": 6
+      "attempts": 7
     },
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdDkzYWc2OWlza0lnajVZYUdFWVlxdWxaZ3poVXpmQmVQYkhwOHhGTDZWb1QxN2xNWWF6WGhlMGstMDlaNWcwSk9QRVNWa2VUSlJPakFsM1JvN2p3WW5sYzlmamZXckhsWkdqTUdTRXB6b1hJMWUtOWJoUURPdGNvUUNXZWZJZE9NT0tNdnRpaEdaNGFTTUFzQWhyWHhQaVJa?oc=5": {
       "title": "Com disputa acirrada, governo contrata 2,2 GW em 1º leilão de baterias - Agência iNFRA",
@@ -7635,7 +7507,7 @@
       "source": "",
       "added_at": "2026-12-03T10:58:40.639603-03:00",
       "error": "no_article",
-      "attempts": 6
+      "attempts": 7
     },
     "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPVElYZGRRelVDZ3pHRVVIZVpLWkpWV1lzNHRDVk1DQUN5YnI2LWtVNXZaWjJBaThHMlY5RmNKVndGZnJqSHFjelotQVhLb1BYYWhBbi1XSGoyTnJDOUV3OTNHYzdoMWpUQmRtQUZUdGt5Q2tCR1VpT1lSX0MzN3JmLXRObzNrbEhQM2pibXNCQlRObWdnb1Z5UGprM2p2WTBfd3RRU3ptU2cweENGTEdUQzB4RU01b1dXVjRBYTNNYTlsUTJWNTRMTG5uck4xME8zakx0M1p6VkxJc19ueTFkb29WcFNqYmfSAfYBQVVfeXFMUGdXNFpPZ3F2U0s5THhSeS1rdzVZcXMxMHZVXy1rTHdKVWRiR2w1U3lfVnVZb092ZncydFpoVWZEa29xTEtocmt4c3I2T280QVdad0cyV2Q0TndqRXE0WmVDWjY3d2JOOG5STDN2bzVBR3VPZDlvWEFHaXBMV3EzRFgwbjZDRnVvMDBtS1VmWDJHVmFDMEtvS054S0VQQkVwZU9oUnJpdDQ1VndNMl85d1UxWC1XWHNtN2hMc1lhdGxEOHRiUFpNdjBVb3phVnN2Y04zcEQzV01uQ0pDaUpybE5WTGwxbHZWZmh3b3liM2dwTzc5aHdn?oc=5": {
       "title": "Fachin se reúne com Moretti em meio à discussão sobre reajuste de salários de ministros do STF - Valor Econômico",
@@ -7744,6 +7616,24 @@
       "summary": "A expansão de data centers no Brasil é considerada um passo fundamental na era da Inteligência Artificial, com a **Cemig** sendo reconhecida pela terceira vez consecutiva na A List do CDP Clima 2026.",
       "source": "",
       "added_at": "2026-12-03T13:32:46.628598-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMijAJBVV95cUxPQTJsZGtSTmwtSExxZUo0QXdOdnVOblh0djJUSURWWG1EYmZuWldkTXFiTHk3TGpFdGhRdGtYbXNYcmM4c3NPQUZaM29CMHV1dm9fdGdFRmN0dnF1Zm11YlhXdl8tX0dreXdWSmpvSEktOS1vNk5Eam5MRHYxdkNKclBBYlMwMkZ1cGJFVDZfdmRJZi1EZFhfeWdfWXNtbmFjNFNCSEVDTTBocVBEVnlJbTZiS0gzUnBkdjVkNnZCWG1qb2FoRkZZTkVHdXM5OTNmdTFlb2d3eFpkSjdsNDhJS2ZLYy1fd2FTZXZ6VU5ucE5yblRCR3VLNFl5TThpZFVJUHJDSXR3X0h0NkR6?oc=5": {
+      "title": "Como evitar problemas elétricos durante as férias de janeiro? Veja o que preparar com Matheus Vinicius Voigt - Estadão Blue Studio",
+      "summary": "O profissional de engenharia elétrica Matheus Vinicius Voigt orienta sobre cuidados elétricos antes das férias de janeiro para evitar problemas como consumo residual, danos a equipamentos e incêndios, destacando a importância de desligar aparelhos em stand-by e verificar o aterramento para proteção contra surtos.",
+      "source": "",
+      "added_at": "2026-12-03T13:55:44.644937-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxPdnNub3E4b1hkdTFpLWtaYmg5ekhYdlZGREZNMWM0RlpNWHUwdDJSWVB2b2IweDVwY1NZNERzQllUQUdOZDYtdk5qMW1pX051WXRfeTdENEhXekEwNkhYSTFCS19JbER5OEc3eVF1Y2hvOFNIX0hBd0h2OGxXVXlERUdPd04yMmN3NlYyd0EtU0t6TnByZjN6T3J3ZlNCQQ?oc=5": {
+      "title": "Artigo | Por uma Lei de Responsabilidade Tarifária no setor elétrico - Agência iNFRA",
+      "summary": "O PLP 100/2026, apresentado por Arnaldo Jardim e aprovado na CDE, busca aprimorar a governança de encargos e subsídios no setor elétrico, com o objetivo de aumentar a transparência e a eficiência. O projeto visa limitar o crescimento dos custos da CDE, que passaram de **R$ 49,23 bilhões** em 2025 para **R$ 52,66 bilhões** em 2026, e evitar que despesas sem relação direta com o setor sejam repassadas às tarifas.",
+      "source": "",
+      "added_at": "2026-12-03T13:55:44.644977-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQTBFZE1Tb1lON1pIQlhBTmQ5MTlSc2w2MXFjRkt2OW56V3dHQ3RtRU4wQ3F6ZURqVDlUYjRaTV81N1M5aWp1QkFteDUtdkNzMXotQ2Q0VFhObUNlWGQ5SlN3SmI2clo5TXoxc1g1bU50cUdqSmlqcWdZLWRiRnk3SnBtZWtrU0ZtV0ZkR3RkX0lUQTY3TjJJd0FPN0VyWXNGN0FJNVgzMUJPXzZ0QUQ1bQ?oc=5": {
+      "title": "Thopen já preocupava CCEE um ano antes de pedir recuperação judicial - MegaWhat",
+      "summary": "A **Thopen Comercializadora de Energia** já preocupava a **CCEE** em setembro de 2025 devido a um prejuízo líquido de **R$ 20 milhões** em 2025 e perdas projetadas de **R$ 41,2 milhões** até 2029, antes de pedir recuperação judicial.",
+      "source": "",
+      "added_at": "2026-12-03T13:55:44.644986-03:00"
     }
   }
 }
