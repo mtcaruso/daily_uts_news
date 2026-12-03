@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02T10:47:47.677205-03:00",
+  "last_updated": "2026-12-03T13:28:25.892502-03:00",
   "items": {
     "noticia_2026_aneel-divulga-plano-de-desenvolvimento-da-distribuicao-2013-pdd-2026": {
       "type": "noticia",
@@ -2279,6 +2279,30 @@
       "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-abre-consulta-publica-para-tratar-das-regras-de-experimentacao-regulatoria-no-setor-eletrico",
       "summary": "A **ANEEL** abriu consulta pública (**CP nº 047/2026**) para definir regras de experimentação regulatória no setor elétrico, com prazo para contribuições de **3 de dezembro de 2026 a 3 de março de 2027**. A proposta visa criar um referencial comum e um guia metodológico para testar soluções inovadoras em condições delimitadas.",
       "added_at": "2026-12-02T10:47:47.176915-03:00"
+    },
+    "noticia_2026_aneel-recebe-homenagens-pelos-de-30-anos-de-atuacao": {
+      "type": "noticia",
+      "title": "ANEEL recebe homenagens pelos de 30 anos de atuação",
+      "date": "03/12/2026",
+      "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-recebe-homenagens-pelos-de-30-anos-de-atuacao",
+      "summary": "A **ANEEL** celebrou seus **30 anos** de atuação com homenagens de instituições como o **TCU**, **Abrage** e **Abrate**. O reconhecimento destaca a contribuição da Agência para o desenvolvimento e segurança do setor elétrico brasileiro.",
+      "added_at": "2026-12-03T13:28:15.032501-03:00"
+    },
+    "noticia_2026_leilao-de-sistemas-de-armazenamento-negocia-mais-de-2-17-mil-mw-em-baterias-para-reforcar-o-abastecimento-de-energia-no-brasil": {
+      "type": "noticia",
+      "title": "Leilão de Sistemas de Armazenamento negocia mais de 2,17 mil MW em baterias para reforçar o abastecimento de energia no Brasil",
+      "date": "02/12/2026",
+      "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/leilao-de-sistemas-de-armazenamento-negocia-mais-de-2-17-mil-mw-em-baterias-para-reforcar-o-abastecimento-de-energia-no-brasil",
+      "summary": "A **ANEEL** e **CCEE** realizaram o primeiro leilão de sistemas de armazenamento em baterias, contratando **2,17 mil MW** com investimento de **R$ 14,91 bilhões**. Os contratos, com duração de 15 anos e início em **1º de agosto de 2028**, foram fechados com 17 proponentes em 9 estados, gerando economia de **R$ 33,57 bilhões** aos consumidores.",
+      "added_at": "2026-12-03T13:28:20.329955-03:00"
+    },
+    "noticia_2026_consulta-publica-propoe-aprimorar-o-banco-de-precos-de-referencia-da-aneel": {
+      "type": "noticia",
+      "title": "Consulta Pública propõe aprimorar o Banco de Preços de Referência da ANEEL",
+      "date": "02/12/2026",
+      "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/consulta-publica-propoe-aprimorar-o-banco-de-precos-de-referencia-da-aneel",
+      "summary": "A **ANEEL** abriu Consulta Pública (**CP045/2026**) para aprimorar o Banco de Preços de Referência (BPR), usado em processos de autorização, licitação e revisão tarifária de **transmissoras de energia elétrica**. As contribuições podem ser enviadas de **3 de dezembro de 2026 a 28 de fevereiro de 2027**.",
+      "added_at": "2026-12-03T13:28:25.392245-03:00"
     }
   }
 }
