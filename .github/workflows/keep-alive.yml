@@ -1,7 +1,11 @@
 name: Keep-Alive (mantém os apps Streamlit acordados 24/7)
 
-# Apps cuidados (lista APPS no passo do loop): utilities-clipping (dashboard) e
-# monitor-regulatorio (Monitor Regulatório, monitor/app.py do utilities-interface).
+# Apps cuidados: lista APPS no passo do loop (separados por espaço). Só entram
+# apps PÚBLICOS: o Monitor Regulatório (monitor-regulatorio, monitor/app.py do
+# utilities-interface) é restrito a convidados por e-mail, e um app restrito
+# exige login, então o bot não consegue nem consultar nem acordar. Ele dorme
+# depois de um tempo sem visitas e o 1º convidado que abrir clica em
+# "Yes, get this app back up".
 #
 # A Streamlit Community Cloud "dorme" o app após um tempo sem tráfego, e NÃO dá
 # pra mudar esse timeout no plano grátis. Este job "visita" cada app a cada ~5min
@@ -53,7 +57,7 @@ jobs:
       - name: Ping loop (~5min, por ~5h30)
         run: |
           set +e  # um curl com erro não pode matar o loop
-          APPS="https://utilities-clipping.streamlit.app https://monitor-regulatorio.streamlit.app"
+          APPS="https://utilities-clipping.streamlit.app"
           UA="Mozilla/5.0 (keep-alive bot; mtcaruso/daily_uts_news)"
           HDR=$(mktemp)
           end=$(( $(date +%s) + 19800 ))  # ~5h30
