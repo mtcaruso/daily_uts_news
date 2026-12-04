@@ -1,22 +1,22 @@
 {
- "gerado_em": "2026-12-04T14:37:18-03:00",
+ "gerado_em": "2026-12-04T15:13:03-03:00",
  "fontes": {
   "ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-04T14:37:18-03:00",
-   "listagem_pc": "2026-12-04T06:09:29.017831-03:00"
+   "lido_em": "2026-12-04T15:13:03-03:00",
+   "listagem_pc": "2026-12-04T14:59:36.442367-03:00"
   },
   "MME": {
    "ok": true,
-   "lido_em": "2026-12-04T14:37:18-03:00"
+   "lido_em": "2026-12-04T15:13:03-03:00"
   },
   "ARSESP": {
    "ok": true,
-   "lido_em": "2026-12-04T14:37:18-03:00"
+   "lido_em": "2026-12-04T15:13:03-03:00"
   },
   "ARSAE": {
    "ok": true,
-   "lido_em": "2026-12-04T14:37:18-03:00"
+   "lido_em": "2026-12-04T15:13:03-03:00"
   },
   "Pauta ANEEL": {
    "ok": false,
@@ -25,13 +25,12 @@
    "desde": "2026-11-12T18:37:25-03:00"
   },
   "SEI": {
-   "ok": false,
-   "lido_em": "2026-12-01T20:35:27.257459-03:00",
-   "erro": "o SEI bloqueia o GitHub; os processos só são lidos com o PC ligado"
+   "ok": true,
+   "lido_em": "2026-12-04T14:59:57.852132-03:00"
   },
   "Projetos MME": {
    "ok": true,
-   "lido_em": "2026-12-04T14:37:18-03:00"
+   "lido_em": "2026-12-04T15:13:03-03:00"
   },
   "TCU": {
    "ok": true,
@@ -523,14 +522,14 @@
    "tipo": "Consulta Pública",
    "sigla": "CP",
    "numero": "046/2026",
-   "tema": "Visando ao aprimoramento da Nota Técnica nº 199/2026-STD/ANEEL e da minuta de Resolução Normativa que disciplina o tratamento das famílias beneficiárias da Tarifa Social de Energia Elétrica não regularizadas após 30 de abril de 2027",
-   "inicio": null,
+   "tema": "Regulamenta tratamento de famílias da Tarifa Social não regularizadas após 30 de abril de 2027, com base na Nota Técnica 199/2026. Contribuições em Word, usando modelo específico, são solicitadas.",
+   "inicio": "2026-12-03",
    "fim": "2027-01-29",
    "situacao": "aberta",
    "setor": "energia",
    "link": "https://antigo.aneel.gov.br/consultas-publicas",
    "docs": [],
-   "fonte": "DOU"
+   "fonte": "listagem"
   },
   {
    "id": "aneel-cp-043-2026",
@@ -568,14 +567,14 @@
    "tipo": "Tomada de Subsídios",
    "sigla": "TS",
    "numero": "045/2026",
-   "tema": "Base de dados que subsidiará o estudo de benchmarking de custos operacionais regulatórios das concessionárias de transmissão prorrogadas nos termos da Lei nº 12.783, de 2013",
-   "inicio": null,
+   "tema": "Benchmarking de custos operacionais regulatórios de concessionárias de transmissão prorrogadas pela Lei nº 12.783/2013 — consulta para subsidiar base de dados.",
+   "inicio": "2026-12-04",
    "fim": "2027-02-01",
    "situacao": "aberta",
    "setor": "energia",
    "link": "https://antigo.aneel.gov.br/tomadas-de-subsidios",
    "docs": [],
-   "fonte": "DOU"
+   "fonte": "listagem"
   },
   {
    "id": "aneel-cp-045-2026",
@@ -583,14 +582,14 @@
    "tipo": "Consulta Pública",
    "sigla": "CP",
    "numero": "045/2026",
-   "tema": "Proposta de aprimoramento do Banco de Preços de Referência da ANEEL - BPR",
-   "inicio": null,
+   "tema": "Aprimoramento do Banco de Preços de Referência da ANEEL (BPR) para obter subsídios.",
+   "inicio": "2026-12-03",
    "fim": "2027-02-28",
    "situacao": "aberta",
    "setor": "energia",
    "link": "https://antigo.aneel.gov.br/consultas-publicas",
    "docs": [],
-   "fonte": "DOU"
+   "fonte": "listagem"
   },
   {
    "id": "aneel-cp-047-2026",
@@ -598,14 +597,14 @@
    "tipo": "Consulta Pública",
    "sigla": "CP",
    "numero": "047/2026",
-   "tema": "Minuta de Resolução Normativa que estabelece diretrizes gerais para a experimentação regulatória no âmbito da ANEEL e sobre a proposta de Guia de Experimentação Regulatória da ANEEL",
-   "inicio": null,
+   "tema": "Estabelece diretrizes gerais para experimentação regulatória na ANEEL e propõe Guia de Experimentação Regulatória.",
+   "inicio": "2026-12-03",
    "fim": "2027-03-03",
    "situacao": "aberta",
    "setor": "energia",
    "link": "https://antigo.aneel.gov.br/consultas-publicas",
    "docs": [],
-   "fonte": "DOU"
+   "fonte": "listagem"
   },
   {
    "id": "arsae-cp-72",
@@ -685,7 +684,7 @@
    "numero": "48500.032821/2025-67",
    "tipo": "Leilão de Geração: Reserva de Capacidade",
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?wt7h6hFBI_9S3DJjGLl0dpQiiSEQL4RcICP821UP_Zu3te9Mz8pMgdSFPXZPRHsDc8jMQ17erGYJfOcrc-boqx36eC8gk5R8M9ege_5_uteiv5bhHCUJRjHAMcTv0Bn_",
-   "lido_em": "2026-12-01T20:35:09.885822-03:00",
+   "lido_em": "2026-12-04T14:59:40.428447-03:00",
    "documentos": [
     {
      "data": "2026-11-27",
@@ -722,6 +721,15 @@
      "protocolo": "0514117",
      "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzOsy1kf2UC8fy-LxBA--5fayc5jYQkitH3Ez1qZj-Z9gUrAx0eU2FjlHJ9L5B6Ct4i5xS1J5hYyaV0AV3vWrhLn",
      "anexado": false
+    },
+    {
+     "data": "2026-11-23",
+     "tipo": "Leilão de Geração: Reserva de Capacidade",
+     "unidade": "PROTOCOLO-GERAL",
+     "unidade_nome": "Protocolo-Geral",
+     "protocolo": "48500.034088/2026-04",
+     "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?YB1bj4pxvZbgOeWl6NygJPf13NFWqpQzuLhByQFTEHrQOTgreYrnJgOTZqr7cLadNstx8ZOx3V52ZYaT-UbUeg,,",
+     "anexado": true
     },
     {
      "data": "2026-11-19",
@@ -767,18 +775,17 @@
      "protocolo": "0509699",
      "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzP0lXMiAs14Nk76L4ss3moZlk_k3ZCS2OyR9LPGjFxC90mmTfq1A0ZRmpSEDdxOIH5NckZQv9vJHrX-oKt1evG1",
      "anexado": false
-    },
-    {
-     "data": "2026-11-19",
-     "tipo": "Voto",
-     "unidade": "GAB III - LLS",
-     "unidade_nome": "Gabinete de Assessoramento à Diretora Ludimila Lima da Silva",
-     "protocolo": "0512140",
-     "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzNwhhLTXjpnvyMmbzuF6rHaEnV6qBorJxjxP_7y4ffyEhwM5kdrY4vvnCGtQP0zlx_VTb6GZBwVWfUjgEnaEZF6",
-     "anexado": false
     }
    ],
    "andamentos": [
+    {
+     "data": "2026-12-02",
+     "hora": "09:06",
+     "unidade": "GAB IV - GNSJ",
+     "descricao": "Processo 48500.034088/2026-04 anexado",
+     "hash": "3ead58fc877d",
+     "rotina": true
+    },
     {
      "data": "2026-11-26",
      "hora": "11:59",
@@ -849,14 +856,6 @@
      "unidade": "GAB III - LLS",
      "descricao": "Processo recebido na unidade",
      "hash": "0de7e1cda678",
-     "rotina": true
-    },
-    {
-     "data": "2026-11-19",
-     "hora": "12:03",
-     "unidade": "GAB III - LLS",
-     "descricao": "Processo remetido pela unidade GAB IV - GNSJ",
-     "hash": "e8cf4c22f47a",
      "rotina": true
     }
    ],
@@ -952,8 +951,8 @@
      "decisao": "A Diretoria, por unanimidade, decidiu conhecer do Recurso Administrativo interposto contra o Despacho nº 885/2026, que negou provimento ao Pedido de Impugnação ao Edital do Leilão de Reserva de Capacidade na Forma de Potência de 2026 – UTEs a Gás Natural, Carvão Mineral e UHEs – Leilão nº 2/2026-ANEEL, apresentado pelo Instituto Nacional de Energia Limpa – INEL, para, no mérito, negar-lhe provime…"
     }
    ],
-   "n_documentos": 493,
-   "n_andamentos": 618,
+   "n_documentos": 494,
+   "n_andamentos": 619,
    "grupo": "Geração e transmissão"
   },
   {
@@ -962,7 +961,7 @@
    "numero": "48500.906080/2022-16",
    "tipo": "Regulação da Geração: Normatização",
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?0TxMIY7suxqYeS0_-bnQRzBgPmJAHdOAenqaRd0Bw6N_JHI13VRarriyPP9VduBLW_dPwMCTHY8Ir2IGWKTLaMN8JVK-1-UHcPawEitVkiuoC9E-UYoeXKJRnr7olPMl",
-   "lido_em": "2026-12-01T20:35:12.225438-03:00",
+   "lido_em": "2026-12-04T14:59:42.850828-03:00",
    "documentos": [
     {
      "data": "2025-04-17",
@@ -1185,7 +1184,7 @@
    "numero": "48500.902708/2024-76",
    "tipo": "Regulação da Geração: Tratativas sobre Programas e Contas Setoriais",
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?z3-naSmpl6_63qczD0vsEegOjw-LCorm020SWqclP62HKAZ52m_NOA3XovV2mCyVF59RvlCdEV6BmAE9PzKZ4gs20sfR2gPdfywmn7_Dcd203eFbMe5fksCoDMrWWXQs",
-   "lido_em": "2026-12-01T20:35:14.638115-03:00",
+   "lido_em": "2026-12-04T14:59:45.344329-03:00",
    "documentos": [
     {
      "data": "2025-12-09",
@@ -1390,7 +1389,7 @@
    "numero": "48500.904885/2020-63",
    "tipo": "Regulação da Geração: Normatização",
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?z3-naSmpl6_63qczD0vsEegOjw-LCorm020SWqclP62HKAZ52m_NOA3XovV2mCyVF59RvlCdEV6BmAE9PzKZ4qCnRIGB4NqjaOt7Lc-WVtAaTTMdlrs4ML5ibbixneIs",
-   "lido_em": "2026-12-01T20:35:17.969967-03:00",
+   "lido_em": "2026-12-04T14:59:48.765896-03:00",
    "documentos": [
     {
      "data": "2026-12-01",
@@ -1667,7 +1666,7 @@
    "numero": "48500.900375/2019-83",
    "tipo": "Participação Pública: Consulta Pública",
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?z3-naSmpl6_63qczD0vsEegOjw-LCorm020SWqclP62HKAZ52m_NOA3XovV2mCyVF59RvlCdEV6BmAE9PzKZ4jrRCBX9KJd_Tc-8HyV58im8HRB2Hv-NnlX3gLH-XUWs",
-   "lido_em": "2026-12-01T20:35:21.933131-03:00",
+   "lido_em": "2026-12-04T14:59:52.752142-03:00",
    "documentos": [
     {
      "data": "2026-10-26",
@@ -2106,7 +2105,7 @@
    "numero": "48500.906028/2021-89",
    "tipo": "Regulação da Distribuição: Normatização",
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?0TxMIY7suxqYeS0_-bnQRzBgPmJAHdOAenqaRd0Bw6N_JHI13VRarriyPP9VduBLW_dPwMCTHY8Ir2IGWKTLaN6NHXuybNjmzn1mz8xjJSyHR82t8tMUza3olNQUCsE9",
-   "lido_em": "2026-12-01T20:35:24.659673-03:00",
+   "lido_em": "2026-12-04T14:59:55.137492-03:00",
    "documentos": [
     {
      "data": "2026-11-09",
@@ -2201,6 +2200,22 @@
    ],
    "andamentos": [
     {
+     "data": "2026-12-03",
+     "hora": "15:46",
+     "unidade": "SMA",
+     "descricao": "Processo recebido na unidade",
+     "hash": "383eed053228",
+     "rotina": true
+    },
+    {
+     "data": "2026-12-03",
+     "hora": "14:51",
+     "unidade": "SMA",
+     "descricao": "Processo remetido pela unidade GAB III - LLS",
+     "hash": "1696ce2d12db",
+     "rotina": true
+    },
+    {
      "data": "2026-11-09",
      "hora": "11:24",
      "unidade": "GAB III - LLS",
@@ -2263,19 +2278,11 @@
      "descricao": "Solicito a distribuição do seguinte processo na 44ª Sessão Pública Ordinária de Distribuição de Processos, de 9 novembro de 2026.",
      "hash": "dcb4758ee244",
      "rotina": false
-    },
-    {
-     "data": "2024-12-11",
-     "hora": "22:57",
-     "unidade": "STD",
-     "descricao": "Processo público gerado (autuado em 30/11/2021)",
-     "hash": "b5dca3c13580",
-     "rotina": true
     }
    ],
    "pauta": [],
    "n_documentos": 10,
-   "n_andamentos": 9,
+   "n_andamentos": 11,
    "grupo": "Distribuição"
   },
   {
@@ -2284,8 +2291,26 @@
    "numero": "48500.900599/2019-95",
    "tipo": "Gestão Tarifária: Distribuição - Revisão Tarifária Extraordinária - RTE",
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?0TxMIY7suxqYeS0_-bnQRzBgPmJAHdOAenqaRd0Bw6N_JHI13VRarriyPP9VduBLW_dPwMCTHY8Ir2IGWKTLaPCpQ_Wr8Tb55r3U3cZ2Bj0SN_mEwLi9QuIM2TEhkL08",
-   "lido_em": "2026-12-01T20:35:27.257459-03:00",
+   "lido_em": "2026-12-04T14:59:57.852132-03:00",
    "documentos": [
+    {
+     "data": "2026-12-04",
+     "tipo": "Planilha",
+     "unidade": "GAB IV - GNSJ",
+     "unidade_nome": "Gabinete de Assessoramento ao Diretor Gentil Nogueira de Sá Junior",
+     "protocolo": "0522910",
+     "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzNc4WYE-UCN2g7cO74teH4pjKONshjSylV-5cZApgL8L2_aF3rPeYbkhhzrjz6s0Wq2bQvZi_17_YEPg8Brkv2j",
+     "anexado": false
+    },
+    {
+     "data": "2026-12-03",
+     "tipo": "Processo Decisório: Reuniões Deliberativas da Diretoria",
+     "unidade": "PROTOCOLO-GERAL",
+     "unidade_nome": "Protocolo-Geral",
+     "protocolo": "48500.035281/2026-54",
+     "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?YB1bj4pxvZbgOeWl6NygJPf13NFWqpQzuLhByQFTEHokgSxtEgLcYV6RNjXFsZUswpR4cNfYWgnuNVL3D625wQ,,",
+     "anexado": true
+    },
     {
      "data": "2026-11-26",
      "tipo": "Anexo",
@@ -2357,27 +2382,17 @@
      "protocolo": "0515520",
      "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzOAyV1qL3AS_FyHoOdyS_SdXtJKmJrid9D-znnnBwDak7DOiBjd_ZlPVzhrswhniAiyTw0X3iQdRHMkTy0zis45",
      "anexado": false
-    },
-    {
-     "data": "2026-11-24",
-     "tipo": "Anexo",
-     "unidade": "STR",
-     "unidade_nome": "Superintendência de Gestão Tarifária e Regulação Econômica",
-     "protocolo": "0513968",
-     "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzO6aHBRa3tJQJ29k6CzF8jnnUKq1UNeRuMPgA6wWYCh0abtDGDw-HagB_BfPcffscl9mdyipD7Iz0i0sjg4zLHs",
-     "anexado": false
-    },
-    {
-     "data": "2026-11-24",
-     "tipo": "Planilha",
-     "unidade": "STR",
-     "unidade_nome": "Superintendência de Gestão Tarifária e Regulação Econômica",
-     "protocolo": "0513970",
-     "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzPoUPOcT2b4c3g9C7KRIVfqmNyw99L5-1TcQteJMnYGnQnsfnfFLJx_rNU9-hUTQdN8bBpFd4p2-4wIjnm8e9eS",
-     "anexado": false
     }
    ],
    "andamentos": [
+    {
+     "data": "2026-12-03",
+     "hora": "14:45",
+     "unidade": "GAB IV - GNSJ",
+     "descricao": "Processo 48500.035281/2026-54 anexado",
+     "hash": "4903b4401613",
+     "rotina": true
+    },
     {
      "data": "2026-11-26",
      "hora": "16:23",
@@ -2449,19 +2464,11 @@
      "descricao": "Processo remetido pela unidade SGE -SORTEIO",
      "hash": "dcf11c743d75",
      "rotina": true
-    },
-    {
-     "data": "2026-11-19",
-     "hora": "11:23",
-     "unidade": "SGE -SORTEIO",
-     "descricao": "Processo recebido na unidade",
-     "hash": "8b85d3f984ab",
-     "rotina": true
     }
    ],
    "pauta": [],
-   "n_documentos": 72,
-   "n_andamentos": 63,
+   "n_documentos": 74,
+   "n_andamentos": 64,
    "grupo": "Distribuição"
   },
   {
@@ -2650,6 +2657,18 @@
    "ref": "aneel-cp-047-2026",
    "detectado": true,
    "visto_em": "2026-12-04T14:37:18-03:00"
+  },
+  {
+   "uid": "2f9fe0d3ad07",
+   "dia": "2026-12-04",
+   "hora": null,
+   "orgao": "SEI",
+   "tipo": "documento",
+   "titulo": "Perdas não técnicas e receitas irrecuperáveis: revisão da metodologia (PRORET 2.6/2.6A, TS 25/2025): Planilha",
+   "detalhe": "GAB IV - GNSJ · 48500.900599/2019-95",
+   "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzNc4WYE-UCN2g7cO74teH4pjKONshjSylV-5cZApgL8L2_aF3rPeYbkhhzrjz6s0Wq2bQvZi_17_YEPg8Brkv2j",
+   "ref": "sei:sei_40001c314e",
+   "visto_em": "2026-12-04T15:13:03-03:00"
   },
   {
    "uid": "567ddb537fef",
