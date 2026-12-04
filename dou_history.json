@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T17:28:24.218960-03:00",
+  "last_updated": "2026-12-04T17:45:07.550070-03:00",
   "items": [
     {
       "id": "inlabs-24701978",
@@ -881,7 +881,8 @@
       "orgao": "Agência Nacional de Energia Elétrica",
       "hierarchy": "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Diretoria Colegiada",
       "content": "RETIFICAÇÃO Na Resolução Normativa nº 1.176, de 17 de novembro de 2026, constante do Processo 48500.022172/2026-77, publicado no D.O. de 23/11/2026, seção 1, p. 132, n. 219, onde se lê: \"36. .... i) mensagem para o usuário contendo o novo fator ECR, a identificação do ato que o homologou e a data (dia, mês e ano) de início de sua vigência, na primeira fatura em que incidirem os efeitos da alteração de fator ECR, conforme item 35.\". (...) \"327 ..... Leia-se: \"36. .... k) mensagem para o usuário contendo o novo fator ECR, a identificação do ato que o homologou e a data (dia, mês e ano) de início de sua vigência, na primeira fatura em que incidirem os efeitos da alteração de fator ECR…",
-      "link": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=172"
+      "link": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=172",
+      "summary": "Retifica a Resolução Normativa nº 1.176, de 17 de novembro de 2026, alterando a alínea \"i\" para \"k\" no item 36, que trata da mensagem para o usuário sobre o novo fator ECR e sua vigência."
     },
     {
       "id": "inlabs-24693179",
@@ -892,7 +893,10 @@
       "orgao": "Comitê Gestor do Pró-Amazônia Legal",
       "hierarchy": "Ministério de Minas e Energia/Comitê Gestor do Pró-Amazônia Legal",
       "content": "Seleciona as localidades e aprova os correspondentes empreendimentos para interligação de localidades isoladas ao Sistema Interligado Nacional e estabelece a governança para sua execução e acompanhamento, no âmbito do Programa Pró-Amazônia Legal.",
-      "link": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=602&pagina=18"
+      "link": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=602&pagina=18",
+      "summary": "Seleciona as localidades e aprova os correspondentes empreendimentos para interligação de localidades isoladas ao Sistema Interligado Nacional e estabelece a governança para sua execução e acompanhamento, no âmbito do Programa Pró-Amazônia Legal.",
+      "summary_source": "extractive",
+      "reresume_attempts": 3
     },
     {
       "id": "inlabs-24693180",
@@ -903,7 +907,8 @@
       "orgao": "Comitê Gestor do Pró-Amazônia Legal",
       "hierarchy": "Ministério de Minas e Energia/Comitê Gestor do Pró-Amazônia Legal",
       "content": "Aprova o Plano de Trabalho do ano de 2027 do Comitê Gestor do Programa de Redução Estrutural de Custos de Geração de Energia na Amazônia Legal e de Navegabilidade do Rio Madeira e do Rio Tocantins - Pró-Amazônia Legal.",
-      "link": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=602&pagina=23"
+      "link": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=602&pagina=23",
+      "summary": "Aprova o Plano de Trabalho do ano de 2027 do Comitê Gestor do Pró-Amazônia Legal, referente à redução de custos de geração de energia e navegabilidade dos rios Madeira e Tocantins."
     },
     {
       "id": "inlabs-24693181",
@@ -914,7 +919,10 @@
       "orgao": "Comitê Gestor do Pró-Amazônia Legal",
       "hierarchy": "Ministério de Minas e Energia/Comitê Gestor do Pró-Amazônia Legal",
       "content": "Aprova os Procedimentos de Operacionalização das Contas CDAL e CDN no âmbito do Programa de Redução Estrutural de Custos de Geração de Energia na Amazônia Legal e de Navegabilidade do Rio Madeira e do Rio Tocantins -Pró-Amazônia Legal.",
-      "link": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=602&pagina=23"
+      "link": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=602&pagina=23",
+      "summary": "Aprova os Procedimentos de Operacionalização das Contas CDAL e CDN no âmbito do Programa de Redução Estrutural de Custos de Geração de Energia na Amazônia Legal e de Navegabilidade do Rio Madeira e do Rio Tocantins -Pró-Amazônia Legal.",
+      "summary_source": "extractive",
+      "reresume_attempts": 3
     },
     {
       "id": "inlabs-24693182",
@@ -925,7 +933,8 @@
       "orgao": "Comitê Gestor do Pró-Amazônia Legal",
       "hierarchy": "Ministério de Minas e Energia/Comitê Gestor do Pró-Amazônia Legal",
       "content": "Autoriza a destinação de recursos para reembolso de valores, a título de compensação por impactos socioambientais irreversíveis em terra indígena, à Transnorte Energia S.A., concessionária de transmissão de energia elétrica responsável pela construção, operação e manutenção do Linhão de Tucuruí, objeto do Contrato de Concessão nº 003/2012-Aneel.",
-      "link": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=602&pagina=26"
+      "link": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=602&pagina=26",
+      "summary": "Autoriza a destinação de recursos da Conta de Desenvolvimento da Amazônia Legal para reembolso à Transnorte Energia S.A., concessionária do Linhão de Tucuruí, de R$ 2.417.011,23 a título de 16ª parcela de compensação por impactos socioambientais irreversíveis em terra indígena."
     },
     {
       "id": "inlabs-24693184",
@@ -936,7 +945,8 @@
       "orgao": "Comitê Gestor do Pró-Amazônia Legal",
       "hierarchy": "Ministério de Minas e Energia/Comitê Gestor do Pró-Amazônia Legal",
       "content": "Altera o Regimento Interno do Comitê Gestor do Programa de Redução Estrutural de Custos de Geração de Energia na Amazônia Legal e de Navegabilidade do Rio Madeira e do Rio Tocantins - Pró-Amazônia Legal - CGPAL.",
-      "link": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=602&pagina=26"
+      "link": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=602&pagina=26",
+      "summary": "Altera o Regimento Interno do Comitê Gestor do Pró-Amazônia Legal, definindo que os membros serão designados pelo Presidente do Comitê, com substituição ou destituição em caso de faltas injustificadas, e que a vacância será preenchida pelo Presidente, observadas as indicações das instituições representadas."
     },
     {
       "id": "inlabs-24690611",
@@ -947,7 +957,8 @@
       "orgao": "Agência Nacional de Energia Elétrica",
       "hierarchy": "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Inovação e Transição Energética",
       "content": "(i) reconhecer o total de R$ 903.642,68 (novecentos e três mil e seiscentos e quarenta e dois reais e sessenta e oito centavos), referente à realização dos Projetos de Eficiência Energética, PE-00070-0011/2016; PE-00070-0010/2015; e (ii) declarar o encerramento deste projeto. A íntegra deste Despacho consta dos autos e estará disponível em legislacao.aneel.gov.br DANIEL CARDOSO DANNA Superintendente",
-      "link": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=151"
+      "link": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=151",
+      "summary": "Reconhece o total de R$ 903.642,68 para a Companhia Luz e Força de Mococa referente aos Projetos de Eficiência Energética PE-00070-0011/2016 e PE-00070-0010/2015 e declara o encerramento destes projetos."
     },
     {
       "id": "inlabs-24690612",
@@ -958,7 +969,8 @@
       "orgao": "Agência Nacional de Energia Elétrica",
       "hierarchy": "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Inovação e Transição Energética",
       "content": "(i) reconhecer o total de R$ 15.544.615,14 (quinze milhões, quinhentos e quarenta e quatro mil, seiscentos e quinze reais e quatorze centavos), referente à realização dos Projetos de Eficiência Energética, PE-00032-0012-2018; PE-00032-0013/2018; PE-00032-0016/2018; PE-00032-0017-2019; PE-00032-0023/2019; PE-00032-0030/2021; PE-00032-0031/2021; PE-00032-0032/2021; PE-00032-0033/2021; PE-00032-0034/2021; PE-00032-0035/2022; PE-00032-0038/2022; e (ii) declarar o encerramento deste projeto. A íntegra deste Despacho consta dos autos e estará disponível em legislacao.aneel.gov.br DANIEL CARDOSO DANNA Superintendente",
-      "link": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=151"
+      "link": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=151",
+      "summary": "Reconhece o total de R$ 15.544.615,14 para a Energisa Tocantins referente à realização dos Projetos de Eficiência Energética PE-00032-0012-2018 a PE-00032-0038/2022 e declara o encerramento destes projetos."
     },
     {
       "id": "inlabs-24690613",
@@ -969,7 +981,8 @@
       "orgao": "Agência Nacional de Energia Elétrica",
       "hierarchy": "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Inovação e Transição Energética",
       "content": "(i) reconhecer o total de R$ 5.266.963,14 (cinco milhões, duzentos e sessenta e seis mil, novecentos e sessenta e três reais e quatorze centavos), referente à realização dos Projetos de Eficiência Energética, PE-00026-0012/2021; PE-00026-0014/2021; PE-00026-0015/2021; PE-00026-0016/2021; PE-00026-0017/2021; PE-00026-0018/2021; PE-00026-0019/2021; PE-00026-0020/2021; PE-00026-0023/2022; PE-00026-0024/2022; PE-00026-0031/2024; PE-00026-0034/2024; e (ii) declarar o encerramento deste projeto. A íntegra deste Despacho consta dos autos e estará disponível em legislacao.aneel.gov.br DANIEL CARDOSO DANNA Superintendente",
-      "link": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=151"
+      "link": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=151",
+      "summary": "Reconhece o total de R$ 5.266.963,14 para a Energisa Acre - Distribuidora de Energia S.A., referente à realização dos Projetos de Eficiência Energética PE-00026-0012/2021 a PE-00026-0034/2024, e declara o encerramento destes projetos."
     },
     {
       "id": "inlabs-24690202",
@@ -980,7 +993,8 @@
       "orgao": "Agência Nacional de Energia Elétrica",
       "hierarchy": "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Gestão Tarifária e Regulação Econômica",
       "content": "Incluir o art. 6º-A e a Tabela 11 no ANEXO do Despacho nº 3.761, de 28 de setembro de 2026, com a seguinte redação: \"Art. 6º-A Estabelecer, na Tabela 11 do Anexo, a receita anual referente às instalações de conexão da HRZ Energia S.A., relativas às Demais Instalações de Transmissão - DIT de uso exclusivo pela Cooperativa de Eletricidade de São Ludgero - Cegero, vigente no período de 30 de setembro de 2026 a 29 de setembro de 2027.\" TABELA 11 - RECEITA ANUAL REFERENTE ÀS DEMAIS INSTALAÇÕES DE TRANSMISSÃO (DIT) DE USO EXCLUSIVO (Cegero). Vigente no período de 30 de setembro de 2026 a 29 de setembro de 2027. EMPRESA TRANSMISSORA INSTALAÇÕES DEDICADAS À VALOR ANUAL (R$) HRZ Energia S.A. Cegero…",
-      "link": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=150"
+      "link": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=150",
+      "summary": "Inclui o art. 6º-A e a Tabela 11 no Despacho nº 3.761, de 28 de setembro de 2026, estabelecendo a receita anual de R$ 2.216.328,99 para as instalações de conexão da HRZ Energia S.A., relativas às DIT de uso exclusivo pela Cegero, vigente de 30 de setembro de 2026 a 29 de setembro de 2027."
     },
     {
       "id": "inlabs-24690343",
@@ -991,7 +1005,8 @@
       "orgao": "Agência Nacional de Energia Elétrica",
       "hierarchy": "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Diretoria Colegiada",
       "content": "conhecer e, no mérito, negar provimento ao Recurso Administrativo interposto pelas empresas Canoas 2 Energia Renovável S.A., Canoas 3 Energia Renovável S.A., Canoas 4 Energia Renovável S.A., Lagoa 3 Energia Renovável S.A., Lagoa 4 Energia Renovável S.A., Luzia 2 Energia Renovável S.A., Luzia 3 Energia Renovável S.A., Chafariz 1 Energia Renovável S.A., Chafariz 2 Energia Renovável S.A., Chafariz 3 Energia Renovável S.A., Chafariz 4 Energia Renovável S.A., Chafariz 5 Energia Renovável S.A., Chafariz 6 Energia Renovável S.A., Chafariz 7 Energia Renovável S.A., Oitis 1 Energia Renovável S.A., Oitis 2 Energia Renovável S.A., Oitis 3 Energia Renovável S.A., Oitis 4 Energia Renovável S.A., Oitis 5…",
-      "link": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=150"
+      "link": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=150",
+      "summary": "Nega provimento ao Recurso Administrativo das empresas Canoas 2, 3, 4, Lagoa 3, 4, Luzia 2, 3, Chafariz 1 a 7, Oitis 1 a 10, 21, 22, Ventos de Arapuá 1 a 3, contra os Autos de Infração nº 594/2024 a nº 622/2024, mantendo as multas de R$ 10.890.099,37 aplicadas pela SFT."
     },
     {
       "id": "inlabs-24690344",
@@ -1002,7 +1017,8 @@
       "orgao": "Agência Nacional de Energia Elétrica",
       "hierarchy": "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Diretoria Colegiada",
       "content": "conhecer dos Recursos Administrativos interpostos pelas empresas Afonso Bezerra I Geração de Energia SPE S.A., Afonso Bezerra II Geração de Energia SPE S.A., Afonso Bezerra III Geração de Energia SPE S.A., Afonso Bezerra IV Geração de Energia SPE S.A., Eólica Angicos I Geração de Energias SPE S.A., Eólica Angicos II Geração de Energias SPE S.A., Eólica Serra do Mato I Energy S.A., Eólica Serra do Mato II Energy S.A., Eólica Serra do Mato III Energy S.A., Eólica Serra do Mato IV Energy S.A., Eólica Serra do Mato V Energy S.A., Eólica Serra do Mato VI Energy S.A., Serrote I Geração de Energia Elétrica S.A., Serrote II Geração de Energia Elétrica S.A., Serrote III Geração de Energia Elétrica…",
-      "link": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=150"
+      "link": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=150",
+      "summary": "Nega provimento aos recursos administrativos das empresas Afonso Bezerra I a IV, Eólica Angicos I e II, Eólica Serra do Mato I a VI, Serrote I a VIII, mantendo as multas de R$ 2.449.409,26 aplicadas pelos Autos de Infração nº 541/2024 a 556/2024, 558/2024 e 560/2024 a 562/2024, com correção de erro material referente à EOL Serra do Mato I."
     },
     {
       "id": "inlabs-24690345",
