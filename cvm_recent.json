@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T15:00:50.825648-03:00",
+  "last_updated": "2026-12-04T15:29:37.392722-03:00",
   "items": [
     {
       "cnpj_short": "01732-9",
@@ -6354,24 +6354,6 @@
       "empresa_label": "Energisa",
       "codigo_cvm": "15253",
       "first_seen": "2026-11-04T21:59:40.422617"
-    },
-    {
-      "cnpj_short": "01837-6",
-      "empresa_nome": "ISA ENERGIA BRASIL S.A",
-      "categoria": "Comunicado ao Mercado",
-      "tipo": "Apresentações a analistas/agentes do mercado",
-      "especie": "Divulgação de resultados -",
-      "data_referencia": "20261104 04/11/2026",
-      "data_entrega": "20261104 04/11/2026 09:37",
-      "status": "Ativo",
-      "versao": "1",
-      "modalidade": "AP",
-      "assunto": "Divulgação de resultados",
-      "protocolo": "1583707",
-      "link_pdf": "https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1583707",
-      "empresa_label": "CTEEP / ISA",
-      "codigo_cvm": "18376",
-      "first_seen": "2026-11-04T16:15:39.062649"
     }
   ]
 }
