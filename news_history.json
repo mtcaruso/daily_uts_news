@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T17:32:51.024047-03:00",
+  "last_updated": "2026-12-04T17:59:46.235071-03:00",
   "items": {
     "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUVZkRGpZQmR0NG9pUlYtNmFDVFhmT0lLS0l3ZXNEcEZiRTNucHVzNkotS1VpSWZMdUVlTDFIMlZoMlVKU0YxYlFCUU1ZTU9oTG5DTktBZDd0RkdXTTVoLWZYRkh1dlZUX3pGRjZyV19YT2M2Z3BHTXlHNzA5SDQzQWxLZ2tqOEF6Y2JoZEprTE4xQkt1Q29yTVFqY3NtaFRYR1lBYTNDeHlOa2NLcWdJOHBhbDd5X1lJVWY0Wmpmd0hvZ0JEbGtWWkdXcmN2VXd5YkNVbQ?oc=5": {
       "title": "Jetour confirma T0, seu primeiro elétrico no Brasil, e estuda trazer novo modelo em 2028 - Estadão",
@@ -7791,7 +7791,7 @@
       "source": "",
       "added_at": "2026-12-04T17:32:22.568929-03:00",
       "error": "no_article",
-      "attempts": 1
+      "attempts": 2
     },
     "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZlo4NlZvdGRpenRORGZmVFZVaGtZamFGbk9HNTFqNzBEYkx0QVdfZDhnOU5lVThmdkdEMWFOWW5hOHVJdjdqQ004dHlEQmg3cGdiWUtOTlVzaW5yamlvY1k5Z2pIUFJha09UMzQ0blNIOEZzQUk4U1dJR3RYZG03aGUwckttd1RsUy1TaVk5LXZOZ19GMjBLVmpzT3ZOc0w3TnpodkxFdklUX28zN0hsbQ?oc=5": {
       "title": "Lula escolhe Rui Costa para comandar Ministério de Minas e Energia - Estadão",
@@ -7799,13 +7799,21 @@
       "source": "",
       "added_at": "2026-12-04T17:32:39.229883-03:00",
       "error": "no_article",
-      "attempts": 1
+      "attempts": 2
     },
     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWXFLNVQ0dWQzZXFjZDctQ20yWExtVWFETGN3N0RZZWIyTVduYXRfbWhIYUY4a3dDYUl4M3hETy1nRWZZQ0tFQmxVczVTVFYxZHlYWGM2R2tLR1NIZGVPa1ZiNjRxX0pteV9HVkdqb1VKVFFVN1J0NHl3OGF1XzlWTDA2YnFBdUNqaF9yY3JHblhta1REOXQzVzFmMFVJZnFOa1puNjNVV1nSAa4BQVVfeXFMT0RnSFdVY1JBTlc3YnFoUDFFT0Vsa2dPOVBha1lVM216eEM2OFBPRUI0N1ZHSEdnWEowcjZJS1RDWDZ3RmQ2MU80a0xNanBzMEl0WllZWDZ0T1dFbVlDVEtXemRWUlYzcy1BVjV4dDhYRHRnLVV4Vm9HcnAxLUltWmJBZnZxOXNXaUZaQVNNZFAtVHZHa1ZfaTdtaDZTeksxbkR2UzJyZUlPQXE3RDZR?oc=5": {
       "title": "Segundo leilão de baterias seleciona 24 projetos e viabiliza R$ 5,5 bilhões em investimentos - Estadão",
       "summary": "O segundo leilão de sistemas de armazenamento por baterias no Brasil contratou 24 projetos, totalizando 824,24 MW de potência e viabilizando **R$ 5,5 bilhões** em investimentos. Empresas como **Alupar**, **Comerc/Vibra**, **EDF** e **Neoenergia** foram vencedoras, com contratos de 15 anos com início em agosto de 2028.",
       "source": "",
       "added_at": "2026-12-04T17:32:50.991011-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYkVMeXFmSFlkYUhpdExGTUxCY3NpVy1XNmlwOE9uXzZkdG8wTEw5TzQyRW92d3g0X3liQTB1bkxqX2xVQk12VHJVWWxINU04bW8ycVBWcjhMazdxX1NmTDE5Zjc4V19OVzR5UzlFb0JrQWdZVm5XSkRobnZxNUJITWU2SQ?oc=5": {
+      "title": "Resultados do Leilão - Leilões de Reserva de Capacidade na forma de Potência de 2026 - 005 e 006/2026-ANEEL - Proponentes ate - Agência iNFRA",
+      "summary": null,
+      "source": "",
+      "added_at": "2026-12-04T17:59:45.934427-03:00",
+      "error": "no_article",
+      "attempts": 1
     }
   }
 }
