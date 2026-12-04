@@ -1,7 +1,10 @@
-name: Keep-Alive (mantém o dashboard acordado 24/7)
+name: Keep-Alive (mantém os apps Streamlit acordados 24/7)
 
+# Apps cuidados (lista APPS no passo do loop): utilities-clipping (dashboard) e
+# monitor-regulatorio (Monitor Regulatório, monitor/app.py do utilities-interface).
+#
 # A Streamlit Community Cloud "dorme" o app após um tempo sem tráfego, e NÃO dá
-# pra mudar esse timeout no plano grátis. Este job "visita" o app a cada ~5min
+# pra mudar esse timeout no plano grátis. Este job "visita" cada app a cada ~5min
 # e, se ele tiver dormido mesmo assim, ACORDA na hora (o mesmo POST do botão
 # "Yes, get this app back up!"). Repo público = Actions ilimitado, grátis e 24/7,
 # independente do PC local estar ligado.
@@ -50,47 +53,59 @@ jobs:
       - name: Ping loop (~5min, por ~5h30)
         run: |
           set +e  # um curl com erro não pode matar o loop
-          U="https://utilities-clipping.streamlit.app"
+          APPS="https://utilities-clipping.streamlit.app https://monitor-regulatorio.streamlit.app"
           UA="Mozilla/5.0 (keep-alive bot; mtcaruso/daily_uts_news)"
-          JAR=$(mktemp); HDR=$(mktemp)
+          HDR=$(mktemp)
           end=$(( $(date +%s) + 19800 ))  # ~5h30
-          ok=0; fail=0; seguidas=0; acordou=0
-          while [ "$(date +%s)" -lt "$end" ]; do
-            t0=$(date +%s)
+          declare -A JAR OK FAIL SEG ACORDOU
+          for U in $APPS; do JAR[$U]=$(mktemp); OK[$U]=0; FAIL[$U]=0; SEG[$U]=0; ACORDOU[$U]=0; done
+
+          # Um ciclo para um app (cada app com o seu pote de cookies).
+          pinga() {
+            local U=$1 J=${JAR[$1]} nome
+            nome=${1#https://}; nome=${nome%%.*}
             # 1) página, com cookies
-            page=$(curl -sS -L --max-redirs 10 --max-time 45 -c "$JAR" -b "$JAR" -A "$UA" \
+            page=$(curl -sS -L --max-redirs 10 --max-time 45 -c "$J" -b "$J" -A "$UA" \
                      -o /dev/null -w "%{http_code}" "$U/")
             # 2) status + token CSRF
             : > "$HDR"
-            st=$(curl -sS --max-time 30 -c "$JAR" -b "$JAR" -A "$UA" -D "$HDR" "$U/api/v2/app/status" \
+            st=$(curl -sS --max-time 30 -c "$J" -b "$J" -A "$UA" -D "$HDR" "$U/api/v2/app/status" \
                    | grep -o '"status":[0-9]*' | cut -d: -f2)
             grep -qE '^HTTP/[0-9.]+ 200' "$HDR" || st=""  # resposta de erro também tem "status"
             tok=$(grep -i '^x-csrf-token:' "$HDR" | head -1 | cut -d' ' -f2 | tr -d '\r')
-            H=(-c "$JAR" -b "$JAR" -A "$UA" -H "Referer: $U/" -H "Origin: $U" -H "x-csrf-token: $tok")
+            H=(-c "$J" -b "$J" -A "$UA" -H "Referer: $U/" -H "Origin: $U" -H "x-csrf-token: $tok")
             # 3) parado → acorda
             if [ -n "$st" ] && [ "$st" != "5" ]; then
               r=$(curl -sS --max-time 30 "${H[@]}" -X POST -d '' -o /dev/null -w "%{http_code}" "$U/api/v2/app/resume")
-              acordou=$((acordou+1))
-              echo "::warning::app estava parado (status=$st), resume -> HTTP $r"
+              ACORDOU[$U]=$(( ${ACORDOU[$U]} + 1 ))
+              echo "::warning::$nome estava parado (status=$st), resume -> HTTP $r"
             fi
             # 4) visita
             ev=$(curl -sS --max-time 30 "${H[@]}" -X POST -H "Content-Type: application/json" -d '{}' \
                    -o /dev/null -w "%{http_code}" "$U/api/v1/app/event/open")
             if [ "$page" = "200" ] && [ -n "$st" ] && [ "$ev" = "200" ]; then
-              ok=$((ok+1)); seguidas=0
+              OK[$U]=$(( ${OK[$U]} + 1 )); SEG[$U]=0
             else
-              fail=$((fail+1)); seguidas=$((seguidas+1))
+              FAIL[$U]=$(( ${FAIL[$U]} + 1 )); SEG[$U]=$(( ${SEG[$U]} + 1 ))
             fi
-            echo "$(date -u +%H:%M:%S)Z página=$page status=${st:-?} visita=$ev (ok=$ok falhas=$fail)"
+            echo "$(date -u +%H:%M:%S)Z $nome página=$page status=${st:-?} visita=$ev (ok=${OK[$U]} falhas=${FAIL[$U]})"
             # avisa na 1ª falha e de hora em hora enquanto durar
-            if [ "$seguidas" -eq 1 ] || { [ "$seguidas" -gt 0 ] && [ $((seguidas % 12)) -eq 0 ]; }; then
-              echo "::warning::keep-alive falhando há $seguidas ciclo(s): página=$page status=${st:-?} visita=$ev"
+            local s=${SEG[$U]}
+            if [ "$s" -eq 1 ] || { [ "$s" -gt 0 ] && [ $((s % 12)) -eq 0 ]; }; then
+              echo "::warning::keep-alive de $nome falhando há $s ciclo(s): página=$page status=${st:-?} visita=$ev"
             fi
+          }
+
+          while [ "$(date +%s)" -lt "$end" ]; do
+            t0=$(date +%s)
+            for U in $APPS; do pinga "$U"; done
             resto=$(( 300 - ($(date +%s) - t0) ))
             [ $(( $(date +%s) + resto )) -ge "$end" ] && break
             [ "$resto" -gt 0 ] && sleep "$resto"
           done
-          echo "fim: ok=$ok falhas=$fail acordou=$acordou"
+          for U in $APPS; do
+            echo "fim ${U#https://}: ok=${OK[$U]} falhas=${FAIL[$U]} acordou=${ACORDOU[$U]}"
+          done
       - name: Dispara o próximo elo
         if: ${{ !cancelled() }}
         env:

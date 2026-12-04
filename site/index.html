@@ -305,7 +305,19 @@ footer.foot p { margin: 0 0 4px; }
 <script>
 (function () {
   "use strict";
-  var params = new URLSearchParams(location.search);
+  // No app Streamlit (monitor/app.py do utilities-interface) esta página roda num
+  // iframe sem endereço próprio: os parâmetros de entrada (?p=, ?orgao=, ?q=) chegam
+  // em MONITOR_INIT, e o endereço que a pessoa vê é o da janela de cima.
+  var EMBUTIDO = typeof window.MONITOR_INIT === "string";
+  var params = new URLSearchParams(EMBUTIDO ? window.MONITOR_INIT : location.search);
+  function janelaEndereco() {
+    if (!EMBUTIDO) return window;
+    try { void window.top.location.href; return window.top; } catch (e) { return null; }
+  }
+  function enderecoBase(w) {
+    // Na Streamlit Cloud o app em si roda em /~/+/ dentro da página pública.
+    return w.location.origin + w.location.pathname.replace(/\/~\/\+\/?.*$/, "/");
+  }
   var SRC = params.get("src") || "https://raw.githubusercontent.com/mtcaruso/daily_uts_news/main/regulatorio.json";
   var ORGAOS = ["ANEEL", "MME", "ARSESP", "ARSAE", "SEI", "TCU"];
   var NOME_SITE = { ANEEL: "da ANEEL", MME: "do MME", ARSESP: "da ARSESP", ARSAE: "da ARSAE" };
@@ -1139,13 +1151,17 @@ footer.foot p { margin: 0 0 4px; }
   }
 
   function atualizaUrl() {
-    var p = new URLSearchParams(location.search);
+    var w = janelaEndereco();
+    if (!w) return;
+    var p = new URLSearchParams(w.location.search);
     p.delete("aba");  // endereço antigo, da versão com abas
     if (st.proj) p.set("p", st.proj); else p.delete("p");
     if (!st.proj && st.orgao !== "Todos") p.set("orgao", st.orgao); else p.delete("orgao");
     if (!st.proj && st.q.trim()) p.set("q", st.q.trim()); else p.delete("q");
     var s = p.toString();
-    history.replaceState(null, "", location.pathname + (s ? "?" + s : "") + location.hash);
+    try {
+      w.history.replaceState(w.history.state, "", w.location.pathname + (s ? "?" + s : "") + w.location.hash);
+    } catch (e) { /* endereço de cima não aceita: segue sem atualizar */ }
   }
 
   // id = processo a abrir; null/"" = volta ao painel.
@@ -1200,10 +1216,11 @@ footer.foot p { margin: 0 0 4px; }
       st.histLimite += 100;
       var pm = projAtual(); if (pm) renderHistLista(pm);
     } else if (t.hasAttribute("data-copiar")) {
-      var pc = new URLSearchParams(location.search);
+      var wc = janelaEndereco();
+      var pc = new URLSearchParams(wc ? wc.location.search : "");
       ["orgao", "q", "aba"].forEach(function (k) { pc.delete(k); });
       pc.set("p", t.getAttribute("data-copiar"));
-      var url = location.origin + location.pathname + "?" + pc.toString();
+      var url = (wc ? enderecoBase(wc) : (window.MONITOR_URL || "")) + "?" + pc.toString();
       var aviso = function (m) { var c = document.getElementById("copiado"); if (c) c.textContent = m; };
       if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(url).then(function () { aviso("Link copiado"); }, function () { aviso(url); });
