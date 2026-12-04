@@ -1,23 +1,23 @@
 {
- "gerado_em": "2026-12-04T09:07:06-03:00",
+ "gerado_em": "2026-12-04T09:22:23-03:00",
  "fontes": {
   "ANEEL": {
    "ok": false,
-   "lido_em": "2026-12-04T09:07:06-03:00",
+   "lido_em": "2026-12-04T09:22:23-03:00",
    "listagem_pc": "2026-12-04T06:09:29.017831-03:00",
    "erro": "ANEEL · DOU Seção 3: busca do DOU de 25/11: 502 Server Error: Bad Gateway for url: https://www.in.gov"
   },
   "MME": {
    "ok": true,
-   "lido_em": "2026-12-04T09:07:06-03:00"
+   "lido_em": "2026-12-04T09:22:23-03:00"
   },
   "ARSESP": {
    "ok": true,
-   "lido_em": "2026-12-04T09:07:06-03:00"
+   "lido_em": "2026-12-04T09:22:23-03:00"
   },
   "ARSAE": {
    "ok": true,
-   "lido_em": "2026-12-04T09:07:06-03:00"
+   "lido_em": "2026-12-04T09:22:23-03:00"
   },
   "Pauta ANEEL": {
    "ok": false,
@@ -32,7 +32,7 @@
   },
   "Projetos MME": {
    "ok": true,
-   "lido_em": "2026-12-04T09:07:06-03:00"
+   "lido_em": "2026-12-04T09:22:23-03:00"
   },
   "TCU": {
    "ok": true,
@@ -784,6 +784,43 @@
    "link": "https://antigo.aneel.gov.br/consultas-publicas",
    "docs": [],
    "fonte": "listagem"
+  },
+  {
+   "id": "arsesp-cp-18-2026",
+   "orgao": "ARSESP",
+   "tipo": "Consulta Pública",
+   "sigla": "CP",
+   "numero": "18/2026",
+   "tema": "Dispõe sobre a atualização do Manual de Controle Patrimonial e das Tabelas de Referências, Codificações e Atributos Técnicos, aplicáveis às empresas do setor de saneamento básico reguladas pela ARSESP",
+   "inicio": "2026-12-04",
+   "fim": "2027-01-05",
+   "situacao": "aberta",
+   "setor": "saneamento",
+   "audiencia": null,
+   "publicado": "2026-12-04",
+   "link": "https://www.arsesp.sp.gov.br/SitePages/DetalhesACPublicas.aspx?idItemC=198",
+   "docs": [
+    {
+     "k": "arsesp8418",
+     "t": "Aviso de CP 18/2026",
+     "data": "2026-12-04"
+    },
+    {
+     "k": "arsesp8419",
+     "t": "Regulamento CP 18/2026",
+     "data": "2026-12-04"
+    },
+    {
+     "k": "arsesp8420",
+     "t": "Relatório de Análise de Impacto Regulatório (AIR)",
+     "data": "2026-12-04"
+    },
+    {
+     "k": "arsesp8421",
+     "t": "Formulário para envio de contribuições à CP 18/2026",
+     "data": "2026-12-04"
+    }
+   ]
   },
   {
    "id": "mme-cp-243",
@@ -2869,6 +2906,18 @@
  ],
  "pauta_aberturas": [],
  "eventos": [
+  {
+   "uid": "7f61359a6786",
+   "dia": "2026-12-04",
+   "hora": null,
+   "orgao": "ARSESP",
+   "tipo": "aberta",
+   "titulo": "CP 18/2026 aberta",
+   "detalhe": "Dispõe sobre a atualização do Manual de Controle Patrimonial e das Tabelas de Referências, Codificações e Atributos Técnicos, aplicáveis às empresas do setor de saneamento básico reguladas pela ARSESP · contribuições até 05/01",
+   "link": "https://www.arsesp.sp.gov.br/SitePages/DetalhesACPublicas.aspx?idItemC=198",
+   "ref": "arsesp-cp-18-2026",
+   "visto_em": "2026-12-04T09:22:23-03:00"
+  },
   {
    "uid": "805a1137f3ae",
    "dia": "2026-12-01",
