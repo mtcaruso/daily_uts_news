@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T14:23:21.400008-03:00",
+  "last_updated": "2026-12-04T14:59:36.442367-03:00",
   "items": {
     "noticia_2026_aneel-divulga-plano-de-desenvolvimento-da-distribuicao-2013-pdd-2026": {
       "type": "noticia",
@@ -2311,6 +2311,78 @@
       "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/nota-a-imprensa-leilao-de-reserva-de-capacidade-para-armazenamento-de-energia-do-dia-2-12",
       "summary": "A **ANEEL** anunciou que os vencedores do Leilão de Reserva de Capacidade para armazenamento de energia (LRCAP 2026), realizado em **02 de dezembro de 2026**, estão na fase de Habilitação. O resultado final, com a análise da capacidade jurídica, econômico-financeira e técnica das empresas, será divulgado em **8 de março de 2027**.",
       "added_at": "2026-12-04T06:09:28.517574-03:00"
+    },
+    "noticia_2026_aneel-prorroga-prazo-para-apresentacao-de-propostas-de-governanca-colaborativa-do-sandbox-energias-da-floresta": {
+      "type": "noticia",
+      "title": "ANEEL prorroga prazo para apresentação de propostas de governança colaborativa do Sandbox Energias da Floresta",
+      "date": "04/12/2026",
+      "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-prorroga-prazo-para-apresentacao-de-propostas-de-governanca-colaborativa-do-sandbox-energias-da-floresta",
+      "summary": "A **ANEEL** prorrogou o prazo para apresentação de propostas de governança colaborativa do Sandbox Energias da Floresta até **31 de janeiro de 2027**. A decisão visa ampliar a participação de agentes do setor elétrico, instituições de ensino/pesquisa e sociedade civil na estruturação da iniciativa para levar energia a comunidades remotas da Amazônia.",
+      "added_at": "2026-12-04T14:59:08.710747-03:00"
+    },
+    "pauta_14847": {
+      "type": "pauta_rd",
+      "title": "PAUTA DA 25ª REUNIÃO PÚBLICA ORDINÁRIA DA DIRETORIA DE 2026",
+      "date": "08/12/2026",
+      "link": "https://www2.aneel.gov.br/aplicacoes_liferay/noticias_area/dsp_detalheNoticia.cfm?idNoticia=14847&idAreaNoticia=425",
+      "summary": "- **Leilão nº 1/2027-ANEEL**: aprovação do edital para concessões de transmissão de energia elétrica.\n- **Monitoramento de Mercado**: resultados de consultas públicas sobre procedimentos de monitoramento e processo sancionador da CCEE.\n- **Eletromobilidade**: aprimoramento de regras para acesso e conexão de instalações ao sistema de distribuição.\n- **Medição Inteligente**: resultado da segunda fase de consulta pública e proposta de abertura da terceira fase para faturamento de consumidores do Grupo B.\n- **Light Serviços de Eletricidade S.A.**: proposta de abertura de consulta pública para Revisão Tarifária Periódica.",
+      "added_at": "2026-12-04T14:59:14.218956-03:00"
+    },
+    "partic_cp_047_2026": {
+      "type": "partic_cp",
+      "title": "Consulta Pública nº 047/2026",
+      "date": null,
+      "link": "https://antigo.aneel.gov.br/web/guest/consultas-publicas?p_auth=heQOAjDn&p_p_id=participacaopublica_WAR_participacaopublicaportlet&p_p_lifecycle=1&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_pos=1&p_p_col_count=2&_participacaopublica_WAR_participacaopublicaportlet_ideParticipacaoPublica=4087&_participacaopublica_WAR_participacaopublicaportlet_javax.portlet.action=visualizarParticipacaoPublica",
+      "summary": "Estabelece diretrizes gerais para experimentação regulatória na ANEEL e propõe Guia de Experimentação Regulatória.",
+      "added_at": "2026-12-04T14:59:19.388874-03:00",
+      "objeto": "obter subsídios sobre a minuta de Resolução Normativa que estabelece diretrizes gerais para a experimentação regulatória no âmbito da ANEEL e sobre a proposta de Guia de Experimentação Regulatória da ANEEL.",
+      "deadline": "03/03/2027",
+      "deadline_source": "detalhe",
+      "start_date": "03/12/2026",
+      "fonte": "ANEEL",
+      "first_seen": "2026-12-04T14:59:19.388917-03:00"
+    },
+    "partic_cp_046_2026": {
+      "type": "partic_cp",
+      "title": "Consulta Pública nº 046/2026",
+      "date": null,
+      "link": "https://antigo.aneel.gov.br/web/guest/consultas-publicas?p_auth=heQOAjDn&p_p_id=participacaopublica_WAR_participacaopublicaportlet&p_p_lifecycle=1&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_pos=1&p_p_col_count=2&_participacaopublica_WAR_participacaopublicaportlet_ideParticipacaoPublica=4086&_participacaopublica_WAR_participacaopublicaportlet_javax.portlet.action=visualizarParticipacaoPublica",
+      "summary": "Regulamenta tratamento de famílias da Tarifa Social não regularizadas após **30 de abril de 2027**, com base na Nota Técnica **199/2026**. Contribuições em Word, usando modelo específico, são solicitadas.",
+      "added_at": "2026-12-04T14:59:25.267584-03:00",
+      "objeto": "obter subsídios e informações adicionais visando ao aprimoramento da Nota Técnica nº 199/2026-STD/ANEEL e da minuta de Resolução Normativa que disciplina o tratamento das famílias beneficiárias da Tarifa Social de Energia Elétrica não regularizadas após 30 de abril de 2027. IMPORTANTE: As contribuições deverão ser enviadas em formato Word e utilizando o \"Modelo para envio de contribuições\" na seção \"Documentos disponibilizados\".",
+      "deadline": "29/01/2027",
+      "deadline_source": "detalhe",
+      "start_date": "03/12/2026",
+      "fonte": "ANEEL",
+      "first_seen": "2026-12-04T14:59:25.267617-03:00"
+    },
+    "partic_cp_045_2026": {
+      "type": "partic_cp",
+      "title": "Consulta Pública nº 045/2026",
+      "date": null,
+      "link": "https://antigo.aneel.gov.br/web/guest/consultas-publicas?p_auth=heQOAjDn&p_p_id=participacaopublica_WAR_participacaopublicaportlet&p_p_lifecycle=1&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_pos=1&p_p_col_count=2&_participacaopublica_WAR_participacaopublicaportlet_ideParticipacaoPublica=4085&_participacaopublica_WAR_participacaopublicaportlet_javax.portlet.action=visualizarParticipacaoPublica",
+      "summary": "Aprimoramento do Banco de Preços de Referência da ANEEL (BPR) para obter subsídios.",
+      "added_at": "2026-12-04T14:59:30.413851-03:00",
+      "objeto": "obter subsídios para a proposta de aprimoramento do Banco de Preços de Referência da ANEEL – BPR.",
+      "deadline": "28/02/2027",
+      "deadline_source": "detalhe",
+      "start_date": "03/12/2026",
+      "fonte": "ANEEL",
+      "first_seen": "2026-12-04T14:59:30.413886-03:00"
+    },
+    "partic_ts_045_2026": {
+      "type": "partic_ts",
+      "title": "Tomada Pública nº 045/2026",
+      "date": null,
+      "link": "https://antigo.aneel.gov.br/web/guest/tomadas-de-subsidios?p_auth=mJL0feyr&p_p_id=participacaopublica_WAR_participacaopublicaportlet&p_p_lifecycle=1&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_participacaopublica_WAR_participacaopublicaportlet_ideParticipacaoPublica=4088&_participacaopublica_WAR_participacaopublicaportlet_javax.portlet.action=visualizarParticipacaoPublica",
+      "summary": "Benchmarking de custos operacionais regulatórios de concessionárias de transmissão prorrogadas pela **Lei nº 12.783/2013** — consulta para subsidiar base de dados.",
+      "added_at": "2026-12-04T14:59:35.941540-03:00",
+      "objeto": "Obter subsídios acerca da base de dados que subsidiará o estudo de benchmarking de custos operacionais regulatórios das concessionárias de transmissão prorrogadas nos termos da Lei nº 12.783, de 2013.",
+      "deadline": "01/02/2027",
+      "deadline_source": "detalhe",
+      "start_date": "04/12/2026",
+      "fonte": "ANEEL",
+      "first_seen": "2026-12-04T14:59:35.941555-03:00"
     }
   }
 }

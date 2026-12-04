@@ -6,6 +6,7 @@
     "ntfy_enabled": true,
     "added_at": "2026-05-26T10:00:00",
     "andamentos_seen": [
+      "3ead58fc877d",
       "35fbba4d9696",
       "5a317b60d00a",
       "c51072bfd66a",
@@ -625,12 +626,18 @@
       "886182a5b5b2",
       "3283160d7e6f"
     ],
-    "andamento_count": 618,
-    "documento_count": 493,
+    "andamento_count": 619,
+    "documento_count": 494,
     "processo": "48500.032821/2025-67",
     "tipo": "Leilão de Geração: Reserva de Capacidade",
-    "last_check_at": "2026-12-01T20:35:09.885822-03:00",
+    "last_check_at": "2026-12-04T14:59:40.428447-03:00",
     "last_andamentos_top10": [
+      {
+        "datahora": "02/12/2026 09:06",
+        "unidade": "GAB IV - GNSJ",
+        "descricao": "Processo 48500.034088/2026-04 anexado",
+        "hash": "3ead58fc877d"
+      },
       {
         "datahora": "26/11/2026 11:59",
         "unidade": "CPL",
@@ -684,12 +691,6 @@
         "unidade": "GAB III - LLS",
         "descricao": "Processo recebido na unidade",
         "hash": "0de7e1cda678"
-      },
-      {
-        "datahora": "19/11/2026 12:03",
-        "unidade": "GAB III - LLS",
-        "descricao": "Processo remetido pela unidade GAB IV - GNSJ",
-        "hash": "e8cf4c22f47a"
       }
     ],
     "last_documentos_top10": [
@@ -731,6 +732,16 @@
         "unidade": "GAB IV - GNSJ",
         "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzOsy1kf2UC8fy-LxBA--5fayc5jYQkitH3Ez1qZj-Z9gUrAx0eU2FjlHJ9L5B6Ct4i5xS1J5hYyaV0AV3vWrhLn",
         "unidade_nome": "Gabinete de Assessoramento ao Diretor Gentil Nogueira de Sá Junior",
+        "restrito": false
+      },
+      {
+        "protocolo": "48500.034088/2026-04",
+        "tipo": "Leilão de Geração: Reserva de Capacidade",
+        "data": "23/11/2026",
+        "data_inclusao": "23/11/2026",
+        "unidade": "PROTOCOLO-GERAL",
+        "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?YB1bj4pxvZbgOeWl6NygJPf13NFWqpQzuLhByQFTEHrQOTgreYrnJgOTZqr7cLadNstx8ZOx3V52ZYaT-UbUeg,,",
+        "unidade_nome": "Protocolo-Geral",
         "restrito": false
       },
       {
@@ -781,16 +792,6 @@
         "unidade": "GAB IV - GNSJ",
         "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzP0lXMiAs14Nk76L4ss3moZlk_k3ZCS2OyR9LPGjFxC90mmTfq1A0ZRmpSEDdxOIH5NckZQv9vJHrX-oKt1evG1",
         "unidade_nome": "Gabinete de Assessoramento ao Diretor Gentil Nogueira de Sá Junior",
-        "restrito": false
-      },
-      {
-        "protocolo": "0512140",
-        "tipo": "Voto",
-        "data": "19/11/2026",
-        "data_inclusao": "19/11/2026",
-        "unidade": "GAB III - LLS",
-        "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzNwhhLTXjpnvyMmbzuF6rHaEnV6qBorJxjxP_7y4ffyEhwM5kdrY4vvnCGtQP0zlx_VTb6GZBwVWfUjgEnaEZF6",
-        "unidade_nome": "Gabinete de Assessoramento à Diretora Ludimila Lima da Silva",
         "restrito": false
       }
     ],
@@ -1287,7 +1288,8 @@
       "0509741",
       "0514117",
       "0516916",
-      "0514921"
+      "0514921",
+      "48500.034088/2026-04"
     ]
   },
   {
@@ -1338,7 +1340,7 @@
     "documento_count": 15,
     "processo": "48500.906080/2022-16",
     "tipo": "Regulação da Geração: Normatização",
-    "last_check_at": "2026-12-01T20:35:12.225438-03:00",
+    "last_check_at": "2026-12-04T14:59:42.850828-03:00",
     "last_andamentos_top10": [
       {
         "datahora": "22/05/2026 15:54",
@@ -1565,7 +1567,7 @@
     "documento_count": 31,
     "processo": "48500.902708/2024-76",
     "tipo": "Regulação da Geração: Tratativas sobre Programas e Contas Setoriais",
-    "last_check_at": "2026-12-01T20:35:14.638115-03:00",
+    "last_check_at": "2026-12-04T14:59:45.344329-03:00",
     "last_andamentos_top10": [
       {
         "datahora": "15/12/2025 18:59",
@@ -2057,7 +2059,7 @@
     "documento_count": 147,
     "processo": "48500.904885/2020-63",
     "tipo": "Regulação da Geração: Normatização",
-    "last_check_at": "2026-12-01T20:35:17.969967-03:00",
+    "last_check_at": "2026-12-04T14:59:48.765896-03:00",
     "last_andamentos_top10": [
       {
         "datahora": "24/11/2026 11:33",
@@ -2692,7 +2694,7 @@
     ],
     "andamento_count": 308,
     "documento_count": 238,
-    "last_check_at": "2026-12-01T20:35:21.933131-03:00",
+    "last_check_at": "2026-12-04T14:59:52.752142-03:00",
     "last_andamentos_top10": [
       {
         "datahora": "12/11/2026 10:55",
@@ -3131,6 +3133,8 @@
     "processo": "48500.906028/2021-89",
     "tipo": "Regulação da Distribuição: Normatização",
     "andamentos_seen": [
+      "383eed053228",
+      "1696ce2d12db",
       "f570b0ca1f17",
       "4e7150ce3982",
       "340acc5cdbe0",
@@ -3141,10 +3145,22 @@
       "dcb4758ee244",
       "b5dca3c13580"
     ],
-    "andamento_count": 9,
+    "andamento_count": 11,
     "documento_count": 10,
-    "last_check_at": "2026-12-01T20:35:24.659673-03:00",
+    "last_check_at": "2026-12-04T14:59:55.137492-03:00",
     "last_andamentos_top10": [
+      {
+        "datahora": "03/12/2026 15:46",
+        "unidade": "SMA",
+        "descricao": "Processo recebido na unidade",
+        "hash": "383eed053228"
+      },
+      {
+        "datahora": "03/12/2026 14:51",
+        "unidade": "SMA",
+        "descricao": "Processo remetido pela unidade GAB III - LLS",
+        "hash": "1696ce2d12db"
+      },
       {
         "datahora": "09/11/2026 11:24",
         "unidade": "GAB III - LLS",
@@ -3192,12 +3208,6 @@
         "unidade": "STD",
         "descricao": "Solicito a distribuição do seguinte processo na 44ª Sessão Pública Ordinária de Distribuição de Processos, de 9 novembro de 2026.",
         "hash": "dcb4758ee244"
-      },
-      {
-        "datahora": "11/12/2024 22:57",
-        "unidade": "STD",
-        "descricao": "Processo público gerado (autuado em 30/11/2021)",
-        "hash": "b5dca3c13580"
       }
     ],
     "last_documentos_top10": [
@@ -3324,6 +3334,7 @@
     "processo": "48500.900599/2019-95",
     "tipo": "Gestão Tarifária: Distribuição - Revisão Tarifária Extraordinária - RTE",
     "andamentos_seen": [
+      "4903b4401613",
       "8f4fd3f958c5",
       "6407b302259b",
       "f904a702b53a",
@@ -3388,10 +3399,16 @@
       "35940288b183",
       "45c4e81ed414"
     ],
-    "andamento_count": 63,
-    "documento_count": 72,
-    "last_check_at": "2026-12-01T20:35:27.257459-03:00",
+    "andamento_count": 64,
+    "documento_count": 74,
+    "last_check_at": "2026-12-04T14:59:57.852132-03:00",
     "last_andamentos_top10": [
+      {
+        "datahora": "03/12/2026 14:45",
+        "unidade": "GAB IV - GNSJ",
+        "descricao": "Processo 48500.035281/2026-54 anexado",
+        "hash": "4903b4401613"
+      },
       {
         "datahora": "26/11/2026 16:23",
         "unidade": "STR",
@@ -3445,15 +3462,29 @@
         "unidade": "GAB IV - GNSJ",
         "descricao": "Processo remetido pela unidade SGE -SORTEIO",
         "hash": "dcf11c743d75"
-      },
-      {
-        "datahora": "19/11/2026 11:23",
-        "unidade": "SGE -SORTEIO",
-        "descricao": "Processo recebido na unidade",
-        "hash": "8b85d3f984ab"
       }
     ],
     "last_documentos_top10": [
+      {
+        "protocolo": "0522910",
+        "tipo": "Planilha",
+        "data": "04/12/2026",
+        "data_inclusao": "04/12/2026",
+        "unidade": "GAB IV - GNSJ",
+        "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzNc4WYE-UCN2g7cO74teH4pjKONshjSylV-5cZApgL8L2_aF3rPeYbkhhzrjz6s0Wq2bQvZi_17_YEPg8Brkv2j",
+        "unidade_nome": "Gabinete de Assessoramento ao Diretor Gentil Nogueira de Sá Junior",
+        "restrito": false
+      },
+      {
+        "protocolo": "48500.035281/2026-54",
+        "tipo": "Processo Decisório: Reuniões Deliberativas da Diretoria",
+        "data": "03/12/2026",
+        "data_inclusao": "03/12/2026",
+        "unidade": "PROTOCOLO-GERAL",
+        "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?YB1bj4pxvZbgOeWl6NygJPf13NFWqpQzuLhByQFTEHokgSxtEgLcYV6RNjXFsZUswpR4cNfYWgnuNVL3D625wQ,,",
+        "unidade_nome": "Protocolo-Geral",
+        "restrito": false
+      },
       {
         "protocolo": "0516360",
         "tipo": "Anexo",
@@ -3533,26 +3564,6 @@
         "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzOAyV1qL3AS_FyHoOdyS_SdXtJKmJrid9D-znnnBwDak7DOiBjd_ZlPVzhrswhniAiyTw0X3iQdRHMkTy0zis45",
         "unidade_nome": "Superintendência de Gestão Tarifária e Regulação Econômica",
         "restrito": false
-      },
-      {
-        "protocolo": "0513968",
-        "tipo": "Anexo",
-        "data": "24/11/2026",
-        "data_inclusao": "24/11/2026",
-        "unidade": "STR",
-        "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzO6aHBRa3tJQJ29k6CzF8jnnUKq1UNeRuMPgA6wWYCh0abtDGDw-HagB_BfPcffscl9mdyipD7Iz0i0sjg4zLHs",
-        "unidade_nome": "Superintendência de Gestão Tarifária e Regulação Econômica",
-        "restrito": false
-      },
-      {
-        "protocolo": "0513970",
-        "tipo": "Planilha",
-        "data": "24/11/2026",
-        "data_inclusao": "24/11/2026",
-        "unidade": "STR",
-        "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzPoUPOcT2b4c3g9C7KRIVfqmNyw99L5-1TcQteJMnYGnQnsfnfFLJx_rNU9-hUTQdN8bBpFd4p2-4wIjnm8e9eS",
-        "unidade_nome": "Superintendência de Gestão Tarifária e Regulação Econômica",
-        "restrito": false
       }
     ],
     "documentos_protocolos": [
@@ -3627,7 +3638,9 @@
       "0515518",
       "0515520",
       "0516360",
-      "0516357"
+      "0516357",
+      "48500.035281/2026-54",
+      "0522910"
     ]
   },
   {

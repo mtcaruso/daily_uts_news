@@ -44,6 +44,16 @@
     "restrito": false
    },
    {
+    "protocolo": "48500.034088/2026-04",
+    "tipo": "Leilão de Geração: Reserva de Capacidade",
+    "data": "23/11/2026",
+    "data_inclusao": "23/11/2026",
+    "unidade": "PROTOCOLO-GERAL",
+    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?YB1bj4pxvZbgOeWl6NygJPf13NFWqpQzuLhByQFTEHrQOTgreYrnJgOTZqr7cLadNstx8ZOx3V52ZYaT-UbUeg,,",
+    "unidade_nome": "Protocolo-Geral",
+    "restrito": false
+   },
+   {
     "protocolo": "0512254",
     "tipo": "Recibo",
     "data": "13/11/2026",
@@ -4935,6 +4945,12 @@
    }
   ],
   "andamentos": [
+   {
+    "datahora": "02/12/2026 09:06",
+    "unidade": "GAB IV - GNSJ",
+    "descricao": "Processo 48500.034088/2026-04 anexado",
+    "hash": "3ead58fc877d"
+   },
    {
     "datahora": "26/11/2026 11:59",
     "unidade": "CPL",
@@ -17036,6 +17052,18 @@
   ],
   "andamentos": [
    {
+    "datahora": "03/12/2026 15:46",
+    "unidade": "SMA",
+    "descricao": "Processo recebido na unidade",
+    "hash": "383eed053228"
+   },
+   {
+    "datahora": "03/12/2026 14:51",
+    "unidade": "SMA",
+    "descricao": "Processo remetido pela unidade GAB III - LLS",
+    "hash": "1696ce2d12db"
+   },
+   {
     "datahora": "09/11/2026 11:24",
     "unidade": "GAB III - LLS",
     "descricao": "Processo recebido na unidade",
@@ -17095,6 +17123,26 @@
   "processo": "48500.900599/2019-95",
   "tipo": "Gestão Tarifária: Distribuição - Revisão Tarifária Extraordinária - RTE",
   "documentos": [
+   {
+    "protocolo": "0522910",
+    "tipo": "Planilha",
+    "data": "04/12/2026",
+    "data_inclusao": "04/12/2026",
+    "unidade": "GAB IV - GNSJ",
+    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzNc4WYE-UCN2g7cO74teH4pjKONshjSylV-5cZApgL8L2_aF3rPeYbkhhzrjz6s0Wq2bQvZi_17_YEPg8Brkv2j",
+    "unidade_nome": "Gabinete de Assessoramento ao Diretor Gentil Nogueira de Sá Junior",
+    "restrito": false
+   },
+   {
+    "protocolo": "48500.035281/2026-54",
+    "tipo": "Processo Decisório: Reuniões Deliberativas da Diretoria",
+    "data": "03/12/2026",
+    "data_inclusao": "03/12/2026",
+    "unidade": "PROTOCOLO-GERAL",
+    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?YB1bj4pxvZbgOeWl6NygJPf13NFWqpQzuLhByQFTEHokgSxtEgLcYV6RNjXFsZUswpR4cNfYWgnuNVL3D625wQ,,",
+    "unidade_nome": "Protocolo-Geral",
+    "restrito": false
+   },
    {
     "protocolo": "0516360",
     "tipo": "Anexo",
@@ -17817,6 +17865,12 @@
    }
   ],
   "andamentos": [
+   {
+    "datahora": "03/12/2026 14:45",
+    "unidade": "GAB IV - GNSJ",
+    "descricao": "Processo 48500.035281/2026-54 anexado",
+    "hash": "4903b4401613"
+   },
    {
     "datahora": "26/11/2026 16:23",
     "unidade": "STR",
