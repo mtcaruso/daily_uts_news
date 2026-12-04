@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T12:13:44.430698-03:00",
+  "last_updated": "2026-12-04T13:16:27.310025-03:00",
   "items": {
     "portarias_portaria-mme-n-1-2026": {
       "category": "portarias",
@@ -5924,6 +5924,76 @@
       "summarized_at": null,
       "notified_at": "2026-12-01T08:04:59.444091-03:00",
       "error": "summarize_failed_or_skipped"
+    },
+    "portarias_portaria-gm-mme-n-126-2026": {
+      "category": "portarias",
+      "label": "Portaria MME",
+      "slug": "portaria-gm-mme-n-126-2026",
+      "title": "Portaria GM/MME nº 126/2026",
+      "url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-gm-mme-n-126-2026.pdf/view",
+      "pdf_url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-gm-mme-n-126-2026.pdf",
+      "date_modified": "04/12/2026",
+      "ementa": "Nomeia JODSON SOUSA MOREIRA DE OLIVEIRA, CPF: ***.610.541-**, para exercer o Cargo Comissionado Executivo de Chefe da Divisão de Governança e Apoio a Projetos do Departamento de Eletromobilidade, da Secretaria Nacional de Transição Energética e Planejamento, código CCE 1.08.",
+      "summary": "Nomeia **JODSON SOUSA MOREIRA DE OLIVEIRA** para Chefe da Divisão de Governança e Apoio a Projetos do Departamento de Eletromobilidade.",
+      "added_at": "2026-12-04T13:15:55.318626-03:00",
+      "summarized_at": "2026-12-04T13:16:06.846819-03:00",
+      "notify_skipped": "pessoal"
+    },
+    "portarias_portaria-gm-mme-n-127-2026": {
+      "category": "portarias",
+      "label": "Portaria MME",
+      "slug": "portaria-gm-mme-n-127-2026",
+      "title": "Portaria GM/MME nº 127/2026",
+      "url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-gm-mme-n-127-2026.pdf/view",
+      "pdf_url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-gm-mme-n-127-2026.pdf",
+      "date_modified": "04/12/2026",
+      "ementa": "Dispensa CLEIRE DE CÁSSIA ARAÚJO, matrícula SIAPE nº 3309104, do encargo de substituta eventual do Chefe da Divisão de Pagamento da Coordenação de Administração de Pessoas, da Coordenação-Geral de Gestão de Pessoas, da Subsecretaria de Planejamento, Orçamento e Administração, da Secretaria-Executiva, código CCE 1.07, a partir de 15 de outubro de 2026.",
+      "summary": "Dispensa **CLEIRE DE CÁSSIA ARAÚJO** do encargo de substituta eventual do Chefe da Divisão de Pagamento — a partir de **15/10/2026**.",
+      "added_at": "2026-12-04T13:15:55.318626-03:00",
+      "summarized_at": "2026-12-04T13:16:11.741330-03:00",
+      "notify_skipped": "pessoal"
+    },
+    "portarias_portaria-gm-mme-n-128-2026": {
+      "category": "portarias",
+      "label": "Portaria MME",
+      "slug": "portaria-gm-mme-n-128-2026",
+      "title": "Portaria GM/MME nº 128/2026",
+      "url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-gm-mme-n-128-2026.pdf/view",
+      "pdf_url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-gm-mme-n-128-2026.pdf",
+      "date_modified": "04/12/2026",
+      "ementa": "Designa em caráter excepcional, PABLO CARLOS MELO DA COSTA, matrícula SIAPE nº 1553590, para exercer o encargo de substituto eventual do Chefe da Divisão de Pagamento da Coordenação de Administração de Pessoas, da Coordenação-Geral de Gestão de Pessoas, da Subsecretaria de Planejamento, Orçamento e Administração, da Secretaria-Executiva, código CCE 1.07, em razão do cargo encontrar-se vago e da inexistência de substituto eventual.",
+      "summary": "Designa **PABLO CARLOS MELO DA COSTA** como substituto eventual do Chefe da Divisão de Pagamento. O encargo é em caráter excepcional, com código CCE **1.07**.",
+      "added_at": "2026-12-04T13:15:55.318626-03:00",
+      "summarized_at": "2026-12-04T13:16:16.629217-03:00",
+      "notify_skipped": "pessoal"
+    },
+    "portarias_portaria-gm-mme-n-129-2026": {
+      "category": "portarias",
+      "label": "Portaria MME",
+      "slug": "portaria-gm-mme-n-129-2026",
+      "title": "Portaria GM/MME nº 129/2026",
+      "url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-gm-mme-n-129-2026.pdf/view",
+      "pdf_url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-gm-mme-n-129-2026.pdf",
+      "date_modified": "04/12/2026",
+      "ementa": "Designa PRISCILA DOS REIS MARQUES, matrícula SIAPE 1538851, para exercer o encargo de substituta do Chefe do Serviço de Atenção à Saúde do Servidor da Divisão de Saúde e Qualidade de Vida no Trabalho, da Coordenação de Desenvolvimento, Saúde e Desempenho, da Coordenação-Geral de Gestão de Pessoas, da Subsecretaria de Planejamento, Orçamento e Administração, da Secretaria-Executiva, código FCE 1.05, nos afastamentos, impedimentos legais ou regulamentares do titular e na vacância da função.",
+      "summary": "Designa **PRISCILA DOS REIS MARQUES** para substituir o Chefe do Serviço de Atenção à Saúde do Servidor. A substituição ocorrerá em casos de afastamento, impedimento ou vacância do titular.",
+      "added_at": "2026-12-04T13:15:55.318626-03:00",
+      "summarized_at": "2026-12-04T13:16:21.950020-03:00",
+      "notify_skipped": "pessoal"
+    },
+    "portarias_portaria-mme-n-184-2026": {
+      "category": "portarias",
+      "label": "Portaria MME",
+      "slug": "portaria-mme-n-184-2026",
+      "title": "Portaria MME nº 184/2026",
+      "url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-mme-n-184-2026.pdf/view",
+      "pdf_url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-mme-n-184-2026.pdf",
+      "date_modified": "04/12/2026",
+      "ementa": "Designa em caráter excepcional, KELLY DOS SANTOS PENGA, matrícula SIAPE nº 1018375, para exercer, no período de 7 a 16 de dezembro de 2026, o encargo de substituta eventual do Coordenador-Geral de Recursos Hídricos do Departamento de Desempenho da Operação do Sistema Elétrico, da Secretaria Nacional de Energia Elétrica, código FCE 1.13, em razão da função encontrar-se vaga e dos impedimentos legais ou regulamentares do substituto eventual.",
+      "summary": "Designa **KELLY DOS SANTOS PENGA** como substituta eventual do Coordenador-Geral de Recursos Hídricos, no período de **7 a 16 de dezembro de 2026**.",
+      "added_at": "2026-12-04T13:15:55.318626-03:00",
+      "summarized_at": "2026-12-04T13:16:26.807211-03:00",
+      "notify_skipped": "pessoal"
     }
   },
   "first_run_done": true
