@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T13:28:25.892502-03:00",
+  "last_updated": "2026-12-04T06:09:29.017831-03:00",
   "items": {
     "noticia_2026_aneel-divulga-plano-de-desenvolvimento-da-distribuicao-2013-pdd-2026": {
       "type": "noticia",
@@ -2303,6 +2303,14 @@
       "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/consulta-publica-propoe-aprimorar-o-banco-de-precos-de-referencia-da-aneel",
       "summary": "A **ANEEL** abriu Consulta Pública (**CP045/2026**) para aprimorar o Banco de Preços de Referência (BPR), usado em processos de autorização, licitação e revisão tarifária de **transmissoras de energia elétrica**. As contribuições podem ser enviadas de **3 de dezembro de 2026 a 28 de fevereiro de 2027**.",
       "added_at": "2026-12-03T13:28:25.392245-03:00"
+    },
+    "noticia_2026_nota-a-imprensa-leilao-de-reserva-de-capacidade-para-armazenamento-de-energia-do-dia-2-12": {
+      "type": "noticia",
+      "title": "Nota à imprensa - Leilão de Reserva de Capacidade para armazenamento de energia do dia 2/12",
+      "date": "03/12/2026",
+      "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/nota-a-imprensa-leilao-de-reserva-de-capacidade-para-armazenamento-de-energia-do-dia-2-12",
+      "summary": "A **ANEEL** anunciou que os vencedores do Leilão de Reserva de Capacidade para armazenamento de energia (LRCAP 2026), realizado em **02 de dezembro de 2026**, estão na fase de Habilitação. O resultado final, com a análise da capacidade jurídica, econômico-financeira e técnica das empresas, será divulgado em **8 de março de 2027**.",
+      "added_at": "2026-12-04T06:09:28.517574-03:00"
     }
   }
 }
