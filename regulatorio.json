@@ -1,22 +1,22 @@
 {
- "gerado_em": "2026-12-04T15:13:03-03:00",
+ "gerado_em": "2026-12-04T15:46:32-03:00",
  "fontes": {
   "ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-04T15:13:03-03:00",
-   "listagem_pc": "2026-12-04T14:59:36.442367-03:00"
+   "lido_em": "2026-12-04T15:46:32-03:00",
+   "listagem_pc": "2026-12-04T15:29:26.541677-03:00"
   },
   "MME": {
    "ok": true,
-   "lido_em": "2026-12-04T15:13:03-03:00"
+   "lido_em": "2026-12-04T15:46:32-03:00"
   },
   "ARSESP": {
    "ok": true,
-   "lido_em": "2026-12-04T15:13:03-03:00"
+   "lido_em": "2026-12-04T15:46:32-03:00"
   },
   "ARSAE": {
    "ok": true,
-   "lido_em": "2026-12-04T15:13:03-03:00"
+   "lido_em": "2026-12-04T15:46:32-03:00"
   },
   "Pauta ANEEL": {
    "ok": false,
@@ -26,11 +26,11 @@
   },
   "SEI": {
    "ok": true,
-   "lido_em": "2026-12-04T14:59:57.852132-03:00"
+   "lido_em": "2026-12-04T15:29:49.073912-03:00"
   },
   "Projetos MME": {
    "ok": true,
-   "lido_em": "2026-12-04T15:13:03-03:00"
+   "lido_em": "2026-12-04T15:46:32-03:00"
   },
   "TCU": {
    "ok": true,
@@ -675,6 +675,64 @@
      "final": false
     }
    ]
+  },
+  {
+   "id": "arsae-cp-75",
+   "orgao": "ARSAE",
+   "tipo": "Consulta e Audiência Pública",
+   "sigla": "CP",
+   "numero": "75/2026",
+   "ano": 2026,
+   "tema": "Regulamentação dos procedimentos de apuração, fixação e recolhimento da TFAS para o exercício de 2027",
+   "inicio": null,
+   "fim": null,
+   "situacao": "em andamento",
+   "setor": "saneamento",
+   "link": "https://www.arsae.mg.gov.br/consultas-publicas-2026/#CP75",
+   "docs": [
+    {
+     "k": "arsaeac9a9314f9",
+     "t": "Nota Técnica – Proposta Inicial TFAS (ARSAE/GPGF)",
+     "u": "https://www.arsae.mg.gov.br/wp-content/uploads/2026/09/SEI_138410803_Nota_Tecnica_Proposta_inicial___TFAS.pdf",
+     "final": false
+    },
+    {
+     "k": "arsae5baf36a990",
+     "t": "Minuta de Resolução para regulamentação da TFAS",
+     "u": "https://www.arsae.mg.gov.br/wp-content/uploads/2026/09/SEI_154970038_Minuta_XX_.pdf",
+     "final": false
+    },
+    {
+     "k": "arsae598c52301a",
+     "t": "Nota Técnica nº 6/2026 (ARSAE/GPGF)",
+     "u": "https://www.arsae.mg.gov.br/wp-content/uploads/2026/09/SEI_155089292_Nota_Tecnica_6.pdf",
+     "final": false
+    },
+    {
+     "k": "arsae4b8120d355",
+     "t": "Aviso de realização da Consulta Pública nº 75/2026",
+     "u": "https://www.arsae.mg.gov.br/wp-content/uploads/2026/09/SEI_155046771_Aviso_82.pdf",
+     "final": false
+    },
+    {
+     "k": "arsaedecddf4d09",
+     "t": "Regulamento da Consulta Pública nº 75/2026",
+     "u": "https://www.arsae.mg.gov.br/wp-content/uploads/2026/09/SEI_155139819_Regulamento___Consulta_Publica_n__75_2026.pdf",
+     "final": false
+    },
+    {
+     "k": "arsae3c1f16d41b",
+     "t": "Publicação do aviso da Consulta Pública nº 75/2026 no Jornal Minas Gerais",
+     "u": "https://www.arsae.mg.gov.br/wp-content/uploads/2026/09/jornal.indd_.pdf",
+     "final": false
+    },
+    {
+     "k": "arsae2f36be1038",
+     "t": "Formulário para recebimento de contribuições",
+     "u": "https://www.arsae.mg.gov.br/wp-content/uploads/2026/09/10.-Formulario-para-recebimento-de-contribuicoes.docx",
+     "final": false
+    }
+   ]
   }
  ],
  "processos": [
@@ -684,7 +742,7 @@
    "numero": "48500.032821/2025-67",
    "tipo": "Leilão de Geração: Reserva de Capacidade",
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?wt7h6hFBI_9S3DJjGLl0dpQiiSEQL4RcICP821UP_Zu3te9Mz8pMgdSFPXZPRHsDc8jMQ17erGYJfOcrc-boqx36eC8gk5R8M9ege_5_uteiv5bhHCUJRjHAMcTv0Bn_",
-   "lido_em": "2026-12-04T14:59:40.428447-03:00",
+   "lido_em": "2026-12-04T15:29:30.839756-03:00",
    "documentos": [
     {
      "data": "2026-11-27",
@@ -961,7 +1019,7 @@
    "numero": "48500.906080/2022-16",
    "tipo": "Regulação da Geração: Normatização",
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?0TxMIY7suxqYeS0_-bnQRzBgPmJAHdOAenqaRd0Bw6N_JHI13VRarriyPP9VduBLW_dPwMCTHY8Ir2IGWKTLaMN8JVK-1-UHcPawEitVkiuoC9E-UYoeXKJRnr7olPMl",
-   "lido_em": "2026-12-04T14:59:42.850828-03:00",
+   "lido_em": "2026-12-04T15:29:33.357995-03:00",
    "documentos": [
     {
      "data": "2025-04-17",
@@ -1184,7 +1242,7 @@
    "numero": "48500.902708/2024-76",
    "tipo": "Regulação da Geração: Tratativas sobre Programas e Contas Setoriais",
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?z3-naSmpl6_63qczD0vsEegOjw-LCorm020SWqclP62HKAZ52m_NOA3XovV2mCyVF59RvlCdEV6BmAE9PzKZ4gs20sfR2gPdfywmn7_Dcd203eFbMe5fksCoDMrWWXQs",
-   "lido_em": "2026-12-04T14:59:45.344329-03:00",
+   "lido_em": "2026-12-04T15:29:35.910562-03:00",
    "documentos": [
     {
      "data": "2025-12-09",
@@ -1389,7 +1447,7 @@
    "numero": "48500.904885/2020-63",
    "tipo": "Regulação da Geração: Normatização",
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?z3-naSmpl6_63qczD0vsEegOjw-LCorm020SWqclP62HKAZ52m_NOA3XovV2mCyVF59RvlCdEV6BmAE9PzKZ4qCnRIGB4NqjaOt7Lc-WVtAaTTMdlrs4ML5ibbixneIs",
-   "lido_em": "2026-12-04T14:59:48.765896-03:00",
+   "lido_em": "2026-12-04T15:29:39.531190-03:00",
    "documentos": [
     {
      "data": "2026-12-01",
@@ -1666,7 +1724,7 @@
    "numero": "48500.900375/2019-83",
    "tipo": "Participação Pública: Consulta Pública",
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?z3-naSmpl6_63qczD0vsEegOjw-LCorm020SWqclP62HKAZ52m_NOA3XovV2mCyVF59RvlCdEV6BmAE9PzKZ4jrRCBX9KJd_Tc-8HyV58im8HRB2Hv-NnlX3gLH-XUWs",
-   "lido_em": "2026-12-04T14:59:52.752142-03:00",
+   "lido_em": "2026-12-04T15:29:43.873634-03:00",
    "documentos": [
     {
      "data": "2026-10-26",
@@ -2105,7 +2163,7 @@
    "numero": "48500.906028/2021-89",
    "tipo": "Regulação da Distribuição: Normatização",
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?0TxMIY7suxqYeS0_-bnQRzBgPmJAHdOAenqaRd0Bw6N_JHI13VRarriyPP9VduBLW_dPwMCTHY8Ir2IGWKTLaN6NHXuybNjmzn1mz8xjJSyHR82t8tMUza3olNQUCsE9",
-   "lido_em": "2026-12-04T14:59:55.137492-03:00",
+   "lido_em": "2026-12-04T15:29:46.345052-03:00",
    "documentos": [
     {
      "data": "2026-11-09",
@@ -2291,7 +2349,7 @@
    "numero": "48500.900599/2019-95",
    "tipo": "Gestão Tarifária: Distribuição - Revisão Tarifária Extraordinária - RTE",
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?0TxMIY7suxqYeS0_-bnQRzBgPmJAHdOAenqaRd0Bw6N_JHI13VRarriyPP9VduBLW_dPwMCTHY8Ir2IGWKTLaPCpQ_Wr8Tb55r3U3cZ2Bj0SN_mEwLi9QuIM2TEhkL08",
-   "lido_em": "2026-12-04T14:59:57.852132-03:00",
+   "lido_em": "2026-12-04T15:29:49.073912-03:00",
    "documentos": [
     {
      "data": "2026-12-04",
@@ -2606,6 +2664,19 @@
  ],
  "pauta_aberturas": [],
  "eventos": [
+  {
+   "uid": "4c573a5d202a",
+   "dia": "2026-12-04",
+   "hora": "15:46",
+   "orgao": "ARSAE",
+   "tipo": "aberta",
+   "titulo": "CP 75/2026 aberta",
+   "detalhe": "Regulamentação dos procedimentos de apuração, fixação e recolhimento da TFAS para o exercício de 2027",
+   "link": "https://www.arsae.mg.gov.br/consultas-publicas-2026/#CP75",
+   "ref": "arsae-cp-75",
+   "detectado": true,
+   "visto_em": "2026-12-04T15:46:32-03:00"
+  },
   {
    "uid": "e6d849b2f296",
    "dia": "2026-12-04",
