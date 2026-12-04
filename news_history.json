@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T17:04:11.013622-03:00",
+  "last_updated": "2026-12-04T17:29:25.309149-03:00",
   "items": {
     "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUVZkRGpZQmR0NG9pUlYtNmFDVFhmT0lLS0l3ZXNEcEZiRTNucHVzNkotS1VpSWZMdUVlTDFIMlZoMlVKU0YxYlFCUU1ZTU9oTG5DTktBZDd0RkdXTTVoLWZYRkh1dlZUX3pGRjZyV19YT2M2Z3BHTXlHNzA5SDQzQWxLZ2tqOEF6Y2JoZEprTE4xQkt1Q29yTVFqY3NtaFRYR1lBYTNDeHlOa2NLcWdJOHBhbDd5X1lJVWY0Wmpmd0hvZ0JEbGtWWkdXcmN2VXd5YkNVbQ?oc=5": {
       "title": "Jetour confirma T0, seu primeiro elétrico no Brasil, e estuda trazer novo modelo em 2028 - Estadão",
@@ -7587,7 +7587,7 @@
       "source": "",
       "added_at": "2026-12-04T11:35:12.561991-03:00",
       "error": "no_article",
-      "attempts": 1
+      "attempts": 2
     },
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTFBzVUhHME1IVzBPVWNuN1kzQVFLYnI1eURCQTVSNktEblNlTHBDbDNSNVM4Mnd2aXpCM2UtNi1CNFhTbHdGUlIyUWFGSm1ya0hGU3Y2ZVVtZUg4RVpJSU9vVmRRS290ZFJFXzBJS3Q2N1ZiT2I0X2dVRUNQeFZVNnlDYlVFdVBqUnRfSm84N0MwenE3RERhZ3F4eFFYRVpuc3RUeDZPTXZGdFpPR0x4ODNFZ1k?oc=5": {
       "title": "Sistemática da 1ª Temporada de Acesso de 2027 – Consulta Externa - CanalEnergia",
@@ -7786,6 +7786,30 @@
       "summary": "O artigo discute as mudanças nos subsídios do setor elétrico a partir de 2027, relacionadas ao teto da CDE (Conta de Desenvolvimento Energético) e ao Encargo Complementar de Recursos. A CDE se consolidou como principal fonte de subsídios nas últimas duas décadas.",
       "source": "",
       "added_at": "2026-12-04T17:04:10.985568-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPLWFuTzd4alZ6ZzVEZFhZQWJ2Z21BdHc3YXhlZFBvVHg5Z0FvaGVDRWlTbDZYcDUwa1BWUmFxdjQwX2djZ2JmTE9UTmhQdm1TMmdPNXFFUVlmMDhudW5BM2FqTFZEMXJuSHd4aWV4ZjU3NWJQYXRKaGVSLUg3SHlhV0psczFvTlJTRjAxM2FCRmRuYndvUXNmTWFiOHFXb0xCUFFyNWFvRl91SWpGdXJhMmJYQmhSd28wRmliTVpQX1o4ejdfaGN5TnU3Wm04Mnl1MkFzaHF3c1RobUUtVjVJeGpsLXFBWEoxM21jeE1sZElEeFVXWEE?oc=5": {
+      "title": "Brava Energia chega ao fundo do poço na Bolsa por problemas que vão além da produção de petróleo - Estadão",
+      "summary": null,
+      "source": "",
+      "added_at": "2026-12-04T17:29:15.941545-03:00",
+      "error": "no_article",
+      "attempts": 1
+    },
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZlo4NlZvdGRpenRORGZmVFZVaGtZamFGbk9HNTFqNzBEYkx0QVdfZDhnOU5lVThmdkdEMWFOWW5hOHVJdjdqQ004dHlEQmg3cGdiWUtOTlVzaW5yamlvY1k5Z2pIUFJha09UMzQ0blNIOEZzQUk4U1dJR3RYZG03aGUwckttd1RsUy1TaVk5LXZOZ19GMjBLVmpzT3ZOc0w3TnpodkxFdklUX28zN0hsbQ?oc=5": {
+      "title": "Lula escolhe Rui Costa para comandar Ministério de Minas e Energia - Estadão",
+      "summary": null,
+      "source": "",
+      "added_at": "2026-12-04T17:29:20.894293-03:00",
+      "error": "no_article",
+      "attempts": 1
+    },
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWXFLNVQ0dWQzZXFjZDctQ20yWExtVWFETGN3N0RZZWIyTVduYXRfbWhIYUY4a3dDYUl4M3hETy1nRWZZQ0tFQmxVczVTVFYxZHlYWGM2R2tLR1NIZGVPa1ZiNjRxX0pteV9HVkdqb1VKVFFVN1J0NHl3OGF1XzlWTDA2YnFBdUNqaF9yY3JHblhta1REOXQzVzFmMFVJZnFOa1puNjNVV1nSAa4BQVVfeXFMT0RnSFdVY1JBTlc3YnFoUDFFT0Vsa2dPOVBha1lVM216eEM2OFBPRUI0N1ZHSEdnWEowcjZJS1RDWDZ3RmQ2MU80a0xNanBzMEl0WllZWDZ0T1dFbVlDVEtXemRWUlYzcy1BVjV4dDhYRHRnLVV4Vm9HcnAxLUltWmJBZnZxOXNXaUZaQVNNZFAtVHZHa1ZfaTdtaDZTeksxbkR2UzJyZUlPQXE3RDZR?oc=5": {
+      "title": "Segundo leilão de baterias seleciona 24 projetos e viabiliza R$ 5,5 bilhões em investimentos - Estadão",
+      "summary": "‘A gente precisa usar nossa energia limpa como base para uma nova indústria', diz Presidente do CEBD Marina acredita que bioeconomia, biodiversidade e inclusão social, que permeia produção devem ser incluídos no valor final dos créditos de carbono exportados. Crédito: Imagem: Léo Souza Gerando resumo O segundo leilão para a contratação de sistemas de armazenamento por baterias do País, realizado…",
+      "source": "",
+      "added_at": "2026-12-04T17:29:25.297757-03:00",
+      "summary_source": "extractive",
+      "reresume_attempts": 1
     }
   }
 }
