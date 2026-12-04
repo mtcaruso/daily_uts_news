@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T08:31:58.464058-03:00",
+  "last_updated": "2026-12-04T09:02:29.227655-03:00",
   "items": {
     "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRzYwQnFobjVjc1pWRU9RVDh4VnE0eVZveXo1N0lGVUIxTGtYWFV1bENSaHB5MEdndkVweEsxdTZSLXlEU2ctOVZ5RFpDejNhSDBQNGhVWWRPbVVLZEp6N3VHb0dJR3lXdFBLcVRZTVB0ZlFyTlIzQmkzVkFxaFdBbGFzdjl4dU0xOGM4RA?oc=5": {
       "title": "Carro elétrico, Tarsila do Amaral e genética: professores comentam o que caiu no 2º dia do Enem - Estadão",
@@ -7417,7 +7417,7 @@
       "source": "",
       "added_at": "2026-12-04T07:00:26.749421-03:00",
       "error": "no_article",
-      "attempts": 3
+      "attempts": 4
     },
     "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZ0hZdzlYT2FTdFYwZkVJYXpRVHpRSzd5a3cxREQ3a0VFbEVqbUZIdWxrM2c0aDNwLVgxamd4dE5LMXlNQWtwUG1La2RxSk5yWkZMNXl5YldzTDBMUXNfZFNMNFVyVnptQm1BdTlwMzhMdWUtMF9jN1BPa0ZFdVhWRlc5SWZSRFVZbjBDd1pUeVdObHRfODlXZkpnbjhFUlNza3Nuc09kdEtudDNPT2E0Z29QTTBHQkE?oc=5": {
       "title": "BYD Dolphin ou Chevrolet Joy EV: qual carro elétrico vale mais a pena? - Estadão",
@@ -7425,7 +7425,7 @@
       "source": "",
       "added_at": "2026-12-04T07:00:28.542730-03:00",
       "error": "no_article",
-      "attempts": 3
+      "attempts": 4
     },
     "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdm96dHdNckh5Z0hINENDZXpIZ1Q0c3ZRUzBoQW1Nc05MN05IdW9qdTB2VmJRb29kMU9GX3hsVVppT0syQ21hZENjLTUwLWtYVU9YNDdPLWxPcFpUOUsydi1EMi1oc3d5UUc3RU9Na2pydHF6RlQ3S1ZUSnczY25jWWlBM2hPUm55MExLdGVFejdrVXhrS1A0dS1RRVhUbWQwNmllWElhaFR4ckZiWG5JNk9vMU9uVzJfNmd2LUlMak5YYTJuaWxvakZR?oc=5": {
       "title": "Apesar de problemas em SP, Enel deve ter contrato renovado no RJ - Valor Econômico",
@@ -7492,6 +7492,12 @@
       "summary": "A **Engie Brasil Energia** arrematou contratos em leilão de baterias com capacidade total de **300 MW**, somando receita fixa anual de **R$ 263,7 milhões**. Os projetos Juazeiro (**120 MW**) e Campo Largo (**180 MW**) terão suprimento de potência por 15 anos a partir de agosto de 2028.",
       "source": "",
       "added_at": "2026-12-04T08:31:58.457021-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSjhqRGdTR1B3eUpCdUdfeFRCX01pd2pMajBfcXBLVDdNdGkwbVpxcEpaSHZEQnZYdVp1UEttTXNrTFJhcEZ1UW1RN1dHZkZjUEdTQkthQThlWjRuQmRCQ2t0MzlUU0RoaEoyU3pQcjJjWkZTTVNIa0tfRHdXOWpkQVdlYWkzRHpDNDJBSFFCTXhvYzBBWDdHUWpmSDB4RzhxWElfLTdKNmQ1V3lydHBlTnFWbHdTRXdhcTNvZEFiNnpUUjRESnp0ajBOdmh6SFROMkHSAeABQVVfeXFMT3hqSFk5VFRDVERQaDZRdGZxRUlkNWZxMzFreHNhMHFKOVYxN2MwWC14X0tQdXJDZDVlaV9Qd29Fek1Nd1o4ZDFWU09fcjVmRTNkZ2JuNnF6NGNTWHFQRU05czRiMlRObWJVb2ltbE1LRnN6dWxVTWdBV0NHVFFtYlB0OUlVdFl2NzEyYVdJYWMxQ3ZmbXlTUEdRY0VfYko4ZDkxaEhfby1nZV9uR25SZnRiQ1ZsOXJnZFEwODVyVkVXTzI0U241clVrdUtFaXQ5TXI2cG1KOEZHZ01XbUJUNVc?oc=5": {
+      "title": "Governo faz novo leilão de baterias para projetos sem exigência de conteúdo local - Valor Econômico",
+      "summary": "A **Aneel** realizou um novo leilão de baterias para sistemas de armazenamento de energia, sem exigência de conteúdo local. O leilão visa contratar sistemas com capacidade de operar por 4 horas, com início previsto para agosto de 2028 e contratos de 15 anos. O preço-teto foi de **R$ 1,58 milhão/MW/ano**, e um leilão anterior contratou 2,2 GW a um deságio de 53,58%, com empresas como **Engie** e **Enerwatt** entre os vencedores.",
+      "source": "",
+      "added_at": "2026-12-04T09:02:29.220839-03:00"
     }
   }
 }
