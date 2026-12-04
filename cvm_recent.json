@@ -1,6 +1,42 @@
 {
-  "last_updated": "2026-12-04T18:01:06.312175-03:00",
+  "last_updated": "2026-12-04T18:30:40.083984-03:00",
   "items": [
+    {
+      "cnpj_short": "01944-5",
+      "empresa_nome": "CIA SANEAMENTO DE MINAS GERAIS-COPASA MG",
+      "categoria": "Reunião da Administração",
+      "tipo": "Conselho de Administração",
+      "especie": "Encerramento de designação interina e eleição de Diretor Estatuário sem designação específica, para exercer a gestão da Diretoria de EngenhariaAta",
+      "data_referencia": "20261125 25/11/2026 09:00",
+      "data_entrega": "20261204 04/12/2026 18:06",
+      "status": "Ativo",
+      "versao": "1",
+      "modalidade": "AP",
+      "assunto": "Encerramento de designação interina e eleição de Diretor Estatuário sem designação específica, para exercer a gestão da Diretoria de Engenharia",
+      "protocolo": "1597132",
+      "link_pdf": "https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1597132",
+      "empresa_label": "Copasa",
+      "codigo_cvm": "19445",
+      "first_seen": "2026-12-04T18:30:38.563287"
+    },
+    {
+      "cnpj_short": "02149-0",
+      "empresa_nome": "ALUPAR INVESTIMENTO S/A",
+      "categoria": "Fato Relevante",
+      "tipo": "-",
+      "especie": "Vitória de projeto no Leilão Aneel 06/2026 -",
+      "data_referencia": "20261204 04/12/2026",
+      "data_entrega": "20261204 04/12/2026 18:01",
+      "status": "Ativo",
+      "versao": "1",
+      "modalidade": "AP",
+      "assunto": "Vitória de projeto no Leilão Aneel 06/2026",
+      "protocolo": "1597121",
+      "link_pdf": "https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1597121",
+      "empresa_label": "Alupar",
+      "codigo_cvm": "21490",
+      "first_seen": "2026-12-04T18:30:36.698858"
+    },
     {
       "cnpj_short": "01732-9",
       "empresa_nome": "ENGIE BRASIL ENERGIA S.A.",
