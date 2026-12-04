@@ -1,23 +1,23 @@
 {
- "gerado_em": "2026-12-03T23:48:49-03:00",
+ "gerado_em": "2026-12-04T00:04:04-03:00",
  "fontes": {
   "ANEEL": {
    "ok": false,
-   "lido_em": "2026-12-03T23:48:49-03:00",
+   "lido_em": "2026-12-04T00:04:04-03:00",
    "listagem_pc": "2026-12-03T13:28:25.892502-03:00",
    "erro": "ANEEL · DOU Seção 3: busca do DOU de 25/11: 502 Server Error: Bad Gateway for url: https://www.in.gov"
   },
   "MME": {
    "ok": true,
-   "lido_em": "2026-12-03T23:48:49-03:00"
+   "lido_em": "2026-12-04T00:04:04-03:00"
   },
   "ARSESP": {
    "ok": true,
-   "lido_em": "2026-12-03T23:48:49-03:00"
+   "lido_em": "2026-12-04T00:04:04-03:00"
   },
   "ARSAE": {
    "ok": true,
-   "lido_em": "2026-12-03T23:48:49-03:00"
+   "lido_em": "2026-12-04T00:04:04-03:00"
   },
   "Pauta ANEEL": {
    "ok": false,
@@ -32,7 +32,7 @@
   },
   "Projetos MME": {
    "ok": true,
-   "lido_em": "2026-12-03T23:48:49-03:00"
+   "lido_em": "2026-12-04T00:04:04-03:00"
   },
   "TCU": {
    "ok": true,
@@ -40,21 +40,6 @@
   }
  },
  "consultas": [
-  {
-   "id": "aneel-ts-042-2026",
-   "orgao": "ANEEL",
-   "tipo": "Tomada de Subsídios",
-   "sigla": "TS",
-   "numero": "042/2026",
-   "tema": "Reforma tributária (EC 132/2023, LC 214/2025) impacta Plano de Contas do MCSE. Consulta busca subsídios para adequações regulatórias.",
-   "inicio": "2026-10-22",
-   "fim": "2026-11-03",
-   "situacao": "encerrada",
-   "setor": "energia",
-   "link": "https://antigo.aneel.gov.br/tomadas-de-subsidios",
-   "docs": [],
-   "fonte": "listagem"
-  },
   {
    "id": "aneel-cp-037-2026",
    "orgao": "ANEEL",
