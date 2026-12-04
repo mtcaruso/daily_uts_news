@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T19:31:09.020863-03:00",
+  "last_updated": "2026-12-04T20:01:36.595442-03:00",
   "items": {
     "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUVZkRGpZQmR0NG9pUlYtNmFDVFhmT0lLS0l3ZXNEcEZiRTNucHVzNkotS1VpSWZMdUVlTDFIMlZoMlVKU0YxYlFCUU1ZTU9oTG5DTktBZDd0RkdXTTVoLWZYRkh1dlZUX3pGRjZyV19YT2M2Z3BHTXlHNzA5SDQzQWxLZ2tqOEF6Y2JoZEprTE4xQkt1Q29yTVFqY3NtaFRYR1lBYTNDeHlOa2NLcWdJOHBhbDd5X1lJVWY0Wmpmd0hvZ0JEbGtWWkdXcmN2VXd5YkNVbQ?oc=5": {
       "title": "Jetour confirma T0, seu primeiro elétrico no Brasil, e estuda trazer novo modelo em 2028 - Estadão",
@@ -7799,7 +7799,7 @@
       "source": "",
       "added_at": "2026-12-04T17:32:39.229883-03:00",
       "error": "no_article",
-      "attempts": 5
+      "attempts": 6
     },
     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWXFLNVQ0dWQzZXFjZDctQ20yWExtVWFETGN3N0RZZWIyTVduYXRfbWhIYUY4a3dDYUl4M3hETy1nRWZZQ0tFQmxVczVTVFYxZHlYWGM2R2tLR1NIZGVPa1ZiNjRxX0pteV9HVkdqb1VKVFFVN1J0NHl3OGF1XzlWTDA2YnFBdUNqaF9yY3JHblhta1REOXQzVzFmMFVJZnFOa1puNjNVV1nSAa4BQVVfeXFMT0RnSFdVY1JBTlc3YnFoUDFFT0Vsa2dPOVBha1lVM216eEM2OFBPRUI0N1ZHSEdnWEowcjZJS1RDWDZ3RmQ2MU80a0xNanBzMEl0WllZWDZ0T1dFbVlDVEtXemRWUlYzcy1BVjV4dDhYRHRnLVV4Vm9HcnAxLUltWmJBZnZxOXNXaUZaQVNNZFAtVHZHa1ZfaTdtaDZTeksxbkR2UzJyZUlPQXE3RDZR?oc=5": {
       "title": "Segundo leilão de baterias seleciona 24 projetos e viabiliza R$ 5,5 bilhões em investimentos - Estadão",
@@ -7849,19 +7849,29 @@
     },
     "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOaWhSWG9sdXhKMzhoWjNBZlVmRWo5SVpPMlZpZmJGM1FoNlBwY3Zja3puYnBGeDJYY1pCZlliTE94dW5DVTF2Nl9OUVdOdG14Z3FlUFdZRVlhbG92VDN4dWNtWWNhdjFLTlJjaE55Mm5lWUlZczMzak56cEhrSVh3ZHBrTlNuMDdyUncxQU9DQkxsaHp2djg2OUdldHF4MTF3Q0RYd25aZGVhX2htM21XWUFPRXFtTHI2QkxaMGE2RjBKa2Q0bjJpN3B6LU1rbkNBRGNxUkwzSC1DRUJfRUM1VVNtVGpTcFluRHfSAfgBQVVfeXFMT2xDcHZUcXptWTRFM0R6VV9ncnpGOWllN003Z254dmxtRkxTOGtGTmlMelVQZF9KOURiVnNUc0dFaWoydDJuTnhfZFI0czBfUDRzazNZalZJTFJjbUFiSnNIV2ZZYzVhYldnZTdDcFM1aFJOUno2am83ZmZHVjlnNjQ1VUItd1JzOFptM1pTM3EwUnk1dnItWFJDUjRvUGRPcHBycnlNVHBXdW1RZ285U045dW8yNUxPNzQ3T21hQmNJYy1DcFZaYTBqUjdWUEFaWk94a0xXZEFjWG1WTVVKdjBLa0xnOHgxelF6WnktUV9hSUZTR0Q1Y3M?oc=5": {
       "title": "Alupar arremata contrato em leilão de armazenamento de energia com R$ 118,4 milhões de receita anual - Valor Econômico",
-      "summary": "Alupar arremata contrato em leilão de armazenamento de energia com R$ 118,4 milhões de receita anual O empreendimento será instalado no complexo de geração renovável da Alupar em Aracati A Alupar teve um projeto de sistema de armazenamento de energia por baterias contratado no leilão de reserva de capacidade promovido pela Agência Nacional de Energia Elétrica (Aneel) nesta sexta-feira (4). O…",
+      "summary": null,
       "source": "",
       "added_at": "2026-12-04T19:31:09.010732-03:00",
-      "summary_source": "extractive",
-      "reresume_attempts": 1
+      "error": "no_article",
+      "attempts": 1
     },
     "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUFZMbHF5LWRtQVpiTHM3VGcxYkd1R1hjd3JHeUxvaVg1QXdDTTZfNTZZYTFYYW5HZHZ4eXFaTWN5eTVDZ1R6MjZNby1zdEFKQTBlQ1lNV09PZFB3NXc2UFhGOXhOMks1bjhnTlpUc2xWT0puVTVWQkN5Qk5xTGhBU3RqZHg5cUFkRnZTYjFtc3VHcUthRWRmVEY3Y0ZDajdaWTJCdFZPbUFYa1g1UTdCa3RLUjRKWEdKZWRHWkZBQW40VEpTV2staFprbjBBdVM5OGkwQ2RiWHp4YUJRZ0kzZldSSdIB8gFBVV95cUxNRHNSbVVkTmFCWjhBRnJpRlJDTjVyVkhfaHcwRHhqR2h6ME92QkZQLWlYRzRwTkZSTWFHZWlUejYxVjNxcmhhdkpVVEZkSGZlR3I1Vm1CdU5OM0otOTRULXN1d1RYR01aR1YzVmo2SUFYS0x0ZnVxdkxINXBRNWFzVHRFbnBiaEk5YWpJU3U4ZWdPQzMzWUlsX2ZBcWtXOFlDYUUwbjZLcjZHb016al95dXJyT0FyejByLTFCM2UtOU5tcGhlbUZSQWlPcUpVSHFOOC1PekNWSGNOeGcxTzE0dlhIRHY0M2ZneUlPZTdRajV0Zw?oc=5": {
       "title": "Comerc, da Vibra, arremata contratos com receita anual de R$ 68,8 milhões no leilão de baterias - Valor Econômico",
-      "summary": "Comerc, da Vibra, arremata contratos com receita anual de R$ 68,8 milhões no leilão de baterias A Comerc prevê investir R$ 420 milhões nos empreendimentos, dos quais 94% já estão contratados em reais e a preços fixos A Comerc Energia, subsidiária da Vibra Energia, arrematou contratos para dois empreendimentos de sistemas de armazenamento de energia em baterias no leilão de reserva de capacidade…",
+      "summary": "A **Comerc Energia**, subsidiária da **Vibra Energia**, arrematou dois projetos de armazenamento em baterias no leilão da **Aneel**, com receita anual de **R$ 68,8 milhões**. Os empreendimentos em Minas Gerais somam 80 MW e os contratos de 15 anos iniciam em agosto de 2028.",
       "source": "",
-      "added_at": "2026-12-04T19:31:09.010822-03:00",
-      "summary_source": "extractive",
-      "reresume_attempts": 1
+      "added_at": "2026-12-04T19:31:09.010822-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOWXVBbTdrQktvcHpQdDJpcmQ5ajdwTTl4UjU2V29UTXgtc0wyWHNWZnh1dk1hSlV2bTZ3NXFyeFhSelprZzlJZEZDT1ZtUWV5VTJPaTRTZ1BqNW8yWFR2bmlyaTd2VURiVDdlb1lTbzVUTE1sREtnaXY5bW9FYWFZTTNZWEIzWGhRMGNWbjYzZlFOaXp6dGh1UF9yam9iQjZCNkVkbUFlTGtrQmJhbkFMTVdxOFBFM2tlT2ZIY19WcDFDTWQ3R3JsRVphQTBCYjNhUGpSNmwwblYzLVVhQkdHa3JENF95T3h3MHFKeEFB0gH8AUFVX3lxTE5IQmVTdF80VkZ3bmU4YXNLbUI1aWVOY2NwLVVPV2xHSGp6UVJMMnR4dlBEbFJ6RGttOGt5OEt3VE03TVRVN3RnQ3dHVi1Rc3d6d2ZkdmQtVDJGTk12Z0oyU0NMWHh3eGJLZ0NlSUdGd3AzUC1JX2FUYzFINXdYR2lyZTVQR2hVVnRLaWVOcFh3b0c2V19NWjNkT0tDT2FQQ2Z0Nk1RamM2N2Jmc3FDNk1sbzY0WjZEVnRsVnh5V3NSNzlBSVlxTGMteVR0Y0xlLWwxWXJPMU5BbmdWTWRIaGpnQng0WXNzdjJueF9aNDVpV1JDM0NFQXRSZ2JHSQ?oc=5": {
+      "title": "Neoenergia leva três projetos em leilão de reserva de capacidade, com receita anual de R$ 76,5 milhões - Valor Econômico",
+      "summary": "A **Neoenergia** contratou três projetos de reserva de capacidade no leilão da **Aneel**, totalizando 90 MW e uma receita anual de **R$ 76,5 milhões**. Os contratos de 15 anos iniciam em agosto de 2028 e os projetos serão implantados na Paraíba.",
+      "source": "",
+      "added_at": "2026-12-04T20:01:36.584980-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPOU9ZbHhma3dod3JtUmZISDg4UXBEUlV0SmdhUWM1dzNSQUtHbUxGMFdabWh2M0djSFlvem1Zb2VUcnVaYm9kUnA2WEdSVF9nR3MxeTIyT3ZGVVF1TkJSZkhHeUM1U2lPMzVmMkQ3VGg0MFRQbkFwbFZaRHVfcEpMWm5HRUltN2FPOGw4YmhTck1yX3ZCY01wa3pGT19VdndmdmZYV3BJU1RZVzd5TW9tcTVYMmt6ZzBsbEtjT3BQVFRMYWxIX1BXUEZqN0Zxdl9UNVFFMUprWWF4RHZLT2pnMDFYcFZPNV9jTXpB0gHwAUFVX3lxTE1VcktidnBmdmJfX0NmV21rRE9PTDM4a2NMR3B0SFZ4LUtpeW5yaExTaEV6X3BRRzk0SkN4Q1RoNmppU1NuRGRnbC1VRmdJX0J3VnBuVExyLW1pUXpaVXo2d1lyTDByQjNjU1I0Vjc3cFd0Z2t1bHJRbnVUczRkR3VPY0pHRVVKWDM3S0s5OXlVNzhfMG9oZ2U2dkdnWkRZMHI4SWpmNHBTVncwcGM2UVhuQ3M4dFFIVVBmQWctUWtKTXo0MFU1cGdxRG1NRThPaXdVZTZlZThDQnFidkFTaGJ3b3VVZnYxU0RNc29aRGtaSw?oc=5": {
+      "title": "Brava Energia chega ao fundo do poço na Bolsa por problemas que vão além da produção de petróleo - Estadão",
+      "summary": "As ações da **Brava Energia** (BRAV3) caíram após produção de novembro recuar 24,6% para 61,3 mil barris/dia, impactada por parada de manutenção no campo de Atlanta. Analistas apontam perda de atratividade da empresa frente a concorrentes como **Prio** e **Petrobras**.",
+      "source": "",
+      "added_at": "2026-12-04T20:01:36.585027-03:00"
     }
   }
 }
