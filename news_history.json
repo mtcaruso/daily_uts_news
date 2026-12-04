@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T22:58:24.588785-03:00",
+  "last_updated": "2026-12-03T23:28:42.742271-03:00",
   "items": {
     "https://news.google.com/rss/articles/CBMilwFBVV95cUxORkxTZ0VNN0pLQUh1QkVocVExSnFQRkxpWDFlalMzZ3ExTG5pQk9Uak13bXpSdndYQjI5VkdwQl9jT3J3a2FlbUsxQVgzeGY1T0syVE9PTGdTdEhpTjJBaFNoZUxKUkJNdF94SVlheGdmQTBCWFBINERhbkxpWjBvUmVuWmVaTWNKWUhTMTBydjI3UEwzc2o4?oc=5": {
       "title": "13º LEILÃO ORA MUNDI - ALTA RELOJOARIA - Classificados Folha",
@@ -7427,7 +7427,7 @@
       "source": "",
       "added_at": "2026-12-03T20:57:00.399059-03:00",
       "error": "no_article",
-      "attempts": 5
+      "attempts": 6
     },
     "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNdUxtT0tTTzQ3bFM3MHJZZVozcTEtcmlPNVFmelZJYlBXNDVYaW4za0IyZjJ5VlRTRWdmT3FzMmUzaWtvWlBuT2NkWV9DMmhWN1ZJVXFMenFlVk9RcEtaR3N1X0MxSUd3YzRxcDA5QzMyT0gwR1lLY0VYX0l1UU5YTHlTUWI4NzlBNkdWR25BVWthbEExRHozSURHN29sdm9CcnJJNVB4a0syc2Vyemc5TmEwNEVuVk5XSE9EVzhibEZDQ1JQMjRXMnRVVnVrVzZfbENkTTV4a3RMcUpEVE5GaWRfUG9YMTNVdEpHTzJBODBQZXfSAYICQVVfeXFMT2pWVHBqbFhkWXlyM0lEWXpLdVQ1a3lSWEQyRERna0p6Y09Kb3dZb29GWW5kUGZ4czdmUlduQTlfMi1wWVBwN0poVDItcDA2OFpoMFQ1WGE1SXRDVk1wbWpqbWRrbFBvZ0txV1BCQW1SN1BEYi1QY0lnNnI2VGV3eVBNZjE4M0RGd09ROF9VbU9pRHBuODU1TVZjNENGc1pYM09LTjFub083UG5yWkhhenBXUk1HSWF6dXViZHQ4QUFPMUhGbVJhSGlHbWhDcGNidVFrbG01TXNCdngzY29HQ05KZkJ2MUh6NllER29sNUg2bk45dzRvZEt1S0VTMkVTWUJR?oc=5": {
       "title": "Energia e telecomunicações defendem sanção integral do PL que reorganiza uso de postes - Valor Econômico",
@@ -7446,6 +7446,14 @@
       "summary": "Disputa pelo comando do Ministério de Minas e Energia envolve grupos ligados a Rui Costa e Alexandre Silveira. O embate gira em torno de indicações para cargos importantes e investimentos de interesse privado, com potencial impacto na soberania de minerais críticos e no desenvolvimento industrial do setor.",
       "source": "",
       "added_at": "2026-12-03T22:58:24.581735-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOHFVM3ljMWpTdk9uYWkyNW9kdHZtTU5qSEpCYWJmd3FFLTdyTHl3UWVSTDVGamhRc3UtSjkxLWc3UnVudy1UUE01ZWxuNWJJcFdGODE0NFdGQ1NWUUdYTTNTR2ZKUTAwczE1VFRwQ2h1VlJvaXFYdHVPNll1blhIcFB0ZlRUUkduR0p1R1AtdkFDUVFYeHUwclh0NUlJbEEyRXBUS0cycmR1NDlZd2dQUXlELUpsdzA?oc=5": {
+      "title": "Os empreendimentos da Perfin em Jaboticatubas que venceram o leilão de baterias - O Fator",
+      "summary": "A Perfin foi uma das três vencedoras do leilão de baterias realizado na quarta-feira (2) com empreendimentos em Minas Gerais. A gestora de investimentos instalará 107 megawatts (MW) em Jaboticatubas, próximo a uma usina solar do grupo com capacidade instalada de 128 MW.",
+      "source": "",
+      "added_at": "2026-12-03T23:28:42.735187-03:00",
+      "summary_source": "extractive",
+      "reresume_attempts": 1
     }
   }
 }
