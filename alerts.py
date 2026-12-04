@@ -945,9 +945,8 @@ def alert_aneel_partic(state: dict, dry: bool) -> int:
 # Toda CP/TS da ANEEL sai como "AVISO DE CONSULTA PÚBLICA Nº 36/2026" / "AVISO DE
 # TOMADA DE SUBSÍDIOS Nº 29/2026" na Seção 3, no mesmo dia em que entra no site
 # de consultas (medido 10/08-08/10/2026: CPs 27-37 e TSs 20-39, todas lá). O
-# Actions lê o in.gov.br; filtrando por órgão, o dia inteiro da ANEEL cabe numa
-# resposta (máx. 19 atos/dia) — a paginação da busca do DOU não funciona.
-DOU_BUSCA = "https://www.in.gov.br/consulta/-/buscar/dou"
+# in.gov.br recusa robôs desde ~26/11/2026: a Seção 3 vem do INLABS (inlabs.py).
+DOU_ATRASO_MAX = 10  # fonte parada: ao voltar, relê até tantos dias
 _DOU_NUM = re.compile(r"(consulta\s+p[úu]blica|tomada\s+de\s+subs[íi]dios)\s+n[ºo°.]*\s*(\d{1,3})/(\d{4})", re.IGNORECASE)
 _DOU_ABERTURA = re.compile(r"^\s*aviso\s+de\s+(?:consulta\s+p[úu]blica|tomada\s+de\s+subs[íi]dios)\b", re.IGNORECASE)
 # "Período para envio: 1º/10/2026 a 30/10/2026" (dia 1 vem com ordinal)
@@ -956,16 +955,31 @@ _DOU_PERIODO = re.compile(r"Per[íi]odo[^:]{0,40}:\s*(\d{1,2}º?/\d{1,2}/\d{4})\
 _DOU_MODALIDADE = re.compile(r"\s*Modalidade\s*:\s*Interc[âa]mbio\s+de\s+documentos\.?", re.IGNORECASE)
 
 
-def _dou_aneel_secao3(dia: str) -> list:
-    """Todos os atos da ANEEL na Seção 3 do dia ('dd-mm-aaaa')."""
-    r = requests.get(DOU_BUSCA, timeout=40, headers={"User-Agent": "Mozilla/5.0"}, params={
-        "q": "*", "s": "do3", "exactDate": "personalizado", "publishFrom": dia, "publishTo": dia, "delta": 50,
-        "orgPrin": "Ministério de Minas e Energia", "orgSub": "Agência Nacional de Energia Elétrica"})
-    r.raise_for_status()
-    m = re.search(r'_BuscaDouPortlet_params"[^>]*>\s*(\{.*?\})\s*</script>', r.text, re.S)
-    if not m:
-        raise ValueError("busca do DOU sem o JSON de resultados (layout mudou?)")
-    return json.loads(m.group(1)).get("jsonArray", [])
+def _dou_aneel_secao3(dias: list, state: dict, hoje) -> tuple:
+    """Atos da ANEEL na Seção 3 (edição normal e extra) dos dias ainda não lidos por
+    completo. Retorna (atos, edições lidas agora). Edição 'fim' não é mais baixada: o
+    zip da Seção 3 é grande e o cache do Actions dura só um elo."""
+    import inlabs
+
+    lidos, sessao = state.get("aneel_dou_dias") or {}, []
+    atos, agora_lidas = [], []
+    for d in dias:
+        for secao in ("DO3", "DO3E"):
+            chave = f"{d.isoformat()} {secao}"
+            if lidos.get(chave) == "fim":
+                continue
+            lista = inlabs.edicao(d.isoformat(), secao, sessao)
+            if lista is None:
+                continue
+            # A normal não muda depois de publicada; a extra e o 404 só fecham com o dia encerrado.
+            if d < hoje or (secao == "DO3" and lista):
+                agora_lidas.append(chave)
+            for a in lista:
+                if inlabs.fonte(a) == "ANEEL":
+                    atos.append({"urlTitle": f"inlabs-{a['id']}", "title": a["titulo"], "artType": a["tipo"],
+                                 "content": a["texto"][:3000], "texto": a["texto"], "pubDate": a["data"],
+                                 "link": a["link"]})
+    return atos, agora_lidas
 
 
 def alert_aneel_dou(state: dict, dry: bool) -> int:
@@ -975,17 +989,19 @@ def alert_aneel_dou(state: dict, dry: bool) -> int:
     referência pra prorrogação. Várias TS no mesmo dia (lote de DEC/FEC) = 1
     mensagem. State['aneel_dou'] = urlTitles já processados; sem state, semeia.
     Aviso que gera alerta só vira "visto" depois de enviado."""
-    import dou_mme  # _fetch_full_dou: texto completo (tem o "Período para envio")
-
     hoje = (datetime.now(timezone.utc) - timedelta(hours=3)).date()
     anterior = hoje - timedelta(days={0: 3, 6: 2}.get(hoje.weekday(), 1))  # seg→sex, dom→sex
-    atos = []
-    for d in (anterior, hoje):
-        try:
-            atos += _dou_aneel_secao3(d.strftime("%d-%m-%Y"))
-        except Exception as e:
-            # Sem o dia completo, não marca nada como visto (o state fica intacto).
-            raise FonteFora(f"busca do DOU de {d:%d/%m}: {e}") from e
+    # Fonte parada há dias: relê desde que parou, senão as CP/TS do período se perdem.
+    parou = ((state.get("saude") or {}).get("ANEEL · DOU Seção 3") or {}).get("desde")
+    if parou:
+        ini = (datetime.fromisoformat(parou) - timedelta(hours=3)).date() - timedelta(days=1)
+        anterior = max(min(anterior, ini), hoje - timedelta(days=DOU_ATRASO_MAX))
+    dias = [anterior + timedelta(days=n) for n in range((hoje - anterior).days + 1)]
+    try:
+        atos, lidas = _dou_aneel_secao3(dias, state, hoje)
+    except Exception as e:
+        # Sem o dia completo, não marca nada como visto (o state fica intacto).
+        raise FonteFora(f"DOU Seção 3 (INLABS): {e}") from e
     seed = not isinstance(state.get("aneel_dou"), list)
     vistos = list(state.get("aneel_dou") or [])
     partic = state.get("aneel_partic") if isinstance(state.get("aneel_partic"), dict) else {"avisados": [], "prazos": {}}
@@ -1011,8 +1027,10 @@ def alert_aneel_dou(state: dict, dry: bool) -> int:
             visto(uid)  # retificação, extrato, resultado…
             continue
         tipo = "partic_cp" if m.group(1).lower().startswith("consulta") else "partic_ts"
-        link = f"https://www.in.gov.br/web/dou/-/{uid}"
-        completo, objeto = dou_mme._fetch_full_dou(link)
+        link, completo, objeto = a["link"], a["texto"], ""
+        mo = re.search(r"Objeto\s*:\s*(.+?)(?:\s*A\s+íntegra|\n\n|$)", completo, re.IGNORECASE | re.DOTALL)
+        if mo:
+            objeto = " ".join(mo.group(1).split())
         if not objeto:
             # "Objeto obter subsídios…" sem dois-pontos (prorrogação da TS 030/2026): o
             # extrator do dou_mme exige "Objeto:" e a página INTEIRA, com o cabeçalho do
@@ -1028,6 +1046,9 @@ def alert_aneel_dou(state: dict, dry: bool) -> int:
                 "objeto": _DOU_MODALIDADE.sub("", _DOU_PERIODO.sub("", corpo)).strip(" .")}
         if item["objeto"]:
             objetos[item["k"]] = item["objeto"][:300]
+        if fim and fim.date() < hoje:  # recuperando dias perdidos: prazo já acabou, não há o que avisar
+            visto(uid)
+            continue
         if prorroga:
             prorrogs.append(item)
         elif item["k"] in avisados:  # notícia/listagem já avisou: só guarda o prazo oficial
@@ -1072,6 +1093,10 @@ def alert_aneel_dou(state: dict, dry: bool) -> int:
                 prazos[i["k"]] = i["fim"]
         enviados += 1
 
+    # Edição só fecha se nada dela ficou pendente de envio.
+    if not dry and all(a.get("urlTitle") in vistos for a in atos):
+        fechadas = {**(state.get("aneel_dou_dias") or {}), **{c: "fim" for c in lidas}}
+        state["aneel_dou_dias"] = dict(sorted(fechadas.items())[-40:])
     partic.update(avisados=sorted(avisados), prazos=prazos)
     state["aneel_partic"] = partic
     state["aneel_dou"] = vistos[-500:]

@@ -24,23 +24,18 @@ Estado: dou_telegram_state.json (só este script escreve).
 Uso: python dou_telegram.py             # ciclo normal
      python dou_telegram.py --zip X.zip  # imprime as mensagens de um zip, não envia
 """
-import io
 import json
 import os
 import re
 import sys
 import unicodedata
-import zipfile
 from datetime import datetime, timedelta, timezone
-from html import unescape
 from pathlib import Path
-from xml.etree import ElementTree
 
-import requests
-
-import dou_mme
 import gemini_util
+import inlabs
 import notify
+from inlabs import CACHE_DIR, FonteFora, baixar as _baixar, fonte, login as _login, parse_zip
 
 try:
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -49,11 +44,8 @@ except Exception:
     pass
 
 STATE_FILE = Path("dou_telegram_state.json")
-CACHE_DIR = Path(".dou_cache")
 BRT = timezone(timedelta(hours=-3))
 
-URL_LOGIN = "https://inlabs.in.gov.br/logar.php"
-URL_DOWNLOAD = "https://inlabs.in.gov.br/index.php"
 SECOES = ("DO1", "DO1E")
 
 HORA_INICIO, HORA_FIM = 7, 23  # BRT: sem mensagem de madrugada (saem às 7h)
@@ -64,10 +56,6 @@ INTERVALO_DO1_MIN = 15    # DO1 ainda não publicada: tenta a cada 15min
 ESPERA_ERRO_MIN = 30      # login/download com erro: não insistir (não travar a conta)
 AVISO_FALHA_HORAS = 3
 RETENCAO_DIAS = 30
-
-
-class FonteFora(Exception):
-    """INLABS sem login, fora do ar ou devolvendo algo que não é o .zip."""
 
 
 # ============== STATE ==============
@@ -94,76 +82,6 @@ def _minutos_desde(iso) -> float:
     if not iso:
         return float("inf")
     return (agora() - datetime.fromisoformat(iso)).total_seconds() / 60
-
-
-# ============== INLABS ==============
-
-def _login() -> requests.Session:
-    s = requests.Session()
-    r = s.post(URL_LOGIN, timeout=40,
-               data={"email": os.environ["INLABS_EMAIL"].strip(), "password": os.environ["INLABS_PASSWORD"]},
-               headers={"Content-Type": "application/x-www-form-urlencoded"})
-    if not s.cookies.get("inlabs_session_cookie"):
-        raise FonteFora(f"login no INLABS recusado (HTTP {r.status_code}): conferir INLABS_EMAIL/INLABS_PASSWORD")
-    s.headers["origem"] = "736372697074"  # do script oficial
-    return s
-
-
-def _baixar(s: requests.Session, dia: str, secao: str) -> bytes | None:
-    """bytes do .zip, ou None se a edição não existe (404: ainda não saiu/sem extra)."""
-    r = s.get(URL_DOWNLOAD, params={"p": dia, "dl": f"{dia}-{secao}.zip"}, timeout=120)
-    if r.status_code == 404:
-        return None
-    if r.status_code != 200 or not r.content.startswith(b"PK"):
-        raise FonteFora(f"INLABS {dia} {secao}: HTTP {r.status_code}, resposta não é .zip")
-    return r.content
-
-
-# ============== PARSE ==============
-
-def _texto(html: str) -> str:
-    t = re.sub(r"</(?:p|tr|div|h\d|li)>|<br\s*/?>", "\n", html or "", flags=re.IGNORECASE)
-    t = unescape(re.sub(r"<[^>]+>", " ", t))
-    linhas = (" ".join(l.split()) for l in t.splitlines())
-    return "\n".join(l for l in linhas if l)
-
-
-def parse_zip(conteudo: bytes) -> list:
-    """Atos do MME/ANEEL do .zip (mesmo filtro de órgão do dou_mme). Anexo e tabela
-    vêm em arquivos separados, com o mesmo idMateria: entram no texto do ato."""
-    atos = {}
-    with zipfile.ZipFile(io.BytesIO(conteudo)) as z:
-        for nome in sorted(n for n in z.namelist() if n.lower().endswith(".xml")):
-            try:
-                art = ElementTree.fromstring(z.read(nome)).find(".//article")
-            except ElementTree.ParseError as e:
-                print(f"::warning::DOU: {nome} com XML inválido ({e})")
-                continue
-            if art is None:
-                continue
-            orgao = art.get("artCategory") or ""
-            if not dou_mme.is_mme({"hierarchyStr": orgao, "hierarchyList": orgao.split("/")}):
-                continue
-            campo = lambda c: _texto(art.findtext(f"body/{c}") or "")
-            uid = art.get("idMateria") or art.get("id")
-            ato = atos.setdefault(uid, {"id": uid, "titulo": "", "tipo": "", "ementa": "", "textos": [],
-                                        "orgao": orgao, "data": art.get("pubDate") or "", "link": ""})
-            titulo = " ".join(campo("Identifica").split())
-            if titulo and not ato["titulo"]:
-                ato.update(titulo=titulo, tipo=art.get("artType") or "", ementa=campo("Ementa"),
-                           link=(art.get("pdfPage") or "").strip())
-            ato["textos"].append(campo("Texto"))
-    out = []
-    for ato in atos.values():
-        ato["texto"] = "\n".join(t for t in ato.pop("textos") if t)
-        ato["titulo"] = ato["titulo"] or ato["tipo"] or "Ato sem título"
-        out.append(ato)
-    # MME primeiro, depois ANEEL; dentro de cada um, na ordem do número
-    return sorted(out, key=lambda a: (fonte(a) == "ANEEL", a["titulo"].lower(), a["id"]))
-
-
-def fonte(ato: dict) -> str:
-    return "ANEEL" if "Agência Nacional de Energia Elétrica" in ato["orgao"] else "MME"
 
 
 # ============== MENSAGEM ==============
@@ -290,7 +208,9 @@ def sem_apoio(res: str, ato: dict) -> list:
     return list(dict.fromkeys(ruins))
 
 
-def resumo(ato: dict) -> str:
+def resumir(ato: dict) -> tuple:
+    """(texto, motivo). motivo None = resumo do Gemini aprovado pela trava; senão, o
+    texto é o trecho original do ato e o motivo diz por quê."""
     motivo = "o resumo automático estava fora do ar"
     if os.environ.get("GEMINI_API_KEY"):
         try:
@@ -301,15 +221,31 @@ def resumo(ato: dict) -> str:
                     break
                 ruins = sem_apoio(r, ato)
                 if not ruins:
-                    return r[:1500]
+                    return r[:1500], None
                 print(f"[dou_telegram] resumo reprovado ({cabecalho(ato)}): {ruins}", file=sys.stderr)
                 motivo = "o resumo automático não bateu com o texto"
                 extra = ("\n\nSua resposta anterior foi recusada porque isto não está no texto do ato: "
                          f"{', '.join(ruins)}. Refaça usando apenas nomes, números e decisões do texto.")
         except gemini_util.GeminiCircuitOpen:
             pass
-    t = trecho(ato)
-    return f"{t}\n(trecho do ato: {motivo})" if t else "Ato sem texto no XML, ver no link."
+    return trecho(ato), motivo
+
+
+_FEITOS = {}  # id → (texto, motivo) desta execução; o dou_mme aproveita na aba DOU
+
+
+def resumo(ato: dict) -> str:
+    t, motivo = _FEITOS[ato["id"]] = resumir(ato)
+    if not t:
+        return "Ato sem texto no XML, ver no link."
+    return f"{t}\n(trecho do ato: {motivo})" if motivo else t
+
+
+def _guarda_resumo(ato: dict) -> None:
+    """Resumo já feito (e pago) vai pro cache: a aba DOU usa o mesmo texto."""
+    feitos = inlabs._le_json("resumos.json")
+    feitos[ato["id"]] = _FEITOS.get(ato["id"])
+    inlabs._grava_json("resumos.json", feitos)
 
 
 def mensagem(ato: dict) -> tuple:
@@ -339,7 +275,7 @@ def _pendentes(st: dict, dia: str, secao: str, sessao: list) -> list:
     preguiçosa (um login por ciclo, e só se houver download)."""
     ed = st["edicoes"].setdefault(f"{dia} {secao}", {})
     hoje = dia == agora().date().isoformat()
-    espera = INTERVALO_EXTRA_MIN if (secao == "DO1E" or ed.get("ok")) else INTERVALO_DO1_MIN
+    espera = INTERVALO_EXTRA_MIN if (secao == "DO1E" or ed.get("ok") or agora().weekday() >= 5) else INTERVALO_DO1_MIN
     cache = CACHE_DIR / f"{dia}-{secao}.zip"
     # DO1 lida e toda enviada não muda mais. A extra pode ganhar atos ao longo do dia.
     if ed.get("ok") and (secao == "DO1" or not hoje and ed.get("lida_depois")):
@@ -378,6 +314,7 @@ def ciclo(st: dict) -> int:
                 if not notify.send_telegram_privado(titulo, corpo, click=link):
                     raise FonteFora("Telegram não aceitou a mensagem (ver log); tento no próximo ciclo")
                 st["enviados"][ato["id"]] = dia
+                _guarda_resumo(ato)
                 st["edicoes"][ed_nome]["pendente"] -= 1
                 enviados += 1
                 save_state(st)  # caiu no meio do lote: não repete o que já saiu

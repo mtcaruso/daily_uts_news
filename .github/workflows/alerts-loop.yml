@@ -50,6 +50,7 @@ jobs:
           # lidos pelo digest.py no import do alerts.py (mesmo sem usar)
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
           DIGEST_TO: ${{ secrets.DIGEST_TO }}
+          DIGEST_FROM: ${{ secrets.DIGEST_FROM }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           CALLMEBOT_PHONE: ${{ secrets.CALLMEBOT_PHONE }}
           CALLMEBOT_APIKEY: ${{ secrets.CALLMEBOT_APIKEY }}
@@ -98,6 +99,9 @@ jobs:
             # sozinho se não há o que fazer; até 12 atos por ciclo (~1min de resumos).
             timeout 240 python dou_telegram.py || echo "::warning::dou_telegram.py falhou"
             publish "Update DOU Telegram state" dou_telegram_state.json
+            # Aba DOU do site e e-mail diário, com as edições que o dou_telegram já baixou.
+            timeout 200 python dou_mme.py --loop || echo "::warning::dou_mme.py --loop falhou"
+            publish "Update DOU history" dou_history.json
             # Monitor Regulatório (site/, GitHub Pages): consultas, processos SEI e
             # linha do tempo num JSON só, a cada 15min, depois do ciclo completo.
             if [ "$full" = 1 ]; then

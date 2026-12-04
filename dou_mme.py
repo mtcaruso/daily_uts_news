@@ -1,6 +1,11 @@
 """
 Digest diário do DOU (seção 1) — atos do MME e ANEEL, exceto ANM/ANP/SNGMTM.
 
+FONTE (desde 01/12/2026): INLABS (inlabs.py), porque o in.gov.br passou a recusar
+robôs. Só o Actions tem a conta: no PC este script não coleta nada (e não escreve
+no dou_history.json, que assim tem um escritor só). O dia a dia roda pelo
+alerts-loop: `python dou_mme.py --loop`, logo depois do dou_telegram.py.
+
 Modos:
     python dou_mme.py                    # busca data de hoje, envia por email
     python dou_mme.py --date 19-05-2026  # data específica
@@ -21,6 +26,7 @@ from zoneinfo import ZoneInfo
 import requests
 
 import gemini_util
+import inlabs
 
 BRT = ZoneInfo("America/Sao_Paulo")
 
@@ -130,7 +136,7 @@ def is_mme(hit):
 
 
 def link_for(hit):
-    return f"https://www.in.gov.br/web/dou/-/{hit['urlTitle']}"
+    return hit.get("link") or f"https://www.in.gov.br/web/dou/-/{hit['urlTitle']}"
 
 
 _PARA_RE = re.compile(
@@ -162,7 +168,46 @@ def fetch_summary(url):
     return body[: cut if cut > 0 else SUMMARY_MAX].rstrip(",;:.") + "…"
 
 
+# ============== INLABS → formato do histórico ==============
+
+_OBJETO_RE = re.compile(r"Objeto\s*:\s*(.+?)(?:\s*A\s+íntegra|\n\n|$)", re.IGNORECASE | re.DOTALL)
+PREFIXO_INLABS = "inlabs-"
+
+
+def hit_do_ato(ato):
+    """Ato do INLABS no formato que o resto do código (histórico, e-mail) espera."""
+    import dou_telegram  # tardio: só para o trecho()
+
+    dia = datetime.strptime(ato["data"], "%d/%m/%Y")
+    m = _OBJETO_RE.search(ato["texto"])
+    return {
+        "urlTitle": PREFIXO_INLABS + ato["id"],
+        "title": ato["titulo"],
+        "pubDate": ato["data"],
+        "displayDate": dia.strftime("%Y%m%d000000"),
+        "artType": ato["tipo"],
+        "hierarchyStr": ato["orgao"],
+        "hierarchyList": ato["orgao"].split("/"),
+        # Só a parte decisória: o texto inteiro de 90 dias daria ~12 MB de histórico.
+        "content": dou_telegram.trecho(ato, 700),
+        "objeto": re.sub(r"\s+", " ", m.group(1)).strip()[:1500] if m else "",
+        "link": ato["link"],
+        "summary": dou_telegram.trecho(ato, SUMMARY_MAX),  # e-mail: texto original, sem LLM
+    }
+
+
+def atos_inlabs(dia):
+    """Atos do MME/ANEEL do dia (datetime.date): Seção 1 e edição extra."""
+    s, atos = inlabs.login(), []
+    for secao in ("DO1", "DO1E"):
+        z = inlabs.baixar(s, dia.isoformat(), secao)
+        atos += inlabs.parse_zip(z) if z else []
+    return atos
+
+
 def collect(date_str, with_summary=True):
+    if inlabs.configurado():
+        return [hit_do_ato(a) for a in atos_inlabs(datetime.strptime(date_str, "%d-%m-%Y").date())]
     seen = {}
     for q in QUERIES:
         for h in fetch_all(date_str, q):
@@ -381,7 +426,7 @@ def render_html(tree, date_str):
 def send_email(subject, html):
     api_key = os.environ["RESEND_API_KEY"]
     to_addr = os.environ["DIGEST_TO"]
-    from_addr = os.environ.get("DIGEST_FROM", "DOU Digest <onboarding@resend.dev>")
+    from_addr = os.environ.get("DIGEST_FROM") or "DOU Digest <onboarding@resend.dev>"
     r = requests.post(
         "https://api.resend.com/emails",
         headers={"Authorization": f"Bearer {api_key}"},
@@ -431,7 +476,9 @@ def _fetch_full_dou(link: str, max_retries: int = 3) -> tuple[str, str]:
                       file=sys.stderr)
                 time.sleep(wait)
                 continue
-            if r.status_code != 200:
+            # A página de bloqueio do in.gov.br vem com HTTP 200: sem isto, "The requested
+            # URL was rejected" virava o texto do ato e o Gemini inventava o resumo.
+            if r.status_code != 200 or b"Request Rejected" in r.content[:2000]:
                 return "", ""
             text = trafilatura.extract(r.content, favor_recall=True, include_comments=False)
             if not text:
@@ -528,7 +575,7 @@ def _summarize_dou_act(title, body, objeto=""):
 
 def _save_history(history):
     """Persiste o histórico no arquivo JSON."""
-    history["last_updated"] = datetime.now(BRT).isoformat()
+    history["last_updated"] = inlabs.agora().isoformat()
     HISTORY_FILE.write_text(
         json.dumps(history, ensure_ascii=False, indent=2), encoding="utf-8"
     )
@@ -558,9 +605,10 @@ def summarize_pending_history(limit=MAX_SUMMARIZE_PER_RUN):
     # vazando cota sem nunca virar LLM quando o Gemini seguia indisponível.
     pending = [
         i for i in history["items"]
-        if not i.get("summary")
-        or (i.get("summary_source") == "extractive"
-            and int(i.get("reresume_attempts") or 0) < MAX_RERESUME_ATTEMPTS)
+        if not str(i.get("id", "")).startswith(PREFIXO_INLABS)  # esses têm caminho próprio (resumir_atos)
+        and (not i.get("summary")
+             or (i.get("summary_source") == "extractive"
+                 and int(i.get("reresume_attempts") or 0) < MAX_RERESUME_ATTEMPTS))
     ]
     if not pending:
         print("[summarize] tudo em dia", file=sys.stderr)
@@ -629,53 +677,171 @@ def summarize_pending_history(limit=MAX_SUMMARIZE_PER_RUN):
     return done
 
 
-def update_history(hits):
-    """Mescla hits no dou_history.json, dedupe por urlTitle, prune > N dias."""
+def _carrega_history():
     if HISTORY_FILE.exists():
-        history = json.loads(HISTORY_FILE.read_text(encoding="utf-8"))
-    else:
-        history = {"last_updated": None, "items": []}
+        return json.loads(HISTORY_FILE.read_text(encoding="utf-8"))
+    return {"last_updated": None, "items": []}
 
-    existing_ids = {item["id"] for item in history["items"]}
+
+def _chave_titulo(title, pub):
+    """Mesmo ato vindo das duas fontes (in.gov.br até 25/11, INLABS depois): id
+    diferente, título e data iguais. Título sem número (RETIFICAÇÃO) não serve."""
+    t = re.sub(r"[^a-z0-9à-ú]+", "", re.sub(r"<[^>]+>", "", title or "").lower())
+    return (t, pub) if re.search(r"\d", t) else None
+
+
+def mescla(history, hits):
+    """Mescla hits no histórico (em memória). Dedupe por id e por título+data; poda
+    > N dias. Retorna (novos, podados)."""
+    ids = {i["id"] for i in history["items"]}
+    # Só contra itens do in.gov.br: no INLABS, dois atos distintos podem ter o mesmo
+    # título no mesmo dia ("DESPACHO DE 25 DE SETEMBRO DE 2026" saiu 2x em 2026).
+    chaves = {_chave_titulo(i.get("title"), i.get("pubDate")) for i in history["items"]
+              if not str(i["id"]).startswith(PREFIXO_INLABS)}
     added = 0
-
     for hit in hits:
         id_ = (hit.get("urlTitle") or "").strip()
-        if not id_ or id_ in existing_ids:
+        chave = _chave_titulo(hit.get("title"), hit.get("pubDate"))
+        if not id_ or id_ in ids or (chave and chave in chaves):
             continue
         hl = hit.get("hierarchyList", [])
-        orgao = hl[1] if len(hl) > 1 else (hl[0] if hl else "")
-        history["items"].append({
+        item = {
             "id": id_,
             "title": hit.get("title", ""),
             "pubDate": hit.get("pubDate", ""),
             "displayDate": hit.get("displayDate", ""),
             "artType": hit.get("artType", ""),
-            "orgao": orgao,
+            "orgao": hl[1] if len(hl) > 1 else (hl[0] if hl else ""),
             "hierarchy": hit.get("hierarchyStr", ""),
             "content": _clean_content(hit.get("content", "")),
             "link": link_for(hit),
-        })
-        existing_ids.add(id_)
+        }
+        if hit.get("objeto"):
+            item["objeto"] = hit["objeto"]
+        history["items"].append(item)
+        ids.add(id_)
         added += 1
 
-    # Prune (mantém últimos N dias)
     cutoff = (datetime.now() - timedelta(days=HISTORY_RETENTION_DAYS)).strftime("%Y%m%d000000")
     before = len(history["items"])
     history["items"] = [i for i in history["items"] if i.get("displayDate", "0") >= cutoff]
-    pruned = before - len(history["items"])
-
     history["items"].sort(key=lambda i: i.get("displayDate", "0"), reverse=True)
-    history["last_updated"] = datetime.now(BRT).isoformat()
+    return added, before - len(history["items"])
 
-    HISTORY_FILE.write_text(
-        json.dumps(history, ensure_ascii=False, indent=2), encoding="utf-8"
-    )
-    print(
-        f"[history] +{added} novos, -{pruned} antigos, total {len(history['items'])}",
-        file=sys.stderr,
-    )
+
+def update_history(hits):
+    history = _carrega_history()
+    added, pruned = mescla(history, hits)
+    if added or pruned:
+        _save_history(history)
+    print(f"[history] +{added} novos, -{pruned} antigos, total {len(history['items'])}", file=sys.stderr)
     return added
+
+
+def resumir_atos(history, atos, limite, prontos=None, so=None):
+    """Preenche o resumo dos itens do INLABS ainda sem resumo, com a trava do
+    dou_telegram (número, nome e decisão têm que estar no texto do ato). prontos =
+    resumos já feitos no Telegram; so = ids que podem ser gerados agora."""
+    import dou_telegram
+
+    por_id = {PREFIXO_INLABS + a["id"]: a for a in atos}
+    feitos = gerados = 0
+    for item in history["items"]:
+        ato = por_id.get(item["id"])
+        if not ato or item.get("summary"):
+            continue
+        r = (prontos or {}).get(ato["id"])
+        if not r:
+            if gerados >= limite or (so is not None and ato["id"] not in so):
+                continue
+            r = dou_telegram.resumir(ato)
+            gerados += 1
+        aplica_resumo(item, r)
+        feitos += 1
+    return feitos
+
+
+def aplica_resumo(item, r):
+    txt, motivo = r
+    item["summary"] = txt or "Ato sem texto no XML, ver no link."
+    if motivo:  # trecho do ato: já é o definitivo, não re-resumir
+        item["summary_source"], item["reresume_attempts"] = "extractive", MAX_RERESUME_ATTEMPTS
+    else:
+        item.pop("summary_source", None)
+        item.pop("reresume_attempts", None)
+
+
+def _cura(history, hoje):
+    """Dia útil recente (hoje inclusive) sem NENHUM ato no histórico: busca, no
+    máximo 1x/hora. Cobre o loop parado e o ato que o Telegram já enviou num elo
+    anterior (o cache do zip morre com o elo). Só consulta a lista do dia; baixa
+    apenas edição que existe."""
+    try:
+        if inlabs._minutos_desde(history.get("cura_em")) < 60:
+            return []
+    except (TypeError, ValueError):  # formato antigo (só a data)
+        pass
+    history["cura_em"] = inlabs.agora().isoformat(timespec="seconds")  # antes de baixar: falhou, espera 1h
+    com_ato = {i.get("displayDate", "")[:8] for i in history["items"]}
+    atos = []
+    for n in (0, 1, 2, 3, 4):
+        d = hoje - timedelta(days=n)
+        if d.weekday() < 5 and d.strftime("%Y%m%d") not in com_ato:
+            atos += atos_inlabs(d)
+    return atos
+
+
+def loop():
+    """Ciclo do alerts-loop, depois do dou_telegram: lê as edições que ele baixou
+    (.dou_cache), atualiza o histórico da aba DOU e manda o e-mail (1x por dia)."""
+    import dou_telegram
+
+    if not inlabs.configurado():
+        print("[dou] sem INLABS neste ambiente, nada a fazer")
+        return
+    agora = inlabs.agora()
+    hoje = agora.date()
+    if not dou_telegram.HORA_INICIO <= agora.hour < dou_telegram.HORA_FIM:
+        return
+    history = _carrega_history()
+    antes = json.dumps({k: v for k, v in history.items() if k != "last_updated"}, sort_keys=True)
+
+    edicoes = {}
+    for z in sorted(inlabs.CACHE_DIR.glob("????-??-??-DO1*.zip")):
+        edicoes[z.stem] = inlabs.parse_zip(z.read_bytes())
+    atos = [a for lista in edicoes.values() for a in lista]
+    curados = []
+    try:
+        curados = _cura(history, hoje)
+    except Exception as e:
+        print(f"::warning::DOU histórico: recuperação de dia sem ato falhou ({type(e).__name__}: {str(e)[:120]})")
+    atos += curados
+
+    added, pruned = mescla(history, [hit_do_ato(a) for a in atos])
+    # Ato ainda na fila do Telegram espera: o resumo dele sai no mesmo ciclo em que for enviado.
+    enviados = set(dou_telegram.load_state()["enviados"]) | {a["id"] for a in curados}
+    feitos = resumir_atos(history, atos, limite=dou_telegram.CAP_POR_CICLO,
+                          prontos=inlabs._le_json("resumos.json"), so=enviados)
+
+    # E-mail: 1x por dia, quando a edição normal de hoje foi lida e tem ato.
+    do1 = edicoes.get(f"{hoje.isoformat()}-DO1")
+    if do1 and history.get("email_enviado") != hoje.isoformat() \
+            and inlabs._minutos_desde(history.get("email_tentativa")) >= 60:
+        history["email_tentativa"] = agora.isoformat(timespec="seconds")
+        try:
+            hits = [hit_do_ato(a) for k, l in edicoes.items() if k.startswith(hoje.isoformat()) for a in l]
+            pretty = hoje.strftime("%d/%m/%Y")
+            send_email(f"DOU MME/ANEEL — {pretty}", render_html(group_by_taxonomy(hits), pretty))
+            history["email_enviado"] = hoje.isoformat()
+            print(f"[dou] e-mail enviado: {len(hits)} atos")
+        except Exception as e:  # tenta de novo em 1h; sem o texto do erro (pode citar o destinatário)
+            print(f"::warning::DOU e-mail: falhou ({type(e).__name__}), nova tentativa em 1h")
+
+    mudou = json.dumps({k: v for k, v in history.items() if k != "last_updated"}, sort_keys=True) != antes
+    # Sem novidade, só renova o "atualizado em" da aba 1x por hora.
+    if mudou or inlabs._minutos_desde(history.get("last_updated")) >= 60:
+        _save_history(history)
+    print(f"[dou] +{added} atos, -{pruned} antigos, {feitos} resumos" + ("" if mudou else " (sem novidade)"))
 
 
 def main():
@@ -711,7 +877,22 @@ def main():
         action="store_true",
         help="Envia email APENAS se houver items novos adicionados nesta run (multi-cron friendly)",
     )
+    parser.add_argument(
+        "--loop",
+        action="store_true",
+        help="Ciclo do alerts-loop: histórico + e-mail a partir das edições já baixadas",
+    )
     args = parser.parse_args()
+
+    if args.loop:
+        loop()
+        return
+
+    # Só o Actions tem a conta do INLABS. Sem ela, nem tenta o in.gov.br (recusa robô)
+    # nem reescreve o dou_history.json (o PC conflitaria com o loop e perderia atos).
+    if not inlabs.configurado():
+        print("[dou] sem INLABS neste ambiente: a coleta do DOU é do alerts-loop, no Actions", file=sys.stderr)
+        return
 
     if args.summarize_only:
         summarize_pending_history()
@@ -719,21 +900,27 @@ def main():
 
     if args.backfill > 0:
         for i in range(args.backfill):
-            date = (datetime.now() - timedelta(days=i)).strftime("%d-%m-%Y")
+            dia = inlabs.agora().date() - timedelta(days=i)
             try:
-                print(f"\n=== Backfill {date} ({i + 1}/{args.backfill}) ===", file=sys.stderr)
-                hits = collect(date, with_summary=False)
-                update_history(hits)
+                print(f"\n=== Backfill {dia} ({i + 1}/{args.backfill}) ===", file=sys.stderr)
+                atos = atos_inlabs(dia)
+                history = _carrega_history()
+                added, _ = mescla(history, [hit_do_ato(a) for a in atos])
+                feitos = resumir_atos(history, atos, limite=MAX_SUMMARIZE_PER_RUN)
+                _save_history(history)
+                print(f"::notice::backfill {dia}: {len(atos)} atos no DOU, +{added} no histórico, {feitos} resumos")
             except Exception as e:
-                print(f"[backfill {date}] ERR: {e}", file=sys.stderr)
-        # Após backfill, tenta resumir
-        summarize_pending_history()
+                print(f"::warning::backfill {dia}: {type(e).__name__} {str(e)[:150]}")
         return
 
     print(f"Buscando DOU {args.date} (seção 1)…", file=sys.stderr)
-    hits = collect(args.date)
-    added = update_history(hits) or 0
-    summarize_pending_history()
+    atos = atos_inlabs(datetime.strptime(args.date, "%d-%m-%Y").date())
+    hits = [hit_do_ato(a) for a in atos]
+    history = _carrega_history()
+    added, _ = mescla(history, hits)
+    if not args.dry_run:
+        resumir_atos(history, atos, limite=MAX_SUMMARIZE_PER_RUN)
+        _save_history(history)
     tree = group_by_taxonomy(hits)
     print(f"  {len(hits)} atos do MME/ANEEL ({added} novos no histórico)", file=sys.stderr)
 
