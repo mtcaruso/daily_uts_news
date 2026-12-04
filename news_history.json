@@ -1,78 +1,6 @@
 {
-  "last_updated": "2026-12-04T15:32:31.608702-03:00",
+  "last_updated": "2026-12-04T16:01:53.823883-03:00",
   "items": {
-    "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRzYwQnFobjVjc1pWRU9RVDh4VnE0eVZveXo1N0lGVUIxTGtYWFV1bENSaHB5MEdndkVweEsxdTZSLXlEU2ctOVZ5RFpDejNhSDBQNGhVWWRPbVVLZEp6N3VHb0dJR3lXdFBLcVRZTVB0ZlFyTlIzQmkzVkFxaFdBbGFzdjl4dU0xOGM4RA?oc=5": {
-      "title": "Carro elétrico, Tarsila do Amaral e genética: professores comentam o que caiu no 2º dia do Enem - Estadão",
-      "summary": null,
-      "source": "",
-      "added_at": "2026-11-20T15:35:08.615822-03:00",
-      "error": "no_article",
-      "attempts": 3
-    },
-    "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPcTVadnB4eDJGOEg5V3pPRzhDdTlhTWdIZE5sMU9SRkUwMHRLS29Ha2ZZNnRVa2xKdm55NGtWd0ZVdEt6WTI4VUp5OGhwbVFWWEFnTDQySkRJS3RaanIxeTZCbWZiLVVJYWp3c1picmF6ckxCNTRvSjZkWjFXZEhxVWNXaktldE5JRTU1SkhpOENLNE1Lekd2Z2o0aG5FY3JheWZFaGFmMlZwYzdKVTAwdGtubjZpUnQtUXg1clV1ckt6ajY5d0d4cXNfZDNBTC1CdGstRy1mbjg?oc=5": {
-      "title": "Agência federal forma maioria para recomendar rompimento de contrato da Enel em SP após apagões - Estadão",
-      "summary": null,
-      "source": "",
-      "added_at": "2026-11-20T15:35:17.613262-03:00",
-      "error": "no_article",
-      "attempts": 7
-    },
-    "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBuWnpmNnBCbjUtUGVuYkRUNkZUYTNZdEtWNTl0NEY3LXVzb0ZBNm4wbWhwU3RMVHJ3NVhNVnFLdW10RUM1cERHQVBYQmlMdDg?oc=5": {
-      "title": "- MegaWhat",
-      "summary": null,
-      "source": "",
-      "added_at": "2026-11-20T15:36:14.912099-03:00",
-      "error": "no_article",
-      "attempts": 7
-    },
-    "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNS1dUT2FMcnNZOHZEQXlralN0QjJ6WkhSMUdvbk4zcElldlhqdGN2VUVHekNEYktrSHR0T0tWV2t2cnhzMlVZRXJpMmJ4Y1RYM0N5OFdmN0Jrek5HVzdwOU00dnp5cVY1TFVoWUpWRzBGQ2duZ2tCc0F5WXVMVEtYQkNIWjEwLU5FRy1qVGYtcV9FWkg5VzM1c2VBWEd3bVduS2g5SWgtY1FNNjN3dmFYWGl4Y2Zld1RpQ2NTQzF3M3JGV2RYMUdvN01yd29uQzBjd3hrNWhJTldpZTZOdHRvT2dpTGRfendYckVXQV9xQ1hIS2liWUJldVJ6Tkhfd9IB_gFBVV95cUxNS1dUT2FMcnNZOHZEQXlralN0QjJ6WkhSMUdvbk4zcElldlhqdGN2VUVHekNEYktrSHR0T0tWV2t2cnhzMlVZRXJpMmJ4Y1RYM0N5OFdmN0Jrek5HVzdwOU00dnp5cVY1TFVoWUpWRzBGQ2duZ2tCc0F5WXVMVEtYQkNIWjEwLU5FRy1qVGYtcV9FWkg5VzM1c2VBWEd3bVduS2g5SWgtY1FNNjN3dmFYWGl4Y2Zld1RpQ2NTQzF3M3JGV2RYMUdvN01yd29uQzBjd3hrNWhJTldpZTZOdHRvT2dpTGRfendYckVXQV9xQ1hIS2liWUJldVJ6Tkhfdw?oc=5": {
-      "title": "Análise: Copel anuncia investimento recorde com foco em distribuição, mas traça horizonte para geração - Valor Econômico",
-      "summary": "Análise: Copel anuncia investimento recorde com foco em distribuição, mas traça horizonte para geração Empresa mapeou 9 GW de projetos de usinas reversíveis no Paraná e se prepara para viabilizá-los A Companhia Paraense de Energia (Copel) anunciou investimento recorde de R$ 21,1 bilhões para o período de 2027 e 2030, que tem como protagonista o segmento de distribuição. O atendimento direto aos…",
-      "source": "",
-      "added_at": "2026-11-20T15:36:18.147391-03:00",
-      "summary_source": "extractive",
-      "reresume_attempts": 1
-    },
-    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcm14THZOT3FPSTEwTjJwNWFUR0VNaHp6MjFQYlN6RmViY2FOYVVGSnJ5Q2c2N1I0b19qdENkMlNPd1hNeUF5QnJRSTltZlFCMEREdGZFcG10NzJ0c04ydDRtREE3SjRGQXVIaV9WcEFnZWxrZk85SkhxdF80T3JjWTVianZQNmhCSmxxNFNJM3F0X0x2Zm5GNHNqN0JQcDFFU3ZCNm9HWkI3Y3RIV0U2Z29jMml6cWtxTi1lUElMd096UQ?oc=5": {
-      "title": "A viagem de 8 anos que levou sonda a 'planeta misterioso' do Sistema Solar - Folha de S.Paulo",
-      "summary": "Após uma jornada de oito anos e quase 10 bilhões de quilômetros, a espaçonave BepiColombo está prestes a chegar ao seu destino final e entrar em órbita ao redor de Mercúrio. A sonda espacial vai entrar num ambiente extremamente hostil: Mercúrio é o planeta mais próximo do Sol e as temperaturas podem atingir impressionantes 430°C e depois cair para -180°C.",
-      "source": "",
-      "added_at": "2026-11-20T15:36:18.148040-03:00",
-      "summary_source": "extractive",
-      "reresume_attempts": 3
-    },
-    "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRlViSk1lQzE2RHVLeXozaVBpU2hvemNJd2dRa2Vxaml1VG9SM1hIZWNuR2xuYkF0N0N3eGhuTEN2Y3o5cnZ5TmxZN2VJRC1xNTliN0ZZU3RGa0lvMFczRUpzd3phdENUWmpRb1dyeFFvUTZEckcweWZQbDduaEdTWi1yV3BwZXJtS0tfR3pfbkJJdTc1M1h4WHAxNWFWc3pVb0xmczY5cVFQYy1QV2REUWdqXzVWMEFNelRZNFphRW0wLXE1QlV1cmtwRkFKTEFmZkFOWVJoSkxtdlk?oc=5": {
-      "title": "Painel S.A.: Linha 6-Laranja do metrô de SP terá usina solar para ajudar na demanda por energia - Folha de S.Paulo",
-      "summary": "O Pátio Morro Grande, centro de operação, manutenção e administrativo da Linha 6-Laranja do metrô de São Paulo, começou a receber a instalação de painéis solares para a construção de uma usina fotovoltaica, que vai suprir parte da demanda de energia da infraestrutura. A linha, que é operada pela concessionária Linha Uni, controlada pela Acciona, começou a funcionar em julho deste ano.",
-      "source": "",
-      "added_at": "2026-11-20T15:36:18.148111-03:00",
-      "summary_source": "extractive",
-      "reresume_attempts": 3
-    },
-    "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPY2k3aGQ2M2xfeTB1ZEQ0OW1WTDhaYThROVF1T05iZ0hPVnJVNU5aSFZWRjNnMjh3dW5QRFNMcVF3SlpLQjVJQlZmMWcwaGE3dEVEanRBVENrMjBMdHRYQ3BONDVPVjZ6MVpZNE5yaWlHV21MSTJvdWw2U2ptQlVibDZMUVQwUV9SYkxiTHlFcXdKVEhPRHR0SU1vSHlyem92eGx0NmxOOHRuR2t2YWpKZjl3dUFmNElyMWIzSVpzOGVfSTd2V0xaaVBKdkZ5bmxFUnk2T0dyOUhtWERFV2pmM0Fn?oc=5": {
-      "title": "Maioria da Aneel é favorável a encerrar contrato da Enel em SP - Estadão",
-      "summary": "Notícia no Seu Tempo. &lt;p&gt;No podcast &amp;lsquo;Not&amp;iacute;cia No Seu Tempo&amp;rsquo;, confira em &amp;aacute;udio as principais not&amp;iacute;cias da edi&amp;ccedil;&amp;atilde;o impressa do jornal &amp;lsquo;O Estado de S.Paulo&amp;rsquo; desta quarta-feira (18/11/2026):&amp;nbsp;&lt;/p&gt; &lt;p&gt;Com quatro votos a zero, a diretoria da Ag&amp;ecirc;ncia Nacional de Energia…",
-      "source": "",
-      "added_at": "2026-11-20T15:36:22.969465-03:00",
-      "summary_source": "extractive",
-      "reresume_attempts": 3
-    },
-    "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaEpKSG9jdlAtUlpZZl9PTlN6QXdMOF90bUZGSUtqcHhPU1JzU3k1NjdZSHBBX3ZJbmU3Umhnems4UEJiQjZaNE55SVJtdWVYWUluRzluMnFGUVdqaXZnWmp2clRReXZUUTF6VGE3SlpnM3pOSHNJcE9SRWdlRENqZEFvN3FybG5xdFc1cWFGSmdfMGJYaDl3bnZVU0Q0ZUZyWUhmbFNJOHlmS2pVREJfaFR30gG3AUFVX3lxTE11NGx4dmdaSEwydDJlQmw1LVZ5QlhoZGhXVjZFUmh1XzBBVHpsaTFLb0Y5cnhZYklfZEh3OXVXZTlMQ3RPM1hqZ0hqWXpPaFdyTEM2RGgzQkgxbjRPamFKLUpkMzhSamppOFNOQkRKZ1NCeEEtZWZiYXRwN0V3bUZWN2tJWko3LWRqQ3psaHNfeTh3dEM5SnBlTFJEdkhmQTBBYUhGaXNfMTU5V3pGMnM0LUJoUVhldw?oc=5": {
-      "title": "Como são as regras para carregar carro elétrico no prédio em SP? Veja vídeo - Estadão",
-      "summary": "Mora em condomínio e tem carro elétrico? Entenda novas regras para carregadores em São Paulo Crédito: Malu Mões/Estadão Gerando resumo Uma proposta para regulamentar a instalação de carregadores de carros elétricos em condomínios foi apresentada neste mês ao vice-presidente Geraldo Alckmin (PSB) em reunião com representantes da Associação Brasileira do Veículo Elétrico (ABVE).",
-      "source": "",
-      "added_at": "2026-11-20T15:36:27.647943-03:00",
-      "summary_source": "extractive",
-      "reresume_attempts": 3
-    },
-    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbEhaNUlhX3BFbzNkb0xSYzJBVlR1MFR2My11ODRGNlJyRVV1TW10N3lIQmFzSGVzSU9VRGlxMHZ0WVd0NkNwQk1fVllBek9iWjdvYmpnNER3XzNOMWlUbndpMTc3LWxLX2FHeHViQTdxSU4zZ1l4WGhuVUtZZG9sVUowVkRfVE1XQVVuNjI2NG9FS3dfdzdUbXBDN1ZKUVNOTGZMTjZXMEhPUXRSajg3UmxwSTN2ekZyeld4Tk1HdEo?oc=5": {
-      "title": "Angra 3 e a reestruturação do setor nuclear estão em discussão - CanalEnergia",
-      "summary": "Por favor, preencha o formulário abaixo para informar o erro. Angra 3 e a reestruturação do setor nuclear estão em discussão A continuidade do projeto da usina depende de decisão que o CNPE vem adiando nos últimos anos e agora conta com a pressão do TCU sobre o caminho a seguir 20 de novembro de 2026, às 9h Tempo de leitura: 11 minutos 20 de novembro de 2026, às 9h Tempo de leitura: 11 minutos",
-      "source": "",
-      "added_at": "2026-11-20T15:36:27.657891-03:00",
-      "summary_source": "extractive",
-      "reresume_attempts": 3
-    },
     "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUVZkRGpZQmR0NG9pUlYtNmFDVFhmT0lLS0l3ZXNEcEZiRTNucHVzNkotS1VpSWZMdUVlTDFIMlZoMlVKU0YxYlFCUU1ZTU9oTG5DTktBZDd0RkdXTTVoLWZYRkh1dlZUX3pGRjZyV19YT2M2Z3BHTXlHNzA5SDQzQWxLZ2tqOEF6Y2JoZEprTE4xQkt1Q29yTVFqY3NtaFRYR1lBYTNDeHlOa2NLcWdJOHBhbDd5X1lJVWY0Wmpmd0hvZ0JEbGtWWkdXcmN2VXd5YkNVbQ?oc=5": {
       "title": "Jetour confirma T0, seu primeiro elétrico no Brasil, e estuda trazer novo modelo em 2028 - Estadão",
       "summary": null,
@@ -7806,6 +7734,18 @@
       "summary": "O **Brasil** e o **Paraguai** realizarão uma nova rodada de negociações em **16 de dezembro** em Brasília para discutir a tarifa de energia da hidrelétrica de **Itaipu** e a revisão do Anexo C do tratado. A tarifa atual é de **US$ 19,28/kW/mês** para 2024-2026, com previsão de redução para **US$ 10-US$ 12/kW/mês** a partir de 2027.",
       "source": "",
       "added_at": "2026-12-04T15:32:15.942666-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPeGpIWTlUVENURFBoNlF0ZnFFSWQ1ZnEzMWt4c2EwcUo5VjE3YzBYLXhfS1B1ckNkNWVpX1B3b0V6TU13WjhkMVZTT19yNWZFM2RnYm42cXo0Y1NYcVBFTTlzNGIyVE5tYlVvaW1sTUtGc3p1bFVNZ0FXQ0dUUW1iUHQ5SVV0WXY3MTJhV0lhYzFDdmZteVNQR1FjRV9iSjhkOTFoSF9vLWdlX25HblJmdGJDVmw5cmdkUTA4NXJWRVdPMjRTbjVyVWt1S0VpdDlNcjZwbUo4RkdnTVdtQlQ1V9IB4AFBVV95cUxPeGpIWTlUVENURFBoNlF0ZnFFSWQ1ZnEzMWt4c2EwcUo5VjE3YzBYLXhfS1B1ckNkNWVpX1B3b0V6TU13WjhkMVZTT19yNWZFM2RnYm42cXo0Y1NYcVBFTTlzNGIyVE5tYlVvaW1sTUtGc3p1bFVNZ0FXQ0dUUW1iUHQ5SVV0WXY3MTJhV0lhYzFDdmZteVNQR1FjRV9iSjhkOTFoSF9vLWdlX25HblJmdGJDVmw5cmdkUTA4NXJWRVdPMjRTbjVyVWt1S0VpdDlNcjZwbUo4RkdnTVdtQlQ1Vw?oc=5": {
+      "title": "Governo faz novo leilão de baterias para projetos sem exigência de conteúdo local - Valor Econômico",
+      "summary": "O governo federal, via **Aneel**, realizou um novo leilão de baterias, contratando **24 projetos** com investimentos de **R$ 5,5 bilhões** e custo anual de **R$ 668,1 milhões**. O deságio médio foi de **53,28%**, com início de operação previsto para agosto de **2028** e contratos de **15 anos**. Empresas como **Alupar**, **Comerc Energia**, **EDF** e **Neoenergia** tiveram projetos viabilizados.",
+      "source": "",
+      "added_at": "2026-12-04T16:01:53.795600-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRUZvTHIwSmhmRWE4RVlVYVZuMFphMFlKT3ZsNGU3QWxmWEQ4dXdHZTktS0s1YkZUR2dzNzI1dEs3MEVBNFhJcjZIVnFBSnBlVHFRTE1RQW9xU3JNTm5IUmRaOFk1LW9lVUdpeEZBTnJjdUdSOWY1eDl3S2xhc2FBVm1xS0ROVmE1clZBdQ?oc=5": {
+      "title": "Tarifa aérea média sobe 3,7% em outubro e chega a R$ 782 - Agência iNFRA",
+      "summary": "A tarifa aérea média doméstica em outubro atingiu **R$ 782,02**, um aumento de **3,7%** em relação a outubro de 2025, segundo a **ANAC**. O preço do QAV subiu **69,4%** no período. Apenas **34,6%** das passagens foram vendidas por menos de **R$ 500**.",
+      "source": "",
+      "added_at": "2026-12-04T16:01:53.795683-03:00"
     }
   }
 }
