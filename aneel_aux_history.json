@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T15:59:11.654090-03:00",
+  "last_updated": "2026-12-04T17:01:23.534107-03:00",
   "items": {
     "noticia_2026_aneel-divulga-plano-de-desenvolvimento-da-distribuicao-2013-pdd-2026": {
       "type": "noticia",
@@ -2383,6 +2383,14 @@
       "start_date": "04/12/2026",
       "fonte": "ANEEL",
       "first_seen": "2026-12-04T14:59:35.941555-03:00"
+    },
+    "noticia_2026_leilao-de-baterias-realizado-hoje-contrata-824-mw-em-baterias-e-preve-r-5-51-bilhoes-em-investimentos": {
+      "type": "noticia",
+      "title": "Leilão de baterias realizado hoje contrata 824 MW em baterias e prevê R$ 5,51 bilhões em investimentos",
+      "date": "04/12/2026",
+      "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/leilao-de-baterias-realizado-hoje-contrata-824-mw-em-baterias-e-preve-r-5-51-bilhoes-em-investimentos",
+      "summary": "A **ANEEL** e a **CCEE** contrataram **824 MW** em baterias, com **R$ 5,51 bilhões** em investimentos previstos em **sete estados**. Os contratos de 15 anos iniciam em **1º de agosto de 2028**.",
+      "added_at": "2026-12-04T17:01:23.033233-03:00"
     }
   }
 }
