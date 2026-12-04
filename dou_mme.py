@@ -196,9 +196,9 @@ def hit_do_ato(ato):
     }
 
 
-def atos_inlabs(dia):
+def atos_inlabs(dia, s=None):
     """Atos do MME/ANEEL do dia (datetime.date): Seção 1 e edição extra."""
-    s, atos = inlabs.login(), []
+    s, atos = s or inlabs.login(), []
     for secao in ("DO1", "DO1E"):
         z = inlabs.baixar(s, dia.isoformat(), secao)
         atos += inlabs.parse_zip(z) if z else []
@@ -771,24 +771,39 @@ def aplica_resumo(item, r):
         item.pop("reresume_attempts", None)
 
 
-def _cura(history, hoje):
-    """Dia útil recente (hoje inclusive) sem NENHUM ato no histórico: busca, no
-    máximo 1x/hora. Cobre o loop parado e o ato que o Telegram já enviou num elo
-    anterior (o cache do zip morre com o elo). Só consulta a lista do dia; baixa
-    apenas edição que existe."""
+CURA_GLOB = "cura-????-??-??.json"
+
+
+def _cura(history, hoje, cobertos):
+    """Dia útil recente (hoje inclusive) cujos atos não estão no cache deste elo e
+    que precisa deles: sem NENHUM ato no histórico (loop parado, ou o Telegram já
+    enviou num elo anterior: o cache morre com o elo) ou com ato ainda sem resumo
+    (a fila de resumos, 12 por ciclo, não terminou no elo anterior). No máximo
+    1x/hora; só consulta a lista do dia e baixa apenas edição que existe. Os atos
+    ficam em .dou_cache/cura-<dia>.json: os ciclos seguintes do elo continuam os
+    resumos sem baixar de novo. cobertos = dias ('aaaa-mm-dd') já no cache."""
+    com_ato, sem_resumo = set(), set()
+    for i in history["items"]:
+        dia = i.get("displayDate", "")[:8]
+        com_ato.add(dia)
+        if i["id"].startswith(PREFIXO_INLABS) and not i.get("summary"):
+            sem_resumo.add(dia)
+    dias = [d for d in (hoje - timedelta(days=n) for n in range(5))
+            if d.weekday() < 5 and d.isoformat() not in cobertos
+            and (d.strftime("%Y%m%d") not in com_ato or d.strftime("%Y%m%d") in sem_resumo)]
+    if not dias:
+        return
     try:
         if inlabs._minutos_desde(history.get("cura_em")) < 60:
-            return []
+            return
     except (TypeError, ValueError):  # formato antigo (só a data)
         pass
     history["cura_em"] = inlabs.agora().isoformat(timespec="seconds")  # antes de baixar: falhou, espera 1h
-    com_ato = {i.get("displayDate", "")[:8] for i in history["items"]}
-    atos = []
-    for n in (0, 1, 2, 3, 4):
-        d = hoje - timedelta(days=n)
-        if d.weekday() < 5 and d.strftime("%Y%m%d") not in com_ato:
-            atos += atos_inlabs(d)
-    return atos
+    s = inlabs.login()
+    for d in dias:
+        atos = atos_inlabs(d, s)
+        if atos:  # dia sem edição (feriado) não fica marcado: a lista é barata
+            inlabs._grava_json(f"cura-{d.isoformat()}.json", {"atos": atos})
 
 
 def loop():
@@ -810,11 +825,12 @@ def loop():
     for z in sorted(inlabs.CACHE_DIR.glob("????-??-??-DO1*.zip")):
         edicoes[z.stem] = inlabs.parse_zip(z.read_bytes())
     atos = [a for lista in edicoes.values() for a in lista]
-    curados = []
+    cobertos = {k[:10] for k in edicoes if k.endswith("DO1")} | {f.stem[5:] for f in inlabs.CACHE_DIR.glob(CURA_GLOB)}
     try:
-        curados = _cura(history, hoje)
+        _cura(history, hoje, cobertos)
     except Exception as e:
         print(f"::warning::DOU histórico: recuperação de dia sem ato falhou ({type(e).__name__}: {str(e)[:120]})")
+    curados = [a for f in sorted(inlabs.CACHE_DIR.glob(CURA_GLOB)) for a in inlabs._le_json(f.name).get("atos") or []]
     atos += curados
 
     added, pruned = mescla(history, [hit_do_ato(a) for a in atos])
