@@ -1,23 +1,23 @@
 {
- "gerado_em": "2026-12-04T09:22:23-03:00",
+ "gerado_em": "2026-12-04T09:38:41-03:00",
  "fontes": {
   "ANEEL": {
    "ok": false,
-   "lido_em": "2026-12-04T09:22:23-03:00",
+   "lido_em": "2026-12-04T09:38:41-03:00",
    "listagem_pc": "2026-12-04T06:09:29.017831-03:00",
    "erro": "ANEEL · DOU Seção 3: busca do DOU de 25/11: 502 Server Error: Bad Gateway for url: https://www.in.gov"
   },
   "MME": {
    "ok": true,
-   "lido_em": "2026-12-04T09:22:23-03:00"
+   "lido_em": "2026-12-04T09:38:41-03:00"
   },
   "ARSESP": {
    "ok": true,
-   "lido_em": "2026-12-04T09:22:23-03:00"
+   "lido_em": "2026-12-04T09:38:41-03:00"
   },
   "ARSAE": {
    "ok": true,
-   "lido_em": "2026-12-04T09:22:23-03:00"
+   "lido_em": "2026-12-04T09:38:41-03:00"
   },
   "Pauta ANEEL": {
    "ok": false,
@@ -32,7 +32,7 @@
   },
   "Projetos MME": {
    "ok": true,
-   "lido_em": "2026-12-04T09:22:23-03:00"
+   "lido_em": "2026-12-04T09:38:41-03:00"
   },
   "TCU": {
    "ok": true,
@@ -818,6 +818,26 @@
     {
      "k": "arsesp8421",
      "t": "Formulário para envio de contribuições à CP 18/2026",
+     "data": "2026-12-04"
+    },
+    {
+     "k": "arsesp8422",
+     "t": "Anexo Nota Técnica - UAR - Atributos Técnicos (arquivo em excel)",
+     "data": "2026-12-04"
+    },
+    {
+     "k": "arsesp8423",
+     "t": "Nota Técnica Preliminar: TABELAS DE REFERÊNCIA, CODIFICAÇÕES E ATRIBUTOS TÉCNICOS DO MANUAL DE CONTROLE PATRIMONIAL DO SETOR DE SANEAMENTO BÁSICO PARA EMPRESAS…",
+     "data": "2026-12-04"
+    },
+    {
+     "k": "arsesp8424",
+     "t": "Nota Técnica Preliminar: MANUAL DE CONTROLE PATRIMONIAL DO SETOR DE SANEAMENTO BÁSICO PARA EMPRESAS REGULADAS PELA ARSESP",
+     "data": "2026-12-04"
+    },
+    {
+     "k": "arsesp8425",
+     "t": "Minuta de Deliberação",
      "data": "2026-12-04"
     }
    ]
@@ -2906,6 +2926,18 @@
  ],
  "pauta_aberturas": [],
  "eventos": [
+  {
+   "uid": "567ddb537fef",
+   "dia": "2026-12-04",
+   "hora": null,
+   "orgao": "ARSESP",
+   "tipo": "documento",
+   "titulo": "CP 18/2026: 4 documentos novos",
+   "detalhe": "Anexo Nota Técnica - UAR - Atributos Técnicos (arquivo em excel) · Nota Técnica Preliminar: TABELAS DE REFERÊNCIA, CODIFICAÇÕES E ATRIBUTOS TÉCNICOS DO MANUAL DE CONTROLE PATRIMONIAL DO SETOR DE SANEAMENTO BÁSICO PARA EMPRESAS… · Nota Técnica Preliminar: MANUAL DE CONTROLE PATRIMONIAL DO SETOR DE SANEAMENTO BÁSICO PARA EMPRESAS REGULADAS PELA ARSESP · Minuta de Deliberação",
+   "link": "https://www.arsesp.sp.gov.br/SitePages/DetalhesACPublicas.aspx?idItemC=198",
+   "ref": "arsesp-cp-18-2026",
+   "visto_em": "2026-12-04T09:38:41-03:00"
+  },
   {
    "uid": "7f61359a6786",
    "dia": "2026-12-04",
