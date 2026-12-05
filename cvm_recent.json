@@ -1,6 +1,24 @@
 {
-  "last_updated": "2026-12-04T18:30:40.083984-03:00",
+  "last_updated": "2026-12-04T22:12:54.948753-03:00",
   "items": [
+    {
+      "cnpj_short": "01553-9",
+      "empresa_nome": "NEOENERGIA S.A.",
+      "categoria": "Comunicado ao Mercado",
+      "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+      "especie": "Leilão de Reserva de Capacidade (Bateria) -",
+      "data_referencia": "20261204 04/12/2026",
+      "data_entrega": "20261204 04/12/2026 18:35",
+      "status": "Ativo",
+      "versao": "1",
+      "modalidade": "AP",
+      "assunto": "Leilão de Reserva de Capacidade (Bateria)",
+      "protocolo": "1597191",
+      "link_pdf": "https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1597191",
+      "empresa_label": "Neoenergia",
+      "codigo_cvm": "15539",
+      "first_seen": "2026-12-05T01:12:44.687563"
+    },
     {
       "cnpj_short": "01944-5",
       "empresa_nome": "CIA SANEAMENTO DE MINAS GERAIS-COPASA MG",
@@ -6372,24 +6390,6 @@
       "empresa_label": "Aegea",
       "codigo_cvm": "23396",
       "first_seen": "2026-11-05T01:59:38.664535"
-    },
-    {
-      "cnpj_short": "01525-3",
-      "empresa_nome": "ENERGISA S.A.",
-      "categoria": "Comunicado ao Mercado",
-      "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
-      "especie": "Energização EAM II -",
-      "data_referencia": "20261104 04/11/2026",
-      "data_entrega": "20261104 04/11/2026 18:12",
-      "status": "Ativo",
-      "versao": "1",
-      "modalidade": "AP",
-      "assunto": "Energização EAM II",
-      "protocolo": "1583943",
-      "link_pdf": "https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1583943",
-      "empresa_label": "Energisa",
-      "codigo_cvm": "15253",
-      "first_seen": "2026-11-04T21:59:40.422617"
     }
   ]
 }
