@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T14:35:19.341979-03:00",
+  "last_updated": "2026-12-05T15:05:42.339711-03:00",
   "items": {
     "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRHluMlZsOTh2aDY4cFo0eVAtcVJyMVY0VXRNTW9YcHdBNGdZQ0VTMDZMNGE1bDAtcHlsRGZHRWUzRlFTaXRCYmxTLUpXN0cwWkhZaHRsMXkta1BUekFjNlBMUi1UeUp3QldXWWc3aDZYalR0Q1Jyd19WWUltcGRlZlZ3V3VDOUFuMF9SLXZ3YW5saDZGTldSajVXaGVObDhnaUh0dDVIVzBUV1JrN1NPM0N3QUNSNmtrbG5aT091NFQ3U2pXQndkbUcyOUxxY0k?oc=5": {
       "title": "Conflito no Oriente Médio deixará impacto permanente no setor de energia, diz AIE - Estadão",
@@ -7865,7 +7865,7 @@
       "source": "",
       "added_at": "2026-12-05T14:05:00.558729-03:00",
       "error": "no_article",
-      "attempts": 2
+      "attempts": 3
     },
     "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQU1FnT3FwbDZWNEtFX2ZZQW1FZkhjY3pJeXl4bzdocGhOV3VvYmI4cjdCQ1J2Mk1iWWY0R212MWF5LUd3ZFptaXlCLWVuOUg5bzRKQTB3YlpObERmNktXdGNrRXFfbjBudjB4MWNrNkdQbXYzd2lqLVdpNmpFY2Z0bThuc2VvS0VkTVdyWEd4aHFDU1otRzZUTXgwb29EU2ZPQkZYQW1NaHNXVkw3MnRpc3BYWkFVdXdfMk1tUjl0ZFc0cm9ScXB6akQtdEdYX1YxRTlVMlhR?oc=5": {
       "title": "Desembargadora foragida vira ré por propina em sentença de trio elétrico - Estadão",
@@ -7873,7 +7873,13 @@
       "source": "",
       "added_at": "2026-12-05T14:35:19.041362-03:00",
       "error": "no_article",
-      "attempts": 1
+      "attempts": 2
+    },
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBjOHp6NU5HNW5wNGxqdWZDSGN6REU3azFqYVFWMkNHNmdBNjZUQkt4Q2w0LW9Ta3J5TjhkQ3BMV0NEelFWQlJvWWU3ZWZUNGNpZnJCT2NGN3k3VUtIbVdV?oc=5": {
+      "title": "Arquivos energia - Agência iNFRA",
+      "summary": "A **Comissão Especial do Novo Modelo Elétrico** será criada esta semana na Câmara dos Deputados. O deputado **Fábio Garcia** (DEM-MT) será o relator do projeto de lei **1917/2015**, que trata do novo modelo elétrico brasileiro.",
+      "source": "",
+      "added_at": "2026-12-05T15:05:42.328494-03:00"
     }
   }
 }
