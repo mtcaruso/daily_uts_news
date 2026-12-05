@@ -1,22 +1,22 @@
 {
- "gerado_em": "2026-12-04T23:59:27-03:00",
+ "gerado_em": "2026-12-05T00:14:39-03:00",
  "fontes": {
   "ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-04T23:59:27-03:00",
+   "lido_em": "2026-12-05T00:14:39-03:00",
    "listagem_pc": "2026-12-04T22:42:54.150308-03:00"
   },
   "MME": {
    "ok": true,
-   "lido_em": "2026-12-04T23:59:27-03:00"
+   "lido_em": "2026-12-05T00:14:39-03:00"
   },
   "ARSESP": {
    "ok": true,
-   "lido_em": "2026-12-04T23:59:27-03:00"
+   "lido_em": "2026-12-05T00:14:39-03:00"
   },
   "ARSAE": {
    "ok": true,
-   "lido_em": "2026-12-04T23:59:27-03:00"
+   "lido_em": "2026-12-05T00:14:39-03:00"
   },
   "Pauta ANEEL": {
    "ok": false,
@@ -30,7 +30,7 @@
   },
   "Projetos MME": {
    "ok": true,
-   "lido_em": "2026-12-04T23:59:27-03:00"
+   "lido_em": "2026-12-05T00:14:39-03:00"
   },
   "TCU": {
    "ok": true,
@@ -585,7 +585,7 @@
    "tema": "Alteração do Submódulo 7.10 — Implantação e Análise do Sistema de Registro de Perturbações dos Procedimentos de Rede. Busca subsídios para aprimorar o registro e análise de perturbações na rede elétrica.",
    "inicio": "2026-10-21",
    "fim": "2026-12-04",
-   "situacao": "aberta",
+   "situacao": "encerrada",
    "setor": "energia",
    "link": "https://antigo.aneel.gov.br/tomadas-de-subsidios",
    "docs": [],
