@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T10:32:58.618810-03:00",
+  "last_updated": "2026-12-05T11:03:24.912945-03:00",
   "items": {
     "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUmtPSkpJUzFIbi1LVm1naVNZS3U2Z0s5YU9GN3g1SDd5YUwzNzREYndzQm5fWUxTZFBnd05kaXhwNUlsdjZRWDE3YmtwM3F1czRZcGt6Vlo0Q3RkUjRxRjlZYVh6YlVhVjA3T1d0NV92SmIzTk1aUzVJbTMxQzRqdTBTcHZXOFNxUTA5SDVINnVSeGYwcGIzUV9jSTBET0hkZ2lMR0xrUllJQjhZZm95TTFwQ0FEbjRybFA5LTZObnhaMGo5dGs2aDF4S3ZUeWNa?oc=5": {
       "title": "Carro elétrico em viagem internacional: o que saber antes de alugar - Estadão",
@@ -7847,7 +7847,7 @@
       "source": "",
       "added_at": "2026-12-05T07:00:30.080422-03:00",
       "error": "no_article",
-      "attempts": 7
+      "attempts": 8
     },
     "https://news.google.com/rss/articles/CBMizgFBVV95cUxPcV9tMC1SN0FFZW03dVFmLVRxdy10dW5QVWNaZEJDcGpjdHdheEF2ZFBrcl9BeXR4WTZzMUFFVjhxbUdBaVB2SGZ5YnJwR1hab0VEVnpqc0JWaW9RSmVDdFlwU1ItYTc5eDNKWEgyT3JpR3BXb3RhTVNKdk40ZWNVTnpwemNZLXBWMXo0eVRxa28xNkN2ZVdVb3lPQ2RjcXBlRmpXUDd1QUdMaGs1dDd4VVdKUDMyVDJkTEp1YkEtRDR3N21pM2tTeXZVUmVPdw?oc=5": {
       "title": "Leilão do Master vende livros de arte, moda, carros, relógios de luxo e finanças - c-level.folha.uol.com.br",
@@ -7873,13 +7873,21 @@
       "source": "",
       "added_at": "2026-12-05T08:01:29.011757-03:00",
       "error": "no_article",
-      "attempts": 5
+      "attempts": 6
     },
     "https://news.google.com/rss/articles/CBMivgJBVV95cUxOS1FESzNkcmpuZVFzaVlSSUxrS25FLVhWcnQwdDFTMklsR3lXbDRRblNiaUszb2JsN0hXOGhwRjhybG1PVTFadExkTGhuUEVGOTdfUWZpcjdDb1oyY2JvbmdOcHloeDlXcG83ZVU2YkozR1c0WWUtakFRZ2wwNWpiRnZjakhMU0F6VEt6ZFgzRG4wNk8zS1JqS0dLbjZfVWVFRTVEWFFwbldxdnMyeXdGTTAzN19oX3ktTlZRM0tCMFZrRjVTTnpsZEVucWRkWWFqejFZejRPdjJhb3N5LTQ0YjVxcG9yYXpFa2F6ckZnUEZxdkVSakpqd2F1M2lFU0VlZ0g2RldVQ0dwWll3bWh5ekVBdFMyd2hXZ1FaUjBETVFWSDlUcHdwMnJpMWV4LVNtTVl3RTFpZUJnd281cWfSAcMCQVVfeXFMTmo5M1A0UjNWTVpmN3puajZTRkp2d0RFeGNLNnYtTERaLXlDdm5NaXVDMUNCYU1kMm9JWGtGNXpZbGktVlZ1eTRsZ2gtNUpzZFEycjBpOWhxNUJaOHZ5TktzTjZsVzVyQnlKVzQxUjU1ZEhoc2RnSEFRUGY2NGRaUUVKYzNHVHg5ZlhLby0xSzNyZ0dLaDlkQ0tTZTVuZ2VKaFZJM1hEZTdOZXN2Q2M5SkJJX0pJeXp2V0x3R3lhMkFKdGRLa3lkWkwzOVFsRHZiT1NZZEc3cllmZk9HazNrTjR6WkdBeE5CZTZHeng3TjY0Y2JXXzhCVlQzQmE2bHZsbHNqcEZFVXRLOXJWOC1FWF9KOXRjNzJSa1Z1SWFYWVlzczlKS0E4M05jQ3FvaFpIZ1ZRVXlxM0FZUkNRd01uRUNXRkE?oc=5": {
       "title": "Vasos sanitários ganham novos modelos que fogem do tradicional e chamam atenção na decoração: veja o que muda nas alternativas para transformar o seu banheiro - Estado de Minas",
       "summary": "Vasos sanitários ganham novos modelos que fogem do tradicional e chamam atenção na decoração: veja o que muda nas alternativas para transformar o seu banheiro Modelo moderno une estética minimalista à facilidade de limpeza; entenda como a estrutura embutida otimiza espaços e exige cuidados na instalação compartilhe A evolução na decoração residencial redefine as preferências aplicadas aos…",
       "source": "",
       "added_at": "2026-12-05T10:32:58.606724-03:00",
+      "summary_source": "extractive",
+      "reresume_attempts": 2
+    },
+    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPX3N0VXdqaWU1VkkxVEFlQWU5TnFld1prSU5zYnlZc1R0Y2l6TjBieVN1eU8xZUtya1VBVXFQMmJLdVFISmlVdGpzbldvQTNmZXdsNWoxOXdhZFpvVHcyT1NPQjkzdThoUi1ZajNKY2pHUUVCQ3V4UXJhN2sxRGJER3RfaHpsMVJTVFpaVm1lRW01emd5Y2lKekhhRDR6aThHYTBIWDZwUXZrQXZCVTl5Nm9hZWF0c0wxNlhHa3dnQURzN2pCSXFaN3UyTk9HOHNON1JB0gHiAUFVX3lxTE1xd2ljT05WN2pQN2dVR2Y0R2tfOHd0eVZCLXhLOGFrV1VWTENJN2J2WTl6RXZFbGdCSVFLSXR3bzdqcTgxN05mVEE1cmEzOThKTzVfZnJmZWc0ZERpSTlMVHJQMzd0VzU1N1diamRmcWFWdUpMeFZKbjY3OFVlRENsUkFZSVhLMFlvVTZGWkxCeTJkTkdFcnFUd25LcXBadW5QcFZfM2Vvc2xnWGVGaWstTWktdXRlN0dab2l5aWdvQnNvSk9OT1Jnc1hfSjFNbURXWG1qNEt1LXlPU1BHNXJ6QUE?oc=5": {
+      "title": "Análise: Baterias têm estreia contundente em leilão, mas próximas fases merecem atenção - Valor Econômico",
+      "summary": "Análise: Baterias têm estreia contundente em leilão, mas próximas fases merecem atenção Certame contratou quase 100 projetos com desconto superior a 50%, mas custeio, regulação e cadeia de suprimentos seguem no radar As baterias estrearam convincentes nos leilões do governo federal realizados nesta semana. Foram 93 projetos arrematados, pertencentes a 37 empresas ou consórcios, que toparam…",
+      "source": "",
+      "added_at": "2026-12-05T11:03:24.901516-03:00",
       "summary_source": "extractive",
       "reresume_attempts": 1
     }
