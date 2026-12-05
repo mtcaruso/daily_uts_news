@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T21:32:46.743874-03:00",
+  "last_updated": "2026-12-04T22:03:05.649823-03:00",
   "items": {
     "https://news.google.com/rss/articles/CBMif0FVX3lxTFAwMlpTZjZNODh1dXF5RkVzbnExZXl5Zm8wTEwtaW9JM3FnWGZHUVp2YXN2dmozN1ItMkdPRFU3SzF5bmpUYXBfdFVoNGV1X1lWVW0tT25fcFVxc1JIMEZ5bC1sV1NlZW4yLVNrbWsxcTc0RWJkdnhCWFRtZ3Z6ek0?oc=5": {
       "title": "Linha 6-Laranja do metrô de SP terá usina solar para ajudar na demanda por energia - UOL",
@@ -7779,7 +7779,7 @@
       "source": "",
       "added_at": "2026-12-04T19:00:36.785234-03:00",
       "error": "no_article",
-      "attempts": 5
+      "attempts": 6
     },
     "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQOC1OM2dLZl9TdnctWnp3RWpkOWFSQVZ3MTlkMHVxaFpOcnlEME1fcG9aRTNoS0hQeFpBLVV5Ny02YUNJZjV6dXZiTWpVbkVURHNDazk5bzNLOUd1cW1DT1VvbEFUQ1pKcDZmZW5wbnhzckpEbVVKRUo0Q0VHd3ZLMkxZZlNFU05sMklGYVRoMGtxcE0zUUhyRVg4YWRYOU5UOFdzMTZ6LW8yRW90R2l6c3NXRkRNLWM4UzBscGt2dXBlb0gxV3hHUnZicHA4X1Zm0gHfAUFVX3lxTFB6aVRqZjJ1amlvcE1YSkJwZ3otWFI2N2R3ajMyU1AzVUhOQ3IwUmNnbHpteUk5MG5Lazdibk9YUFc3NGZudW9NbjR5UFA3ZVJ5SVctMHBUakZJQUZyRERVc1ZDekgtRnpma1NpQ1UxV2t1Qy1MVU41S3o5eWwwRjRrNnVMR3lLNnhJenNOOEh2YUF5R042QXRnbDFSUTdDN0pMcVI3akNadUtoQjU0VkFPTkdoRDVSVGwzVnR4YnI5V0NaUDlhaWk5WmpuclFxSUptU0F5Q2lGUUhoMUdycm8?oc=5": {
       "title": "Petrobras avança no descomissionamento com leilão das plataformas P-19 e P-26 - Valor Econômico",
@@ -7842,6 +7842,14 @@
       "summary": "O Brasil realizou dois leilões de energia elétrica para sistemas de baterias, contratando **93 projetos** com quase **4 GW** de capacidade e investimentos de **R$ 20,4 bilhões**. Os contratos de 15 anos, com início em agosto de 2028, visam reduzir desperdícios e custos no setor elétrico, com potencial de economia anual de **R$ 4,6 bilhões**. Empresas como **Alupar**, **CPFL Energia**, **Delta Energia**, **EDF** e **Neoenergia** foram vencedoras.",
       "source": "",
       "added_at": "2026-12-04T20:32:07.442714-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVS1wc2NUWmMyaE02YUtwRWRGLVRBTW5ER2VKOV9fWnZ0WGFwdmhNWnZTTV80WVJZdWFBLWhfT0xqdVZ0RzZaeUI5UG11bGlJZHJ4MVdzY09rZlVnbk50SlZDaERybWVnOEp4blpEa3BFN3lvdy02UXUyQVgxYkF5Z2o2MG9OV1VGUExvc0lUOURoam50cHh0VnNRRVQ4SVUtb3Zva3VCM1pmeTB0eENaNGhRNUllcGd2UEI0ZGZGRmt5MWRfWnYwLW5xREoya2Nm0gHWAUFVX3lxTE1lMVNfTGc4TWVMUkoxRkdjQTFJM0RpdE5EU3VVN2lwMTg0VmZ6LUZhM1l2OXowbG5QR2dVMGdRMDI4NGpuVHFYMjN5ZzQ2elhuMTl0eWtDcmhFSXB5UF9XQjJBN1MtOVdnOXgzRFo4emxTMllrUnoxamhHbFZUMndqSTdieDFQOU9nQ3BBdTltb2UtZk9TV0RjTUVnWXRSRU5rQUY0M1czZ1RSTXZxRGFPOWtmLXliYWFUWUlFS2dKUTRKMmdsa2ZVZjVPblZUNnY4aUJYRmc?oc=5": {
+      "title": "Brasil estreia no mercado de baterias com R$ 20,4 bi em investimentos e promessa de baratear energia - Estadão",
+      "summary": "‘A gente precisa usar nossa energia limpa como base para uma nova indústria', diz Presidente do CEBD Marina acredita que bioeconomia, biodiversidade e inclusão social, que permeia produção devem ser incluídos no valor final dos créditos de carbono exportados. Crédito: Imagem: Léo Souza O Brasil estreou no mercado de baterias com dois leilões de energia elétrica, contratando 93 projetos de quase 4…",
+      "source": "",
+      "added_at": "2026-12-04T22:03:05.638684-03:00",
+      "summary_source": "extractive",
+      "reresume_attempts": 1
     }
   }
 }
