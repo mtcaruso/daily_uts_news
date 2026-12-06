@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-06T07:00:53.995125-03:00",
+  "last_run": "2026-12-06T07:31:17.137463-03:00",
   "source_counts": {
     "Valor": 2,
     "Pipeline": 0,
@@ -13,11 +13,11 @@
     "Megawhat": 1
   },
   "all_items_total": 27,
-  "pending_count": 4,
+  "pending_count": 5,
   "done": 1,
-  "pruned": 2,
+  "pruned": 0,
   "fetch_fail_reasons": {
-    "paywall_or_short": 2,
+    "paywall_or_short": 3,
     "http_404": 1
   }
 }
