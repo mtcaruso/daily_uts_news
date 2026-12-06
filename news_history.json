@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T14:06:10.172205-03:00",
+  "last_updated": "2026-12-06T14:36:27.323409-03:00",
   "items": {
     "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTHpVR1VjWDIzS3FLa29pbnBmSlpxdklFem1OeXhYMEJ0X2ptcnFYS2l3b3ZadTU2cmVJWXdFdzBHbldkdE42MHVaN19YemsyTFNMSWZUSG1jN3hBWWpIbzhleFM2X1dKX1lJWm9lU2Y4d3B6dVp4LVlidW5IdEhPdlJ6NFV5aFQzMXBWb2lxaWxldmw3ZVhEZE5qZkJENFJlMFFLTU9uUWktbFBFTzFhTUtJXzZEUmpSQUFTWHBvRm0wQ253aWhQWkNvS2V1clNPcmtIdmxncHI?oc=5": {
       "title": "Juíza foi alertada por servidora e mentiu sobre decisão a favor de sobrinho em leilão de R$ 20 mi - Estadão",
@@ -7963,7 +7963,7 @@
       "source": "",
       "added_at": "2026-12-06T14:06:03.777780-03:00",
       "error": "no_article",
-      "attempts": 1
+      "attempts": 2
     },
     "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNejBPS3pUVDY4YW9mNFp1RDB3cGtPallFRmdGUHM1emVoMHRZQkpsTFQ4bkJ4V1doczBHWHplRjVvMVN2VmxZdzFXVmZLbnZ4VWJ0NGQxblNjUXVUVzhpcXhrRkVDcVU0bnlESnhVQ0VodUoxUUhyODVFenhkOVBZQXJGcjc3NmJWMXpNMXRmamxFTUhISW9ocmFMM3JYVm5SNUUtemx5OThpM0puWDZ6cE1TNVdxUmdXSGtucWxXclF2NW10LTg3dmZLUEFtamNOT0Zj?oc=5": {
       "title": "Nunes diz que fim da escala 6x1 aumentará custos de passagem, mas não sabe se haverá reajuste - Estadão",
@@ -7971,15 +7971,13 @@
       "source": "",
       "added_at": "2026-12-06T14:06:07.211983-03:00",
       "error": "no_article",
-      "attempts": 1
+      "attempts": 2
     },
     "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSVI2V0JSR2lvMEdWYVh3V3JMcDA3NE81bFByV2ZOMExQVVFRWUtIa0RhRnNVR2lQWUJKdjNUVVVoNVdlRFJnbEt0c3RJWW04LXFkLTVDd1pCOGw1bkV4RW1lcGF4QkkzY1hFdFRvYzFaMkxlU3kzR1RUNDFiQ0htQXh2NDlXekZtdVhydl9LLTJ2djJuckhncjhVOEdVSFRTQUVPRWV2VWVFd3lkMDFiakNsS1ZjVW8wclJsV2VyNzlXR0FDXy1aSA?oc=5": {
       "title": "Entrevista | Nunes diz que fim da escala 6x1 aumentará custos de passagem, mas não sabe se haverá reajuste - Estadão",
-      "summary": "Gerando resumo O prefeito de São Paulo, Ricardo Nunes (MDB), diz que ainda não sabe se haverá reajuste da passagem de ônibus da capital, atualmente R$ 5,30, em 2027. Ele, no entanto, pondera que a reforma tributária e o fim da escala 6x1, aprovada em setembro, vão aumentar os custos do transporte público.",
+      "summary": "O prefeito de São Paulo, Ricardo Nunes, avalia que o fim da escala 6x1 e a reforma tributária podem aumentar os custos do transporte público, mas ainda não sabe se haverá reajuste da tarifa de R$ 5,30 em 2027. Ele expressou otimismo com a nomeação de Luiz Carlos Trabuco para o Ministério da Fazenda, esperando uma melhora na relação com o governo federal.",
       "source": "",
-      "added_at": "2026-12-06T14:06:10.164002-03:00",
-      "summary_source": "extractive",
-      "reresume_attempts": 1
+      "added_at": "2026-12-06T14:06:10.164002-03:00"
     }
   }
 }
