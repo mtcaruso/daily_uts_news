@@ -1,30 +1,6 @@
 {
-  "last_updated": "2026-12-06T20:07:41.850979-03:00",
+  "last_updated": "2026-12-06T20:37:54.760757-03:00",
   "items": {
-    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObUxIWUg1bGhtWDh0Z2NJS3ZIaS1sYmVGZFZIUHpGNHdiWGpvN0VQX0NtQzZoOUxudzM3MUMzRWRpejJJZTdWZzZHRHl2WWJoQS16OFVxcUg3REdtclV3T0lBN29VdzB5WTBLbnZrNHNtem1LeUdUTmJSTFk0UGFVclRjRHpLMjZUakliRm1LcjBEbVY2UmZwT2lOSjJiZmc3ZjZ5ZDR0X1BhZGR6b0xGRFU1UlE1alM0QzFtcUdoYUt3ZjBHTWY3TEJ4c3BfWWhacUE?oc=5": {
-      "title": "Briga com o condomínio por carregador de carro elétrico pode acabar com lei nacional - Estadão",
-      "summary": null,
-      "source": "",
-      "added_at": "2026-11-22T20:34:18.629386-03:00",
-      "error": "no_article",
-      "attempts": 8
-    },
-    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMXE3cHB5d2tlWWlNYmdHZzJyV2NMeGZyUDlTZnhZY28ta1BVcjYxMTloM29XQzExcEpWeWxVWll5eDhEd1VhSWJmOVo4ejdqT2o2ODFUeUF2Um5KN1NDRlowWk91aW1nTnM0QlFqNFpWczFHM2FubmNVb3Z3TXI3RldoUEZ4LVQyeml3ZWV1TEJaSElrdjZzeTBUa0s1T0E4VFA2cklJeHVMVG12ek1HdUpKajR3TFd2R0NhY2NsclJENVV5aU9TV3JfQnVOd1NH0gHQAUFVX3lxTE4xcTdwcHl3a2VZaU1iZ0dnMnJXY0x4ZnJQOVNmeFljby1rUFVyNjExOWgzb1dDMTFwSlZ5bFVaWXl4OER3VWFJYmY5Wjh6N2pPajY4MVR5QXZSbko3U0NGWjBaT3VpbWdOczRCUWo0WlZzMUczYW5uY1VvdndNcjdGV2hQRngtVDJ6aXdlZXVMQlpISWt2NnN5MFRrSzVPQThUUDZySUl4dUxUbXZ6TUd1SkpqNHdMV3ZHQ2FjY2xyUkQ1VXlpT1NXcl9CdU53U0c?oc=5": {
-      "title": "FT: Scott Bessent, agora, não se opõe ao retorno de Jensen Huang à Nvidia - Valor Econômico",
-      "summary": "FT: Scott Bessent, agora, não se opõe ao retorno de Jensen Huang à Nvidia Após pedir ao conselho de administração da empresa que buscasse dirigentes 'fora' da companhia, secretário do Tesouro americano diz que é preciso 'ver até onde vai a responsabilidade' do ex-executivo O secretário do Tesouro dos Estados Unidos, Scott Bessent, sugeriu que não se oporia ao retorno de Jensen Huang à Nvidia, uma…",
-      "source": "",
-      "added_at": "2026-11-22T20:34:42.347237-03:00",
-      "summary_source": "extractive",
-      "reresume_attempts": 3
-    },
-    "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOdTNpeGo4RnJ1S3ZXbnpDQUR4dzdURlRCbFd0Qk8xdnBZUFJxTFQwc1lWYS10Ym4wcWd0aDNUeHJCUUQxZjBYR2xZLUNYU3ZJcXM1aEliSzQ1dzBRMDdfYmtLMXl5MXJ1WFZGMld5UER4V3NzcUp3QWdJOGlCeTdZSmRZSEh6UGxXU0dCcVV6VjVPY08yb1U4OVNLUWdpb0dHcU5Odmdka1JES3duTXd0aXF0RnVjV0tld2pXN0JUUjZMTWtWZ1RWY0pqZ3RiT0xfSmFTVDJzOXE?oc=5": {
-      "title": "Sabesp troca válvula no Cantareira, mas bairros de São Paulo e Guarulhos seguem sem água - Folha de S.Paulo",
-      "summary": "A Sabesp concluiu a troca de uma válvula na estação elevatória Santa Inês e retomou a produção de água às 3h deste sábado (21). A unidade integra o sistema Cantareira, principal conjunto de represas da região metropolitana de São Paulo.",
-      "source": "",
-      "added_at": "2026-11-22T20:34:42.347338-03:00",
-      "summary_source": "extractive",
-      "reresume_attempts": 3
-    },
     "https://news.google.com/rss/articles/CBMif0FVX3lxTE43MUt2ZlhiVE1fM1FKS29aRDlkazd6V3BSNkZsa1lITUlWdlRyTVRjYTlHd1JaYjRkMlV5cWxYMUhNazdoLVlNUWp4XzlWSUhFdWJuWnZuZEgyaXFMcnNmRTJpR0lmRU5GOTVKeFQzLXJWOWdlQmE3UVQwa20tZWs?oc=5": {
       "title": "A viagem de 8 anos que levou sonda a 'planeta misterioso' do Sistema Solar - UOL",
       "summary": null,
@@ -7965,7 +7941,7 @@
       "source": "",
       "added_at": "2026-12-06T20:07:41.550328-03:00",
       "error": "no_article",
-      "attempts": 1
+      "attempts": 2
     }
   }
 }
