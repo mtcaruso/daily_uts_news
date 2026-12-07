@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-07T07:31:44.237773-03:00",
+  "last_run": "2026-12-07T08:02:13.260380-03:00",
   "source_counts": {
     "Valor": 5,
     "Pipeline": 0,
@@ -17,7 +17,6 @@
   "done": 1,
   "pruned": 0,
   "fetch_fail_reasons": {
-    "resolve_failed": 1,
-    "paywall_or_short": 1
+    "paywall_or_short": 2
   }
 }

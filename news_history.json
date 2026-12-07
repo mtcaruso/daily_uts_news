@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T07:31:44.227696-03:00",
+  "last_updated": "2026-12-07T08:02:13.250662-03:00",
   "items": {
     "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMHFmdC1oTFNmR29pT3ZzdDFTM2NfTU9HUlJlN3pfMVV0RzJRR0w2NjVsaUVxeVh3NFVVdmQ5NkhPejhvRHdPSl93Ui1uVUFXYVlJZjZxZm94aUVpaFRIRUpzUks0NE5VblhfSmtzOFVuRFRoM1RKbG80d0hMNkVJMTZrYjRfNXRfWDcwZWljRzByaXYxaHBpa0xkWENVMU9KWEMzRGh6TGkyeTVs?oc=5": {
       "title": "Grupos de saneamento têm dívida e receitas em alta - Valor Econômico",
@@ -7967,7 +7967,21 @@
       "source": "",
       "added_at": "2026-12-07T07:31:40.026804-03:00",
       "error": "no_article",
+      "attempts": 2
+    },
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMmhKeTI0My1sbjZYbDduSXdjaDZzXy1Cd3JCRzVLMlhxaXg4UXN2VkxrT3RCdHBkQ1RuY18xX3pNQXJhN0dRb1EteVI1ZE5HTW5sQ1llTWVHUWM3TUd1bVJWc3d5RVRKTUo4MnQ3bWRKZ0RpSW5fVThaVzd4dDVMYmlBN2xobkRMZWZyX3pvMkZad0xoaTNiZ21PLU41N0NDRXI1dGRvbXV3LVZtUWUtRE9KWU8wLWw4ODRiUWU4a2M4ZGEwY3poYg?oc=5": {
+      "title": "YouTube vai pagar US$ 415 milhões pelos direitos de transmissão do Oscar - Estadão",
+      "summary": null,
+      "source": "",
+      "added_at": "2026-12-07T08:02:12.216351-03:00",
+      "error": "no_article",
       "attempts": 1
+    },
+    "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPdHVYcUJXWGpZYXFxX3JTX2xRR2ZPalhEQUJmNWl1MTN5Z0xsMEc1VTlzTXB2aWw3N3ZUbFVhdnRwQlhnbzVOZ2otM0l6RkgydG5EYWdSM3VxZ19EWlZrNENCUUNEVFF4ZnNMSW15b2xXS2VFYWJHUFE0SjI0bE1maFBRYVMzTElzM3pVbE1rR1ZIem8waklnSHFsUTZfcnpIYk8zSHMwT2VrTEJsTEJnU2ZnWXBsN1R4TE96MkM1ZTY3WkI0TEVzeGxDU0RBLXlkV1d5SWFCWEV6cDJSME13T1ExSW4wVkVia3ZxakpyVUh3UEpUYTBsei0wc3YxUdIB_gFBVV95cUxPdHVYcUJXWGpZYXFxX3JTX2xRR2ZPalhEQUJmNWl1MTN5Z0xsMEc1VTlzTXB2aWw3N3ZUbFVhdnRwQlhnbzVOZ2otM0l6RkgydG5EYWdSM3VxZ19EWlZrNENCUUNEVFF4ZnNMSW15b2xXS2VFYWJHUFE0SjI0bE1maFBRYVMzTElzM3pVbE1rR1ZIem8waklnSHFsUTZfcnpIYk8zSHMwT2VrTEJsTEJnU2ZnWXBsN1R4TE96MkM1ZTY3WkI0TEVzeGxDU0RBLXlkV1d5SWFCWEV6cDJSME13T1ExSW4wVkVia3ZxakpyVUh3UEpUYTBsei0wc3YxUQ?oc=5": {
+      "title": "Statkraft firma contrato de 16 anos com Enercon para manutenção de 75 turbinas do Complexo Eólico Osório - Valor Econômico",
+      "summary": "A **Statkraft** assinou um contrato de 16 anos com a **Enercon** para a manutenção de 75 turbinas eólicas no Complexo Eólico Osório, no Rio Grande do Sul. O acordo abrange suporte técnico e fornecimento de peças para os aerogeradores, que somam **150 MW** de capacidade instalada, visando prolongar a vida útil e otimizar o desempenho dos ativos.",
+      "source": "",
+      "added_at": "2026-12-07T08:02:13.239962-03:00"
     }
   }
 }
