@@ -1,6 +1,24 @@
 {
-  "last_updated": "2026-12-06T23:52:51.723212-03:00",
+  "last_updated": "2026-12-07T09:15:47.143270-03:00",
   "items": [
+    {
+      "cnpj_short": "00243-7",
+      "empresa_nome": "AXIA ENERGIA S.A.",
+      "categoria": "Comunicado ao Mercado",
+      "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+      "especie": "Alienação de SPE voltada ao desenvolvimento de data center -",
+      "data_referencia": "20261207 07/12/2026",
+      "data_entrega": "20261207 07/12/2026 07:55",
+      "status": "Ativo",
+      "versao": "1",
+      "modalidade": "AP",
+      "assunto": "Alienação de SPE voltada ao desenvolvimento de data center",
+      "protocolo": "1597314",
+      "link_pdf": "https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1597314",
+      "empresa_label": "Eletrobras",
+      "codigo_cvm": "2437",
+      "first_seen": "2026-12-07T12:15:27.669799"
+    },
     {
       "cnpj_short": "01553-9",
       "empresa_nome": "NEOENERGIA S.A.",
