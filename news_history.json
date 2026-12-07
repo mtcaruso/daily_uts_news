@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T16:13:33.963479-03:00",
+  "last_updated": "2026-12-07T16:44:01.188195-03:00",
   "items": {
     "https://news.google.com/rss/articles/CBMif0FVX3lxTE00ZnFuM2gzT182RUNwTS0zWDFDVmwzM005RnhhNnVhWWxKNEhrVG5jWWU3WVd1aVl0ZEdNNVc0SVFKVUlvZVpIVWdQbXg0Y0NZbldaYTFjZlpuUklmOUY5bjlZZ09HV2U0ajFhZ2lpclBPVWdxS3Z3RUF1MXRWNTQ?oc=5": {
       "title": "Ovelhas e painéis solares dividem espaço e aumentam produtividade agrícola - UOL",
@@ -7989,7 +7989,7 @@
       "source": "",
       "added_at": "2026-12-07T14:42:14.846118-03:00",
       "error": "no_article",
-      "attempts": 4
+      "attempts": 5
     },
     "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeXl1OUhtaFAzemxNLWF4Y1FIcXhIY1hJUGFodjgybUQ0TTNOQ1hlRG5uaUUwZEZZWEZwNUFDaFhVUzVHR2s3Q1BsSzZNWjItN0VDUE5kMDdtVHIwdm9QVDZHLVBYQjJUVjdfOVBaeG15ZVlOVjE0a0hTNjdXcUVUMmVDbWF3b3g2WENad09WVWdvTV9SM1JRajVDMUhCcDhpSHhqYlp6ZUpsX19sUjVEU3NzLXFONTh0dHlSckVDdXpTOEV2ZUE?oc=5": {
       "title": "Seminário da Folha debate os desafios do mercado livre de energia - UOL",
@@ -8045,7 +8045,7 @@
       "source": "",
       "added_at": "2026-12-07T15:43:02.390150-03:00",
       "error": "no_article",
-      "attempts": 2
+      "attempts": 3
     },
     "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTTF2cFZwZEgzNWNnNzlVdldWeVpyODU2SERnbk9maHh1SUNSYVdzeEYyeV81V3JTcFFSS19OZ3k3cDBiSjJDZG5kVlR2M2VuVHE3a0dZLXNhS2Q5dmp0bkNrOFZ4eV8zZ05lOFlwc21ROEdKLU0xcEVNTVFYYTJ2XzBrY3ZZZU9FZ3AxNW1tZ0NkQTgteTRIVnZqY0thOFBoQzV3?oc=5": {
       "title": "Axia vende participação em data center por R$ 504 mi - CanalEnergia",
@@ -8070,6 +8070,34 @@
       "summary": "A **EPE**, presidida por Thiago Prado, estuda limites para o uso de baterias e resposta da demanda, visando orientar a regulação. O PDE 2036 prevê **4 GW** em resposta da demanda, **7,2 GW** em baterias e **2 GW** em hidrelétricas reversíveis.",
       "source": "",
       "added_at": "2026-12-07T16:13:33.950277-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYi1EeEVwS3NZNWJoRE5DMU1YZzB4OENrZjhTQ3Q3aGlvZGhTbVV5V1k3TTBmSVpybm1aRFdYM2dfOWczcTltdmU3eFBLNTNVMkMwMTVac0pnY1dCTTJtVlg2NnZYbTNpbkJSajk3MmNQUElDYUU5X0Z4RFFkMUo3a3VlNjVwa29Od09j?oc=5": {
+      "title": "VÍDEO: Helicóptero com 3 pessoas cai e pega fogo após bater em fios de alta tensão no interior de SP - Estadão",
+      "summary": null,
+      "source": "",
+      "added_at": "2026-12-07T16:43:49.285492-03:00",
+      "error": "no_article",
+      "attempts": 1
+    },
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORHJaZXZiSUhFVDRqMm9rZzM5d3NJTWJQYVJTcERDbjh1MXlzLTNUYTJvejRDcjFPRlZSRDg2NE95WW5fdDRVT01xdUktc2YzQUtYeGoybXRxck5wZjdZbGpXU3M0eVo3T3BmcVVkYjdmM1pVMnNJUlBVLWpON0NSMFQyaUlYN1BEOEpRNExLSGcxMDVGSEpaNHJ6TlNxNVMtVnpUalNrcV84QQ?oc=5": {
+      "title": "Cemig estreia no mercado de carbono com 870 mil créditos - CanalEnergia",
+      "summary": null,
+      "source": "",
+      "added_at": "2026-12-07T16:43:57.523605-03:00",
+      "error": "no_article",
+      "attempts": 1
+    },
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGFGemRDNkQ5SEluMXU3SkVOVUlaYmVmbTd0Z0hFbUQ3ZjZsNUlhZllaeGZqbUM3ZnNPNHFGYVZCcTRJUFZCTDVJTGZOcW9KNmVLcncydHdFcEo5M0VZSllpU2t5TWVPZTFNQ2gtdlR5SjM0YnM0dkR5S3N4ZkhWRWpQaE9vQjlvMlQ3d3QyaVhvaXRtNGF1T2ZUNVlnU1Y3aHp6b0JR?oc=5": {
+      "title": "EPE finaliza estudo para permitir conexão de 10 GW de data centers em SP - Agência iNFRA",
+      "summary": "A **EPE** finalizou um estudo que permitirá a conexão de cerca de **10 GW** de data centers em São Paulo até o fim do ano. O planejamento, iniciado em 2024, visa atender à alta demanda do estado sem sobrecarregar a rede, com potencial para realocar capacidade de projetos de hidrogênio verde.",
+      "source": "",
+      "added_at": "2026-12-07T16:44:01.174363-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTE1XLWxkUWdzNWpid2g2c21tY1NYM0Jvc25LajhiemRfYkZxam0yZW1CUjRSMElhblF1NHRERi1KQkNaNzM0TnNYOE5HT0pzUkpib2lySFh4MjFrNTYwNDNOVXAyd0dCc3YyVTM2VVlsbU9VQjFIUDVQZXk0QQ?oc=5": {
+      "title": "Arquivos 11º Leilão Spot de Petróleo da União - Agência iNFRA",
+      "summary": "A **Petrobras** e a **Prio** arremataram 1,5 milhão de barris de petróleo do campo de Búzios na segunda etapa do 11º Leilão Spot de Petróleo da União, realizado em **3 de outubro**. A **PPSA** (Pré-Sal Petróleo S.A.) informou sobre as negociações.",
+      "source": "",
+      "added_at": "2026-12-07T16:44:01.174402-03:00"
     }
   }
 }
