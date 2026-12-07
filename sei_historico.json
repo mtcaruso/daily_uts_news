@@ -4,6 +4,16 @@
   "tipo": "Leilão de Geração: Reserva de Capacidade",
   "documentos": [
    {
+    "protocolo": "0524915",
+    "tipo": "Memória",
+    "data": "07/12/2026",
+    "data_inclusao": "07/12/2026",
+    "unidade": "GAB - APOIO",
+    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzNGJkRHCjl_GmAO9o4Bs3-EUNt0AUidiuSyP3vbnHJ-XdahPPsSIs6x8DtuozyhVXZnaJsRwvdGe0M189fYlvUH",
+    "unidade_nome": "Gabinete de Apoio à Diretoria",
+    "restrito": false
+   },
+   {
     "protocolo": "0516916",
     "tipo": "Recibo",
     "data": "26/11/2026",
@@ -4946,6 +4956,12 @@
   ],
   "andamentos": [
    {
+    "datahora": "07/12/2026 16:48",
+    "unidade": "GAB - APOIO",
+    "descricao": "Reabertura do processo na unidade",
+    "hash": "4e82eabce32e"
+   },
+   {
     "datahora": "02/12/2026 09:06",
     "unidade": "GAB IV - GNSJ",
     "descricao": "Processo 48500.034088/2026-04 anexado",
@@ -9550,6 +9566,36 @@
   "tipo": "Regulação da Geração: Normatização",
   "documentos": [
    {
+    "protocolo": "0524705",
+    "tipo": "Nota Técnica Conjunta 12",
+    "data": "07/12/2026",
+    "data_inclusao": "07/12/2026",
+    "unidade": "STD",
+    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzNkvZbuJJkMXe_xBPIZmKsdoOeByCQTG2kbVLN8RzkG7JBL8hxNA8FcXlkpXKnCTAJqBgeLYDBUb7GkDPQT0VTl",
+    "unidade_nome": "Superintendência de Regulação Dos Serviços de Transmissão e Distribuição de Energia Elétrica",
+    "restrito": false
+   },
+   {
+    "protocolo": "0524770",
+    "tipo": "Anexo I",
+    "data": "07/12/2026",
+    "data_inclusao": "07/12/2026",
+    "unidade": "STD",
+    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzMTDYuNto-MJhfWOdxrsIlxePIE6OIcSM7m8KIqNaHm91tGuJEI3tbwb5J_4ENc15y_lYPeKkT75QEnnWdz39fJ",
+    "unidade_nome": "Superintendência de Regulação Dos Serviços de Transmissão e Distribuição de Energia Elétrica",
+    "restrito": false
+   },
+   {
+    "protocolo": "0524733",
+    "tipo": "Anexo II",
+    "data": "07/12/2026",
+    "data_inclusao": "07/12/2026",
+    "unidade": "STD",
+    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzMTaRcdtXFIbEFjP-93TMgrzHnoVe2RgTKmJjIrsitksbD5d0fI1c61Blr72aE5LCCakumQntRWfI7tzoltQhmP",
+    "unidade_nome": "Superintendência de Regulação Dos Serviços de Transmissão e Distribuição de Energia Elétrica",
+    "restrito": false
+   },
+   {
     "protocolo": "0520006",
     "tipo": "Memorando 417",
     "data": "01/12/2026",
@@ -11021,6 +11067,18 @@
    }
   ],
   "andamentos": [
+   {
+    "datahora": "07/12/2026 17:43",
+    "unidade": "GAB IV - GNSJ",
+    "descricao": "Processo remetido pela unidade STD",
+    "hash": "64b2344320d6"
+   },
+   {
+    "datahora": "07/12/2026 15:23",
+    "unidade": "STD",
+    "descricao": "Reabertura do processo na unidade",
+    "hash": "3e8788437005"
+   },
    {
     "datahora": "24/11/2026 11:33",
     "unidade": "GAB - APOIO",

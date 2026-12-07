@@ -1,14 +1,6 @@
 {
-  "last_updated": "2026-12-07T04:49:30.391647-03:00",
+  "last_updated": "2026-12-07T19:52:00.307708-03:00",
   "items": {
-    "noticia_2026_agencia-homologa-leiloes-de-reserva-de-capacidade-de-potencia-lrcap-2026": {
-      "type": "noticia",
-      "title": "Agência homologa Leilões de Reserva de Capacidade de Potência (LRCAP 2026)",
-      "date": "09/06/2026",
-      "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/agencia-homologa-leiloes-de-reserva-de-capacidade-de-potencia-lrcap-2026",
-      "summary": "A **ANEEL** homologou os resultados do 2º e 3º Leilões de Reserva de Capacidade (LRCAP 2026), realizados em março, que contrataram um total de **19,47 GW** de potência de diversas fontes. Os leilões, que envolvem hidrelétricas e termelétricas, garantem a segurança do Sistema Interligado Nacional (SIN) com entregas entre **2026 e 2031**. A homologação gerou uma economia total de **R$ 35,47 bilhões**, com o 3º LRCAP 100% homologado e o 2º com 90% dos projetos validados.",
-      "added_at": "2026-06-10T07:07:50.898630"
-    },
     "partic_ts_016_2026": {
       "type": "partic_ts",
       "title": "Tomada Pública nº 016/2026",
@@ -2349,6 +2341,14 @@
       "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/leilao-de-baterias-realizado-hoje-contrata-824-mw-em-baterias-e-preve-r-5-51-bilhoes-em-investimentos",
       "summary": "A **ANEEL** e a **CCEE** contrataram **824 MW** em baterias, com **R$ 5,51 bilhões** em investimentos previstos em **sete estados**. Os contratos de 15 anos iniciam em **1º de agosto de 2028**.",
       "added_at": "2026-12-04T17:01:23.033233-03:00"
+    },
+    "noticia_2026_aneel-atualiza-pagina-do-programa-de-pdi-e-amplia-acesso-a-informacoes-sobre-inovacao-no-setor-eletrico": {
+      "type": "noticia",
+      "title": "ANEEL atualiza página do Programa de PDI e amplia acesso a informações sobre inovação no setor elétrico",
+      "date": "07/12/2026",
+      "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-atualiza-pagina-do-programa-de-pdi-e-amplia-acesso-a-informacoes-sobre-inovacao-no-setor-eletrico",
+      "summary": "A **ANEEL** atualizou sua página do Programa de PDI, criando a seção \"Oportunidades PDI\" para facilitar o acesso a informações sobre projetos e parcerias de inovação. A iniciativa envolve **empresas de energia elétrica** reguladas, pesquisadores, universidades e startups, buscando ampliar a transparência e estimular o ecossistema de inovação.",
+      "added_at": "2026-12-07T19:51:59.806707-03:00"
     }
   }
 }
