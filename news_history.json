@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T15:12:48.469971-03:00",
+  "last_updated": "2026-12-07T15:43:10.971652-03:00",
   "items": {
     "https://news.google.com/rss/articles/CBMif0FVX3lxTE00ZnFuM2gzT182RUNwTS0zWDFDVmwzM005RnhhNnVhWWxKNEhrVG5jWWU3WVd1aVl0ZEdNNVc0SVFKVUlvZVpIVWdQbXg0Y0NZbldaYTFjZlpuUklmOUY5bjlZZ09HV2U0ajFhZ2lpclBPVWdxS3Z3RUF1MXRWNTQ?oc=5": {
       "title": "Ovelhas e painéis solares dividem espaço e aumentam produtividade agrícola - UOL",
@@ -7989,7 +7989,7 @@
       "source": "",
       "added_at": "2026-12-07T14:42:14.846118-03:00",
       "error": "no_article",
-      "attempts": 2
+      "attempts": 3
     },
     "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeXl1OUhtaFAzemxNLWF4Y1FIcXhIY1hJUGFodjgybUQ0TTNOQ1hlRG5uaUUwZEZZWEZwNUFDaFhVUzVHR2s3Q1BsSzZNWjItN0VDUE5kMDdtVHIwdm9QVDZHLVBYQjJUVjdfOVBaeG15ZVlOVjE0a0hTNjdXcUVUMmVDbWF3b3g2WENad09WVWdvTV9SM1JRajVDMUhCcDhpSHhqYlp6ZUpsX19sUjVEU3NzLXFONTh0dHlSckVDdXpTOEV2ZUE?oc=5": {
       "title": "Seminário da Folha debate os desafios do mercado livre de energia - UOL",
@@ -8038,6 +8038,26 @@
       "summary": "A **Elawan Desenvolvimentos Brasil** desistiu de três parques eólicos no RN (**126 MW** no total) por falta de conexão à rede, tendo as outorgas revogadas pela **Aneel**. Os projetos, com capacidade de **42 MW**, **37,8 MW** e **46,2 MW**, tinham prazo de operação comercial até **8 de dezembro de 2026**.",
       "source": "",
       "added_at": "2026-12-07T15:12:48.457091-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYnFZRHhZd2RJMDB0Y2lGQjJqOTUtWnNqd0ZSanpaTHp5cVA1SVQ3UFl6UmV1NGNDTEoycWs4VTdpU1dsNW1ieV9iVUpaRFFJZGtPWklYYWFkS1dtWG52TTBHc0ZkU0kycGp4TVFjLXF6ckNpVDJJX3NVcC1wbnREa3NYVHJ5dHk4QTdOU3h5cEtDQWw2R21WZWNrdFlLckpha1RuejVhYU0zdFBEUGRDUFg1WQ?oc=5": {
+      "title": "Brookfield vende três ativos de transmissão para a Verene Energia - Estadão",
+      "summary": null,
+      "source": "",
+      "added_at": "2026-12-07T15:43:02.390150-03:00",
+      "error": "no_article",
+      "attempts": 1
+    },
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTTF2cFZwZEgzNWNnNzlVdldWeVpyODU2SERnbk9maHh1SUNSYVdzeEYyeV81V3JTcFFSS19OZ3k3cDBiSjJDZG5kVlR2M2VuVHE3a0dZLXNhS2Q5dmp0bkNrOFZ4eV8zZ05lOFlwc21ROEdKLU0xcEVNTVFYYTJ2XzBrY3ZZZU9FZ3AxNW1tZ0NkQTgteTRIVnZqY0thOFBoQzV3?oc=5": {
+      "title": "Axia vende participação em data center por R$ 504 mi - CanalEnergia",
+      "summary": "A **Axia** vendeu 100% de sua participação na Campinas Infraestrutura Digital por **R$ 504 milhões**. A empresa vê oportunidade de vender energia para o ativo quando estiver pronto.",
+      "source": "",
+      "added_at": "2026-12-07T15:43:10.957910-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxPd1JQbDRzODJrYXJPVk1ZNVlhQUw1bFdWLXFXWHJOOGlvSzRtaWY2RmlmU25DNnRUWDVoRlZnREd5c0hEZXBqMlpKdE4xSEpqeTJjQ0xMUXNZVXIwbWUwbjllaTNONFlVX0xPRDlzYU9Dd2F0VlhzN21NVHAxREZKWnVobHFIX2tRaFZzcHB0QkFnWXpVR2tZTVBaYkJ4ejdBWHhwa0E0X0dSZHRqWmc?oc=5": {
+      "title": "Safira rescinde contratos e cooperativas pedem leilões emergenciais - MegaWhat",
+      "summary": "A **Infracoop** pediu à **Aneel** leilões emergenciais para quatro cooperativas de distribuição, após a **Safira** rescindir unilateralmente contratos em outubro. As cooperativas buscam repor volumes de energia e alegam créditos de **R$ 34,7 milhões** referentes a multas.",
+      "source": "",
+      "added_at": "2026-12-07T15:43:10.957962-03:00"
     }
   }
 }
