@@ -1,28 +1,26 @@
 {
- "gerado_em": "2026-12-07T15:36:38-03:00",
+ "gerado_em": "2026-12-07T15:57:15-03:00",
  "fontes": {
   "ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-07T15:36:38-03:00",
+   "lido_em": "2026-12-07T15:57:15-03:00",
    "listagem_pc": "2026-12-07T04:49:30.391647-03:00"
   },
   "MME": {
    "ok": true,
-   "lido_em": "2026-12-07T15:36:38-03:00"
+   "lido_em": "2026-12-07T15:57:15-03:00"
   },
   "ARSESP": {
    "ok": true,
-   "lido_em": "2026-12-07T15:36:38-03:00"
+   "lido_em": "2026-12-07T15:57:15-03:00"
   },
   "ARSAE": {
    "ok": true,
-   "lido_em": "2026-12-07T15:36:38-03:00"
+   "lido_em": "2026-12-07T15:57:15-03:00"
   },
   "Pauta ANEEL": {
-   "ok": false,
-   "erro": "HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /api/3/action/datastore_search?resource_id=43386a8b-4781-44ec-a082-fa7fdfe33186&limit=400&sort=DatReunia",
-   "lido_em": "2026-11-12T17:38:06-03:00",
-   "desde": "2026-11-12T18:37:25-03:00"
+   "ok": true,
+   "lido_em": "2026-12-07T15:57:15-03:00"
   },
   "SEI": {
    "ok": false,
@@ -31,7 +29,7 @@
   },
   "Projetos MME": {
    "ok": true,
-   "lido_em": "2026-12-07T15:36:38-03:00"
+   "lido_em": "2026-12-07T15:57:15-03:00"
   },
   "TCU": {
    "ok": true,
@@ -1189,13 +1187,40 @@
    ],
    "pauta": [
     {
+     "data": "2026-12-08",
+     "reuniao": "25/2026 - RPO",
+     "assunto": "Recurso Administrativo interposto pela TermoG SPE Ltda. contra o Despacho nº 1.944/2026, emitido pela Comissão Permanente de Leilões – CPL, que determinou sua inabilitação no Leilão nº 2/2026-ANEEL, denominado “Leilão de Reserva de Capacidade na Forma de Potência – LRCAP de 2026 – UTEs a Gás Natural, Carvão Mineral e UHEs”.",
+     "resultado": "",
+     "ato": "",
+     "relator": "Fernando Luiz Mosna Ferreira da Silva",
+     "decisao": "#######(VOTO-VISTA do Diretor Willamy Moreira Frota na 24º RPO, 08 de dezembro de 2026) O Diretor Willamy Moreira Frota votou no sentido de: (i) conhecer do Recurso Administrativo interposto pela TermoG SPE Ltda. contra o Despacho nº 1.944/2026, emitido pela Comissão Permanente de Leilões – CPL, que determinou sua inabilitação no Leilão nº 2/2026-ANEEL, denominado “Leilão de Reserva de Capacidade…"
+    },
+    {
+     "data": "2026-11-17",
+     "reuniao": "23/2026 - RPO",
+     "assunto": "Recurso Administrativo interposto pelos Consórcios ION I, ION II, ION III a, ION III b, ION IV e ION V a contra o Despacho nº 1.945/2026, emitido pela Comissão Permanente de Leilões – CPL, que não habilitou as empresas Consorciadas pelos Recorrentes na fase de lances do Leilão nº 2/2026-ANEEL, denominado “Leilão de Reserva de Capacidade na Forma de Potência – LRCAP de 2026 – UTEs a Gás Natural, C…",
+     "resultado": "Deliberado",
+     "ato": "Aviso de Homologação e Adjudicação do Leilão 2",
+     "relator": "Gentil Nogueira de Sa Junior",
+     "decisao": "A Diretoria, por maioria, acompanhando o voto do Diretor-Relator, Gentil Nogueira de Sá Júnior, e vencidas as Diretoras Ludimila Lima da Silva e Agnes Maria de Aragão da Costa, decidiu: (i) conhecer do Recurso Administrativo interposto pelos Consórcios ION I, ION II, ION III a, ION III b, ION IV e ION V a contra o Despacho nº 1.945/2026, emitido pela Comissão Permanente de Leilões – CPL, e, no mé…"
+    },
+    {
+     "data": "2026-11-17",
+     "reuniao": "23/2026 - RPO",
+     "assunto": "Recurso Administrativo interposto pela TermoG SPE Ltda. contra o Despacho nº 1.944/2026, emitido pela Comissão Permanente de Leilões – CPL, que determinou sua inabilitação no Leilão nº 2/2026-ANEEL, denominado “Leilão de Reserva de Capacidade na Forma de Potência – LRCAP de 2026 – UTEs a Gás Natural, Carvão Mineral e UHEs”.",
+     "resultado": "Pedido de Vista",
+     "ato": "",
+     "relator": "Fernando Luiz Mosna Ferreira da Silva",
+     "decisao": "O Diretor Willamy Moreira Frota pediu vista deste processo, a qual será considerada coletiva, nos termos do art. 53, § 9º, da Norma de Organização nº 1 (Resolução Normativa nº 1.133/2025). O Diretor Gentil Nogueira de Sá Júnior apresentou voto-vista acompanhando o voto do Diretor-Relator, Fernando Luiz Mosna Ferreira da Silva, proferido na 16ª Reunião Pública Ordinária de 2026, realizada em 11 de…"
+    },
+    {
      "data": "2026-11-10",
      "reuniao": "20/2026 - RPC",
      "assunto": "Medida Cautelar, de ofício, para suspender o prazo para aporte da Garantia Prévia para Celebração do Contrato de Uso do Sistema de Transmissão – GPC, relativo aos Pareceres de Acesso das usinas dos Consórcios ION, até a deliberação da Diretoria Colegiada sobre o Recurso Administrativo interposto contra o Despacho nº 1.945/2026, da Comissão Permanente de Leilões – CPL, no âmbito do Leilão nº 2/202…",
-     "resultado": "",
-     "ato": "",
+     "resultado": "Deliberado",
+     "ato": "Despacho 4294",
      "relator": "Gentil Nogueira de Sa Junior",
-     "decisao": ""
+     "decisao": "A Diretoria, por unanimidade, decidiu: (i) conceder, de ofício, medida cautelar incidental para suspender o prazo para aporte da Garantia Prévia para Celebração do Contrato de Uso do Sistema de Transmissão – GPC e para manifestação sobre a celebração do Contrato de Uso do Sistema de Transmissão – CUST, relativo aos Pareceres de Acesso emitidos pelo Operador Nacional do Sistema Elétrico – ONS para…"
     },
     {
      "data": "2026-10-20",
@@ -1236,15 +1261,6 @@
     {
      "data": "2026-06-16",
      "reuniao": "12/2026 - RPO",
-     "assunto": "Ratificação da decisão proferida no 9º Circuito Deliberativo Público Ordinário de 2026 referente à homologação do resultado e à adjudicação do objeto dos Produtos Potência Termelétrica 2027, Potência Termelétrica 2028, Potência Termelétrica 2029, Potência Hidrelétrica 2030, Potência Hidrelétrica 2031 e Potência Termelétrica 2031 do Leilão nº 2/2026-ANEEL, denominado Leilão de Reserva de Capacidad…",
-     "resultado": "Deliberado",
-     "ato": "Aviso de Homologação e Adjudicação do Leilão 2",
-     "relator": "Fernando Luiz Mosna Ferreira da Silva",
-     "decisao": "A Diretoria, por unanimidade, decidiu ratificar a decisão proferida no 9º Circuito Deliberativo Público Ordinário de 2026 (item 1), realizado em 9 de junho de 2026, no sentido de: (i) homologar o resultado e adjudicar o objeto do Leilão nº 2/2026-ANEEL, denominado Leilão de Reserva de Capacidade na forma de Potência de 2026 – LRCAP de 2026 – UTEs a Gás Natural, Carvão Mineral e UHEs, às proponent…"
-    },
-    {
-     "data": "2026-06-16",
-     "reuniao": "12/2026 - RPO",
      "assunto": "Ratificação da decisão proferida na 3ª Reunião Pública Extraordinária de 2026 referente ao Leilão de Reserva de Capacidade na forma de Potência – LRCAP de 2026: Empreendimentos de geração termelétrica a gás natural, a carvão mineral e empreendimentos hidrelétricos.",
      "resultado": "Parcialmente Deliberado",
      "ato": "Aviso de Homologação e Adjudicação do Leilão 2",
@@ -1252,31 +1268,13 @@
      "decisao": "A Diretoria, por unanimidade, decidiu ratificar a decisão proferida na 3ª Reunião Pública Extraordinária de 2026 (item 1), realizada em 21 de maio de 2026, no sentido de: (i) homologar o resultado e adjudicar o objeto do Produto Potência Termelétrica 2026 do Leilão nº 2/2026-ANEEL, denominado Leilão de Reserva de Capacidade na forma de Potência de 2026 – LRCAP de 2026 – UTEs a Gás Natural, Carvão…"
     },
     {
-     "data": "2026-06-09",
-     "reuniao": "9/2026 - RPC",
-     "assunto": "Homologação do resultado e adjudicação do objeto dos Produtos Potência Termelétrica 2027, Potência Termelétrica 2028, Potência Termelétrica 2029, Potência Hidrelétrica 2030, Potência Hidrelétrica 2031 e Potência Termelétrica 2031 do Leilão nº 2/2026-ANEEL, denominado Leilão de Reserva de Capacidade na forma de Potência – LRCAP 2026 – UTEs a Gás Natural, Carvão Mineral e UHEs, às proponentes habil…",
-     "resultado": "Parcialmente Deliberado",
-     "ato": "Aviso de Homologação e Adjudicação do Leilão 2",
-     "relator": "Fernando Luiz Mosna Ferreira da Silva",
-     "decisao": "A Diretoria, por unanimidade, decidiu: (i) homologar o resultado e adjudicar do objeto do Leilão nº 2/2026-ANEEL, denominado Leilão de Reserva de Capacidade na forma de Potência de 2026 – LRCAP de 2026 – UTEs a Gás Natural, Carvão Mineral e UHEs, às proponentes habilitadas pela Comissão Permanente de Leilões por meio dos Despachos nº 1.848/2026, nº 1.849/2026 e nº 1.943/2026- e (ii) oficiar o Tri…"
-    },
-    {
-     "data": "2026-05-21",
-     "reuniao": "3/2026 - RPE",
-     "assunto": "Leilão de Reserva de Capacidade na forma de Potência – LRCAP de 2026: Empreendimentos de geração termelétrica a gás natural, a carvão mineral e empreendimentos hidrelétricos.",
-     "resultado": "Parcialmente Deliberado",
-     "ato": "Aviso de Homologação e Adjudicação do Leilão 2",
-     "relator": "Fernando Luiz Mosna Ferreira da Silva",
-     "decisao": "A Diretoria, por unanimidade, decidiu: (i) homologar o resultado e adjudicar o objeto do Produto Potência Termelétrica 2026 do Leilão nº 2/2026-ANEEL, denominado Leilão de Reserva de Capacidade na forma de Potência de 2026 – LRCAP de 2026 – UTEs a Gás Natural, Carvão Mineral e UHEs, às proponentes habilitadas pela Comissão Permanente de Leilões por meio do Despacho nº 1.481/2026, listadas na Tabe…"
-    },
-    {
-     "data": "2026-05-05",
-     "reuniao": "9/2026 - RPO",
-     "assunto": "Recurso Administrativo contra o Despacho nº 885/2026, que negou provimento ao pedido de Impugnação ao Edital do Leilão nº 2/2026-ANEEL (denominado “Leilão de Reserva de Capacidade na Forma de Potência de 2026 – UTEs a Gás Natural, Carvão Mineral e UHEs”) interposto pelo Instituto Nacional de Energia Limpa – INEL.",
+     "data": "2026-06-16",
+     "reuniao": "12/2026 - RPO",
+     "assunto": "Ratificação da decisão proferida no 9º Circuito Deliberativo Público Ordinário de 2026 referente à homologação do resultado e à adjudicação do objeto dos Produtos Potência Termelétrica 2027, Potência Termelétrica 2028, Potência Termelétrica 2029, Potência Hidrelétrica 2030, Potência Hidrelétrica 2031 e Potência Termelétrica 2031 do Leilão nº 2/2026-ANEEL, denominado Leilão de Reserva de Capacidad…",
      "resultado": "Deliberado",
-     "ato": "Despacho 1564",
+     "ato": "Aviso de Homologação e Adjudicação do Leilão 2",
      "relator": "Fernando Luiz Mosna Ferreira da Silva",
-     "decisao": "A Diretoria, por unanimidade, decidiu conhecer do Recurso Administrativo interposto contra o Despacho nº 885/2026, que negou provimento ao Pedido de Impugnação ao Edital do Leilão de Reserva de Capacidade na Forma de Potência de 2026 – UTEs a Gás Natural, Carvão Mineral e UHEs – Leilão nº 2/2026-ANEEL, apresentado pelo Instituto Nacional de Energia Limpa – INEL, para, no mérito, negar-lhe provime…"
+     "decisao": "A Diretoria, por unanimidade, decidiu ratificar a decisão proferida no 9º Circuito Deliberativo Público Ordinário de 2026 (item 1), realizado em 9 de junho de 2026, no sentido de: (i) homologar o resultado e adjudicar o objeto do Leilão nº 2/2026-ANEEL, denominado Leilão de Reserva de Capacidade na forma de Potência de 2026 – LRCAP de 2026 – UTEs a Gás Natural, Carvão Mineral e UHEs, às proponent…"
     }
    ],
    "n_documentos": 494,
@@ -2267,6 +2265,15 @@
    "andamentos": [],
    "pauta": [
     {
+     "data": "2026-11-17",
+     "reuniao": "23/2026 - RPO",
+     "assunto": "Procedimento Administrativo de Avaliação de Recomendação de Caducidade do Contrato de Concessão nº 162/2008-ANEEL, firmado com a Enel Distribuição São Paulo – Enel SP (Eletropaulo Metropolitana Eletricidade de São Paulo S.A.).",
+     "resultado": "Pedido de Vista",
+     "ato": "",
+     "relator": "Agnes Maria de Aragao da Costa",
+     "decisao": "O Diretor-Geral, Sandoval de Araújo Feitosa Neto, pediu vista deste processo, a qual será considerada coletiva, nos termos do art. 53, § 9º, da Norma de Organização nº 1 (Resolução Normativa nº 1.133/2025). A Diretora-Relatora, Agnes Maria de Aragão da Costa, incorporando a proposta trazida no voto-vista e acompanhada pela Diretora Ludimila Lima da Silva e pelos Diretores Gentil Nogueira de Sá Jú…"
+    },
+    {
      "data": "2026-10-06",
      "reuniao": "20/2026 - RPO",
      "assunto": "Ratificação da decisão proferida no 17º Circuito Deliberativo Público Ordinário de 2026, referente ao Pedido de Reconsideração interposto pela Enel Distribuição São Paulo – Enel SP contra o Despacho nº 3.303/2026, que indeferiu o pedido de realização de prova pericial técnica formulado pela Recorrente, declarou encerrada a fase instrutória do procedimento administrativo tendente à caducidade da c…",
@@ -2608,7 +2615,17 @@
      "rotina": false
     }
    ],
-   "pauta": [],
+   "pauta": [
+    {
+     "data": "2026-12-08",
+     "reuniao": "25/2026 - RPO",
+     "assunto": "Proposta de abertura de Consulta Pública com vistas a colher subsídios e informações adicionais para o aprimoramento da metodologia e dos procedimentos de cálculo de perdas na distribuição elétrica previstos no Módulo 7, além de ajustes correlatos nos Módulos 2, 6 e 10, todos dos Procedimentos de Distribuição de Energia Elétrica no Sistema Elétrico Nacional – PRODIST.",
+     "resultado": "",
+     "ato": "",
+     "relator": "Ludimila Lima da Silva",
+     "decisao": ""
+    }
+   ],
    "n_documentos": 10,
    "n_andamentos": 11,
    "grupo": "Distribuição"
@@ -2794,7 +2811,53 @@
      "rotina": true
     }
    ],
-   "pauta": [],
+   "pauta": [
+    {
+     "data": "2025-05-20",
+     "reuniao": "17/2025 - RPO",
+     "assunto": "Recurso Administrativo interposto pelas empresas Companhia Piratininga de Força e Luz – CPFL Piratininga e EDP São Paulo Distribuição de Energia S.A. em face do Despacho nº 764/2024, emitido pela Superintendência de Gestão Tarifária e Regulação Econômica – STR, que publicou o resultado da consulta aos Códigos de Endereçamento Postal – CEPs com restrição de entrega, para subsidiar a aplicação das…",
+     "resultado": "Deliberado",
+     "ato": "Despacho 1.489",
+     "relator": "Agnes Maria de Aragao da Costa",
+     "decisao": "A Diretoria, por unanimidade, decidiu conhecer para, no mérito, negar provimento aos Recursos Administrativos interposto pelas empresas Companhia Piratininga de Força e Luz – CPFL Piratininga e EDP São Paulo Distribuição de Energia S.A. – EDP SP em face do Despacho nº 764/2024, emitido pela Superintendência de Gestão Tarifária e Regulação Econômica – STR, nos termos do Despacho nº 1.616/2024. A D…"
+    },
+    {
+     "data": "2021-12-07",
+     "reuniao": "46/2021 - RPO",
+     "assunto": "Resultado da Consulta Pública nº 29/2020, instituída com vistas a colher subsídios para o aprimoramento da metodologia de tratamento das Perdas de Energia e das Receitas Irrecuperáveis e sobre as minutas de texto dos Submódulos 2.2, 2.2A e 2.6 dos Procedimentos de Regulação Tarifária – PRORET.",
+     "resultado": "Deliberado",
+     "ato": "Resolução Normativa 958",
+     "relator": "Sandoval de Araujo Feitosa Neto",
+     "decisao": "A Diretoria, por unanimidade, decidiu aprovar os Submódulos 2.6 e 2.6-A dos Procedimentos de Regulação Tarifária – PRORET, com aprimoramentos relativos às metodologias de Perdas de Energia e Receitas Irrecuperáveis, e os Submódulos 2.2 e 2.2-A do PRORET, somente para retirar os dispositivos que tratavam de receitas irrecuperáveis, mantendo inalterada a disciplina relativa aos Custos Operacionais.…"
+    },
+    {
+     "data": "2021-11-30",
+     "reuniao": "45/2021 - RPO",
+     "assunto": "Resultado da Consulta Pública nº 29/2020, instituída com vistas a colher subsídios para o aprimoramento da metodologia de tratamento das Perdas de Energia e das Receitas Irrecuperáveis e sobre as minutas de texto dos Submódulos 2.2, 2.2A e 2.6 dos Procedimentos de Regulação Tarifária – PRORET.",
+     "resultado": "Retirado da Pauta",
+     "ato": "",
+     "relator": "Sandoval de Araujo Feitosa Neto",
+     "decisao": "O processo foi retirado de pauta."
+    },
+    {
+     "data": "2021-11-09",
+     "reuniao": "42/2021 - RPO",
+     "assunto": "Resultado da Consulta Pública nº 29/2020, instituída com o objetivo de obter subsídios para o aprimoramento metodológico do tratamento das Perdas de Energia e das Receitas Irrecuperáveis e sobre as minutas de texto dos Submódulos 2.2, 2.2A e 2.6 dos Procedimentos de Regulação Tarifária – PRORET.",
+     "resultado": "Retirado da Pauta",
+     "ato": "",
+     "relator": "Sandoval de Araujo Feitosa Neto",
+     "decisao": "O processo foi retirado de pauta."
+    },
+    {
+     "data": "2020-04-07",
+     "reuniao": "11/2020 - RPO",
+     "assunto": "Proposta de abertura de segunda fase da Consulta Pública nº 18/2019 com vistas a colher subsídios e informações adicionais para o aprimoramento da proposta de atualização dos parâmetros dos Submódulos 2.2 e 2.2A dos Procedimentos de Regulação Tarifária – PRORET – Receitas Irrecuperáveis e do Submódulo 2.6 – Perdas de Energia.",
+     "resultado": "Parcialmente Deliberado",
+     "ato": "Aviso de Abertura de Consulta Pública 29",
+     "relator": "Sandoval de Araujo Feitosa Neto",
+     "decisao": "A Diretoria, por unanimidade, decidiu instaurar Consulta Pública, por intercâmbio documental, com duração de 90 dias, pelo período de 10 de abril a 9 de julho de 2020, com o objetivo de receber contribuições sobre as alternativas regulatórias para o aprimoramento metodológico do tratamento das Perdas de Energia e das Receitas Irrecuperáveis e sobre as minutas de texto dos submódulos 2.2, 2.2A e 2…"
+    }
+   ],
    "n_documentos": 74,
    "n_andamentos": 64,
    "grupo": "Distribuição"
@@ -2966,8 +3029,98 @@
    "ult_doc": "2026-11-24"
   }
  ],
- "pauta_aberturas": [],
+ "pauta_aberturas": [
+  {
+   "data": "2026-12-08",
+   "reuniao": "25/2026 - RPO",
+   "assunto": "Proposta de abertura de Consulta Pública com vistas a colher subsídios e informações adicionais para a Revisão Tarifária Periódica da Light Serviços de Eletricidade S.A., a vigorar a partir de 22 de março de 2027.",
+   "resultado": "",
+   "ato": "",
+   "relator": "Agnes Maria de Aragao da Costa",
+   "decisao": "",
+   "processo": "48500026671202633"
+  },
+  {
+   "data": "2026-12-08",
+   "reuniao": "25/2026 - RPO",
+   "assunto": "Proposta de abertura de Consulta Pública com vistas a colher subsídios e informações adicionais para o aprimoramento da metodologia e dos procedimentos de cálculo de perdas na distribuição elétrica previstos no Módulo 7, além de ajustes correlatos nos Módulos 2, 6 e 10, todos dos Procedimentos de Distribuição de Energia Elétrica no Sistema Elétrico Nacional – PRODIST.",
+   "resultado": "",
+   "ato": "",
+   "relator": "Ludimila Lima da Silva",
+   "decisao": "",
+   "processo": "48500006028202189"
+  },
+  {
+   "data": "2026-12-08",
+   "reuniao": "25/2026 - RPO",
+   "assunto": "Proposta de abertura de Consulta Pública com vistas a colher subsídios e informações adicionais para alterações nas Regras e Procedimentos de Comercialização de Energia Elétrica para atendimento às disposições contratuais dos Leilões de Energia Existente “A-1”, “A-2” e “A-3”, todos de 2026.",
+   "resultado": "",
+   "ato": "",
+   "relator": "Ludimila Lima da Silva",
+   "decisao": "A Diretoria, por unanimidade, decidiu: (i) instaurar Consulta Pública, na modalidade intercâmbio documental, no período de 10 de dezembro de 2026 a 25 de janeiro de 2027, com o objetivo de colher subsídios sobre a proposta de alteração do Módulo 17 – Receita de Venda dos Contratos de Comercialização de Energia no Ambiente Regulado – CCEAR das Regras de Comercialização e dos Submódulos 3.2 – Contr…",
+   "processo": "48500031703202612"
+  },
+  {
+   "data": "2026-12-08",
+   "reuniao": "25/2026 - RPO",
+   "assunto": "Proposta de abertura de Consulta Pública com vistas a colher subsídios e informações adicionais para a regulação do monitoramento do mercado de energia elétrica e discussão de medidas voltadas ao acompanhamento da dinâmica concorrencial, da estrutura de mercado e do aperfeiçoamento da fiscalização setorial.",
+   "resultado": "",
+   "ato": "",
+   "relator": "Agnes Maria de Aragao da Costa",
+   "decisao": "A Diretoria, por unanimidade, decidiu instaurar Consulta Pública, no período de 10 de dezembro de 2026 a 2 de fevereiro de 2027, com vistas a colher subsídios e informações adicionais para a proposta de regulação do monitoramento do mercado de energia elétrica e discussão de medidas voltadas ao acompanhamento da dinâmica concorrencial, da estrutura de mercado e do aperfeiçoamento da fiscalização…",
+   "processo": "48500016766202568"
+  },
+  {
+   "data": "2026-12-08",
+   "reuniao": "25/2026 - RPO",
+   "assunto": "Proposta de abertura de Consulta Pública com vistas a colher subsídios e informações adicionais para a regulação do inciso I, § 3º, art. 2º, da Portaria Normativa nº 87/2024 do Ministério de Minas e Energia – MME, que estabelece as diretrizes para a importação de energia elétrica proveniente da República do Paraguai.",
+   "resultado": "",
+   "ato": "",
+   "relator": "Ludimila Lima da Silva",
+   "decisao": "A Diretoria, por unanimidade, decidiu instaurar Consulta Pública, por intercâmbio documental, no período de 10 de dezembro de 2026 a 25 de janeiro de 2027, com o objetivo de receber contribuições para a proposta de alteração do Submódulo 9.4 dos Procedimentos de Regulação Tarifária – PRORET, destinada a regulamentar a metodologia de rateio dos custos das instalações de transmissão em corrente con…",
+   "processo": "48500031866202603"
+  }
+ ],
  "eventos": [
+  {
+   "uid": "8f3fcac551b5",
+   "dia": "2026-12-07",
+   "hora": "15:57",
+   "orgao": "SEI",
+   "tipo": "pauta",
+   "titulo": "Leilão LRCAP 2025 (geração reserva de capacidade) na pauta de 08/12",
+   "detalhe": "25/2026 - RPO de 08/12 · relator(a): Fernando Luiz Mosna Ferreira da Silva · Recurso Administrativo interposto pela TermoG SPE Ltda. contra o Despacho nº 1.944/2026, emitido pela Comissão Permanente de Leilões – CPL, que determinou sua inabilitação no Leilão nº 2/2026-ANEEL, denominado “Leilão de Reserva de Capacidade na Forma de Potência – LRCAP de 2026 – UTEs a Gás Natural, Carvão Mineral e UHEs”.",
+   "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?wt7h6hFBI_9S3DJjGLl0dpQiiSEQL4RcICP821UP_Zu3te9Mz8pMgdSFPXZPRHsDc8jMQ17erGYJfOcrc-boqx36eC8gk5R8M9ege_5_uteiv5bhHCUJRjHAMcTv0Bn_",
+   "ref": "sei:lrcap-2025",
+   "detectado": true,
+   "visto_em": "2026-12-07T15:57:15-03:00"
+  },
+  {
+   "uid": "16a41b53e8c5",
+   "dia": "2026-12-07",
+   "hora": "15:57",
+   "orgao": "SEI",
+   "tipo": "pauta",
+   "titulo": "Perdas na distribuição: regulação (NT 189/2026 STD) na pauta de 08/12",
+   "detalhe": "25/2026 - RPO de 08/12 · relator(a): Ludimila Lima da Silva · Proposta de abertura de Consulta Pública com vistas a colher subsídios e informações adicionais para o aprimoramento da metodologia e dos procedimentos de cálculo de perdas na distribuição elétrica previstos no Módulo 7, além de ajustes correlatos nos Módulos 2, 6 e 10, todos dos Procedimentos de Distribuição de Energia Elétrica no Sistema Elétrico Nacional – PRODIST.",
+   "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?0TxMIY7suxqYeS0_-bnQRzBgPmJAHdOAenqaRd0Bw6N_JHI13VRarriyPP9VduBLW_dPwMCTHY8Ir2IGWKTLaN6NHXuybNjmzn1mz8xjJSyHR82t8tMUza3olNQUCsE9",
+   "ref": "sei:sei_f5531bb8f1",
+   "detectado": true,
+   "visto_em": "2026-12-07T15:57:15-03:00"
+  },
+  {
+   "uid": "2d18f99f3aeb",
+   "dia": "2026-12-07",
+   "hora": "15:57",
+   "orgao": "ANEEL",
+   "tipo": "pauta",
+   "titulo": "Na pauta de 08/12: abertura de consulta",
+   "detalhe": "Proposta de abertura de Consulta Pública com vistas a colher subsídios e informações adicionais para a Revisão Tarifária Periódica da Light Serviços de Eletricidade S.A., a vigorar a partir de 22 de março de 2027.",
+   "link": null,
+   "ref": null,
+   "detectado": true,
+   "visto_em": "2026-12-07T15:57:15-03:00"
+  },
   {
    "uid": "ca345fdb1e04",
    "dia": "2026-12-07",
@@ -3416,6 +3569,42 @@
    "visto_em": "2026-11-23T13:45:56-03:00"
   },
   {
+   "uid": "010eb5055234",
+   "dia": "2026-11-17",
+   "hora": null,
+   "orgao": "SEI",
+   "tipo": "resultado",
+   "titulo": "Leilão LRCAP 2025 (geração reserva de capacidade): Deliberado",
+   "detalhe": "23/2026 - RPO de 17/11 · Aviso de Homologação e Adjudicação do Leilão 2 · A Diretoria, por maioria, acompanhando o voto do Diretor-Relator, Gentil Nogueira de Sá Júnior, e vencidas as Diretoras Ludimila Lima da Silva e Agnes Maria de Aragão da Costa, decidiu: (i) conhecer do Recurso Administrativo interposto pelos Consórcios ION I, ION II, ION III a, ION III b, ION IV e ION V a contra o Despacho nº 1.945/2026, emitido pela Comissão Permanente de Leilões – CPL, e, no mé…",
+   "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?wt7h6hFBI_9S3DJjGLl0dpQiiSEQL4RcICP821UP_Zu3te9Mz8pMgdSFPXZPRHsDc8jMQ17erGYJfOcrc-boqx36eC8gk5R8M9ege_5_uteiv5bhHCUJRjHAMcTv0Bn_",
+   "ref": "sei:lrcap-2025",
+   "visto_em": "2026-12-07T15:57:15-03:00"
+  },
+  {
+   "uid": "9cea466a8bc7",
+   "dia": "2026-11-17",
+   "hora": null,
+   "orgao": "SEI",
+   "tipo": "resultado",
+   "titulo": "Leilão LRCAP 2025 (geração reserva de capacidade): Pedido de Vista",
+   "detalhe": "23/2026 - RPO de 17/11 · O Diretor Willamy Moreira Frota pediu vista deste processo, a qual será considerada coletiva, nos termos do art. 53, § 9º, da Norma de Organização nº 1 (Resolução Normativa nº 1.133/2025). O Diretor Gentil Nogueira de Sá Júnior apresentou voto-vista acompanhando o voto do Diretor-Relator, Fernando Luiz Mosna Ferreira da Silva, proferido na 16ª Reunião Pública Ordinária de 2026, realizada em 11 de…",
+   "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?wt7h6hFBI_9S3DJjGLl0dpQiiSEQL4RcICP821UP_Zu3te9Mz8pMgdSFPXZPRHsDc8jMQ17erGYJfOcrc-boqx36eC8gk5R8M9ege_5_uteiv5bhHCUJRjHAMcTv0Bn_",
+   "ref": "sei:lrcap-2025",
+   "visto_em": "2026-12-07T15:57:15-03:00"
+  },
+  {
+   "uid": "08889d36f2bc",
+   "dia": "2026-11-17",
+   "hora": null,
+   "orgao": "SEI",
+   "tipo": "resultado",
+   "titulo": "Enel SP: caducidade da concessão (contrato 162/2008): Pedido de Vista",
+   "detalhe": "23/2026 - RPO de 17/11 · O Diretor-Geral, Sandoval de Araújo Feitosa Neto, pediu vista deste processo, a qual será considerada coletiva, nos termos do art. 53, § 9º, da Norma de Organização nº 1 (Resolução Normativa nº 1.133/2025). A Diretora-Relatora, Agnes Maria de Aragão da Costa, incorporando a proposta trazida no voto-vista e acompanhada pela Diretora Ludimila Lima da Silva e pelos Diretores Gentil Nogueira de Sá Jú…",
+   "link": null,
+   "ref": "sei:sei_80e06207cb",
+   "visto_em": "2026-12-07T15:57:15-03:00"
+  },
+  {
    "uid": "d73e87908194",
    "dia": "2026-11-17",
    "hora": null,
@@ -3599,6 +3788,18 @@
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?wt7h6hFBI_9S3DJjGLl0dpQiiSEQL4RcICP821UP_Zu3te9Mz8pMgdSFPXZPRHsDc8jMQ17erGYJfOcrc-boqx36eC8gk5R8M9ege_5_uteiv5bhHCUJRjHAMcTv0Bn_",
    "ref": "sei:lrcap-2025",
    "visto_em": "2026-11-19T10:19:51-03:00"
+  },
+  {
+   "uid": "b20d3454cd2a",
+   "dia": "2026-11-10",
+   "hora": null,
+   "orgao": "SEI",
+   "tipo": "resultado",
+   "titulo": "Leilão LRCAP 2025 (geração reserva de capacidade): Deliberado",
+   "detalhe": "20/2026 - RPC de 10/11 · Despacho 4294 · A Diretoria, por unanimidade, decidiu: (i) conceder, de ofício, medida cautelar incidental para suspender o prazo para aporte da Garantia Prévia para Celebração do Contrato de Uso do Sistema de Transmissão – GPC e para manifestação sobre a celebração do Contrato de Uso do Sistema de Transmissão – CUST, relativo aos Pareceres de Acesso emitidos pelo Operador Nacional do Sistema Elétrico – ONS para…",
+   "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?wt7h6hFBI_9S3DJjGLl0dpQiiSEQL4RcICP821UP_Zu3te9Mz8pMgdSFPXZPRHsDc8jMQ17erGYJfOcrc-boqx36eC8gk5R8M9ege_5_uteiv5bhHCUJRjHAMcTv0Bn_",
+   "ref": "sei:lrcap-2025",
+   "visto_em": "2026-12-07T15:57:15-03:00"
   },
   {
    "uid": "027a6b27bfd3",
