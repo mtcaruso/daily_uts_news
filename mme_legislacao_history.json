@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T23:12:01.795911-03:00",
+  "last_updated": "2026-12-07T07:12:22.356042-03:00",
   "items": {
     "portarias_portaria-mme-n-1-2026": {
       "category": "portarias",
@@ -5993,6 +5993,34 @@
       "summary": "Designa **KELLY DOS SANTOS PENGA** como substituta eventual do Coordenador-Geral de Recursos Hídricos, no período de **7 a 16 de dezembro de 2026**.",
       "added_at": "2026-12-04T13:15:55.318626-03:00",
       "summarized_at": "2026-12-04T13:16:26.807211-03:00",
+      "notify_skipped": "pessoal"
+    },
+    "portarias_portaria-gm-mme-n-130-2026": {
+      "category": "portarias",
+      "label": "Portaria MME",
+      "slug": "portaria-gm-mme-n-130-2026",
+      "title": "Portaria GM/MME nº 130/2026",
+      "url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-gm-mme-n-130-2026.pdf/view",
+      "pdf_url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-gm-mme-n-130-2026.pdf",
+      "date_modified": "07/12/2026",
+      "ementa": "Nomeia MARIA DOS REIS SANTOS BORGES, CPF nº ***.686.853-**, para exercer o Cargo Comissionado Executivo de Coordenadora de Inovação e Articulação Institucional da Coordenação-Geral de Desenvolvimento da Eletromobilidade, do Departamento de Eletromobilidade, da Secretaria Nacional de Transição Energética e Planejamento, código CCE 1.10.",
+      "summary": "Nomeia **MARIA DOS REIS SANTOS BORGES** para Coordenadora de Inovação e Articulação Institucional. O cargo é no Departamento de Eletromobilidade da Secretaria Nacional de Transição Energética e Planejamento.",
+      "added_at": "2026-12-07T07:12:05.593563-03:00",
+      "summarized_at": "2026-12-07T07:12:17.029949-03:00",
+      "notify_skipped": "pessoal"
+    },
+    "portarias_portaria-mme-n-185-2026": {
+      "category": "portarias",
+      "label": "Portaria MME",
+      "slug": "portaria-mme-n-185-2026",
+      "title": "Portaria MME nº 185/2026",
+      "url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-mme-n-185-2026.pdf/view",
+      "pdf_url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-mme-n-185-2026.pdf",
+      "date_modified": "07/12/2026",
+      "ementa": "Designa BRUNO MONTANDON NORONHA BARROS, matrícula SIAPE nº 1420688, para exercer o encargo de substituto do Coordenador-Geral de Etanol e Biometano do Departamento de Biocombustíveis, da Secretaria Nacional de Petróleo, Gás Natural e Biocombustíveis, código FCE 1.13, nos afastamentos, impedimentos legais ou regulamentares do titular e na vacância da função.",
+      "summary": "Designa **BRUNO MONTANDON NORONHA BARROS** para substituir o Coordenador-Geral de Etanol e Biometano.",
+      "added_at": "2026-12-07T07:12:05.593563-03:00",
+      "summarized_at": "2026-12-07T07:12:21.853271-03:00",
       "notify_skipped": "pessoal"
     }
   },
