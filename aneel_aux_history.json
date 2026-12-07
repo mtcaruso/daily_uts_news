@@ -1,32 +1,6 @@
 {
-  "last_updated": "2026-12-04T22:42:54.150308-03:00",
+  "last_updated": "2026-12-07T04:49:30.391647-03:00",
   "items": {
-    "noticia_2026_aneel-divulga-plano-de-desenvolvimento-da-distribuicao-2013-pdd-2026": {
-      "type": "noticia",
-      "title": "ANEEL divulga Plano de Desenvolvimento da Distribuição – PDD 2026",
-      "date": "08/06/2026",
-      "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-divulga-plano-de-desenvolvimento-da-distribuicao-2013-pdd-2026",
-      "summary": "A ANEEL divulgou o PDD 2026, detalhando os investimentos das **distribuidoras de energia elétrica** em todo o Brasil. As empresas investiram **R$ 41 bilhões** em 2025 e projetam **R$ 258 bilhões** para expansão, melhoria e renovação da rede entre 2026 e 2030.",
-      "added_at": "2026-06-08T15:47:47.019026"
-    },
-    "partic_cp_016_2026": {
-      "type": "partic_cp",
-      "title": "Consulta Pública nº 016/2026",
-      "date": null,
-      "link": "https://antigo.aneel.gov.br/web/guest/consultas-publicas?p_auth=ns7cuj6m&p_p_id=participacaopublica_WAR_participacaopublicaportlet&p_p_lifecycle=1&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_pos=1&p_p_col_count=2&_participacaopublica_WAR_participacaopublicaportlet_ideParticipacaoPublica=4019&_participacaopublica_WAR_participacaopublicaportlet_javax.portlet.action=visualizarParticipacaoPublica",
-      "summary": "obter subsídios para aprimoramento do Relatório de Análise de Impacto Regulatório Conjunto nº 1/2026- STR/STD/ANEEL e da proposta de regulamentação relativa ao método de definição de encargo fixo destinado à cobertura dos custos comerciais na estrutura tarifária aplicável aos consumidores de baixa tensão, no âmbito da agenda de modernização das tarifas de distribuição – Ciclo 1.",
-      "added_at": "2026-06-09T08:03:48.822296",
-      "objeto": "obter subsídios para aprimoramento do Relatório de Análise de Impacto Regulatório Conjunto nº 1/2026- STR/STD/ANEEL e da proposta de regulamentação relativa ao método de definição de encargo fixo destinado à cobertura dos custos comerciais na estrutura tarifária aplicável aos consumidores de baixa tensão, no âmbito da agenda de modernização das tarifas de distribuição – Ciclo 1.",
-      "fonte": "ANEEL"
-    },
-    "noticia_2026_diretora-da-aneel-recebe-premio-internacional-na-italia": {
-      "type": "noticia",
-      "title": "Diretora da ANEEL recebe prêmio internacional na Itália",
-      "date": "09/06/2026",
-      "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/diretora-da-aneel-recebe-premio-internacional-na-italia",
-      "summary": "A diretora da **ANEEL**, Agnes da Costa, recebeu o prêmio internacional **LUCE Awards 2026** na categoria Legacy Women, em Florença, Itália. A homenagem reconhece sua trajetória e contribuições para os setores de energia, clima e sustentabilidade, destacando a importância da presença feminina em espaços de decisão. O prêmio, parte do projeto \"Lights on Women\" da Florence School of Regulation, visa promover a equidade de gênero e valorizar a atuação feminina na transição energética global.",
-      "added_at": "2026-06-09T15:37:40.488994"
-    },
     "noticia_2026_agencia-homologa-leiloes-de-reserva-de-capacidade-de-potencia-lrcap-2026": {
       "type": "noticia",
       "title": "Agência homologa Leilões de Reserva de Capacidade de Potência (LRCAP 2026)",
@@ -34,22 +8,6 @@
       "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/agencia-homologa-leiloes-de-reserva-de-capacidade-de-potencia-lrcap-2026",
       "summary": "A **ANEEL** homologou os resultados do 2º e 3º Leilões de Reserva de Capacidade (LRCAP 2026), realizados em março, que contrataram um total de **19,47 GW** de potência de diversas fontes. Os leilões, que envolvem hidrelétricas e termelétricas, garantem a segurança do Sistema Interligado Nacional (SIN) com entregas entre **2026 e 2031**. A homologação gerou uma economia total de **R$ 35,47 bilhões**, com o 3º LRCAP 100% homologado e o 2º com 90% dos projetos validados.",
       "added_at": "2026-06-10T07:07:50.898630"
-    },
-    "noticia_2026_aneel-recebe-selo-ouro-de-boas-praticas-regulatorias": {
-      "type": "noticia",
-      "title": "ANEEL recebe Selo Ouro de Boas Práticas Regulatórias",
-      "date": "09/06/2026",
-      "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-recebe-selo-ouro-de-boas-praticas-regulatorias",
-      "summary": "A **ANEEL** recebeu o Selo Ouro de Boas Práticas Regulatórias do **MDIC** pela Resolução Normativa nº 1.001, de **18 de janeiro de 2022**. O reconhecimento, entregue em **9 de junho**, destaca a aprovação e revisão de módulos dos Procedimentos de Regulação Tarifária (Proret).",
-      "added_at": "2026-06-09T20:40:05.745774"
-    },
-    "noticia_2026_aneel-aprova-transferencia-de-titularidade-de-outorga-da-uhe-santo-antonio-do-jari": {
-      "type": "noticia",
-      "title": "ANEEL aprova transferência de titularidade de outorga da UHE Santo Antônio do Jari",
-      "date": "09/06/2026",
-      "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-aprova-transferencia-de-titularidade-de-outorga-da-uhe-santo-antonio-do-jari",
-      "summary": "A ANEEL aprovou a transferência da outorga da UHE Santo Antônio do Jari, localizada no Pará, da **Companhia Energética do Jari S.A. (CEJA)** para a **Engie Brasil Energia S.A.**\nA decisão, tomada em 9/6, formaliza a incorporação da **CEJA** pela **Engie**, mantendo o contrato de concessão da usina válido até **29 de outubro de 2045**.",
-      "added_at": "2026-06-09T19:40:22.017733"
     },
     "partic_ts_016_2026": {
       "type": "partic_ts",
