@@ -1,22 +1,22 @@
 {
- "gerado_em": "2026-12-06T23:59:30-03:00",
+ "gerado_em": "2026-12-07T00:14:41-03:00",
  "fontes": {
   "ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-06T23:59:30-03:00",
+   "lido_em": "2026-12-07T00:14:41-03:00",
    "listagem_pc": "2026-12-04T22:42:54.150308-03:00"
   },
   "MME": {
    "ok": true,
-   "lido_em": "2026-12-06T23:59:30-03:00"
+   "lido_em": "2026-12-07T00:14:41-03:00"
   },
   "ARSESP": {
    "ok": true,
-   "lido_em": "2026-12-06T23:59:30-03:00"
+   "lido_em": "2026-12-07T00:14:41-03:00"
   },
   "ARSAE": {
    "ok": true,
-   "lido_em": "2026-12-06T23:59:30-03:00"
+   "lido_em": "2026-12-07T00:14:41-03:00"
   },
   "Pauta ANEEL": {
    "ok": false,
@@ -31,7 +31,7 @@
   },
   "Projetos MME": {
    "ok": true,
-   "lido_em": "2026-12-06T23:59:30-03:00"
+   "lido_em": "2026-12-07T00:14:41-03:00"
   },
   "TCU": {
    "ok": true,
@@ -39,89 +39,6 @@
   }
  },
  "consultas": [
-  {
-   "id": "aneel-cp-037-2026",
-   "orgao": "ANEEL",
-   "tipo": "Consulta Pública",
-   "sigla": "CP",
-   "numero": "037/2026",
-   "tema": "Ajuste regulatório para custeio e rateio do Encargo de Reserva de Capacidade de sistemas de armazenamento de energia em baterias, com base na AIR nº 5/2026 e minuta de Resolução Normativa.",
-   "inicio": "2026-10-08",
-   "fim": "2026-11-06",
-   "situacao": "encerrada",
-   "setor": "energia",
-   "link": "https://antigo.aneel.gov.br/consultas-publicas",
-   "docs": [],
-   "fonte": "listagem"
-  },
-  {
-   "id": "mme-cp-235",
-   "orgao": "MME",
-   "tipo": "Consulta Pública",
-   "sigla": "CP",
-   "numero": "235",
-   "tema": "Consulta Pública, minuta do Relatório Síntese do Plano Decenal de Expansão de Energia 2036 - PDE 2036",
-   "inicio": "2026-10-08",
-   "fim": "2026-11-06",
-   "situacao": "encerrada",
-   "setor": "energia",
-   "area": "SNTEP/DIEE",
-   "link": "https://consultas-publicas.mme.gov.br/",
-   "docs": [
-    {
-     "k": "mme15955",
-     "t": "Minuta Relatório Síntese Plano Decenal de Expansão de Energia 2036 - PDE 2036"
-    },
-    {
-     "k": "mme15957",
-     "t": "Portaria - Consulta Pública Relatório Síntese PDE 2036"
-    },
-    {
-     "k": "mme15958",
-     "t": "PDE 2036 Consulta Pública Formulário de Contribuição rev4"
-    },
-    {
-     "k": "mme16016",
-     "t": "Anexo - Diretrizes PDE 2036"
-    }
-   ]
-  },
-  {
-   "id": "mme-cp-236",
-   "orgao": "MME",
-   "tipo": "Consulta Pública",
-   "sigla": "CP",
-   "numero": "236",
-   "tema": "Propostas sobre a regulamentação dos artigos 2º e 5º da Resolução CNPE nº1/2024.",
-   "inicio": "2026-10-13",
-   "fim": "2026-11-06",
-   "situacao": "encerrada",
-   "setor": "energia",
-   "area": "SE",
-   "link": "https://consultas-publicas.mme.gov.br/",
-   "docs": [
-    {
-     "k": "mme15964",
-     "t": "I - Publicação no DOU"
-    },
-    {
-     "k": "mme15968",
-     "t": "II - Nota Técnica nº 20.2026-SE"
-    },
-    {
-     "k": "mme15971",
-     "t": "III - Minuta de Portaria Diretrizes Operacionalização do art. 2º da Res. CNPE nº 1 2024"
-    },
-    {
-     "k": "mme15973",
-     "t": "IV - Minuta de Portaria Diretrizes Operacionalização do art. 5º da Res. CNPE nº 1 2024"
-    },
-    {
-     "k": "mme16028",
-     "t": "V – Publicação no DOU (Prorrogação)"
-    }
-   ]
-  },
   {
    "id": "mme-cp-238",
    "orgao": "MME",
