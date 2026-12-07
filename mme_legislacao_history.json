@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T11:13:14.972358-03:00",
+  "last_updated": "2026-12-07T12:15:07.917789-03:00",
   "items": {
     "portarias_portaria-mme-n-1-2026": {
       "category": "portarias",
@@ -6022,6 +6022,20 @@
       "added_at": "2026-12-07T07:12:05.593563-03:00",
       "summarized_at": "2026-12-07T07:12:21.853271-03:00",
       "notify_skipped": "pessoal"
+    },
+    "leis_lei-n-15-570-2026": {
+      "category": "leis",
+      "label": "Lei",
+      "slug": "lei-n-15-570-2026",
+      "title": "Lei nº 15.570/2026",
+      "url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/leis/lei-n-15-570-2026.pdf/view",
+      "pdf_url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/leis/lei-n-15-570-2026.pdf",
+      "date_modified": "07/12/2026",
+      "ementa": "Dispõe sobre o compartilhamento de infraestrutura física aérea de titularidade de concessionárias ou permissionárias de serviços públicos de distribuição de energia elétrica com prestadoras de serviços de telecomunicações; e altera as Leis nºs 9.427, de 26 de dezembro de 1996, 9.472, de 16 de julho de 1997, e 14.947, de 2 de agosto de 2024.",
+      "summary": "Regulamenta o compartilhamento de infraestrutura aérea de energia elétrica com empresas de telecomunicações. Altera as Leis **9.427/1996**, **9.472/1997** e **14.947/2024**.",
+      "added_at": "2026-12-07T12:14:42.500831-03:00",
+      "summarized_at": "2026-12-07T12:14:56.855688-03:00",
+      "notified_at": "2026-12-07T12:15:07.917619-03:00"
     }
   },
   "first_run_done": true
