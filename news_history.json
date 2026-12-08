@@ -1,14 +1,6 @@
 {
-  "last_updated": "2026-12-08T17:46:17.427962-03:00",
+  "last_updated": "2026-12-08T18:16:41.065835-03:00",
   "items": {
-    "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSVlPUUZZZVMxWFVfZ0E3bEE5MU8wMi01bjRjcGRzREluZHpuYUtCdXB5SlV2eENYR3J3bXJZcWd6RnpoZmtXdndjUjN6UWs4MTNjMVJJdkM3dENhMDY3Z1RTZHZFN245U3FTUF9qaFpOVUpoQW5FWDctak5GaGg5OVB4RE1KaHlwakFWSWxTNnpBNWd6Vlc4YjRRdHBZX0E0SlF4d3Jva0JTbnNNbVdkNg?oc=5": {
-      "title": "Itaipu conclui revitalização do elo HVDC Foz do Iguaçu–Ibiúna - CanalEnergia",
-      "summary": null,
-      "source": "",
-      "added_at": "2026-11-24T18:01:39.734417-03:00",
-      "error": "no_article",
-      "attempts": 8
-    },
     "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUnZLOGRPdl9DdjBXd093a2R2Z1Z2N1dTRHUwV0gzS2RHQ29fVnM3WkNYZkpJRmJZaklGWTVnWGwyRzNYNi1LSFY0b01VZ3hOUERoUEtvbUhxV2ZYeFAtdzM1MEthWWZ1REo4a2FQLXhMWnBJZ1lvcDAwaHM0aVEzU1ZOVnlrb2FQREtMaG9Odl91OE4wQUNpYlFSUlFGTGN5NkdUUk5yVlhYWUFYT1E?oc=5": {
       "title": "Safira Energia entra com pedido de recuperação judicial - Estadão",
       "summary": null,
@@ -7913,7 +7905,7 @@
       "source": "",
       "added_at": "2026-12-08T16:14:28.525707-03:00",
       "error": "no_article",
-      "attempts": 4
+      "attempts": 5
     },
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQkNTcENPZFduZzJJRTVucGY1NDZlYTNTRGVHdm9SclhVQXVpcmo1a2dsYW04VFdTT1U5TllBbEFFdmlCd2ZZRnBMMjRWaTY4V2VXV1RURk4xSHdJdlB5R3JMX1B6aFkzanhFQ2c1SkxQemVEUHBZTEFLMW9JTVFBdnNqV3hnR0NkdTZiUEFQZTNIRjBDWnNZU2JfRW1rS0pR?oc=5": {
       "title": "ANEEL aprova edital de leilão de transmissão de R$ 9,9 bi com baterias - Agência iNFRA",
@@ -8011,7 +8003,7 @@
       "source": "",
       "added_at": "2026-12-08T17:45:59.488100-03:00",
       "error": "no_article",
-      "attempts": 1
+      "attempts": 2
     },
     "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMzFoTWljOHJoYmp5TnF3TmNTNkhjQkkzMUFKWFVEdUdSaUxybkZ3blBFN185UGFDcDJ6cWZjSnN2ZTBvOTdGNG1tTnhReVFENUxONkM0TXRKNEt5cmM2Qm9ONUxLdXI5ZzhBRFIzcmF3NS03UldKZHJUcE5EbEFHblhmdWVGQVFtNFR5SjdDcjkxT09CMXRPQ1lfbGxSWTN4clZOWXk5QU9pcWlmVm5pN3hzOXhMZGs?oc=5": {
       "title": "A energia pode ser a nova vantagem competitiva do Brasil? | Brasil em Transição - Estadão",
@@ -8024,6 +8016,22 @@
       "summary": "A **Aneel** regulamentou o teto e o encargo da CDE, estabelecendo um limite de **R$ 48,7 bilhões** para 2027 e um período de transição para a aplicação gradual do cálculo do encargo pelos beneficiários dos subsídios.",
       "source": "",
       "added_at": "2026-12-08T17:46:17.416309-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMWhPTUVyVThiM1JiYUMxM3VxeHVBSnJiYTBxRHRJZU8xQmtuckVLRGx1WU8yc2JOcE8wZlFQeXFJSFlWWWFFakN4Um1XV0h1U2t1TmNjT0NPNkNCeUJLVzF6UElXOHZnSEhkTHVJZC1sUFhpVXZ6alFhRDdjcng0SzNXMEhvTmUteExoTTJGRFNDZjN0bjR5TDdnN01va2xvMmh6WnhFQQ?oc=5": {
+      "title": "Congonhas amplia frota de ônibus elétricos para transporte de passageiros - Agência iNFRA",
+      "summary": "da Agência iNFRA A Aena anunciou, nesta terça-feira (8), a ampliação da frota de ônibus elétricos do Aeroporto de Congonhas (SP), com a entrada em operação de cinco novos veículos. Com a aquisição, o terminal passa a contar com 15 ônibus elétricos, que representam 65% da frota destinada ao transporte de passageiros em embarques e desembarques remotos.",
+      "source": "",
+      "added_at": "2026-12-08T18:16:41.053620-03:00",
+      "summary_source": "extractive",
+      "reresume_attempts": 1
+    },
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVm1GOTE1RXRabEZRQllDT21NSEVwdGdTU2FxQjBicmFURDVaNldfbmNyN19faHJuQTRFSlJhSTNQSU9odjdRY2lmWjlMN0FMUkpHOEY4VlVzOXpiTFN5Q3IwOTNCY2FNenk1dzQzT1dOU2wzemhyN1JiRFdpRTIyZ3I4M3NWMXBzMjZqX09Rd3h5SFI1Ni05ZWxfZnBqd1VJ?oc=5": {
+      "title": "Aneel abre CP para discutir concorrência no mercado - MegaWhat",
+      "summary": "A diretoria da Agência Nacional de Energia Elétrica (Aneel) aprovou a abertura de consulta pública sobre a regulamentação do monitoramento do mercado de energia elétrica, com foco na concentração econômica, nas condições de concorrência e no comportamento dos consumidores. A consulta receberá contribuições de 10 de dezembro a 2 de fevereiro de 2027.",
+      "source": "",
+      "added_at": "2026-12-08T18:16:41.053727-03:00",
+      "summary_source": "extractive",
+      "reresume_attempts": 1
     }
   }
 }
