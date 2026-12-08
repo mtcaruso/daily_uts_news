@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T15:04:07.629365-03:00",
+  "last_updated": "2026-12-08T16:05:06.289202-03:00",
   "items": {
     "portarias_portaria-mme-n-1-2026": {
       "category": "portarias",
@@ -6064,6 +6064,20 @@
       "added_at": "2026-12-08T07:05:51.120442-03:00",
       "summarized_at": "2026-12-08T07:06:07.513363-03:00",
       "notify_skipped": "pessoal"
+    },
+    "leis_lei-complementar-n-241-2026": {
+      "category": "leis",
+      "label": "Lei",
+      "slug": "lei-complementar-n-241-2026",
+      "title": "Lei Complementar nº 241/2026",
+      "url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/leis/lei-complementar-n-241-2026.pdf/view",
+      "pdf_url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/leis/lei-complementar-n-241-2026.pdf",
+      "date_modified": "08/12/2026",
+      "ementa": "Dispõe sobre o acesso da Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP) às informações fiscais dos agentes regulados para fins de fiscalização e regulação do setor.",
+      "summary": "Permite à **ANP** acesso a informações fiscais de agentes regulados para fiscalização e regulação do setor.",
+      "added_at": "2026-12-08T16:04:44.862798-03:00",
+      "summarized_at": "2026-12-08T16:04:57.685942-03:00",
+      "notified_at": "2026-12-08T16:05:06.288955-03:00"
     }
   },
   "first_run_done": true
