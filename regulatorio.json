@@ -1,34 +1,35 @@
 {
- "gerado_em": "2026-12-08T20:21:34-03:00",
+ "gerado_em": "2026-12-08T20:36:41-03:00",
  "fontes": {
   "ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-08T20:21:34-03:00",
+   "lido_em": "2026-12-08T20:36:41-03:00",
    "listagem_pc": "2026-12-08T19:20:55.987095-03:00"
   },
   "MME": {
    "ok": true,
-   "lido_em": "2026-12-08T20:21:34-03:00"
+   "lido_em": "2026-12-08T20:36:41-03:00"
   },
   "ARSESP": {
    "ok": true,
-   "lido_em": "2026-12-08T20:21:34-03:00"
+   "lido_em": "2026-12-08T20:36:41-03:00"
   },
   "ARSAE": {
    "ok": true,
-   "lido_em": "2026-12-08T20:21:34-03:00"
+   "lido_em": "2026-12-08T20:36:41-03:00"
   },
   "Pauta ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-08T20:21:34-03:00"
+   "lido_em": "2026-12-08T20:36:41-03:00"
   },
   "SEI": {
-   "ok": true,
-   "lido_em": "2026-12-07T20:29:16.395142-03:00"
+   "ok": false,
+   "lido_em": "2026-12-07T20:29:16.395142-03:00",
+   "erro": "o SEI bloqueia o GitHub; os processos só são lidos com o PC ligado"
   },
   "Projetos MME": {
    "ok": true,
-   "lido_em": "2026-12-08T20:21:34-03:00"
+   "lido_em": "2026-12-08T20:36:41-03:00"
   },
   "TCU": {
    "ok": true,
