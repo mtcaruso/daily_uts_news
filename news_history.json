@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T09:02:19.908374-03:00",
+  "last_updated": "2026-12-08T09:32:35.741027-03:00",
   "items": {
     "https://news.google.com/rss/articles/CBMiswFBVV95cUxOc21naXhrOWxlVXJLR1pneVVCTk8taGZKaFVIZHdKZVZGbUk0c0pRa0drMEFiTDI2Wlo4WU1vNi0tNGpkSmFCMVlaRTZCNkxJVHR1bXUxa2U4VEdGVld3ZWtKblJnSFh5NlJwUUFoSG9vc2hiLWJSZmRBdVlpM1VVQTFGYVZ6ZWZPWF9zX0FaNFpyZHhYd1Fjc3VRd2M0aWUwVWVTYkNCM1Nqd2RwMEt5X1hrNA?oc=5": {
       "title": "FERREIRA GOMES ENERGIA S.A. - Estadão RI",
@@ -7981,7 +7981,7 @@
       "source": "",
       "added_at": "2026-12-08T07:00:35.809135-03:00",
       "error": "no_article",
-      "attempts": 5
+      "attempts": 6
     },
     "https://news.google.com/rss/articles/CBMisAFBVV95cUxPT3hucXBSYVFjLVFLY2Zzc25XT0lCTmhTb1ZMQlN5UEFKM3BHMnNJYXZFYnRod1cwY2JhYTJxRUk0ZjhEM3oxQkJncE9NUlZha2NwQi0xWXdPSHdjbjNCRWI4RUFpc2NfZFlnYS1LRzZ5OFhqbzhWd0J4azZ5YjNpcnI4ZGtqdnFQeFh2NmFKbnhaMFVXTEVlMmNseTFrQmtsaDI4ZVZ2bzJrVlRlaWFQTA?oc=5": {
       "title": "Saneamento precisa de mais R$ 431 bi até 2033, diz estudo - Valor Econômico",
@@ -8082,6 +8082,14 @@
       "summary": "A **Enel** informou que mais de **56 mil imóveis** continuam sem energia na Grande São Paulo em 08/12/2026, após um temporal que afetou **900 mil endereços** na véspera. A empresa restabeleceu o fornecimento para **97%** dos clientes impactados, mas quedas de árvores e dificuldades de acesso dificultam a normalização total.",
       "source": "",
       "added_at": "2026-12-08T09:02:19.895076-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPLUxyWm9oV25BSHNoV1g1OXo0Z2pBUmJZMjdvNmlVenZ5QWZ5N19NOGZwVF9ETXowYUotTmpLMlVGZ0pXYXdRUmdpVTB6ekZqVmRpWU5yQ0ZfdUdJell6MU9BWW1JVWdoTDBLS2RBajhTT0RQcVBlbkdqbGZSdU81TDJHd1BKeHNMRHZjYkNhN0dVNUE2alRiaHdVQU5oRDBUOGxTRQ?oc=5": {
+      "title": "Tractebel anuncia primeira mulher como CEO no Brasil - CanalEnergia",
+      "summary": null,
+      "source": "",
+      "added_at": "2026-12-08T09:32:35.440365-03:00",
+      "error": "no_article",
+      "attempts": 1
     }
   }
 }
