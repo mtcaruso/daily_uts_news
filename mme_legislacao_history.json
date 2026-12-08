@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T23:02:02.373334-03:00",
+  "last_updated": "2026-12-08T07:06:08.016204-03:00",
   "items": {
     "portarias_portaria-mme-n-1-2026": {
       "category": "portarias",
@@ -6036,6 +6036,34 @@
       "added_at": "2026-12-07T12:14:42.500831-03:00",
       "summarized_at": "2026-12-07T12:14:56.855688-03:00",
       "notified_at": "2026-12-07T12:15:07.917619-03:00"
+    },
+    "portarias_portaria-gm-mme-n-131-2026": {
+      "category": "portarias",
+      "label": "Portaria MME",
+      "slug": "portaria-gm-mme-n-131-2026",
+      "title": "Portaria GM/MME nº 131/2026",
+      "url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-gm-mme-n-131-2026.pdf/view",
+      "pdf_url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-gm-mme-n-131-2026.pdf",
+      "date_modified": "08/12/2026",
+      "ementa": "Dispensa JANINE MARIA ROCHA MACHADO, matrícula SIAPE nº 1347117, do encargo de substituta eventual do Coordenador de Universalização e Políticas Sociais do Departamento de Universalização e Políticas Sociais de Energia Elétrica, da Secretaria Nacional de Energia Elétrica, código FCE 1.10.",
+      "summary": "Dispensa **JANINE MARIA ROCHA MACHADO** do encargo de substituta eventual do Coordenador de Universalização e Políticas Sociais.",
+      "added_at": "2026-12-08T07:05:51.120442-03:00",
+      "summarized_at": "2026-12-08T07:06:02.630268-03:00",
+      "notify_skipped": "pessoal"
+    },
+    "portarias_portaria-gm-mme-n-132-2026": {
+      "category": "portarias",
+      "label": "Portaria MME",
+      "slug": "portaria-gm-mme-n-132-2026",
+      "title": "Portaria GM/MME nº 132/2026",
+      "url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-gm-mme-n-132-2026.pdf/view",
+      "pdf_url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-gm-mme-n-132-2026.pdf",
+      "date_modified": "08/12/2026",
+      "ementa": "Designa JANINE MARIA ROCHA MACHADO, matrícula SIAPE nº 1347117, para exercer a Função Comissionada Executiva de Assistente da Assessoria Especial de Coordenação Estratégica e Conselhos Governamentais, código FCE 2.07.",
+      "summary": "Designa **JANINE MARIA ROCHA MACHADO** para exercer a Função Comissionada Executiva de Assistente da Assessoria Especial de Coordenação Estratégica e Conselhos Governamentais.",
+      "added_at": "2026-12-08T07:05:51.120442-03:00",
+      "summarized_at": "2026-12-08T07:06:07.513363-03:00",
+      "notify_skipped": "pessoal"
     }
   },
   "first_run_done": true
