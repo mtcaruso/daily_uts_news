@@ -4022,10 +4022,6 @@
       "erro": "acórdãos do TCU: Expecting value: line 1 column 1 (char 0)",
       "avisado": "2026-12-07"
     },
-    "ARSESP": {
-      "desde": "2026-12-08T08:47:37+00:00",
-      "erro": "API do SharePoint: HTTPSConnectionPool(host='www.arsesp.sp.gov.br', port=443): Max retries exceeded with url: /_api/web/GetList('/Lists/bdAudienciasPublicasDocumentos')/items?%24top=100&%24orderby=ID+"
-    },
     "ANEEL · pauta (processos SEI)": {
       "desde": "2026-12-08T08:48:22+00:00",
       "erro": "pauta nos dados abertos da ANEEL: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /api/3/action/datastore_search?resource_id=43386a8b-4781-44ec-a082-fa7"
