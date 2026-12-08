@@ -1,70 +1,6 @@
 {
-  "last_updated": "2026-12-08T07:47:56.554433-03:00",
+  "last_updated": "2026-12-08T19:20:55.987095-03:00",
   "items": {
-    "partic_ts_016_2026": {
-      "type": "partic_ts",
-      "title": "Tomada Pública nº 016/2026",
-      "date": null,
-      "link": "https://antigo.aneel.gov.br/web/guest/tomadas-de-subsidios?p_auth=UoQAqY9o&p_p_id=participacaopublica_WAR_participacaopublicaportlet&p_p_lifecycle=1&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_participacaopublica_WAR_participacaopublicaportlet_ideParticipacaoPublica=4023&_participacaopublica_WAR_participacaopublicaportlet_javax.portlet.action=visualizarParticipacaoPublica",
-      "summary": "Revisão tarifária da **EFLUL** — proposta para vigor em **29 de agosto de 2026**.",
-      "added_at": "2026-06-11T08:15:51.118446",
-      "objeto": "Obter subsídios para aprimorar a proposta referente à Revisão Tarifária Periódica de 2026 da Empresa Força e Luz de Urussanga Ltda – EFLUL., a vigorar a partir de 29 de agosto de 2026.",
-      "deadline": "24/07/2026",
-      "start_date": "10/06/2026",
-      "fonte": "ANEEL"
-    },
-    "partic_ts_015_2026": {
-      "type": "partic_ts",
-      "title": "Tomada Pública nº 015/2026",
-      "date": null,
-      "link": "https://antigo.aneel.gov.br/web/guest/tomadas-de-subsidios?p_auth=UbizFKcw&p_p_id=participacaopublica_WAR_participacaopublicaportlet&p_p_lifecycle=1&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_participacaopublica_WAR_participacaopublicaportlet_ideParticipacaoPublica=4022&_participacaopublica_WAR_participacaopublicaportlet_javax.portlet.action=visualizarParticipacaoPublica",
-      "summary": "Revisão Tarifária Periódica de 2026 da **Força e Luz João Cesa** — proposta para vigor a partir de **29 de agosto de 2026**.",
-      "added_at": "2026-06-11T14:34:39.679366",
-      "objeto": "Obter subsídios para aprimorar a proposta referente à Revisão Tarifária Periódica de 2026 da Empresa Força e Luz João Cesa Ltda. – João Cesa., a vigorar a partir de 29 de agosto de 2026.",
-      "deadline": "24/07/2026",
-      "start_date": "10/06/2026",
-      "fonte": "ANEEL"
-    },
-    "partic_ts_014_2026": {
-      "type": "partic_ts",
-      "title": "Tomada Pública nº 014/2026",
-      "date": null,
-      "link": "https://antigo.aneel.gov.br/web/guest/tomadas-de-subsidios?p_auth=UbizFKcw&p_p_id=participacaopublica_WAR_participacaopublicaportlet&p_p_lifecycle=1&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_participacaopublica_WAR_participacaopublicaportlet_ideParticipacaoPublica=4021&_participacaopublica_WAR_participacaopublicaportlet_javax.portlet.action=visualizarParticipacaoPublica",
-      "summary": "Revisão Tarifária Periódica da **Pacto Energia Paraná (Força e Luz Coronel Vivida Ltda)** — proposta para vigor a partir de **26 de agosto de 2026**.",
-      "added_at": "2026-06-11T14:34:44.794283",
-      "objeto": "Obter subsídios para aprimorar a proposta referente à Revisão Tarifária Periódica da Distribuidora Pacto Energia Paraná - Força e Luz Coronel Vivida Ltda - Pacto Energia PR, a vigorar a partir de 26 de agosto de 2026.",
-      "deadline": "24/07/2026",
-      "start_date": "10/06/2026",
-      "fonte": "ANEEL"
-    },
-    "partic_ts_013_2026": {
-      "type": "partic_ts",
-      "title": "Tomada Pública nº 013/2026",
-      "date": null,
-      "link": "https://antigo.aneel.gov.br/web/guest/tomadas-de-subsidios?p_auth=UbizFKcw&p_p_id=participacaopublica_WAR_participacaopublicaportlet&p_p_lifecycle=1&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_participacaopublica_WAR_participacaopublicaportlet_ideParticipacaoPublica=4020&_participacaopublica_WAR_participacaopublicaportlet_javax.portlet.action=visualizarParticipacaoPublica",
-      "summary": "Revisão Tarifária Periódica da **DCELT** — busca aprimoramento da proposta para vigor a partir de **29 de agosto de 2026**.",
-      "added_at": "2026-06-11T14:34:49.885116",
-      "objeto": "Obter subsídios para aprimorar a proposta referente à Revisão Tarifária Periódica da Distribuidora Catarinense de Energia Elétrica Ltda – DCELT, a vigorar a partir de 29 de agosto de 2026.",
-      "deadline": "24/07/2026",
-      "start_date": "10/06/2026",
-      "fonte": "ANEEL"
-    },
-    "pauta_14764": {
-      "type": "pauta_rd",
-      "title": "PAUTA DA 12ª REUNIÃO PÚBLICA ORDINÁRIA DA DIRETORIA DE 2026",
-      "date": "16/06/2026",
-      "link": "https://www2.aneel.gov.br/aplicacoes_liferay/noticias_area/dsp_detalheNoticia.cfm?idNoticia=14764&idAreaNoticia=425",
-      "summary": "- **Energisa Minas Rio**: Resultado da Revisão Tarifária Periódica, processo **48500.030067/2025-21**.\n- **RGE Sul**: Reajuste Tarifário Anual a vigorar a partir de 19 de junho de 2026, processo **48500.030889/2025-10**.\n- **Regulação de Geração**: Aprimoramento da norma sobre limitação de geração no SIN, resultado da Consulta Pública nº 45/2019, processo **48500.000375/2019-83**.\n- **Distribuição e Open Energy**: Aprimoramento regulatório com abertura de mercado para consumidores do Grupo A, resultado da Consulta Pública nº 7/2025, processo **48500.000503/2024-56**.\n- **Autoprodução de Energia**: Procedimentos referentes a alterações na Lei nº 9.074/1995, processo **48500.022233/2025-15**.",
-      "added_at": "2026-06-11T15:29:34.284768"
-    },
-    "noticia_2026_aneel-realiza-audiencia-publica-sobre-a-revisao-tarifaria-da-celesc-na-proxima-quinta-feira-18": {
-      "type": "noticia",
-      "title": "ANEEL realiza Audiência Pública sobre a Revisão Tarifária da Celesc na próxima quinta-feira (18)",
-      "date": "11/06/2026",
-      "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-realiza-audiencia-publica-sobre-a-revisao-tarifaria-da-celesc-na-proxima-quinta-feira-18",
-      "summary": "A **ANEEL** realizará Audiência Pública em **18/6** para discutir a Revisão Tarifária da **Celesc**, com proposta de aumento médio de **11,77%** para os consumidores cativos. As contribuições podem ser enviadas até **13/7**, com aprovação final prevista para **22/8**.",
-      "added_at": "2026-06-11T17:59:31.033292"
-    },
     "noticia_2026_aneel-divulga-segunda-edicao-de-2026-do-boletim-infotarifas": {
       "type": "noticia",
       "title": "ANEEL divulga segunda edição de 2026 do boletim InfoTarifas",
@@ -2349,6 +2285,127 @@
       "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-atualiza-pagina-do-programa-de-pdi-e-amplia-acesso-a-informacoes-sobre-inovacao-no-setor-eletrico",
       "summary": "A **ANEEL** atualizou sua página do Programa de PDI, criando a seção \"Oportunidades PDI\" para facilitar o acesso a informações sobre projetos e parcerias de inovação. A iniciativa envolve **empresas de energia elétrica** reguladas, pesquisadores, universidades e startups, buscando ampliar a transparência e estimular o ecossistema de inovação.",
       "added_at": "2026-12-07T19:51:59.806707-03:00"
+    },
+    "noticia_2026_aneel-aprova-reajuste-tarifario-anual-da-energisa-rondonia": {
+      "type": "noticia",
+      "title": "ANEEL aprova reajuste tarifário anual da Energisa Rondônia",
+      "date": "08/12/2026",
+      "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-aprova-reajuste-tarifario-anual-da-energisa-rondonia",
+      "summary": "A **ANEEL** aprovou o reajuste tarifário anual da **Energisa Rondônia**, com efeito médio de **14,40%** para os consumidores. Os novos índices entram em vigor a partir de **13 de dezembro de 2026**.",
+      "added_at": "2026-12-08T19:19:32.770955-03:00"
+    },
+    "noticia_2026_aneel-abre-consulta-publica-para-discutir-novas-tarifas-da-light-rj": {
+      "type": "noticia",
+      "title": "ANEEL abre consulta pública para discutir novas tarifas da Light (RJ)",
+      "date": "08/12/2026",
+      "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-abre-consulta-publica-para-discutir-novas-tarifas-da-light-rj",
+      "summary": null,
+      "added_at": "2026-12-08T19:19:53.290376-03:00",
+      "error": "no_body"
+    },
+    "noticia_2026_consulta-publica-debate-atualizacao-do-prodist-para-incorporar-calculo-de-perdas-tecnicas-da-mmgd": {
+      "type": "noticia",
+      "title": "Consulta pública debate atualização do PRODIST para incorporar cálculo de perdas técnicas da MMGD",
+      "date": "08/12/2026",
+      "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/consulta-publica-debate-atualizacao-do-prodist-para-incorporar-calculo-de-perdas-tecnicas-da-mmgd",
+      "summary": "A **ANEEL** abriu consulta pública para atualizar o PRODIST, visando aprimorar o cálculo de perdas técnicas com a inclusão da **MMGD**. As contribuições podem ser enviadas de **10 de dezembro de 2026 a 11 de fevereiro de 2027**.",
+      "added_at": "2026-12-08T19:19:55.345846-03:00"
+    },
+    "noticia_2026_regras-para-medidores-inteligentes-de-energia-eletrica-vao-a-terceira-fase-da-consulta-publica": {
+      "type": "noticia",
+      "title": "Regras para medidores inteligentes de energia elétrica vão à terceira fase da Consulta Pública",
+      "date": "08/12/2026",
+      "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/regras-para-medidores-inteligentes-de-energia-eletrica-vao-a-terceira-fase-da-consulta-publica",
+      "summary": "A **ANEEL** abriu a terceira fase da Consulta Pública (CP01/2026) para aprimorar regras de medição inteligente e fatura digital, com contribuições de **10 de dezembro de 2026 a 12 de fevereiro de 2027**. A iniciativa envolve distribuidoras, fabricantes e consumidores, visando a modernização do setor de distribuição de energia.",
+      "added_at": "2026-12-08T19:20:00.291182-03:00"
+    },
+    "noticia_2026_aprovadas-as-regras-de-comercializacao-para-2027": {
+      "type": "noticia",
+      "title": "Aprovadas as Regras de Comercialização para 2027",
+      "date": "08/12/2026",
+      "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aprovadas-as-regras-de-comercializacao-para-2027",
+      "summary": "A **ANEEL** aprovou as Regras de Comercialização de Energia Elétrica para 2027, corrigindo a realocação de energia entre o ACL e o ACR e adequando-as à Lei nº 15.269/2025. A **CCEE** fará a recontabilização retroativa a 2024, impactando o MRE.",
+      "added_at": "2026-12-08T19:20:05.353235-03:00"
+    },
+    "noticia_2026_aneel-aprova-regras-para-combater-alteracoes-irregulares-em-micro-e-minigeracao-distribuida": {
+      "type": "noticia",
+      "title": "ANEEL aprova regras para combater alterações irregulares em micro e minigeração distribuída",
+      "date": "08/12/2026",
+      "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-aprova-regras-para-combater-alteracoes-irregulares-em-micro-e-minigeracao-distribuida",
+      "summary": "A **ANEEL** aprovou novas regras para combater alterações irregulares em micro e minigeração distribuída, visando a segurança e clareza operacional. A medida, que passou por consulta pública em **2026**, permite vistorias e limitações de injeção de energia pelas distribuidoras, com prazo até **30 de junho de 2027** para regularização.",
+      "added_at": "2026-12-08T19:20:10.471693-03:00"
+    },
+    "noticia_2026_aneel-aprova-regras-que-limitam-o-crescimento-dos-subsidios-na-conta-de-luz": {
+      "type": "noticia",
+      "title": "ANEEL aprova regras que limitam o crescimento dos subsídios na conta de luz",
+      "date": "08/12/2026",
+      "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-aprova-regras-que-limitam-o-crescimento-dos-subsidios-na-conta-de-luz",
+      "summary": "A **ANEEL** aprovou regras para limitar o crescimento de subsídios na conta de luz a partir de **2027**. Se os gastos excederem o teto, o valor será coberto pelos beneficiários, não por todos os consumidores.",
+      "added_at": "2026-12-08T19:20:15.423063-03:00"
+    },
+    "noticia_2026_novas-regras-facilitam-a-conexao-de-pontos-de-recarga-de-veiculos-eletricos-a-rede-de-energia": {
+      "type": "noticia",
+      "title": "Novas regras facilitam a conexão de pontos de recarga de veículos elétricos à rede de energia",
+      "date": "08/12/2026",
+      "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/novas-regras-facilitam-a-conexao-de-pontos-de-recarga-de-veiculos-eletricos-a-rede-de-energia",
+      "summary": "A **ANEEL** aprovou novas regras para facilitar a conexão de pontos de recarga de veículos elétricos às redes das distribuidoras. As mudanças, que entram em vigor gradualmente em até **24 meses**, visam impulsionar o mercado, com projeção de crescimento de **27% ao ano** na demanda por energia para recarga.",
+      "added_at": "2026-12-08T19:20:20.444862-03:00"
+    },
+    "noticia_2026_consulta-debatera-alteracoes-de-regras-e-procedimentos-de-comercializacao-em-contratos-dos-leiloes-de-energia-existente-de-2026": {
+      "type": "noticia",
+      "title": "Consulta debaterá alterações de regras e procedimentos de comercialização em contratos dos Leilões de Energia Existente de 2026",
+      "date": "08/12/2026",
+      "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/consulta-debatera-alteracoes-de-regras-e-procedimentos-de-comercializacao-em-contratos-dos-leiloes-de-energia-existente-de-2026",
+      "summary": "A **ANEEL** abriu consulta pública para alterar regras de comercialização de contratos dos Leilões de Energia Existente de 2026, envolvendo a **CCEE**. As contribuições podem ser enviadas de **10/12/2026 a 25/1/2027**, com alterações provisórias na **CCEE** a partir de **1º de janeiro de 2027**.",
+      "added_at": "2026-12-08T19:20:25.449731-03:00"
+    },
+    "noticia_2026_aneel-abre-consulta-sobre-pagamento-dos-encargos-pelos-agentes-autorizados-a-importar-energia-do-paraguai": {
+      "type": "noticia",
+      "title": "ANEEL abre consulta sobre pagamento dos encargos pelos agentes autorizados a importar energia do Paraguai",
+      "date": "08/12/2026",
+      "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-abre-consulta-sobre-pagamento-dos-encargos-pelos-agentes-autorizados-a-importar-energia-do-paraguai",
+      "summary": "A **ANEEL** abriu consulta pública para debater a alteração de tarifas de uso do sistema de transmissão, incluindo a **Tarifa de Transporte de Itaipu**, para agentes que importam energia do Paraguai. A proposta visa definir o pagamento de encargos e a distribuição de custos entre importadores e distribuidoras cotistas, com contribuições aceitas de **10/12/2026 a 25/1/2027**.",
+      "added_at": "2026-12-08T19:20:30.512081-03:00"
+    },
+    "noticia_2026_norma-aprimora-regras-para-maior-seguranca-no-mercado-de-energia-eletrica": {
+      "type": "noticia",
+      "title": "Norma aprimora regras para maior segurança no mercado de energia elétrica",
+      "date": "08/12/2026",
+      "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/norma-aprimora-regras-para-maior-seguranca-no-mercado-de-energia-eletrica",
+      "summary": "A **ANEEL** aprimorou regras para maior segurança no mercado de energia elétrica, com foco na prevenção de riscos financeiros e sanção de práticas irregulares. A **CCEE** terá papel central no monitoramento e aplicação de sanções, com multas podendo chegar a **R$ 50 milhões**.",
+      "added_at": "2026-12-08T19:20:35.442474-03:00"
+    },
+    "noticia_2026_aneel-aprova-metodologia-para-prorrogacao-de-outorgas-hidreletricas": {
+      "type": "noticia",
+      "title": "ANEEL aprova metodologia para prorrogação de outorgas hidrelétricas",
+      "date": "08/12/2026",
+      "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-aprova-metodologia-para-prorrogacao-de-outorgas-hidreletricas",
+      "summary": "A **ANEEL** aprovou a metodologia para prorrogação de outorgas hidrelétricas, definindo critérios para amortização de investimentos em acréscimo de capacidade, com prazo adicional limitado a **20 anos**. A decisão, baseada em consulta pública realizada em outubro de **2026**, visa aprimorar parâmetros e instrução de pedidos para as usinas.",
+      "added_at": "2026-12-08T19:20:40.519182-03:00"
+    },
+    "noticia_2026_primeiro-leilao-com-contratacao-de-baterias-na-transmissao-marcado-para-2027-tem-edital-enviado-para-o-tcu": {
+      "type": "noticia",
+      "title": "Primeiro leilão com contratação de baterias na transmissão, marcado para 2027, tem edital enviado para o TCU",
+      "date": "08/12/2026",
+      "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/primeiro-leilao-com-contratacao-de-baterias-na-transmissao-marcado-para-2027-tem-edital-enviado-para-o-tcu",
+      "summary": "A **ANEEL** enviou ao **TCU** o edital prévio do Leilão de Transmissão nº 1/2027, que pela primeira vez contratará armazenamento de energia por baterias. O certame, marcado para **30 de abril de 2027**, prevê **R$ 9,9 bilhões** em investimentos em **12 lotes** distribuídos por **13 estados**.",
+      "added_at": "2026-12-08T19:20:45.564277-03:00"
+    },
+    "noticia_2026_aneel-recebe-tres-selos-ouro-de-boas-praticas-regulatorias": {
+      "type": "noticia",
+      "title": "ANEEL recebe três Selos Ouro de Boas Práticas Regulatórias",
+      "date": "08/12/2026",
+      "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-recebe-tres-selos-ouro-de-boas-praticas-regulatorias",
+      "summary": "A **ANEEL** recebeu três Selos Ouro de Boas Práticas Regulatórias do **Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC)**. As normas premiadas, como a RN nº **1.107/2024**, abordam aprimoramento da governança, armazenamento de energia e decisões do **ONS**.",
+      "added_at": "2026-12-08T19:20:50.556795-03:00"
+    },
+    "noticia_2026_aneel-aprova-novas-tarifas-para-a-energisa-acre": {
+      "type": "noticia",
+      "title": "ANEEL aprova novas tarifas para a Energisa Acre",
+      "date": "08/12/2026",
+      "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-aprova-novas-tarifas-para-a-energisa-acre",
+      "summary": "A **ANEEL** aprovou o reajuste tarifário da **Energisa Acre**, com efeito médio de **6,79%** para os consumidores. As novas tarifas entram em vigor a partir de **13 de dezembro de 2026**, impactando mais de **315 mil unidades consumidoras** no estado do Acre.",
+      "added_at": "2026-12-08T19:20:55.486775-03:00"
     }
   }
 }
