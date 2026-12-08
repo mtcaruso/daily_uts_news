@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T08:32:04.230362-03:00",
+  "last_updated": "2026-12-08T09:02:19.908374-03:00",
   "items": {
     "https://news.google.com/rss/articles/CBMiswFBVV95cUxOc21naXhrOWxlVXJLR1pneVVCTk8taGZKaFVIZHdKZVZGbUk0c0pRa0drMEFiTDI2Wlo4WU1vNi0tNGpkSmFCMVlaRTZCNkxJVHR1bXUxa2U4VEdGVld3ZWtKblJnSFh5NlJwUUFoSG9vc2hiLWJSZmRBdVlpM1VVQTFGYVZ6ZWZPWF9zX0FaNFpyZHhYd1Fjc3VRd2M0aWUwVWVTYkNCM1Nqd2RwMEt5X1hrNA?oc=5": {
       "title": "FERREIRA GOMES ENERGIA S.A. - Estadão RI",
@@ -7981,7 +7981,7 @@
       "source": "",
       "added_at": "2026-12-08T07:00:35.809135-03:00",
       "error": "no_article",
-      "attempts": 4
+      "attempts": 5
     },
     "https://news.google.com/rss/articles/CBMisAFBVV95cUxPT3hucXBSYVFjLVFLY2Zzc25XT0lCTmhTb1ZMQlN5UEFKM3BHMnNJYXZFYnRod1cwY2JhYTJxRUk0ZjhEM3oxQkJncE9NUlZha2NwQi0xWXdPSHdjbjNCRWI4RUFpc2NfZFlnYS1LRzZ5OFhqbzhWd0J4azZ5YjNpcnI4ZGtqdnFQeFh2NmFKbnhaMFVXTEVlMmNseTFrQmtsaDI4ZVZ2bzJrVlRlaWFQTA?oc=5": {
       "title": "Saneamento precisa de mais R$ 431 bi até 2033, diz estudo - Valor Econômico",
@@ -8045,7 +8045,7 @@
       "source": "",
       "added_at": "2026-12-08T08:01:36.588562-03:00",
       "error": "no_article",
-      "attempts": 1
+      "attempts": 2
     },
     "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZ18takxRSExfU2M3NzFPREc3SXlxQ3JpdHJiSzdiWGNmdVRnUXlFd3poZWtMcy1zdVFWbFVCSm5oQ1Y1M0ttUUNVdGE0Z0wtTXRGQzhPTkFWYUJPNDZzbXBFdmtoMk9CNFFJcmhNaHFtemNvUWNXVExzWjRsNDBXd0VVX21CNWttNk81aXBaUGRucFF6dHg1YW5fdXh4N2VQZnU0NTdQOF8xeGpfdnVucVphMjFvTnhwM2dOazloNNIBvwFBVV95cUxOZ18takxRSExfU2M3NzFPREc3SXlxQ3JpdHJiSzdiWGNmdVRnUXlFd3poZWtMcy1zdVFWbFVCSm5oQ1Y1M0ttUUNVdGE0Z0wtTXRGQzhPTkFWYUJPNDZzbXBFdmtoMk9CNFFJcmhNaHFtemNvUWNXVExzWjRsNDBXd0VVX21CNWttNk81aXBaUGRucFF6dHg1YW5fdXh4N2VQZnU0NTdQOF8xeGpfdnVucVphMjFvTnhwM2dOazloNA?oc=5": {
       "title": "Justiça livra posto de pagar ICMS por distribuidora - Valor Econômico",
@@ -8076,6 +8076,12 @@
       "summary": "Alexandre Zucarato, diretor do **ONS**, defende que a operação do sistema elétrico avance para o varejo, com revisão de critérios de acesso e integração de recursos energéticos distribuídos. Ele propõe um \"operador de sistema de recursos distribuídos\" para gerenciar a geração distribuída (GD), que já representa cerca de 50% da potência e não responde ao comando e controle tradicional.",
       "source": "",
       "added_at": "2026-12-08T08:32:04.217960-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUkN2Q3JKVUgwZkdJcEFsTVRoajNsd2J5T2hOeEVacGYySFdXanVlSkFMTm5DSnlMUlZLb2dfdHRUTjJYS05lREhrYkwyTFFPOXYwLS05VktUaXh3Tk1YY2tPYnlUOTk1VlRsX1RhYUdLc195OGRjWUdXMHlHSlk3MndLLXNJTFh6bmxGdExvdFRuYzhtWmRuMUJjTmllOGprMWY4M1lxT1V5SmJJNERURA?oc=5": {
+      "title": "Mais de 56 mil imóveis continuam sem energia na Grande SP - 08/12/2026 - Cotidiano - Folha de S.Paulo",
+      "summary": "A **Enel** informou que mais de **56 mil imóveis** continuam sem energia na Grande São Paulo em 08/12/2026, após um temporal que afetou **900 mil endereços** na véspera. A empresa restabeleceu o fornecimento para **97%** dos clientes impactados, mas quedas de árvores e dificuldades de acesso dificultam a normalização total.",
+      "source": "",
+      "added_at": "2026-12-08T09:02:19.895076-03:00"
     }
   }
 }
