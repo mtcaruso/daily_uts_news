@@ -3687,6 +3687,7 @@
   },
   "aneel_partic": {
     "avisados": [
+      "partic_cp_001_2026",
       "partic_cp_033_2026",
       "partic_cp_034_2026",
       "partic_cp_036_2026",
@@ -3928,7 +3929,8 @@
     "noticia_2026_novas-regras-facilitam-a-conexao-de-pontos-de-recarga-de-veiculos-eletricos-a-rede-de-energia",
     "noticia_2026_aneel-aprova-regras-que-limitam-o-crescimento-dos-subsidios-na-conta-de-luz",
     "noticia_2026_aneel-aprova-regras-para-combater-alteracoes-irregulares-em-micro-e-minigeracao-distribuida",
-    "noticia_2026_aprovadas-as-regras-de-comercializacao-para-2027"
+    "noticia_2026_aprovadas-as-regras-de-comercializacao-para-2027",
+    "noticia_2026_regras-para-medidores-inteligentes-de-energia-eletrica-vao-a-terceira-fase-da-consulta-publica"
   ],
   "aneel_dou": [
     "extrato-de-contrato-n-31/2026-uasg-323028-737153359",
