@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T09:32:35.741027-03:00",
+  "last_updated": "2026-12-08T09:43:18.063479-03:00",
   "items": {
     "https://news.google.com/rss/articles/CBMiswFBVV95cUxOc21naXhrOWxlVXJLR1pneVVCTk8taGZKaFVIZHdKZVZGbUk0c0pRa0drMEFiTDI2Wlo4WU1vNi0tNGpkSmFCMVlaRTZCNkxJVHR1bXUxa2U4VEdGVld3ZWtKblJnSFh5NlJwUUFoSG9vc2hiLWJSZmRBdVlpM1VVQTFGYVZ6ZWZPWF9zX0FaNFpyZHhYd1Fjc3VRd2M0aWUwVWVTYkNCM1Nqd2RwMEt5X1hrNA?oc=5": {
       "title": "FERREIRA GOMES ENERGIA S.A. - Estadão RI",
@@ -7981,7 +7981,7 @@
       "source": "",
       "added_at": "2026-12-08T07:00:35.809135-03:00",
       "error": "no_article",
-      "attempts": 6
+      "attempts": 7
     },
     "https://news.google.com/rss/articles/CBMisAFBVV95cUxPT3hucXBSYVFjLVFLY2Zzc25XT0lCTmhTb1ZMQlN5UEFKM3BHMnNJYXZFYnRod1cwY2JhYTJxRUk0ZjhEM3oxQkJncE9NUlZha2NwQi0xWXdPSHdjbjNCRWI4RUFpc2NfZFlnYS1LRzZ5OFhqbzhWd0J4azZ5YjNpcnI4ZGtqdnFQeFh2NmFKbnhaMFVXTEVlMmNseTFrQmtsaDI4ZVZ2bzJrVlRlaWFQTA?oc=5": {
       "title": "Saneamento precisa de mais R$ 431 bi até 2033, diz estudo - Valor Econômico",
@@ -8089,7 +8089,19 @@
       "source": "",
       "added_at": "2026-12-08T09:32:35.440365-03:00",
       "error": "no_article",
-      "attempts": 1
+      "attempts": 2
+    },
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdlpoZVFpYXVvdVIwYkxBbVlEZmx0Q2NXQlVSdmJ3X1hPblJoUlRVRDg0X2pQM1dha0I2VWt6bjM3UUMwTkFGUUJ5NWZuT21EZjg0MEdkdXhORW1YZ0VOQlBzRjJ5OUVuMkQtSEx2VTZZUkNUSjZ0QUUtSFBXUWRLeFZWV3dyZ01WclN6RFA2ZURfRzYxd3RIYWVn?oc=5": {
+      "title": "Caso INSS: o que levou André Mendonça a suspender o leilão do jatinho de Euclydes Pettersen - O Fator",
+      "summary": "O ministro André Mendonça do STF suspendeu o leilão de um jatinho ligado ao deputado Euclydes Pettersen, apreendido na Operação Sem Desconto do INSS. A suspensão ocorreu devido a uma diferença de cerca de **R$ 9 milhões** na avaliação do bem, com a defesa alegando que o valor seria **US$ 3,4 milhões** (aproximadamente **R$ 17,1 milhões**), mais que o dobro da avaliação judicial. A decisão foi tomada em 3 de novembro, véspera do leilão.",
+      "source": "",
+      "added_at": "2026-12-08T09:43:18.054468-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZ3J4aUJHaVo3b3dsaVRhdTZoQUphREFEdVFINFRwbGZST0QyWnNrc0NTVnZabjRaYjJLalpyQVp6cEtLcWlNeXc4VHlTVTVOeVN6V213cjQ5WkQ0b3VfS3dqQS1kUldXX2JtaFpZZjZ0QXROdUtCRUExdlpLcTdsdVl2cVdfd2tsNnotd096ckJBQkFHUEQxWm5iQldHemV2UktvMW5saEV3dEk5bUx5dzlTQVVSZnVVSlRqSWRROTk4Rmo2aWotMWpTNGQ?oc=5": {
+      "title": "Concessão da Enel RJ vence amanhã; veja como ficará o fornecimento de energia – Edição do dia - MegaWhat",
+      "summary": "O fornecimento de energia para **3,1 milhões** de imóveis atendidos pela **Enel Rio** deve ser mantido mesmo que a renovação da concessão, que vence em **9 de dezembro**, não seja decidida pelo governo federal. A legislação prevê mecanismos para garantir a continuidade da operação durante a transição.",
+      "source": "",
+      "added_at": "2026-12-08T09:43:18.054516-03:00"
     }
   }
 }
