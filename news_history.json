@@ -1,54 +1,6 @@
 {
-  "last_updated": "2026-12-09T14:49:32.918571-03:00",
+  "last_updated": "2026-12-09T15:20:15.443545-03:00",
   "items": {
-    "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdHBhX01tbkFQdkdjUnJUN2ZvMm9OQmNnamZVUExPZm1XaFplZ0tYSHNWMjl3UDFpVzBwa0M1UEVvaEpuQy1sMmM0UUVaNTBpdmJ0Y0NRMGQ3MVR1TGdQd2F3SW14UkJINFdBYV9rTkxFN3VNaXZQbHdiQzNBNU92UndWV1A0aGNsRnVYeGRNb3NNQkJEZ0Z0QzNDd3FwQl9vYXpNVWl6RmhXUjhHMVVpVFEyUE1ES3BQMHExT0hjUQ?oc=5": {
-      "title": "RIO PARANAPANEMA ENERGIA S.A. - Estadão RI",
-      "summary": null,
-      "source": "",
-      "added_at": "2026-11-25T15:08:14.427688-03:00",
-      "error": "no_article",
-      "attempts": 8
-    },
-    "https://news.google.com/rss/articles/CBMinwFBVV95cUxNX3MtNHp0S0JqT3JKWGlyanltV2QyWFNWcFRlcTdrTmd1ZGZJZFBKSm5LdTN3T3dUU2d2ejZhQkc0ZF9PbW1kR0QtZWZPSy1CVVU4TTlDOVgtNlBibVBaTkFRcHhkMlA3bHc0MjY5N2dlb0VnUkd6bVYzRzdaY0lGaVlaUVRjcXZVVE1XSFA0SGYtY1V1R3ZSMHl6VnU5bVU?oc=5": {
-      "title": "ONS treina distribuidoras para novo SGIntegração - CanalEnergia",
-      "summary": null,
-      "source": "",
-      "added_at": "2026-11-25T15:08:24.651623-03:00",
-      "error": "no_article",
-      "attempts": 8
-    },
-    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMHA5QVFFcHJQVjFsb0hGYVc3MVJhWDR3TERWdnpwaUVsZlhUbGxJb3VuTVo5MUlwaU8xQVNDWnlpUHZONUlrYTNHS05EM1BLS2ZoYTVuMVprR2VVMlRZdE9mbFQ0M3cxWWZOTjZoYlFaU05Xbm9oLURGT1VkYUhQOUlOSHdpcldwem83eFhvazJOcmRXb2c0NmZBemtXbURCQkFqbXJVUGdHdkl0N0Q4NjB3b1paYnJ0UWtDLWRHdkN6ejVtUGJFSzF5b2RsRnppY1lueEZ30gHkAUFVX3lxTFBkWHpFb3lVaG5ialhoQWxhNE5qb0tzT3V6U3YyZkZwQVYtbW1VU21kOTdldlFVRWdMSGlaTGZHOWxUVy1hbTZTcEFPbWR4UllXWER1YVNvYS0ydWJDZjdvdEduaGFnZ2ZiaEtqcDVhMDhCQmZKSXdoWm00WFY4S1pUSjN6c2VLNUhwNXpXZkVEN3VlRnhRcGNvYVdXQThUXy0yRWJCNE1GRjA3MEIxSlVDLUVrWkNpU19jZ2lpT3FfZGlwSFFLcEMwejlic2NIbDVMRG1ZaXkxQm9sbVNfUmc2NEM0dA?oc=5": {
-      "title": "Sob investigação dos EUA, Noruega comemora ter ficado fora das novas tarifas de Trump - Valor Econômico",
-      "summary": "Sob investigação dos EUA, Noruega comemora ter ficado fora das novas tarifas de Trump Decisão ocorre no âmbito de investigação que levou o governo Trump a propor novas tarifas contra 14 parceiros comerciais A Noruega comemorou, nesta quarta-feira (25), a decisão dos Estados Unidos de não proporem novas tarifas sobre produtos noruegueses. A decisão ocorre no âmbito de uma investigação sobre o…",
-      "source": "",
-      "added_at": "2026-11-25T15:08:28.219488-03:00",
-      "summary_source": "extractive",
-      "reresume_attempts": 3
-    },
-    "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcGljRG1jWHNTV09STDRraVpQNFpHMExfZXZTZzBBYmtyRUxLOU9SaURxYVpOM25CMUU5RDhvMEI2Um9qSXAzSERJVWZoV29yNlUza0VzZFg4V29vdUNrUFJNbm1PQTE1YW1lVTk4NjNOVDc5MlZjVkRMMjNITDE3VVY4cHBNb19fdkdGSjN2YUVxN3BNS0FaSzRZWWJrTVYydk1pUjJvQjhqU2dRMHhvcHREbVY2dzhuX3V2MERlVkZLc1ZjQmhhY2xLdENlUHM0WjN5Ynd6NFJXUdIB6AFBVV95cUxNOElhN0kyZEwyLUtMUEhtZEYtVjRKUjhKLU9hSWxBekNvTkpuWmd5cU16VkFCZmdaMVYxQ0FrZjBxUjQ0bmdYN0ppS0F3WDdNWHZZM0lqeWNfM1cxVVFOQllTdTUzNEctdTRlRHFDVzdfamF6Sk1Fek9EQXpSNmFiYTdSdXBSVy12b3hYaU5YdFpGRTZaRzZ5bnFsYWhHemF3cjQtY1JPZGIzdzFzRmowWmtLMVY3OW8xdEVjb0JQa1JCT3g4bUtsNURMUmpaNWwwQ1lFblRRakNWLUVnUi12NVc4Mng5TkFv?oc=5": {
-      "title": "Justiça Federal nega pedido de suspensão do leilão de baterias para o setor elétrico - Valor Econômico",
-      "summary": "Justiça federal nega pedido de geradores eólicos para suspender leilões de baterias Na decisão, o juiz Diego Câmara, da 17ª Vara Federal do Distrito Federal, afirmou que não estão presentes os requisitos legais para o deferimento do pedido de suspensão dos certames A entidade apresentou pedido de tutela de urgência por questionar a regra que atribui exclusivamente aos geradores o custeio da…",
-      "source": "",
-      "added_at": "2026-11-25T15:08:28.219584-03:00",
-      "summary_source": "extractive",
-      "reresume_attempts": 3
-    },
-    "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOYmtuTTBsRGg0cGlxdHBaOWI5UHZVVXBqNy1rZmF5Vk5qTXdOc1IxU1I2NTFhZ1piTlFCbm8xdGU2dWhKR2ZRNnJRSzhKb1lJeGpfS2MzdTVheE5VTHRNYlVaSGoyQU9VbWE0LUZLVWlDNVZsZkxZYm9jM05idDcyUEpFZmF0T0pybVhxZlNwVTNFSUx4b015RXhKWG9ydDFXbGFSTjJJbGVSeDdsYlZxSlBOMXZwcGZ4ZTVVdC1CVlotb0V6SzMxZUZJZUNBX1dndjQ5QmdzQmpYQU1odnRrVDFGZElaWk56S2RV?oc=5": {
-      "title": "Sequência de falhas elétricas causou incêndio e paralisação de linhas de trens em SP, aponta relatório - Folha de S.Paulo",
-      "summary": "Um relatório produzido em conjunto entre o governo de São Paulo e a concessionária Trivia Trens apontou que um curto-circuito e uma sequência de defeitos em equipamentos elétricos causaram a falha que paralisou as linhas de trens 11-coral, 12-safira e 13-jade no dia 23 de julho deste ano. O incidente em um trem da linha 12, ocorrido dois dias depois de a Trivia assumir a operação das linhas…",
-      "source": "",
-      "added_at": "2026-11-25T15:08:28.219746-03:00",
-      "summary_source": "extractive",
-      "reresume_attempts": 3
-    },
-    "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNXd2MWlhUFNvdTJGTVEtcXRQLTR3c1RHSFNPMl9NeEtwVWJwV21CNWNmOS1rb21Jcy16VGF0dlpjSTl2OVpWajJXYkgyWi15UUh3QjZRRjQtZWJPLUZoS2ZXWnFvZ1NDbTc3b3daT20wTVItOGx6aVhGSkdWZmZKSENyMkxJMlhrREUyYW5VWE1pM2dyZW42NkxzOUxXdE94NWdWMGY5UnkxcGc3aF8zQ2wyWnpHRkV5UUE?oc=5": {
-      "title": "El Niño pode reduzir geração hidrelétrica e elevar preços de energia, diz EPE - MegaWhat",
-      "summary": "A redução das chuvas no Norte e Nordeste, o aumento das temperaturas e a ocorrência de chuvas intensas no Sul estão entre os reflexos do El Niño e que podem impactar as operações do setor elétrico brasileiro em 2026/2027. O fenômeno pode comprometer a geração hidrelétrica, elevar o consumo de energia elétrica e aumentar os riscos de desligamentos de linhas de transmissão, refletindo sobre a…",
-      "source": "",
-      "added_at": "2026-11-25T15:08:28.219922-03:00",
-      "summary_source": "extractive",
-      "reresume_attempts": 3
-    },
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbjZScEp4LWdOQnpfU3MyUWw0VEZjdzd6S3Z5RE1WYXd3MnB6blhxUDNrU3V3aWV3Wlp4UktGUnpsSmEwNUx6c0dmci01U0tuMVZrQTNZSWJrVUlzTXZqcll0RnFmZGRNY2Z1LU53VXJ5UWllVkU1UHA3emo2WG5sQ1BibVhrLXA2SlhocC1wdDZEUdIBlwFBVV95cUxQbzNOT2Y2X3JUMi1OcmFQVFlxN2gxd0hKb0FRTjItaG5MQ09WN2ctbEU4ZDRKYTBoNzR2cHdBaGtLaXNRR3NhV3VUaUlJOVNZblFtTnJhVkVKQVFqb1ZjY0thbGtHTEdHTGMtX2kyUlJENWNLbkVRczdwcDMwZHM2NjBuUG9XZWEzMkJiNEhYZ3RSMmc0OUpB?oc=5": {
       "title": "União Europeia rejeita premissa dos EUA para tarifas e pede respeito a limite de 15% - Estadão",
       "summary": "Trump usa tarifas como pressão sobre seus parceiros; como o Brasil pode lidar com isso? O colunista Marcos Jank observa que o País precisa melhorar as relações, 'machucadas', para buscar ampliar a lista de exceções, enquanto diversifica mercados.",
@@ -7727,7 +7679,7 @@
       "source": "",
       "added_at": "2026-12-09T12:22:34.199662-03:00",
       "error": "no_article",
-      "attempts": 6
+      "attempts": 7
     },
     "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMTgzNHpXQkU2MlNsWTRWamplRnRGNXJMak5Dd2VHN3llQnNGc0pCU1JnWUdTY2x5bl9IVWtldDZKcmFIa1R3czZmVUlDZHZFLW40N2ROM1I3TzBNTElNVlpiYUdGdzBtVGNaaXBEMmxUZE1zcW44OHl1UHBfS3AwTFRaRm9ZWUM5NnQwbU1TZHJ3WjVyUXhBMGdRd1d6RFJNc3pVS1p6bGVES0JJTHlnSl85TkZWNF9NZGZtS0l3UFp1SmtUWGRxTDhrbWRsck83MEFDZko2TEI0dW9oVzBVal9ib9IB8gFBVV95cUxPVU5yWnpqTWx6N1RDalNyRHhQLVFKMkloWlZiaWxueWJsdVU3RHV2anRRbHJ5T2diNDd2dmc1MThleGtmdzM4UUNJYXFLUTZYTG5DdUFqRU0zbXNZMXhIVmkwT1BybEVmSTJGajlEU1duc2xfdEJHRDZzSk1iY0drQW5JT0piV1ZGaWdFMmFhZHdTMVVSSFFzZzNaV01RYnVORjZwQXpfSGhNTGR4T1gtWEJxYmtXRi03UkdqMkFCUkxmTUV5MEpYNElkTjZOX3pqb3NrMkpZWm1jLWZjbHFYOTdydHc3cDRQOXBDZzNHSUN1UQ?oc=5": {
       "title": "Leilão Portos: CMA arremata terminal de contêineres em Fortaleza com oferta de R$ 171 milhões - Valor Econômico",
@@ -7801,7 +7753,7 @@
       "source": "",
       "added_at": "2026-12-09T13:48:29.449039-03:00",
       "error": "no_article",
-      "attempts": 3
+      "attempts": 4
     },
     "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeTEyUmJSVHFHcHZRTEFEODNOYk5hYXBqci1iLXdIUV9jNVRRbmZpb2tkZk8xTDlaWUNvSUdnNzJNa3dXeVZ4MFNHeWhnWl9uRXRxbnZKck1zY0g0Z2NzRDA0UXNKNTNEejg1M1ZnelBZMkcxS0dDbnpHY2x5MjhOdnFwdGJFWkhXbmdwdEE4VFI4cXQ5?oc=5": {
       "title": "Região SE/CO opera com 59,7% da capacidade - CanalEnergia",
@@ -7809,7 +7761,7 @@
       "source": "",
       "added_at": "2026-12-09T14:19:00.681023-03:00",
       "error": "no_article",
-      "attempts": 2
+      "attempts": 3
     },
     "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRWozcnNOUjE5ZWNPbk5vbzYzMzgyM0Y0b1BoUlNhbm1NYl80LTI1bExDcGprMVlFZE5MMkpTdU05Z1p3MldhN3VVSk5LTjFrZHhwSlg5cWtFOWhpWDlsX19XSXhUbnhZSDFzaUgzNVNpWnE5ZzBybGtJVHpWMGZoZUMwU25hdXVsYldsSWZIaVdEc2hmeEM2MTFBeVlDZF9sRnl0VnNiRDkycVBuWDVYNmhvRDZ4dWVycVJKSHBVMFFxTHJaRWFyS1dSY9IB2gFBVV95cUxOSVNBNmZLWl9fcDJIeGxPVzF3WVVLVFpEQkRzZ3lGdWN6NVF3cnkyd2ZpMU9jWHlWUjJKQnNTanlJT0J3cWdtdlhudEQ4cFBoSkQ5Q3BzQVFWd0lZa09JYTB4ZjlpeXd4bHlsTHdfQldCQklneC1SVjhaSmdpSmRneEp3eGwxN1cxVG5rMGVHbGFNeXY5ZW9qZmx6bFJ3eUlhS29jXzNZQ1NjRm82WmJvSUlheXJUSm9GcF9HM21JeVp4VExFaFhwM1lPRmx5d0lvbm5fbTcwSm4yUQ?oc=5": {
       "title": "SLB e Petrobras instalam novo sistema elétrico submarino no Campo de Búzios - Valor Econômico",
@@ -7837,11 +7789,57 @@
     },
     "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMVc3emR2MlpkTWF0RlNCWFNpdkpJekdmTnAzYlkxWTJDeWx0VzNHOG9LRFhHRVJkbk9vOTNIVzBHOHoyQzhJUkJiWl9LandmSnJHXzF2SUV5R05uN1FXUk9CWkVDU2hqWkx6Y2E5UkYzXzVwR0tEMG8zOGc0dWFkNzNlZUM0OGFVQ2JhOEF1OG5nU1NjZXlVQnJYbFNkamdTT0t0SVpuYmJlYlRHWTZJcWxUelRNX03SAbwBQVVfeXFMUGFwNXdEU0ROaWlic0t3ODlaakdTVWU1dGxKV015d1BpV2lMR2puV0taTUhJRHgxajNFdUNYdllGOUdfT1BPWWRVV0FFNEFxc0tBTzBCdHNzRk0wVm9kaTM0Y2pvTFJJMFM0d2l0T2c4R1pVcE9ReWZKNHkweGtYUTRYeTNhajJYVTBEaFhNVjFIN0VVUmx4ZkdqRWx3TDQxUlZ1bVBFTVdEQ0RZWk5qY09yZWFNSk90N0hRd3M?oc=5": {
       "title": "MG: queda de torre de transmissão de energia deixa mortos e feridos - Estado de Minas",
-      "summary": "MG: queda de torre de transmissão de energia deixa mortos e feridos Acidente ocorreu na MGC-135, em Engenheiro Navarro, no sentido de Francisco Dumont; equipes de resgate foram mobilizadas para atender às vítimas compartilhe Uma torre de transmissão de energia, que estava em fase de construção em uma área de eucalipito, caiu na rodovia MGC-135, em Engenheiro Navarro, Zona Rural de Bocaiúva, no…",
+      "summary": "Uma torre de transmissão de energia em construção caiu na rodovia MGC-135, em Engenheiro Navarro (MG), resultando em mortes e feridos; a **Cemig** informou que a torre não pertence à companhia.",
       "source": "",
-      "added_at": "2026-12-09T14:49:32.910225-03:00",
-      "summary_source": "extractive",
-      "reresume_attempts": 1
+      "added_at": "2026-12-09T14:49:32.910225-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNV1Vyd2NYVVphNmFtTDRreGJLS2t0aW50V2tyTFR3RGh2cWNnUnhFOVJraG80M3h6RlYxbWh5Q2QzcjJ3dWxKNmh5R1lUalI2TFg3OGwtcmdFMGVLM0dIS3pjaG1jZ3VzVUx2ZHpMRGF5NWk0NmZzZWNEYUxVOFBlNThjTWFwUlU3RXNxTk9vSmdsRy1Zb1FjWDZMLUNxVXA0aEh4YnhjSUE0QnVMOUtNUzZ6OTd1VzU2T2U4M3l0ejdNQ0tkVXhNcHpndGJqcDdxM0ZXRHBpUWFWVlJ4Q0ppUUp3TjBVdlVnNklNWlA3LU41RnFr?oc=5": {
+      "title": "Carro elétrico pode rodar até 17% menos no calor - Estadão",
+      "summary": null,
+      "source": "",
+      "added_at": "2026-12-09T15:19:52.951976-03:00",
+      "error": "no_article",
+      "attempts": 1
+    },
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYWViWEZ0T043UURPRlZ0U2ozUlpaTVdaUlVqWEVQdHBpQTVJaHEtUU1WN0JmMjBjMWxCbUM1MjNqTGNpald4MmlSWjl0MjdwQWwwSlBMUmx2ajMwX05DMzdpM3pfWEdESnl4MmcxLWZQOVRWR3dVSHdRRkhsMmNBbF9rY2dyQkFvZ2NpbV9SZmg2Y0ZvVkV0SlN2YUdxR0RObW91VVVWNlNCRzJzUTFHWGlncnJLUGVWbUhER1RVSWljZw?oc=5": {
+      "title": "Prefeito de cidade da Grande SP que ficou 100% sem luz elogiou Enel em processo; veja vídeo - Estadão",
+      "summary": null,
+      "source": "",
+      "added_at": "2026-12-09T15:19:57.733856-03:00",
+      "error": "no_article",
+      "attempts": 1
+    },
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMzJBRVdZOVFUd1ZZdXFXaldNUWxnWE1WS2drRUpFZU5ZTFRLQWtlZ05BdnpfTVVyN216RnpkTHg2ZW1sRWRXRXpQTWpQR0RuMy1vVWRCelhqR2tnajVYbU5lUGtkc0hhcmc1cWZRVmlqMmxMclVpMzNlZmhHcmxQMEN6QU9XcFVKVmJuRDBqdGE4ZlFIaTgwdWMtNXZEVGM?oc=5": {
+      "title": "Carga de energia deve crescer 4,5% ao ano até 2031 - CanalEnergia",
+      "summary": null,
+      "source": "",
+      "added_at": "2026-12-09T15:20:06.583256-03:00",
+      "error": "no_article",
+      "attempts": 1
+    },
+    "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMHpCc0Z0ei0zQWFkZ1U1bW1icDRMelAzVWZna2ZpYlhvRlVUMDlKaVdRR21TSHE5T1M3ZXhmRXJTX2JEMEdYN20yNnVsckgwQlBLM3FHeWV5ZW14Zk93TEFKS0NVM0lrNkRNT2tmdmpUTF9rNFNvR1VrSXQteEdINUxLNUxXRGNhRVNDS3JsdUFkYmdtMy00SUVOem1QVWcxNFRPM1dRdDZvVFFma2RaR3czU1NZYzlQbE56LTByXzdVa0h3bGg4ZmVTVFlsY0U5YTFoR2pOTFNvZ200MEc4bElVUkx1bjg?oc=5": {
+      "title": "Fachin se reúne com Moretti e Camilo Santana em meio a discussões sobre reajuste no Judiciário - Valor Econômico",
+      "summary": "O Ministro do STF, Edson Fachin, reuniu-se com o Ministro do Planejamento, Bruno Moretti, e o senador Camilo Santana para discutir o reajuste salarial de ministros (atualmente em **R$ 46,3 mil**) e a trava de crescimento real de despesas para o Judiciário.",
+      "source": "",
+      "added_at": "2026-12-09T15:20:15.435792-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUHE3QkJ1c3M1NVYyVW8xdHp4UHlwOGpOekpRU0paTEllRFNDdmJ2ZFVnUUtqYTNQVVN4Vy1idmJXTFJMVjhmQUk2TjBpbDRKakpLMXliNkVSSUtnWUxSOEZRTnRYVEZwV3hXdEJFZEE4NEtiZlZxLV9GY1ByMmUtVl9kMC1uT2FtMlAzbEl4d3pUY203RU9lb1dNWEg5R1JONTR0eEgyT2pFc09TTjhoV2Vyd3lNT0QyVnlhQk9R?oc=5": {
+      "title": "Senado aprova projeto que cria regras para táxis aéreos elétricos - c-level.folha.uol.com.br",
+      "summary": "O Senado aprovou na CCJ um projeto que regulamenta o uso de táxis aéreos elétricos (eVTOLs) no transporte urbano, modificando o Código Brasileiro de Aeronáutica e criando a categoria de vertiportos integrados à mobilidade urbana.",
+      "source": "",
+      "added_at": "2026-12-09T15:20:15.435840-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNM0lac0l6ZzZ1ZlRrUTk1ODltWjZUcU11UmJxQ2VjU2FLZldXQkpVM3lRRWhpMWJncnl6emo5WVp3VEo4NUJtTzF4TGg5bDhhWFg5ZFVnNnNnTmdrbVRvUXdBdW0tUkxHQzJJY1l2TkprdmFTZkdhSzhLbkRzNXluSTBvZmVBelVxY2QyMU1RR0I0TEdnZG5ZX3BUbHNxTjhsdkdBbU5WUWJBV2NubGJwVUJwY0tDVHJwT0h0WVpZWk1fRksxZ1BhLXkxUEpZaFJhdkQyTkh1QzQ2UTlIaU8xY2dNcE03QzJmZFHSAe8BQVVfeXFMT05yRS01cXozUXZRckRPdGJ6aVZWWFZKY1dLTlVRRV9QeWc0OHgzWmZUcXNPRzJSMUlfWFpHbnJ3YVNxbXpORHVzLUlKamdGTjFZYThOelRsZVhCZDE3UTlBc0hEU3NwdEFWMS1kSlJTZkRYc2gyUXNJRTdwSW9JN2FYNUV2ZXJtTVZKZWhSb0I0dFZMZEQ3SnB1WmZCSVUzLU8tblRfbW1mQXVidmhiN0k4UHVnWkJuRmRqYTFYeDM5NzRhQmQ1N3U5Y19zb3FGLXJ6MFhQS3VIOGdjNkhaR1VuQjltc0ZuNUtIQ1laVms?oc=5": {
+      "title": "No calor, carro elétrico pode rodar 17% menos; veja simulação com modelos vendidos no Brasil - Estadão",
+      "summary": "Carros elétricos podem ter a autonomia reduzida em até **17%** no calor, devido ao maior uso do ar-condicionado e ao gasto de energia para resfriar a bateria, segundo simulações baseadas em estudo da AAA.",
+      "source": "",
+      "added_at": "2026-12-09T15:20:15.435847-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxPLTZjQXdSTUUxbEpvV2V1UmhsWThhUFNia1BEbDUwYnpIRWh0aFZWSExqczl3Vm1LOUZHeHNRdG9fa3d4QjVUSGZzX1V0a0FxWVlEdUlINWpkeW9MZHBEOWt4Q29PeUVqYXpJNV9JTktqQW40NzRneWNuV0stM2dwSVRKV0MwOXFQeFhlRXl5Qno1WWZjMXZtTi1MZE15bFNRS192dV85cWFqQTYwRzFxVWU3Q0NCeGg4S3RLT0pZWjg0NVFmX1E?oc=5": {
+      "title": "Demanda de energia no Nordeste bate novo recorde e se aproxima de 19 GW - MegaWhat",
+      "summary": "A demanda de energia no Nordeste atingiu um novo recorde de carga instantânea de **18.923 MW** em 8 de dezembro, superando a máxima anterior, e a região lidera projeções de crescimento de carga com **5,9%** ao ano.",
+      "source": "",
+      "added_at": "2026-12-09T15:20:15.435856-03:00"
     }
   }
 }
