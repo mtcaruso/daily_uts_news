@@ -1,26 +1,26 @@
 {
- "gerado_em": "2026-12-09T11:13:03-03:00",
+ "gerado_em": "2026-12-09T11:23:33-03:00",
  "fontes": {
   "ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-09T11:13:03-03:00",
+   "lido_em": "2026-12-09T11:23:33-03:00",
    "listagem_pc": "2026-12-09T08:02:50.966479-03:00"
   },
   "MME": {
    "ok": true,
-   "lido_em": "2026-12-09T11:13:03-03:00"
+   "lido_em": "2026-12-09T11:23:33-03:00"
   },
   "ARSESP": {
    "ok": true,
-   "lido_em": "2026-12-09T11:13:03-03:00"
+   "lido_em": "2026-12-09T11:23:33-03:00"
   },
   "ARSAE": {
    "ok": true,
-   "lido_em": "2026-12-09T11:13:03-03:00"
+   "lido_em": "2026-12-09T11:23:33-03:00"
   },
   "Pauta ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-09T11:13:03-03:00"
+   "lido_em": "2026-12-09T11:23:33-03:00"
   },
   "SEI": {
    "ok": false,
@@ -29,7 +29,7 @@
   },
   "Projetos MME": {
    "ok": true,
-   "lido_em": "2026-12-09T11:13:03-03:00"
+   "lido_em": "2026-12-09T11:23:33-03:00"
   },
   "TCU": {
    "ok": true,
@@ -1058,6 +1058,12 @@
      "k": "arsae2f36be1038",
      "t": "Formulário para recebimento de contribuições",
      "u": "https://www.arsae.mg.gov.br/wp-content/uploads/2026/09/10.-Formulario-para-recebimento-de-contribuicoes.docx",
+     "final": false
+    },
+    {
+     "k": "arsae260a9953ab",
+     "t": "Errata",
+     "u": "https://www.arsae.mg.gov.br/wp-content/uploads/2026/09/Errata_consulta_75.pdf",
      "final": false
     }
    ]
@@ -3091,6 +3097,19 @@
  ],
  "pauta_aberturas": [],
  "eventos": [
+  {
+   "uid": "5b630e93d93d",
+   "dia": "2026-12-09",
+   "hora": "11:23",
+   "orgao": "ARSAE",
+   "tipo": "documento",
+   "titulo": "CP 75/2026: documento novo",
+   "detalhe": "Errata · Regulamentação dos procedimentos de apuração, fixação e recolhimento da TFAS para o exercício de 2027",
+   "link": "https://www.arsae.mg.gov.br/wp-content/uploads/2026/09/Errata_consulta_75.pdf",
+   "ref": "arsae-cp-75",
+   "detectado": true,
+   "visto_em": "2026-12-09T11:23:33-03:00"
+  },
   {
    "uid": "77994409c71e",
    "dia": "2026-12-09",
