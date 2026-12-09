@@ -1,26 +1,26 @@
 {
- "gerado_em": "2026-12-09T02:02:24-03:00",
+ "gerado_em": "2026-12-09T02:47:21-03:00",
  "fontes": {
   "ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-09T02:02:24-03:00",
+   "lido_em": "2026-12-09T02:47:21-03:00",
    "listagem_pc": "2026-12-08T19:20:55.987095-03:00"
   },
   "MME": {
    "ok": true,
-   "lido_em": "2026-12-09T02:02:24-03:00"
+   "lido_em": "2026-12-09T02:47:21-03:00"
   },
   "ARSESP": {
    "ok": true,
-   "lido_em": "2026-12-09T02:02:24-03:00"
+   "lido_em": "2026-12-09T02:47:21-03:00"
   },
   "ARSAE": {
    "ok": true,
-   "lido_em": "2026-12-09T02:02:24-03:00"
+   "lido_em": "2026-12-09T02:47:21-03:00"
   },
   "Pauta ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-09T02:02:24-03:00"
+   "lido_em": "2026-12-09T02:47:21-03:00"
   },
   "SEI": {
    "ok": false,
@@ -29,7 +29,7 @@
   },
   "Projetos MME": {
    "ok": true,
-   "lido_em": "2026-12-09T02:02:24-03:00"
+   "lido_em": "2026-12-09T02:47:21-03:00"
   },
   "TCU": {
    "ok": true,
@@ -785,6 +785,36 @@
    ]
   },
   {
+   "id": "aneel-cp-048-2026",
+   "orgao": "ANEEL",
+   "tipo": "Consulta Pública",
+   "sigla": "CP",
+   "numero": "048/2026",
+   "tema": "Proposta de alteração das Regras e Procedimentos de Comercialização para atendimento às disposições contratuais dos Leilões de Energia Existente \"A-1\", \"A-2\" e \"A-3\", de 2026",
+   "inicio": null,
+   "fim": "2027-01-25",
+   "situacao": "aberta",
+   "setor": "energia",
+   "link": "https://antigo.aneel.gov.br/consultas-publicas",
+   "docs": [],
+   "fonte": "DOU"
+  },
+  {
+   "id": "aneel-cp-049-2026",
+   "orgao": "ANEEL",
+   "tipo": "Consulta Pública",
+   "sigla": "CP",
+   "numero": "049/2026",
+   "tema": "Proposta de alteração do Submódulo 9.4 dos Procedimentos de Regulação Tarifária - PRORET, destinada a regulamentar o inciso I do § 3º do art. 2º da Portaria Normativa GM/MME nº 87, de 30 de outubro de 2024, que trata do pagamento dos encargos de conexão pelos agentes autorizad",
+   "inicio": null,
+   "fim": "2027-01-25",
+   "situacao": "aberta",
+   "setor": "energia",
+   "link": "https://antigo.aneel.gov.br/consultas-publicas",
+   "docs": [],
+   "fonte": "DOU"
+  },
+  {
    "id": "aneel-cp-046-2026",
    "orgao": "ANEEL",
    "tipo": "Consulta Pública",
@@ -843,6 +873,36 @@
    "link": "https://antigo.aneel.gov.br/tomadas-de-subsidios",
    "docs": [],
    "fonte": "listagem"
+  },
+  {
+   "id": "aneel-cp-050-2026",
+   "orgao": "ANEEL",
+   "tipo": "Consulta Pública",
+   "sigla": "CP",
+   "numero": "050/2026",
+   "tema": "Proposta de regulação do monitoramento do mercado de energia elétrica e discussão de medidas voltadas ao acompanhamento da dinâmica concorrencial, da estrutura de mercado e do aperfeiçoamento da fiscalização setorial",
+   "inicio": null,
+   "fim": "2027-02-02",
+   "situacao": "aberta",
+   "setor": "energia",
+   "link": "https://antigo.aneel.gov.br/consultas-publicas",
+   "docs": [],
+   "fonte": "DOU"
+  },
+  {
+   "id": "aneel-cp-001-2026",
+   "orgao": "ANEEL",
+   "tipo": "Consulta Pública",
+   "sigla": "CP",
+   "numero": "001/2026",
+   "tema": "Aprimoramento da minuta de Resolução Normativa que versa sobre diretrizes gerais para elaboração da Análise de Custo-Benefício (ACB) e do plano de implantação da medição inteligente e sobre a adoção da fatura digital pelas unidades consumidoras que receberem a medição intelige",
+   "inicio": null,
+   "fim": "2027-02-12",
+   "situacao": "aberta",
+   "setor": "energia",
+   "link": "https://antigo.aneel.gov.br/consultas-publicas",
+   "docs": [],
+   "fonte": "DOU"
   },
   {
    "id": "aneel-cp-045-2026",
@@ -3031,6 +3091,58 @@
  ],
  "pauta_aberturas": [],
  "eventos": [
+  {
+   "uid": "77994409c71e",
+   "dia": "2026-12-09",
+   "hora": "02:47",
+   "orgao": "ANEEL",
+   "tipo": "aberta",
+   "titulo": "CP 048/2026 aberta",
+   "detalhe": "Proposta de alteração das Regras e Procedimentos de Comercialização para atendimento às disposições contratuais dos Leilões de Energia Existente \"A-1\", \"A-2\" e \"A-3\", de 2026 · contribuições até 25/01",
+   "link": "https://antigo.aneel.gov.br/consultas-publicas",
+   "ref": "aneel-cp-048-2026",
+   "detectado": true,
+   "visto_em": "2026-12-09T02:47:21-03:00"
+  },
+  {
+   "uid": "35f880f58495",
+   "dia": "2026-12-09",
+   "hora": "02:47",
+   "orgao": "ANEEL",
+   "tipo": "aberta",
+   "titulo": "CP 049/2026 aberta",
+   "detalhe": "Proposta de alteração do Submódulo 9.4 dos Procedimentos de Regulação Tarifária - PRORET, destinada a regulamentar o inciso I do § 3º do art. 2º da Portaria Normativa GM/MME nº 87, de 30 de outubro de 2024, que trata do pagamento dos encargos de conexão pelos agentes autorizad · contribuições até 25/01",
+   "link": "https://antigo.aneel.gov.br/consultas-publicas",
+   "ref": "aneel-cp-049-2026",
+   "detectado": true,
+   "visto_em": "2026-12-09T02:47:21-03:00"
+  },
+  {
+   "uid": "6ac86de5762c",
+   "dia": "2026-12-09",
+   "hora": "02:47",
+   "orgao": "ANEEL",
+   "tipo": "aberta",
+   "titulo": "CP 050/2026 aberta",
+   "detalhe": "Proposta de regulação do monitoramento do mercado de energia elétrica e discussão de medidas voltadas ao acompanhamento da dinâmica concorrencial, da estrutura de mercado e do aperfeiçoamento da fiscalização setorial · contribuições até 02/02",
+   "link": "https://antigo.aneel.gov.br/consultas-publicas",
+   "ref": "aneel-cp-050-2026",
+   "detectado": true,
+   "visto_em": "2026-12-09T02:47:21-03:00"
+  },
+  {
+   "uid": "be41573070b7",
+   "dia": "2026-12-09",
+   "hora": "02:47",
+   "orgao": "ANEEL",
+   "tipo": "aberta",
+   "titulo": "CP 001/2026 aberta",
+   "detalhe": "Aprimoramento da minuta de Resolução Normativa que versa sobre diretrizes gerais para elaboração da Análise de Custo-Benefício (ACB) e do plano de implantação da medição inteligente e sobre a adoção da fatura digital pelas unidades consumidoras que receberem a medição intelige · contribuições até 12/02",
+   "link": "https://antigo.aneel.gov.br/consultas-publicas",
+   "ref": "aneel-cp-001-2026",
+   "detectado": true,
+   "visto_em": "2026-12-09T02:47:21-03:00"
+  },
   {
    "uid": "8f3fcac551b5",
    "dia": "2026-12-07",
