@@ -3715,6 +3715,7 @@
       "partic_cp_047_2026",
       "partic_cp_048_2026",
       "partic_cp_049_2026",
+      "partic_cp_050_2026",
       "partic_cp_051_2026",
       "partic_cp_052_2026",
       "partic_ts_022_2024",
@@ -3762,7 +3763,11 @@
       "partic_cp_045_2026": "28/02/2027",
       "partic_cp_047_2026": "03/03/2027",
       "partic_cp_046_2026": "29/01/2027",
-      "partic_ts_045_2026": "01/02/2027"
+      "partic_ts_045_2026": "01/02/2027",
+      "partic_cp_001_2026": "12/02/2027",
+      "partic_cp_048_2026": "25/01/2027",
+      "partic_cp_049_2026": "25/01/2027",
+      "partic_cp_050_2026": "02/02/2027"
     },
     "prazos_listagem": {
       "partic_ts_039_2026": "30/10/2026",
@@ -4062,7 +4067,13 @@
     "inlabs-24715647",
     "inlabs-24721601",
     "inlabs-24720466",
-    "inlabs-24723024"
+    "inlabs-24723024",
+    "inlabs-24728503",
+    "inlabs-24728504",
+    "inlabs-24728505",
+    "inlabs-24724357",
+    "inlabs-24727222",
+    "inlabs-24728506"
   ],
   "sei_parado": "2026-12-08",
   "saude": {
@@ -4091,7 +4102,11 @@
     "partic_cp_045_2026": "obter subsídios para a proposta de aprimoramento do Banco de Preços de Referência da ANEEL - BPR",
     "partic_cp_046_2026": "obter subsídios e informações adicionais visando ao aprimoramento da Nota Técnica nº 199/2026-STD/ANEEL e da minuta de Resolução Normativa que disciplina o tratamento das famílias beneficiárias da Tarifa Social de Energia Elétrica não regularizadas após 30 de abril de 2027",
     "partic_cp_047_2026": "obter subsídios sobre a minuta de Resolução Normativa que estabelece diretrizes gerais para a experimentação regulatória no âmbito da ANEEL e sobre a proposta de Guia de Experimentação Regulatória da ANEEL",
-    "partic_ts_045_2026": "obter subsídios acerca da base de dados que subsidiará o estudo de benchmarking de custos operacionais regulatórios das concessionárias de transmissão prorrogadas nos termos da Lei nº 12.783, de 2013"
+    "partic_ts_045_2026": "obter subsídios acerca da base de dados que subsidiará o estudo de benchmarking de custos operacionais regulatórios das concessionárias de transmissão prorrogadas nos termos da Lei nº 12.783, de 2013",
+    "partic_cp_001_2026": "obter subsídios para o aprimoramento da minuta de Resolução Normativa que versa sobre diretrizes gerais para elaboração da Análise de Custo-Benefício (ACB) e do plano de implantação da medição inteligente e sobre a adoção da fatura digital pelas unidades consumidoras que receberem a medição intelige",
+    "partic_cp_048_2026": "obter subsídios sobre a proposta de alteração das Regras e Procedimentos de Comercialização para atendimento às disposições contratuais dos Leilões de Energia Existente \"A-1\", \"A-2\" e \"A-3\", de 2026",
+    "partic_cp_049_2026": "obter subsídios para a proposta de alteração do Submódulo 9.4 dos Procedimentos de Regulação Tarifária - PRORET, destinada a regulamentar o inciso I do § 3º do art. 2º da Portaria Normativa GM/MME nº 87, de 30 de outubro de 2024, que trata do pagamento dos encargos de conexão pelos agentes autorizad",
+    "partic_cp_050_2026": "obter subsídios para a proposta de regulação do monitoramento do mercado de energia elétrica e discussão de medidas voltadas ao acompanhamento da dinâmica concorrencial, da estrutura de mercado e do aperfeiçoamento da fiscalização setorial"
   },
   "sei_pauta": {
     "21/2026 - RPO|48500032821202567|Prorrogação do prazo de pedido de vista referente ao Recurso": "resultado",
@@ -4503,6 +4518,7 @@
     "2026-12-07 DO3": "fim",
     "2026-12-07 DO3E": "fim",
     "2026-12-08 DO3": "fim",
-    "2026-12-08 DO3E": "fim"
+    "2026-12-08 DO3E": "fim",
+    "2026-12-09 DO3": "fim"
   }
 }
