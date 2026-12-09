@@ -1,26 +1,26 @@
 {
- "gerado_em": "2026-12-09T16:49:25-03:00",
+ "gerado_em": "2026-12-09T17:19:23-03:00",
  "fontes": {
   "ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-09T16:49:25-03:00",
+   "lido_em": "2026-12-09T17:19:23-03:00",
    "listagem_pc": "2026-12-09T08:02:50.966479-03:00"
   },
   "MME": {
    "ok": true,
-   "lido_em": "2026-12-09T16:49:25-03:00"
+   "lido_em": "2026-12-09T17:19:23-03:00"
   },
   "ARSESP": {
    "ok": true,
-   "lido_em": "2026-12-09T16:49:25-03:00"
+   "lido_em": "2026-12-09T17:19:23-03:00"
   },
   "ARSAE": {
    "ok": true,
-   "lido_em": "2026-12-09T16:49:25-03:00"
+   "lido_em": "2026-12-09T17:19:23-03:00"
   },
   "Pauta ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-09T16:49:25-03:00"
+   "lido_em": "2026-12-09T17:19:23-03:00"
   },
   "SEI": {
    "ok": false,
@@ -29,7 +29,7 @@
   },
   "Projetos MME": {
    "ok": true,
-   "lido_em": "2026-12-09T16:49:25-03:00"
+   "lido_em": "2026-12-09T17:19:23-03:00"
   },
   "TCU": {
    "ok": true,
@@ -1264,20 +1264,20 @@
     {
      "data": "2026-11-17",
      "reuniao": "23/2026 - RPO",
-     "assunto": "Recurso Administrativo interposto pela TermoG SPE Ltda. contra o Despacho nº 1.944/2026, emitido pela Comissão Permanente de Leilões – CPL, que determinou sua inabilitação no Leilão nº 2/2026-ANEEL, denominado “Leilão de Reserva de Capacidade na Forma de Potência – LRCAP de 2026 – UTEs a Gás Natural, Carvão Mineral e UHEs”.",
-     "resultado": "Pedido de Vista",
-     "ato": "",
-     "relator": "Fernando Luiz Mosna Ferreira da Silva",
-     "decisao": "O Diretor Willamy Moreira Frota pediu vista deste processo, a qual será considerada coletiva, nos termos do art. 53, § 9º, da Norma de Organização nº 1 (Resolução Normativa nº 1.133/2025). O Diretor Gentil Nogueira de Sá Júnior apresentou voto-vista acompanhando o voto do Diretor-Relator, Fernando Luiz Mosna Ferreira da Silva, proferido na 16ª Reunião Pública Ordinária de 2026, realizada em 11 de…"
-    },
-    {
-     "data": "2026-11-17",
-     "reuniao": "23/2026 - RPO",
      "assunto": "Recurso Administrativo interposto pelos Consórcios ION I, ION II, ION III a, ION III b, ION IV e ION V a contra o Despacho nº 1.945/2026, emitido pela Comissão Permanente de Leilões – CPL, que não habilitou as empresas Consorciadas pelos Recorrentes na fase de lances do Leilão nº 2/2026-ANEEL, denominado “Leilão de Reserva de Capacidade na Forma de Potência – LRCAP de 2026 – UTEs a Gás Natural, C…",
      "resultado": "Deliberado",
      "ato": "Aviso de Homologação e Adjudicação do Leilão 2",
      "relator": "Gentil Nogueira de Sa Junior",
      "decisao": "A Diretoria, por maioria, acompanhando o voto do Diretor-Relator, Gentil Nogueira de Sá Júnior, e vencidas as Diretoras Ludimila Lima da Silva e Agnes Maria de Aragão da Costa, decidiu: (i) conhecer do Recurso Administrativo interposto pelos Consórcios ION I, ION II, ION III a, ION III b, ION IV e ION V a contra o Despacho nº 1.945/2026, emitido pela Comissão Permanente de Leilões – CPL, e, no mé…"
+    },
+    {
+     "data": "2026-11-17",
+     "reuniao": "23/2026 - RPO",
+     "assunto": "Recurso Administrativo interposto pela TermoG SPE Ltda. contra o Despacho nº 1.944/2026, emitido pela Comissão Permanente de Leilões – CPL, que determinou sua inabilitação no Leilão nº 2/2026-ANEEL, denominado “Leilão de Reserva de Capacidade na Forma de Potência – LRCAP de 2026 – UTEs a Gás Natural, Carvão Mineral e UHEs”.",
+     "resultado": "Pedido de Vista",
+     "ato": "",
+     "relator": "Fernando Luiz Mosna Ferreira da Silva",
+     "decisao": "O Diretor Willamy Moreira Frota pediu vista deste processo, a qual será considerada coletiva, nos termos do art. 53, § 9º, da Norma de Organização nº 1 (Resolução Normativa nº 1.133/2025). O Diretor Gentil Nogueira de Sá Júnior apresentou voto-vista acompanhando o voto do Diretor-Relator, Fernando Luiz Mosna Ferreira da Silva, proferido na 16ª Reunião Pública Ordinária de 2026, realizada em 11 de…"
     },
     {
      "data": "2026-11-10",
