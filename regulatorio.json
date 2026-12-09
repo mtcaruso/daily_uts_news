@@ -1,26 +1,26 @@
 {
- "gerado_em": "2026-12-08T23:06:21-03:00",
+ "gerado_em": "2026-12-09T00:06:26-03:00",
  "fontes": {
   "ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-08T23:06:21-03:00",
+   "lido_em": "2026-12-09T00:06:26-03:00",
    "listagem_pc": "2026-12-08T19:20:55.987095-03:00"
   },
   "MME": {
    "ok": true,
-   "lido_em": "2026-12-08T23:06:21-03:00"
+   "lido_em": "2026-12-09T00:06:26-03:00"
   },
   "ARSESP": {
    "ok": true,
-   "lido_em": "2026-12-08T23:06:21-03:00"
+   "lido_em": "2026-12-09T00:06:26-03:00"
   },
   "ARSAE": {
    "ok": true,
-   "lido_em": "2026-12-08T23:06:21-03:00"
+   "lido_em": "2026-12-09T00:06:26-03:00"
   },
   "Pauta ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-08T23:06:21-03:00"
+   "lido_em": "2026-12-09T00:06:26-03:00"
   },
   "SEI": {
    "ok": false,
@@ -29,7 +29,7 @@
   },
   "Projetos MME": {
    "ok": true,
-   "lido_em": "2026-12-08T23:06:21-03:00"
+   "lido_em": "2026-12-09T00:06:26-03:00"
   },
   "TCU": {
    "ok": true,
@@ -3029,58 +3029,7 @@
    "ult_doc": "2026-11-24"
   }
  ],
- "pauta_aberturas": [
-  {
-   "data": "2026-12-08",
-   "reuniao": "25/2026 - RPO",
-   "assunto": "Proposta de abertura de Consulta Pública com vistas a colher subsídios e informações adicionais para o aprimoramento da metodologia e dos procedimentos de cálculo de perdas na distribuição elétrica previstos no Módulo 7, além de ajustes correlatos nos Módulos 2, 6 e 10, todos dos Procedimentos de Distribuição de Energia Elétrica no Sistema Elétrico Nacional – PRODIST.",
-   "resultado": "",
-   "ato": "",
-   "relator": "Ludimila Lima da Silva",
-   "decisao": "",
-   "processo": "48500006028202189"
-  },
-  {
-   "data": "2026-12-08",
-   "reuniao": "25/2026 - RPO",
-   "assunto": "Proposta de abertura de Consulta Pública com vistas a colher subsídios e informações adicionais para a Revisão Tarifária Periódica da Light Serviços de Eletricidade S.A., a vigorar a partir de 22 de março de 2027.",
-   "resultado": "",
-   "ato": "",
-   "relator": "Agnes Maria de Aragao da Costa",
-   "decisao": "",
-   "processo": "48500026671202633"
-  },
-  {
-   "data": "2026-12-08",
-   "reuniao": "25/2026 - RPO",
-   "assunto": "Proposta de abertura de Consulta Pública com vistas a colher subsídios e informações adicionais para alterações nas Regras e Procedimentos de Comercialização de Energia Elétrica para atendimento às disposições contratuais dos Leilões de Energia Existente “A-1”, “A-2” e “A-3”, todos de 2026.",
-   "resultado": "",
-   "ato": "",
-   "relator": "Ludimila Lima da Silva",
-   "decisao": "A Diretoria, por unanimidade, decidiu: (i) instaurar Consulta Pública, na modalidade intercâmbio documental, no período de 10 de dezembro de 2026 a 25 de janeiro de 2027, com o objetivo de colher subsídios sobre a proposta de alteração do Módulo 17 – Receita de Venda dos Contratos de Comercialização de Energia no Ambiente Regulado – CCEAR das Regras de Comercialização e dos Submódulos 3.2 – Contr…",
-   "processo": "48500031703202612"
-  },
-  {
-   "data": "2026-12-08",
-   "reuniao": "25/2026 - RPO",
-   "assunto": "Proposta de abertura de Consulta Pública com vistas a colher subsídios e informações adicionais para a regulação do inciso I, § 3º, art. 2º, da Portaria Normativa nº 87/2024 do Ministério de Minas e Energia – MME, que estabelece as diretrizes para a importação de energia elétrica proveniente da República do Paraguai.",
-   "resultado": "",
-   "ato": "",
-   "relator": "Ludimila Lima da Silva",
-   "decisao": "A Diretoria, por unanimidade, decidiu instaurar Consulta Pública, por intercâmbio documental, no período de 10 de dezembro de 2026 a 25 de janeiro de 2027, com o objetivo de receber contribuições para a proposta de alteração do Submódulo 9.4 dos Procedimentos de Regulação Tarifária – PRORET, destinada a regulamentar a metodologia de rateio dos custos das instalações de transmissão em corrente con…",
-   "processo": "48500031866202603"
-  },
-  {
-   "data": "2026-12-08",
-   "reuniao": "25/2026 - RPO",
-   "assunto": "Proposta de abertura de Consulta Pública com vistas a colher subsídios e informações adicionais para a regulação do monitoramento do mercado de energia elétrica e discussão de medidas voltadas ao acompanhamento da dinâmica concorrencial, da estrutura de mercado e do aperfeiçoamento da fiscalização setorial.",
-   "resultado": "",
-   "ato": "",
-   "relator": "Agnes Maria de Aragao da Costa",
-   "decisao": "A Diretoria, por unanimidade, decidiu instaurar Consulta Pública, no período de 10 de dezembro de 2026 a 2 de fevereiro de 2027, com vistas a colher subsídios e informações adicionais para a proposta de regulação do monitoramento do mercado de energia elétrica e discussão de medidas voltadas ao acompanhamento da dinâmica concorrencial, da estrutura de mercado e do aperfeiçoamento da fiscalização…",
-   "processo": "48500016766202568"
-  }
- ],
+ "pauta_aberturas": [],
  "eventos": [
   {
    "uid": "8f3fcac551b5",
