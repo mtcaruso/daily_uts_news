@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T08:02:51.130603-03:00",
+  "last_updated": "2026-12-09T09:03:39.575955-03:00",
   "items": {
     "portarias_portaria-mme-n-1-2026": {
       "category": "portarias",
@@ -6078,6 +6078,34 @@
       "added_at": "2026-12-08T16:04:44.862798-03:00",
       "summarized_at": "2026-12-08T16:04:57.685942-03:00",
       "notified_at": "2026-12-08T16:05:06.288955-03:00"
+    },
+    "portarias_portaria-mme-n-186-2026": {
+      "category": "portarias",
+      "label": "Portaria MME",
+      "slug": "portaria-mme-n-186-2026",
+      "title": "Portaria MME nº 186/2026",
+      "url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-mme-n-186-2026.pdf/view",
+      "pdf_url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-mme-n-186-2026.pdf",
+      "date_modified": "09/12/2026",
+      "ementa": "Concede a Gratificação Temporária de Execução e Apoio a Atividades Técnicas e Administrativas - GTATA, de Nível Intermediário, aos servidores do Quadro de Pessoal deste Ministério, em exercício na Coordenação-Geral de Recursos Logísticos da Subsecretaria de Planejamento, Orçamento e Administração, da Secretaria-Executiva, relacionados no Anexo da presente Portaria.",
+      "summary": "Concede **GTATA** a servidores do Ministério em exercício na Coordenação-Geral de Recursos Logísticos.",
+      "added_at": "2026-12-09T09:03:15.460878-03:00",
+      "summarized_at": "2026-12-09T09:03:26.955140-03:00",
+      "notified_at": "2026-12-09T09:03:39.575736-03:00"
+    },
+    "portarias_portaria-mme-n-187-2026": {
+      "category": "portarias",
+      "label": "Portaria MME",
+      "slug": "portaria-mme-n-187-2026",
+      "title": "Portaria MME nº 187/2026",
+      "url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-mme-n-187-2026.pdf/view",
+      "pdf_url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-mme-n-187-2026.pdf",
+      "date_modified": "09/12/2026",
+      "ementa": "Designa DÊNIS DE MOURA SOARES, matrícula SIAPE nº 1334799, para exercer o encargo de substituto do Secretário-Executivo Adjunto, código FCE 1.17, nos afastamentos, impedimentos legais ou regulamentares do titular e na vacância da função.",
+      "summary": "Designa **DÊNIS DE MOURA SOARES** como substituto do Secretário-Executivo Adjunto.",
+      "added_at": "2026-12-09T09:03:15.460878-03:00",
+      "summarized_at": "2026-12-09T09:03:31.768317-03:00",
+      "notify_skipped": "pessoal"
     }
   },
   "first_run_done": true
