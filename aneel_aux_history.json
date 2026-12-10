@@ -1,26 +1,6 @@
 {
-  "last_updated": "2026-12-09T08:02:50.966479-03:00",
+  "last_updated": "2026-12-09T22:26:07.411896-03:00",
   "items": {
-    "noticia_2026_aneel-divulga-segunda-edicao-de-2026-do-boletim-infotarifas": {
-      "type": "noticia",
-      "title": "ANEEL divulga segunda edição de 2026 do boletim InfoTarifas",
-      "date": "12/06/2026",
-      "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-divulga-segunda-edicao-de-2026-do-boletim-infotarifas",
-      "summary": "A **ANEEL** divulgou a segunda edição do InfoTarifas 2026, com um efeito médio tarifário nacional de **8,6%** para o ano. Consumidores de **22 distribuidoras** terão descontos devido à utilização de recursos de Uso do Bem Público para modicidade tarifária em regiões da Sudam/Sudene.",
-      "added_at": "2026-06-12T10:29:36.245050"
-    },
-    "partic_ts_017_2026": {
-      "type": "partic_ts",
-      "title": "Tomada Pública nº 017/2026",
-      "date": null,
-      "link": "https://antigo.aneel.gov.br/web/guest/tomadas-de-subsidios?p_auth=TU4Mcwy8&p_p_id=participacaopublica_WAR_participacaopublicaportlet&p_p_lifecycle=1&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_participacaopublica_WAR_participacaopublicaportlet_ideParticipacaoPublica=4024&_participacaopublica_WAR_participacaopublicaportlet_javax.portlet.action=visualizarParticipacaoPublica",
-      "summary": "Revisão tarifária da usina cotista Jaguari, conforme art. 7º da Portaria **MME nº 117/2013**.",
-      "added_at": "2026-06-12T10:59:41.488702",
-      "objeto": "Obter subsídios da Revisão Tarifária da usina cotista Jaguari, conforme previsto no art. 7º do Anexo da Portaria nº 117/2013 do Ministério de Minas e Energia.",
-      "deadline": "13/07/2026",
-      "start_date": "12/06/2026",
-      "fonte": "ANEEL"
-    },
     "noticia_2026_nota-a-imprensa": {
       "type": "noticia",
       "title": "Nota à imprensa",
@@ -2405,6 +2385,14 @@
       "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-aprova-novas-tarifas-para-a-energisa-acre",
       "summary": "A **ANEEL** aprovou o reajuste tarifário da **Energisa Acre**, com efeito médio de **6,79%** para os consumidores. As novas tarifas entram em vigor a partir de **13 de dezembro de 2026**, impactando mais de **315 mil unidades consumidoras** no estado do Acre.",
       "added_at": "2026-12-08T19:20:55.486775-03:00"
+    },
+    "noticia_2026_energias-da-floresta-aneel-promove-sessao-de-cinema-sobre-os-desafios-do-acesso-a-energia-na-amazonia": {
+      "type": "noticia",
+      "title": "Energias da Floresta: ANEEL promove sessão de cinema sobre os desafios do acesso à energia na Amazônia",
+      "date": "09/12/2026",
+      "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/energias-da-floresta-aneel-promove-sessao-de-cinema-sobre-os-desafios-do-acesso-a-energia-na-amazonia",
+      "summary": "A **ANEEL** realizou um evento para debater o acesso à energia na Amazônia, no âmbito do Sandbox Regulatório Energias da Floresta. O encontro, com participação de comunidades, **Grupo Energisa** e outros parceiros, buscou soluções para a universalização do serviço em regiões remotas.",
+      "added_at": "2026-12-09T22:26:06.911611-03:00"
     }
   }
 }
