@@ -1,26 +1,26 @@
 {
- "gerado_em": "2026-12-10T04:25:25-03:00",
+ "gerado_em": "2026-12-10T04:55:25-03:00",
  "fontes": {
   "ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-10T04:25:25-03:00",
+   "lido_em": "2026-12-10T04:55:25-03:00",
    "listagem_pc": "2026-12-09T22:26:07.411896-03:00"
   },
   "MME": {
    "ok": true,
-   "lido_em": "2026-12-10T04:25:25-03:00"
+   "lido_em": "2026-12-10T04:55:25-03:00"
   },
   "ARSESP": {
    "ok": true,
-   "lido_em": "2026-12-10T04:25:25-03:00"
+   "lido_em": "2026-12-10T04:55:25-03:00"
   },
   "ARSAE": {
    "ok": true,
-   "lido_em": "2026-12-10T04:25:25-03:00"
+   "lido_em": "2026-12-10T04:55:25-03:00"
   },
   "Pauta ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-10T04:25:25-03:00"
+   "lido_em": "2026-12-10T04:55:25-03:00"
   },
   "SEI": {
    "ok": false,
@@ -29,7 +29,7 @@
   },
   "Projetos MME": {
    "ok": true,
-   "lido_em": "2026-12-10T04:25:25-03:00"
+   "lido_em": "2026-12-10T04:55:25-03:00"
   },
   "TCU": {
    "ok": true,
@@ -815,6 +815,21 @@
    "fonte": "DOU"
   },
   {
+   "id": "aneel-cp-052-2026",
+   "orgao": "ANEEL",
+   "tipo": "Consulta Pública",
+   "sigla": "CP",
+   "numero": "052/2026",
+   "tema": "Aprimorar a proposta referente a Revisão Tarifária Periódica da Light Serviços de Eletricidade S.A., a vigorar a partir de 22 de março de 2027",
+   "inicio": null,
+   "fim": "2027-01-28",
+   "situacao": "aberta",
+   "setor": "energia",
+   "link": "https://antigo.aneel.gov.br/consultas-publicas",
+   "docs": [],
+   "fonte": "DOU"
+  },
+  {
    "id": "aneel-cp-046-2026",
    "orgao": "ANEEL",
    "tipo": "Consulta Pública",
@@ -883,6 +898,21 @@
    "tema": "Proposta de regulação do monitoramento do mercado de energia elétrica e discussão de medidas voltadas ao acompanhamento da dinâmica concorrencial, da estrutura de mercado e do aperfeiçoamento da fiscalização setorial",
    "inicio": null,
    "fim": "2027-02-02",
+   "situacao": "aberta",
+   "setor": "energia",
+   "link": "https://antigo.aneel.gov.br/consultas-publicas",
+   "docs": [],
+   "fonte": "DOU"
+  },
+  {
+   "id": "aneel-cp-051-2026",
+   "orgao": "ANEEL",
+   "tipo": "Consulta Pública",
+   "sigla": "CP",
+   "numero": "051/2026",
+   "tema": "Minuta de Resolução Normativa que contém a proposta de aprimoramento da metodologia e dos procedimentos de cálculo de perdas na distribuição elétrica previstos no Módulo 7 dos Procedimentos de Distribuição de Energia Elétrica no Sistema Elétrico Nacional - PRODIST, além de aj",
+   "inicio": null,
+   "fim": "2027-02-11",
    "situacao": "aberta",
    "setor": "energia",
    "link": "https://antigo.aneel.gov.br/consultas-publicas",
@@ -3097,6 +3127,32 @@
  ],
  "pauta_aberturas": [],
  "eventos": [
+  {
+   "uid": "a962e7c32601",
+   "dia": "2026-12-10",
+   "hora": "04:55",
+   "orgao": "ANEEL",
+   "tipo": "aberta",
+   "titulo": "CP 052/2026 aberta",
+   "detalhe": "Aprimorar a proposta referente a Revisão Tarifária Periódica da Light Serviços de Eletricidade S.A., a vigorar a partir de 22 de março de 2027 · contribuições até 28/01",
+   "link": "https://antigo.aneel.gov.br/consultas-publicas",
+   "ref": "aneel-cp-052-2026",
+   "detectado": true,
+   "visto_em": "2026-12-10T04:55:25-03:00"
+  },
+  {
+   "uid": "9e9b09912f77",
+   "dia": "2026-12-10",
+   "hora": "04:55",
+   "orgao": "ANEEL",
+   "tipo": "aberta",
+   "titulo": "CP 051/2026 aberta",
+   "detalhe": "Minuta de Resolução Normativa que contém a proposta de aprimoramento da metodologia e dos procedimentos de cálculo de perdas na distribuição elétrica previstos no Módulo 7 dos Procedimentos de Distribuição de Energia Elétrica no Sistema Elétrico Nacional - PRODIST, além de aj · contribuições até 11/02",
+   "link": "https://antigo.aneel.gov.br/consultas-publicas",
+   "ref": "aneel-cp-051-2026",
+   "detectado": true,
+   "visto_em": "2026-12-10T04:55:25-03:00"
+  },
   {
    "uid": "5b630e93d93d",
    "dia": "2026-12-09",
