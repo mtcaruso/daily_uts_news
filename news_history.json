@@ -1,26 +1,6 @@
 {
-  "last_updated": "2026-12-10T20:25:15.660087-03:00",
+  "last_updated": "2026-12-10T20:55:37.901822-03:00",
   "items": {
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DVGFPN2N2ZlBWV3pJSHBkZHREZTJlMEhKb2l5ZlVJZ2Vyd0ltOHFjNHkxbGlheDJOS0lyZnZlVWlaZTBrc1h0QzV5WFZaZEszZnowaTdaRXFIWTFldnZmbzBTYzRrNkVaLUc0TXZoQ2ZBalp0bC1Pa29fb0c0Vk0?oc=5": {
-      "title": "Natália Bezutti, Autor em MegaWhat - MegaWhat",
-      "summary": null,
-      "source": "",
-      "added_at": "2026-11-26T20:40:48.597667-03:00",
-      "error": "no_article",
-      "attempts": 8
-    },
-    "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNbk1FRzVQc0Z1TnR1OVA5b1hYRGdJTmQtS2FmdDBSVUpSX0tpR1JIalRkbGp5Vk5pd2J3SnJHRko3Y1VkdEkyZGhydV82a09wdEZIdFBaZ2xCdVU1bzNvMmdndGRSYWtSRUFGd2U4Uk1leXRBcHcwYWJDRHZzN003NVlaSEtIZnZwdVdnR1hUdTIyYzBOeFpTSXhCM0dEOWdnTmVWRTJuc0xtb1NLQ2w5U2RPb1lEQktuU28tZVBYYzhad3ppMnR4LWVEM2dvNndYSkphRTQ4anJPdWE2cmY1N3hfcWI4SFRoY05WTEtQd9IB_gFBVV95cUxQdVl2NkNBUVBSVU9uZ1hEQmNzSVBYeENDWFA0RjlPTGZmdWhtUlJhaC01aFp1QUJPRXhMRndQY1A0ZXl5STNROWs5TWM0NDZfVXdmVUh4WlJ1d2NkQmtoSE1Hbk5UMWVzMDlYZkl1QmY5N21aTGo5X2poZDVHTzB6aWZJRWhHNjM4eXl0ZWthVkphbWtaNGUzdXduZ003WUNPUDFycll2cFZyVDd0QzNVbGd1MjJMTkhMbHhTenhUcVVqanl0Rl9XS0ZQNnA3cko0Rk5QUzFfd0lMd3B6cExDZGxYWnJRTDlMYTkwaGJwcXdPR3czLWFDVTRvS1JfQQ?oc=5": {
-      "title": "CMN reduz taxa do Fundo Clima para projetos de armazenamento de energia com baterias produzidas no país - Valor Econômico",
-      "summary": "O **Conselho Monetário Nacional (CMN)** reduziu a taxa do **Fundo Clima** de 6,5% para 3% ao ano para projetos de armazenamento de energia com baterias produzidas no Brasil. A medida visa estimular a fabricação nacional e está alinhada aos Leilões de Reserva de Capacidade de 2026.",
-      "source": "",
-      "added_at": "2026-11-26T20:40:53.415466-03:00"
-    },
-    "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVDdmZS1fS0xOLVdKcHpMbGxkcWdhQ3JEc1A4ZF9tdjAybHBkaU0wZ0dwV2xGdVR3UEUxb2FtTFM1RzBZOWROelhpcU96Y2hMdF96alA3eGtKcFR2T0gzc0VCQkZpS1N5YVhDTXRDRWNxMlV5TWhLZTBHQjhaTnRHM0ZMOU91azR3SUFSTzdnRFVnZFlBZlktdXp5bzjSAZwBQVVfeXFMTlQ3ZmUtX0tMTi1XSnB6TGxsZHFnYUNyRHNQOGRfbXYwMmxwZGlNMGdHcFdsRnVUd1BFMW9hbUxTNUcwWTlkTnpYaXFPemNoTHRfempQN3hrSnBUdk9IM3NFQkJGaUtTeWFYQ010Q0VjcTJVeU1oS2UwR0I4Wk50RzNGTDlPdWs0d0lBUk83Z0RVZ2RZQWZZLXV6eW84?oc=5": {
-      "title": "Apagão atinge Manaus e Roraima após desligamento de linhas de transmissão - Estadão",
-      "summary": "Um apagão afetou **Manaus**, **Roraima** e municípios do **Pará** após o desligamento de duas linhas de transmissão, interrompendo cerca de **2.323 MW** de carga. O **ONS** e o **MME** acompanham a apuração das causas e o restabelecimento do fornecimento.",
-      "source": "",
-      "added_at": "2026-11-26T20:40:53.415504-03:00"
-    },
     "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOXF2NmhuMm5FbWEwWG94Z19DNktZQVdJNTJNUEN3M1gtS0o5VUQ1MWhjY2lPdVFVR2x0NG9WbkM0VkZuaXZVVGNoc21yWGFxaEQyTVpnbXlGZXhRdGlabkFaQy1wMWZuUlBzRl9SbXZlVENmYUFTaTRDOWxhMDFUb1N5Vzctc3dvQ05BRWtacjNXN2tzazV30gGcAUFVX3lxTE5UN2ZlLV9LTE4tV0pwekxsbGRxZ2FDckRzUDhkX212MDJscGRpTTBnR3BXbEZ1VHdQRTFvYW1MUzVHMFk5ZE56WGlxT3pjaEx0X3pqUDd4a0pwVHZPSDNzRUJCRmlLU3lhWENNdENFY3EyVXlNaEtlMEdCOFpOdEczRkw5T3VrNHdJQVJPN2dEVWdkWUFmWS11enlvOA?oc=5": {
       "title": "Apagão atinge Manaus e Roraima após desligamento de linhas de transmissão - Estadão",
       "summary": "Um apagão afetou Manaus, Roraima e municípios do Pará em **26 de outubro** após o desligamento de duas linhas de transmissão, interrompendo **2.323 megawatts (MW)** de carga. O **Operador Nacional do Sistema Elétrico (ONS)** iniciou o restabelecimento horas depois, com o **Ministério de Minas e Energia (MME)** e a **Aneel** acompanhando a apuração das causas.",
@@ -6159,7 +6139,7 @@
       "source": "",
       "added_at": "2026-12-09T07:47:22.450475-03:00",
       "error": "no_article",
-      "attempts": 6
+      "attempts": 7
     },
     "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNYVVSWnBQTGNPMXo3b0J1cnFfTkNoVEZybXZQbHJjU2RpeVptbzNVZWVxODlGWnJOd2RjdW9mdFpXN2pjTHJud3R5dmFmNWVna1JKeV84TzBSMTBiX2QwQ2VpN0FrbnUyNXlzbGR0d0U0U3pTN1A3eVdOalh1dllSY25iWjVSd2U5RnRVbUkwNXczVml6SDJYaGFyWmNvM203X1J6SzNMb04wSGpkTXpXNjNIMGdnd2NURTRFWWFSRC1kSUV4QXBZc3g3blU1aXVkd2RvMy1tT05jMWw2ZlY4TDdBSklYTDIzb2RILXAxZnpCWE9PWnfSAfYBQVVfeXFMTWFVUlpwUExjTzF6N29CdXJxX05DaFRGcm12UGxyY1NkaXlabW8zVWVlcTg5RlpyTndkY3VvZnRaVzdqY0xybnd0eXZhZjVlZ2tSSnlfOE8wUjEwYl9kMENlaTdBa251MjV5c2xkdHdFNFN6UzdQN3lXTmpYdXZZUmNuYlo1UndlOUZ0VW1JMDV3M1ZpekgyWGhhclpjbzNtN19SekszTG9OMEhqZE16VzYzSDBnZ3djVEU0RVlhUkQtZElFeEFwWXN4N25VNWl1ZHdkbzMtbU9OYzFsNmZWOEw3QUpJWEwyM29kSC1wMWZ6QlhPT1p3?oc=5": {
       "title": "Enel Rio diz que renovação do contrato de concessão reconhece cumprimento de requisitos legais - Valor Econômico",
@@ -7425,7 +7405,7 @@
       "source": "",
       "added_at": "2026-12-10T20:25:14.504860-03:00",
       "error": "no_article",
-      "attempts": 1
+      "attempts": 2
     },
     "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcjJLSUFKamhuNlpkNGIwZUtkYmctVkFNcG9fNmYtMG13Znp1d2MySEo5dEpVZ1RORGJXeldaZVRBSmVxRktPTGZ0b3ZiMGNsZ2E0czV5Q2tULWtlNm84YVU4RnJ0emE3V2twSy1XQ1dVQllBTFVKUC0wU3BOU2trdjFlNzdwM3JLZUVhd2tudU5DRDJWR0xVX3Fwa3BaZ01CTEE?oc=5": {
       "title": "PPSA prevê lançar 2º Leilão de Gás Natural da União em meados de 2027 - Agência iNFRA",
@@ -7438,6 +7418,14 @@
       "summary": "A **ANEEL** abriu a Consulta Pública 50/2026 para regulamentar o monitoramento do mercado de energia elétrica, com foco na dinâmica concorrencial e fiscalização. As contribuições podem ser enviadas até 2 de fevereiro de 2027, com a **CCEE** mantendo a responsabilidade pelo cálculo dos indicadores.",
       "source": "",
       "added_at": "2026-12-10T20:25:15.648960-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPakR5TDUyS0E0XzhlSEV1QnN3ZUZCV2laQjdlLTJDcmR5SFYyT3ZfdG11Z3ZNZ1QwRjB3REEwb1hlZlhyZmdraExSeEEwZEJESHZPaVFKQ2d3TGpDaUJxbXRSQ2RIWDdBQ3dDUUZRRzYycmlpRGtpUEp6TkR2VU9yYU9tN2p1R3VFc0lsWkFTTUl5VjllZFBqWWQzWmJvTDU5OUNGWGRGbG80ZkdqajE5UWpkMXVjcHVsZUo2cmtGWldhdTJRV2xYNklNZXc0ekNOUklHUV9FaUZaaXJSVGYxY05fODh2QzlJbGhQTFV3?oc=5": {
+      "title": "Como BTG avalia a estratégia da Energisa para o gás natural; veja recomendação e preço-alvo - Estadão",
+      "summary": null,
+      "source": "",
+      "added_at": "2026-12-10T20:55:31.114462-03:00",
+      "error": "no_article",
+      "attempts": 1
     }
   }
 }
