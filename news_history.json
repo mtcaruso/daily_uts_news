@@ -1,18 +1,6 @@
 {
-  "last_updated": "2026-12-10T14:54:20.532906-03:00",
+  "last_updated": "2026-12-10T15:24:48.548568-03:00",
   "items": {
-    "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUEhTa3B2OHROQjNKUER6d0otcjZkQmJvQTgtUmdKQVZ0VkNGM015dzI3Z0RPWkJnalNSSjhXX0ZMNTROOHBQNVpya0lHSjRQcXAyd2MxMmNmY2RnRjBvaGlLMEEwTFVCYXNhVXpXRVBhbHVoYW1keWtxbTFhZ1BzTHBSbnI3SUU4ZEZmXzV2ZTZDX2x4dV9TSUkyaXNReHZHT0tCWFI4LW9pM1N2alEzb2pzWWdnaWlVcnpmZ0ZqWnNZY0hTcFBILWRPZGpMdw?oc=5": {
-      "title": "Consumo de energia cresce 5,1% na Energisa, enquanto gás para térmicas cai 72,7% - MegaWhat",
-      "summary": "O consumo de energia elétrica da **Energisa** cresceu **5,1%** em outubro, impulsionado pelas classes residencial e comercial, com destaque para o Nordeste (**+10,8%**). Em contrapartida, o consumo de gás natural para termelétricas caiu **72,7%** devido a despachos pontuais do ONS.",
-      "source": "",
-      "added_at": "2026-11-26T15:09:38.720737-03:00"
-    },
-    "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZldodk1iandxNkVwamJ0ODNQY0ZzYmZUQ2ZqM1BKNUF5VWRBdEphMk1mVFozclp0WmFDd2xjUU94a2hSeHF4RjMtN3BodU1CQkRLUjYwc2FiZXk1aTdVUTlTZldqUGtSaHNQVDY1VE12b1BXYnZ2MzdSZ3FBbGJtaWcyOFZITjVqWnlVZzkxRWxtbU5RN0E1RkRVWnN6anJxeDRNYS11dUxPUERWam9sMThCem9PYThkaGNHVTN5UUdGU1Q4NzRB?oc=5": {
-      "title": "Falha no fornecimento de gás pode custar até US$ 195 milhões à Alunorte - MegaWhat",
-      "summary": "A interrupção do fornecimento de gás pela **Arxen** à planta da **Alunorte** pode gerar perdas de **US$ 175 milhões a US$ 195 milhões** no segundo semestre de 2026. A **Hydro** busca um novo contrato de longo prazo, apesar de o GNL ser mais econômico que o óleo combustível.",
-      "source": "",
-      "added_at": "2026-11-26T15:09:38.720779-03:00"
-    },
     "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNSERIblY3dFBkZVZ4Y0pmRmFERGF0aHNvRFpkaDNrbUN6d3VjWGR3NHBqTTZIRWgxdWkzR0lyZ2l3UUhBSGd0TXlUSTRZSXZ2ZnNRN0VjdUdLUjlHSkVYREZ1ZXVIdXhxd09RZzJKNnBTN1pSZXpOX052azhCTEc5NEJ0R0JjdkN1NE12WEhfSDZRR0JrTnZ0V3ZPazZsamtWY1lhQXFnWFdjSS1FRDRlQ00yV2NIMHBmbUt2djExbHoyX1U3ZzQ2b09ib1YyS2ptalVZREJVUzhTVjhSQ3lJS3lR?oc=5": {
       "title": "Embraer tem três trunfos para enfrentar a ameaça de novas tarifas dos EUA, diz BTG - Estadão",
       "summary": null,
@@ -7477,7 +7465,7 @@
       "source": "",
       "added_at": "2026-12-10T13:53:13.387193-03:00",
       "error": "no_article",
-      "attempts": 3
+      "attempts": 4
     },
     "https://news.google.com/rss/articles/CBMivgFBVV95cUxOU2NqUXU2M1dvUVdRdUE4NmFNeFJpc1ZUOV9Ta2t4RW5VRlhfbi1GTU1LRmVoX3lWdzZCUENsRkJoa21sakRqWE9MRHV3bFRzMjdqS3hYbGd2dXMtbFJrazNUa1MyLUs5QnB0TVBhb3hSR2xaYnQ5VWZFWVVlRW9ndUJxNEJseDk2SDVWNGh4LVdpaVdsdzl3bmZ2b01ONWpWdDJ2LXVLOHNiOU9lam9rcldDaGZKUHJHOTRkZnNR?oc=5": {
       "title": "Axia paralisa obras de transmissão após acidente com seis mortos em Minas Gerais - MegaWhat",
@@ -7503,13 +7491,37 @@
       "source": "",
       "added_at": "2026-12-10T14:54:16.875995-03:00",
       "error": "no_article",
-      "attempts": 1
+      "attempts": 2
     },
     "https://news.google.com/rss/articles/CBMimgJBVV95cUxPYklTZTJNZVRyZ294TXNFMWxBVmFKMHZ5VlJOdldwdUpTZVFnOWJVTXYwaHJhYTZGd0d4c3ZHUzREOW9UUTltM2o1WG5RTGsyWktBeUJCaUJ3ZFUtS1g5M0NadHhqeHBmbF9Ed3g0eGdtdmxNNU02SUFra1MxVWZfM2RKSEdOZDNnUlJ0U2NxeHlVeURLWWdaUlVuZU9fWmxvcVJOYVlFQ2NCbDMyMzc5ZlM3UnVwX3Q3dEZIanQ5ckp1ZTdGbDJCN0FKc0lQZ1Y2QldheFlGM3A2RC1Ja2I1SFU4eXo4X05rdW5OMzJ0dVRGWnM0QjBqdGlIV2VPeWx0Z0RtREJkS1VJVXB5dmhDOHY4RkkxZGxQTVE?oc=5": {
       "title": "Changan Automobile Expande Estratégia de Novas Energias na América Latina com Três Modelos com a Tecnologia BlueCore Ultra Hybrid - Estado de Minas",
       "summary": "A **Changan Automobile** lançou três novos modelos híbridos no México (**CHANGAN CS55 PLUS HEV**, **CHANGAN CS55 PLUS PHEV** e **CHANGAN EADO PLUS HEV**) com a tecnologia **BlueCore Ultra Hybrid**. A empresa planeja lançar **20 novos modelos elétricos** em **12 mercados da América Latina** nos próximos **três anos**, buscando consolidar sua marca e a experiência do cliente.",
       "source": "",
       "added_at": "2026-12-10T14:54:20.521267-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxNd1dyRUtCMmNSdjdEV1JOUko0R2MtbTdvZDNUOTJaOEFqLXA3V1FXSU5UWDhnVzFOUXpWQ0dveVFMWmpuYlRncFBNb2ZRTThqbWlrRXBLRU1ac2w3Qm9haGdOenVVZEpGMTF6MTFXVmpJS2cxNXkxUk53S3d6WEJfOGZ1V2dYTVdzWHBnVlhCSzZLU25yLURWNExoUDZ3V2JVc1dSOHhmOWlwbFFCdWVockJpWUQyV0R3U25TdEZiWmo5NFBGRTFwTFhtak3SAdsBQVVfeXFMTVctQjRCYWJQODNtSnl1MjBYSzJBZXRtVFdnS1FEYzNtVnVsSWg3U2h3NWdjRFdiMS1ySEJYTUVEVnprVFhTTXBiZDMxQmlCRVJLZjd2UHRnY2QyNGxnLTV6UUpmRmJ4cVZkXzZkdm5yYnllRVF4MG5RVmFOcDQ5c3REdFc4TlFnbHU2bEZnYnIzWjVkTWozTXRiQW1IeS1scnlpQVRKZEd6eG5BakZDRm5UcFIzcmVPRVBKZEhmd0lkQnVuTXZDR3gzU1czdzJrWG9tWERFNDJvb3Yw?oc=5": {
+      "title": "Fachin recebe Durigan e Trabuco em meio à discussão sobre reajuste do Judiciário - Valor Econômico",
+      "summary": "O Ministro do STF, Edson Fachin, reuniu-se com o Ministro da Fazenda, Dario Durigan, e Luiz Carlos Trabuco. O encontro ocorreu em meio a discussões sobre o reajuste salarial de ministros e a trava de despesas, com o STF avaliando uma súmula vinculante para conter gastos públicos sem fonte de custeio, proposta que pode representar uma vitória para a equipe econômica.",
+      "source": "",
+      "added_at": "2026-12-10T15:24:48.537559-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPQ0JRNjB3Q29zb3J6aU45OWFwT1EySEpETUhOTGNIMWhqTExPYnZlSU5hT1hLZEJiVEJvS2ZnX3BiWmthODlITW14bXNKaGt1MGtuQXk0UUt2dkhrUmVacGFDbTNKOU9SSjhCemdLN0hKUEhRRHRzS05pbk5JR09hV3ZyV2tfRlZDZzA4NEoyOVpJUXpKZkJva3BGUDJhTE1Iak10Y09FUDZYTHdXeHh6cmdEel9kdFJCc2p6UUNWTlF1VnN1TGd6c1JVSnVwdFJadEktNWc0bkZ5QXJkcXg4YnlObGhJU25CMDdn0gHrAUFVX3lxTE9DQlE2MHdDb3NvcnppTjk5YXBPUTJISkRNSE5MY0gxaGpMTE9idmVJTmFPWEtkQmJUQm9LZmdfcGJaa2E4OUhNbXhtc0poa3Uwa25BeTRRS3Z2SGtSZVpwYUNtM0o5T1JKOEJ6Z0s3SEpQSFFEdHNLTmluTklHT2FXdnJXa19GVkNnMDg0SjI5WklRekpmQm9rcEZQMmFMTUhqTXRjT0VQNlhMd1d4eHpyZ0R6X2R0UkJzanpRQ1ZOUXVWc3VMZ3pzUlVKdXB0Ulp0SS01ZzRuRnlBcmRxeDhieU5saElTbkIwN2c?oc=5": {
+      "title": "LiveWire, divisão de motocicletas elétricas da Harley-Davidson, pede proteção contra falência - Valor Econômico",
+      "summary": "A LiveWire Group, divisão de motocicletas elétricas da Harley-Davidson, entrou com pedido de proteção contra falência nos EUA. A empresa, que nunca registrou lucro e possuía apenas US$ **39,9 milhões** em caixa em 30 de setembro, sofreu com a retirada de subsídios governamentais e políticas desfavoráveis. A **Harley-Davidson** está adquirindo ativos por US$ **25 milhões**.",
+      "source": "",
+      "added_at": "2026-12-10T15:24:48.537602-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdm5pT29CUm4zMk0xR25VOHVvcGMyTU1WamVfTWJhdUZCZzN6X1NLS0ZGLXVMZDhFRDhHdDFUYWFlS01OOEpNZk05cjF6UFk1OTdRSWxrdmU0ejRWTTFEVzFRbGlvRDBZMUxqMi0zWUhPSU1fMjJ6eHVkMEJTUUhyck03X00xOGVXV0VLVlRCRE1HX1E2VkdkUkpua29CT1duYzF2Q09hZS1yNF9pMUNMbTBmX04xVHVOSmRaODZJbFMzcTNrVGw5T2lwcTNyeGtIX3dxSm95Mmd3bU95TDZGb1Jn?oc=5": {
+      "title": "Polícia Civil apura colapso de torre de energia que matou seis trabalhadores no norte de Minas - Folha de S.Paulo",
+      "summary": "A Polícia Civil de Minas Gerais investiga o colapso de uma torre de energia em Bocaiuva, que resultou na morte de seis trabalhadores entre 28 e 39 anos. A obra, adquirida em leilão em 2022 pela **Axia Energia** (antiga Eletrobras) e executada pelo **Consórcio CCEE**, estava em fase de conexão de cabos. A **Axia Energia** determinou a paralisação de todas as obras.",
+      "source": "",
+      "added_at": "2026-12-10T15:24:48.537612-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRXIwNDdXeHMwelBXOHMwZUR3RlBxSU5UMzY1VmpsTXNXZ3pkaS1feUlMQ2p3V2h1ZkVHZGRHSlgzakhKMWVROG9pRDZqUXljTFFrc0hJaHJWOGU2bENnb2pXcDF5UU5PVk9hZmFESkR2bWFzXzlKdDQ2RHo3b3dwd0Zmb3AteUpXc1V6RHVWWnlCWG15cXc?oc=5": {
+      "title": "Queda nos preços ampliou vantagem do mercado livre de energia em novembro - MegaWhat",
+      "summary": "A queda nos preços futuros de energia ampliou a economia potencial no mercado livre em novembro, atingindo **14,1%** para energia incentivada e **8,2%** para convencional. A CCEE estabeleceu prazo até 14 de dezembro para vendedores declararem regime tributário, visando cálculo de redução de preços a partir de 2027. O Nordeste registrou recorde de carga de energia em 8 de dezembro, com **18.923 MW**.",
+      "source": "",
+      "added_at": "2026-12-10T15:24:48.537620-03:00"
     }
   }
 }
