@@ -1,14 +1,6 @@
 {
-  "last_updated": "2026-12-09T22:22:22.921925-03:00",
+  "last_updated": "2026-12-09T22:52:49.413366-03:00",
   "items": {
-    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWG1US2ZMZnQ3dUN6cmZ4Sl9nUUhqNFNRdnY1bDI5SHY3NktHNXRmcWZtaGNFQ0NjV3JwNjlCd2lLZF9NWUI4RUhKLVZraUhvUy05OXhKR1pkN2NwRGlaY3Z6d1FHSVg1dVd3dk0ydjdLMnc3OUQySkZPemVrdllXTk1kUkRvaGhwbTdLVFNDeEVKbVp3ME1CUjdBNzkwVkR6NTI2UGdQa0RhNmJHaG5faE9QRzZ6UkZ4TjRmUXNDY2cwQUxIeFlJVXpmYlUwUHZQ?oc=5": {
-      "title": "EUA preparam novo tarifaço contra o Brasil, com foco em aviões e açúcar - Estadão",
-      "summary": "Notícia no Seu Tempo Os principais assuntos do dia selecionados pela equipe de jornalismo do Estadão. 107.9 FMAo vivo Eldorado no Ar Programação musical da rádio dos melhores ouvintes 107.9 FMOferecimento:Próximo: Acompanhe também em: No podcast ‘Notícia No Seu Tempo’, confira em áudio as principais notícias da edição impressa do jornal ‘O Estado de S.Paulo’ desta quinta-feira (2611/2026): Os EUA…",
-      "source": "",
-      "added_at": "2026-11-25T22:37:11.082564-03:00",
-      "summary_source": "extractive",
-      "reresume_attempts": 3
-    },
     "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNb1ZiempmWUpTSlpPd01VVFE5OFdTTGI2RlFyUTNhUVptcG9uVEVFbkZxdWFVei1BeVZ3a0VyUmtGYUg0NXNadkh0Y2FBbHM3bmIyUnhINEE3ckZla3hjVmN1UVdsaFdxT1B0dFZ2XzIxVE1NWlNGbmNrMkVvR1hQaEtmMG8tNzVTUnpPYk9ZeXR1aWV2bXJJNzFHb0lSN3RCNjl1SldwTHlOWG51dnY5bmplT3ZWbUEtZTh0Z1ZtRWQ1VlJ2NFB6cjI5R0h0YkFZVGt2cEhKTQ?oc=5": {
       "title": "Produtos que podem ser atingidos por novas tarifas representam 7% das exportações aos EUA - Folha de S.Paulo",
       "summary": "Os novos itens de comércio que podem ser taxados pelos Estados Unidos representam 7% do total das exportações do Brasil para os americanos, de acordo com dados da Comex, a base de dados sobre comércio exterior do Mdic (Ministério do Desenvolvimento, Indústria, Comércio e Serviços). Aviões, que até agora tinham passado incólumes ao tarifaço dos Estados Unidos, e açúcar poderão ser taxados em uma…",
@@ -7575,7 +7567,7 @@
       "source": "",
       "added_at": "2026-12-09T19:49:46.588901-03:00",
       "error": "no_article",
-      "attempts": 6
+      "attempts": 7
     },
     "https://news.google.com/rss/articles/CBMifEFVX3lxTE1mQV94bWhFMXRmZ0JwVUdTY0ZydkxCUVU5dGhYVVdYelAxclF5ZDlTUVF4VjRxd05CWndJdXdvTmU3aXBYbmpVcVRDN2dIdjBTelFCcWowVFNaWXZvWlJ5YS0wUXU2aDh4Yl9OM0h2NFlUNVU4TkRkSmwtN3U?oc=5": {
       "title": "LEILÃO DE JÓIAS - Classificados Folha",
@@ -7589,7 +7581,7 @@
       "source": "",
       "added_at": "2026-12-09T20:50:32.305973-03:00",
       "error": "no_article",
-      "attempts": 4
+      "attempts": 5
     },
     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNWVkTEpNd0d2WmJPMUtfU3BzR0VVVXVYTW1JMnRiV0NuaTN2SklKQUFBRHFtTlpMcWFHVS12ZzgtUWxUSEh4U3NkQXRlWU9Yck85YTEwM2ZJdVdrNkQ4RDZqTWhOTmMtYmlGMXY5Z25JOFpXSHppTFdYZXVyZFVBWU5OcXZQZmwyRElwOEhRZkRmSWdLR2ZXSXd1aWoyMmNodkxwSnhEQU9yMkV6SXRzMlB5Q2RtYlVpQ1phYWJ6MFhiZG8?oc=5": {
       "title": "Incêndio em gasoduto de hidrogênio interdita parte do maior porto da Europa - Estadão",
@@ -7597,7 +7589,7 @@
       "source": "",
       "added_at": "2026-12-09T21:20:48.769740-03:00",
       "error": "no_article",
-      "attempts": 3
+      "attempts": 4
     },
     "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQmJEZjBfSWFjVVdUSVpmN3I1S1JvQUJFcmkzNEh6TUR0aFVuemZndC1iY0pzX1RBLXdVWV85Y3dKb1FRbllNY1dDczcyTHladm1HWEhHSHhuMWRlai0ydExNMG5haXhOSG5OX2FORGFMcy1CUFRvMU04ZnRhN2Uzb29rOGcxc3ZNR052V0x3MTdnSmd1MEc0ZWZQZW1qQm0xZEFRZUtQbnVybjFkRDhqS3ZuREFKRmZ1ZVRiOVplZ2pybGRJQ3J6dFh4aDIzZlBvcC1fclN4MjdBYjDSAeoBQVVfeXFMTkppenRBSENqNHRzazhxaTlrelRtN25XX3c3cHRlWHcyM29Fa1lwQ3Q4OUFVY2xHc2lrLVpHVG9sVVFnX05vZDNWajhPUWM2ZWpMcEQ1ZHFyRjlBYjN6V2o2cy1vMm1jci02VGU2NXYtN1JlMEtvZVpJY19jMTFVeUhXS0NCdVZSdXprUkZqc21GN1lDc2FPSDI5c29JbVpXY05ZeFNYMjlMcTV6eGhEbFBaV1Y5SG9ONUhRVzJ0MmJ4RzZLLWxLelk1VUV0RllCSXB3Sno0T2FFa2JzZ0k1ODFBYUJkRmExWktn?oc=5": {
       "title": "Governo antecipa contratos de térmicas para reforçar sistema elétrico diante do El Niño - Valor Econômico",
@@ -7616,6 +7608,20 @@
       "summary": "A **Aneel** abriu consulta pública para a revisão da **Light**, que inclui proposta da empresa para discutir perdas e inadimplência. O resultado preliminar da agência prevê uma redução média nas tarifas de **3,79%**.",
       "source": "",
       "added_at": "2026-12-09T22:22:22.911052-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOREJXR3MxN1NPUG04dU1iYTlwb3BrYTV5TFl3M1lRNVhhWkFFVHFvT3FDNktFSkJoekdOY2RWemRxOE1GdlJHM3JQWFFaTDN3c1Fha0ZRNVJsMnlDNlhubXpHaGROZ3BkYmt3b0VGT2pXdkJNaXBSbXZxckFTc200SXlzdVVCVkxTM1hxYUJZTzlyRUlWcUdtNko0Sk1nSFJLeXZqeDByVjk1RlFERkZuZnp4YUNLU2RWaUNF?oc=5": {
+      "title": "Justiça cobra que agência federal decida sobre votação do caso Enel em SP - Estadão",
+      "summary": null,
+      "source": "",
+      "added_at": "2026-12-09T22:52:38.619810-03:00",
+      "error": "no_article",
+      "attempts": 1
+    },
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSzExVkZKRjhnLV9nSFhvWmtfeURsanUzNWdjOVd1aDBVMlJtanNla2tyWVJGR3V2UDIxUFZJeXduQTMxbndoY0JQLXpfbHhlYWdEY09OU1VYMXhTS0duTU11Qm90Wm9Pbl9aN2JCRXdiY2xnRlhYYkxkNW1jSnZIcnAxUkZNUE4xZm1nUl94cVBCR18yQzZEenhod180cTdEZjR6U9IBqgFBVV95cUxNTklyYUh5UkJYbWxGR040T2NSUUR3akFEQXo0aVZ2RjNtdlJNWW5kSS1hQmZfOURod0tfeUFJMEZBRjloNGx5eExKS09MQnhCcjRnczRRYnVjOWVNRlJ3SnRFeDJaa051X19xc1lMQmxvaDhNck1EWjF6S083bkVMUlRYbG5DblVHbzdBMDhqOExVaVpXbE1SamR4ZFBZUENXVm1qWGdleFgwQQ?oc=5": {
+      "title": "Irã decreta paralisação nacional de atividades por um dia para lidar com gripe e crise energética - Estadão",
+      "summary": "O governo do Irã decretou um fechamento nacional de um dia para combater um surto de gripe e economizar combustível. A medida, anunciada pelo porta-voz do presidente, visa atenuar crises energéticas e de saúde, com **45%** dos pacientes com infecções respiratórias testando positivo para influenza. A paralisação ocorre em meio a sanções dos EUA e danos à infraestrutura energética, afetando a estatal **Tavanir**.",
+      "source": "",
+      "added_at": "2026-12-09T22:52:49.402241-03:00"
     }
   }
 }
