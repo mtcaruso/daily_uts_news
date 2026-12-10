@@ -3787,7 +3787,9 @@
       "partic_cp_001_2026": "12/02/2027",
       "partic_cp_048_2026": "25/01/2027",
       "partic_cp_049_2026": "25/01/2027",
-      "partic_cp_050_2026": "02/02/2027"
+      "partic_cp_050_2026": "02/02/2027",
+      "partic_cp_051_2026": "11/02/2027",
+      "partic_cp_052_2026": "28/01/2027"
     },
     "prazos_listagem": {
       "partic_ts_039_2026": "30/10/2026",
@@ -4094,7 +4096,10 @@
     "inlabs-24728505",
     "inlabs-24724357",
     "inlabs-24727222",
-    "inlabs-24728506"
+    "inlabs-24728506",
+    "inlabs-24734720",
+    "inlabs-24734721",
+    "inlabs-24734680"
   ],
   "sei_parado": "2026-12-09",
   "saude": {
@@ -4127,7 +4132,9 @@
     "partic_cp_001_2026": "obter subsídios para o aprimoramento da minuta de Resolução Normativa que versa sobre diretrizes gerais para elaboração da Análise de Custo-Benefício (ACB) e do plano de implantação da medição inteligente e sobre a adoção da fatura digital pelas unidades consumidoras que receberem a medição intelige",
     "partic_cp_048_2026": "obter subsídios sobre a proposta de alteração das Regras e Procedimentos de Comercialização para atendimento às disposições contratuais dos Leilões de Energia Existente \"A-1\", \"A-2\" e \"A-3\", de 2026",
     "partic_cp_049_2026": "obter subsídios para a proposta de alteração do Submódulo 9.4 dos Procedimentos de Regulação Tarifária - PRORET, destinada a regulamentar o inciso I do § 3º do art. 2º da Portaria Normativa GM/MME nº 87, de 30 de outubro de 2024, que trata do pagamento dos encargos de conexão pelos agentes autorizad",
-    "partic_cp_050_2026": "obter subsídios para a proposta de regulação do monitoramento do mercado de energia elétrica e discussão de medidas voltadas ao acompanhamento da dinâmica concorrencial, da estrutura de mercado e do aperfeiçoamento da fiscalização setorial"
+    "partic_cp_050_2026": "obter subsídios para a proposta de regulação do monitoramento do mercado de energia elétrica e discussão de medidas voltadas ao acompanhamento da dinâmica concorrencial, da estrutura de mercado e do aperfeiçoamento da fiscalização setorial",
+    "partic_cp_051_2026": "obter subsídios sobre a minuta de Resolução Normativa que contém a proposta de aprimoramento da metodologia e dos procedimentos de cálculo de perdas na distribuição elétrica previstos no Módulo 7 dos Procedimentos de Distribuição de Energia Elétrica no Sistema Elétrico Nacional - PRODIST, além de aj",
+    "partic_cp_052_2026": "Obter subsídios para aprimorar a proposta referente a Revisão Tarifária Periódica da Light Serviços de Eletricidade S.A., a vigorar a partir de 22 de março de 2027"
   },
   "sei_pauta": {
     "21/2026 - RPO|48500032821202567|Prorrogação do prazo de pedido de vista referente ao Recurso": "resultado",
@@ -4541,6 +4548,7 @@
     "2026-12-08 DO3": "fim",
     "2026-12-08 DO3E": "fim",
     "2026-12-09 DO3": "fim",
-    "2026-12-09 DO3E": "fim"
+    "2026-12-09 DO3E": "fim",
+    "2026-12-10 DO3": "fim"
   }
 }
