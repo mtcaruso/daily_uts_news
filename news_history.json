@@ -1,52 +1,6 @@
 {
-  "last_updated": "2026-12-10T18:23:28.782264-03:00",
+  "last_updated": "2026-12-10T18:54:01.851735-03:00",
   "items": {
-    "https://news.google.com/rss/articles/CBMixAFBVV95cUxQM2lmNVc5WHRUel9ldW5jNmEyZVV2Z0tVNlZhMUd6a1RyaXRtckNOb2NGM0RQVmFCel90Y1JCWllKTmltdkRQaTBPYk1KWjExRi1vSWZEeWVIelU0RWxZOXdpbkVobDZpdmFPa0RFRjJoRWJPMmJ0MW5pX2g3V0YxdnBpMGxfQWxpMXk5QUZicTY2Rl9UWk1qUXlsWGIzVjhlSW5hVi1pTGRjR1ZmM3dibjhNZlAtYUlrbVNOTFJORWNxVC1Y?oc=5": {
-      "title": "Falha da Microsoft expõe segredos de empresas de energia da Europa - Estadão",
-      "summary": null,
-      "source": "",
-      "added_at": "2026-11-26T18:42:34.930491-03:00",
-      "error": "no_article",
-      "attempts": 8
-    },
-    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9DRlhmWFc5dVVkU1NoODhzVUZ1cEpNWG8xQ2U2M2w0UjZybVRFVnY3Z1VKWk9rRnBveU9ZX1VZS3BxQnpnNnRWNmtEeklaMWFHSHQ4ZWxzWDZtY3U2?oc=5": {
-      "title": "Óleo e Gás - MegaWhat",
-      "summary": null,
-      "source": "",
-      "added_at": "2026-11-26T18:42:49.568637-03:00",
-      "error": "no_article",
-      "attempts": 8
-    },
-    "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQcTFJZWxITFl2Z2t6cS0zejN5VGZSdTdXVDhucjJiVHlOMXZ3cGt5X2lQUmJQMjQzUjdLUEgxTmdEODB6c1draVRMQ3FsWjhkdC1zTTVnMWt6bGRyRGpyN0JSUi1YemdfYnkxUjBVUnZGM2NXX1JXbDhPOWZvMURyLXkwV3BhM25hSUJmZlpDTXF4dXAtdzdVRkNja21UelZZaWFnV3RDTzFLZmZzMnYyRUhSMC1RNGJrWDdwdklHTG9OeHYzX3pkZ0Fhd3pwdmxTSVRaaFVwZ1BhWWl0REZsQUJBbnJoZ9IB9AFBVV95cUxNVVZ6c2xpVWFzakJ2Y2xzZWduQmhuWDN0a1BrV2t1N0hucE9iUmFXN29OaUM2WHZOTnF0eU9RNjF1QU1yZC1zVTNKaklfNDAwTFRFcFVTbzdHSTRQb1gyVUlyUUdSV01sUEtSWVZXcHhRUW1PWTViN0wyclVHMDctVnp5R0xpaWRLajJueTlvRmxYeWdrY3haU3JuM3ZJV2FpUnRBS2dIYTRvODYzczJDX093d2xYOU1vQkpDaFBaOGYyZjlQc2JQVVdxTWVzV1BtUnl4bmx6YXpYbF8tUzZlemhiYWRqVzc0WWpWOFdzYnlXeWdj?oc=5": {
-      "title": "Governo Lula deve consultar setores e buscar alternativas, após novas tarifas propostas pelos EUA - Valor Econômico",
-      "summary": "O **Governo Lula** está consultando setores e buscando alternativas após os **EUA** proporem uma tarifa adicional de **10%** sobre aviões brasileiros, com o objetivo de evitar retaliação americana e negociar acordos após a posse do novo Congresso americano.",
-      "source": "",
-      "added_at": "2026-11-26T18:42:51.205242-03:00"
-    },
-    "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZjJhVTFZVS1YTnd3QkdJaVVwbXgyWEJtUlJGeG9IMThQUGdNVkk3bmgxZ3FxNVlta2l5LVNraFhvOWdOcGxVc3FoQkhUM1JlcGQyWGk1Ym5tREhZTVJPR3NIUDV5TjQ0QlFUaFJUV09mOUd4UlBkZDlibldHRW1rQ0FqQ0ZsZ2R2M2UtZ3NRaDRnNW1GakJxdw?oc=5": {
-      "title": "Demanda de energia bateu recorde pelo terceiro dia consecutivo, diz ONS - Agência iNFRA",
-      "summary": "A demanda de energia elétrica no **Sistema Interligado Nacional (SIN)** atingiu um recorde pelo terceiro dia consecutivo em **2026**, alcançando **108.172 MW** em 25 de novembro, impulsionada pelas altas temperaturas, segundo o **ONS**.",
-      "source": "",
-      "added_at": "2026-11-26T18:42:51.205280-03:00"
-    },
-    "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSHhFZk9wNTRyZ3JJS0dJTFJGMzE1X3VkRXpEeEJDcFRJcmk5Nkh5RnNuRXlMeGRQTGRsVEFEWGtYNFZ0VDhUbDNXQVBXZG1fNmVjWXphTUJyODdoTXhfMUVtQS1QaDJTM01kRlRkNVBlS1ZadVExRmV2TXZZVFJDYjZUUzBGd0lTZE03TlFTckZZVkQxMTFBa3FabUdKSG4wUlJ3Z210V1cwbnpJSEZpVUs2SFlHRVg3UEV2Q0930gHDAUFVX3lxTE9CRjl6MUd2YWFRTU10ZXVFRkdMMTNRblRld1hOS2lYLWJ2dlczWDMwZ1h3Mm9aRF9kM1lSbTlZLS1tNml6NmhFNzd2Qkw3V2dSeTdaSGtrX1AzMjR5anhaem1HYjUyc255RURlZTJ2V20tMXpPeTZMZ1QydDNfTXVzM1licThnQTBEYXh3c21FWTUwN2FHdEZqOEtrd2VLZzZBMFZsTDhfdkd4VHFOamdCU1hlM0xnd3AyeUQ5SFZBc0JWbw?oc=5": {
-      "title": "Chuvas em São Paulo elevam atenção a geradores a óleo diesel - Estado de Minas",
-      "summary": "A previsão de chuvas acima da média em São Paulo devido ao **El Niño** eleva a atenção para geradores a óleo diesel, especialmente após apagões recentes que afetaram **2,1 milhões** de pessoas em outubro de **2024**, segundo o **Grupo Sol**.",
-      "source": "",
-      "added_at": "2026-11-26T18:42:51.205288-03:00"
-    },
-    "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMzdYQlZYU3JUT3BidS1GZEVEdG52WUZ5TS1Xb1Q1cDQ3NURBbUNodWdrel92Y0R3NEZ2Wkc2NDRYUlp1V0JrejhuZ25zcHhDcmF6bXhSMXNfcHE0Q1h2NXV2OUw4TEtyRkdRU0hKYjRDaHg3ZF8wVXkzZWZCZWhPQ1l6WDdaZXcyTUthb1VocElGSjQ4YjUzQmlGSTVuQnNLbl94V1RHejk4OURBS1JB?oc=5": {
-      "title": "Desligamento de linhas de transmissão apaga Manaus e Roraima - CanalEnergia",
-      "summary": "O desligamento de linhas de transmissão causou um apagão em **Manaus** e **Roraima**, interrompendo o fornecimento de **2.027 MW**, com as causas sendo investigadas pelo **ONS**.",
-      "source": "",
-      "added_at": "2026-11-26T18:42:51.205305-03:00"
-    },
-    "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdjR6STh1V2VVYloybzcyVlVSNFlLX2JWSmRhWS05d1pFQWVmWFU1RE5OanZFdkFwSy1naDR0SE9HMUhaZ2JhSTZITlpaRGswNzZWUHo5aUVjdnJvT2ZCaVVVMGFqWTJyQzVWeXhtdHNvRTRoeERTdV9wVzZDQTdyaVp2OTRXM2FxM1k2dklGZXlGanNqcktFZ0hZSy02SXBVaHpjNFNjUzMtVU5Odnk1WTBCLV9aYmM?oc=5": {
-      "title": "El Niño acende alerta para geração hidrelétrica, alerta Paulo Nobre - CanalEnergia",
-      "summary": "O fenômeno **El Niño** gera alerta para a geração hidrelétrica, pois tende a reduzir chuvas no Norte/Centro-Oeste e aumentar no Sul, destacando a importância da diversificação da matriz energética, segundo **Paulo Nobre**.",
-      "source": "",
-      "added_at": "2026-11-26T18:42:51.205311-03:00"
-    },
     "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNll4XzlsZnJMMXc3VmQ5UXdNbTN2aGhobVJiT090TEZSYWtkQ1FQUTlHN2R4d2xKYTd3RTlLaFhVRUdzVmJhb2Y2cXlEa3A5Zk1CNVNSTUxsMTkwZnk4WEpocGp4R1hYeF9mQXJnWG1hRkdRLVV1bXZxMmVwLWEyRWpUcDM1V3JwTE1sQ08yU1hPWHJfR014RHN4Y3h1czNzVGNTem8zaVRtSlVHNlJwSjVsRGpPY0t3ZjVFVUJHNnhOWUZ4Zy1yMTFLVnJydVpxN2h3ZFh4c1hFYm1p?oc=5": {
       "title": "Embraer está preparada para nova investida tarifária dos EUA? Na opinião deste banco, sim - Estadão",
       "summary": null,
@@ -7488,6 +7442,44 @@
       "summary": "A **Omterra** fechou um acordo de mais de **R$ 2,5 bilhões** com a **Arxen** (New Fortress Energy) para fornecer 1 GW em turbinas a gás para as térmicas Lins 2 e Novo Tempo Barcarena II. A entrega dos equipamentos para Lins 2 está prevista para o primeiro semestre de 2030, com operação em 2031, e para Novo Tempo Barcarena II para o início de 2029, com operação no mesmo ano.",
       "source": "",
       "added_at": "2026-12-10T18:23:28.772229-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSF96NTNsQzVtSVZxN2VUdXc3WmJ3dkstTWlERGdSVmpTWVZ0VmNnMDFuMlQ3NzdpMVc4eE9EcmdzWW4zXzdCd1p3NlVyZmVRamI4bVlMd1lnOHRVN0ZqbWw5cHR6TUVpSWc0WmIyRVBXelpERWNqcDdya2FFMVQ3N0JXeDhqRXJ3cEFMUE1xZnQ5SFNveXJUM25FMA?oc=5": {
+      "title": "QUANDO A VIDA URBANA VIRA MOTOR DA TRANSIÇÃO - CanalEnergia",
+      "summary": null,
+      "source": "",
+      "added_at": "2026-12-10T18:53:59.958975-03:00",
+      "error": "no_article",
+      "attempts": 1
+    },
+    "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbjNsbjNfR0ZldzVONTZXaTV6UTIzUWhwMXd4dXpLUXQ2RkhieVM2N210N2p3SjFGV2JhcTBlWFFHdENQVF9UQU5WWkgtZkF0T1lad2FWbUhKZE9xNjQ0VE1rWGdxY3oxQlY2Q3FiM2txQVJlZmZQZXg0NzYyYWQ0aXJWNmpjT29YckNmcjVNUG5fLTdWdDF5bFJBYktyMWpvQkt1ZFNsalZrakdWbGNEcDZ5bkZQTDRoM0NoOExGTFczN1ktY0RGM3lxQXBNWW1hekM5R1BFbm9Ob1REMk8zdVp0b9IB8gFBVV95cUxOeTZlX3Y1b1pRdGZpdXpYR1I5NFdJTVM1VjVPMnNpVm1RUkktWDNiTzVrQU02aFQ5MmJFM2w5aVRVeDNfemFwV1RwYWM2YlVpbVM2SFBoZ0cxTHBQY2xFOFU0ME1FOXp5UFcxUThFZG9vSkV6Sm5QMDdBRDJJVExHNTNENXhwa1l6SGFPOWxGZUJFTWtZZXF4Q3pUOC1IZDlJTTJkRXB3UFNhc2Z3aEhuSGFBbkRheE90RUwzY3dGazZZMVdlMGJ3S1I3ZjBOaUc4WDNRcGhWaXpOZlZzQ000QXBIaWhWUURld3pleG5tY3JmUQ?oc=5": {
+      "title": "Governo pede suspensão do leilão rodoviário da Rota Agro Central após questionamentos no Senado - Valor Econômico",
+      "summary": "O Ministério dos Transportes pediu a suspensão do leilão da Rota Agro Central, previsto para 17 de dezembro, devido a questionamentos do Senado e preocupações de investidores sobre riscos ambientais e de licenciamento. O leilão envolvia um trecho de 887,6 km e R$ 6,1 bilhões em investimentos.",
+      "source": "",
+      "added_at": "2026-12-10T18:54:01.841181-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTFNkc0NNMFBDb1hDNXdRcDAzUWtnSnNqZFhfUlUyZ3EwYUx2cF84R2M2Z0JoVDR2U3Nwd2lHSFUyT3kzQWVlc0cyUVlOdTVkaTdGc1NGVjB6MHpGb0p1TERIUFpIS1ozMFF3TWk3QWM4QUN4YlowTkU4bDZDNEZqWUhvYU9Mck9La0FiVFZvdWlLNzlVdFBTd211OFQwSTh3SDc0YUxpQ21ZVkFRLTdYbXVpNHZWSjhhZk5UTUxkYV9STlVEbjJQN2hobHNxMHM0bm91anhGUzVjTkhya29mbE56Rjgwd9IB5gFBVV95cUxPTFNkc0NNMFBDb1hDNXdRcDAzUWtnSnNqZFhfUlUyZ3EwYUx2cF84R2M2Z0JoVDR2U3Nwd2lHSFUyT3kzQWVlc0cyUVlOdTVkaTdGc1NGVjB6MHpGb0p1TERIUFpIS1ozMFF3TWk3QWM4QUN4YlowTkU4bDZDNEZqWUhvYU9Mck9La0FiVFZvdWlLNzlVdFBTd211OFQwSTh3SDc0YUxpQ21ZVkFRLTdYbXVpNHZWSjhhZk5UTUxkYV9STlVEbjJQN2hobHNxMHM0bm91anhGUzVjTkhya29mbE56Rjgwdw?oc=5": {
+      "title": "Leilão do aeroporto de Brasília não tem interessados e deve seguir com Inframérica - Valor Econômico",
+      "summary": "O leilão do aeroporto de Brasília não atraiu interessados além da atual operadora, **Inframérica**, que deve seguir com o controle. A **Zurich Airport** não apresentou proposta, citando falta de transparência em contratos e o aumento do investimento previsto para cerca de R$ 2 bilhões, que inclui dez terminais regionais deficitários.",
+      "source": "",
+      "added_at": "2026-12-10T18:54:01.841222-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxNWmhiaktzNk83TGJHdkt2b0ltLUxoc1ctMVNueVRsWFQ3Q1BXTFZ1aTBEMVU0NENoTUhoUHpqclFKTEFMcVQ0amZ4M0ZNUnVaRklwWFV2T09Xcy12ZUZWWVFZSTh0djZRNDdyMFZ4RVIxNURtSE9Ibms5NjBGb2RadUxyTXlTSTZPaVJvNExxTGFmVE5ZdXV4M0lnMjFhQQ?oc=5": {
+      "title": "A energia nuclear está voltando; as ações de urânio, não. Uma oportunidade? - Brazil Journal",
+      "summary": "Apesar da alta nos contratos de longo prazo de urânio, chegando a **US$ 98,50** em novembro, ações de produtoras como **Paladin** e **NexGen** caíram cerca de 20% em 2026. Analistas como Andrew Hines (Shaw and Partners) veem oportunidade de valorização superior a 100% nas ações, que estão desconectadas dos fundamentos do mercado.",
+      "source": "",
+      "added_at": "2026-12-10T18:54:01.841234-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeEVYWThrTmJmRmhqSG1BalpmR3BWWTJZT0Fvc3FtRnFBYm05Q2MtcUxhVVRDYmI2SUpldmhMZzRvTExiV3lpLTVENnVWYnU0VVF0eHp6bUwyN2J6TjBHT0VUZ0xQNVg1d0hHTm5CbFJGdWE0VDBWRGlwSHNITEZSZlRZTU5TQ28xeVdTV0gzdll0VDdWVTFKcXpZV1I0YXBuNmVoQWlXOUlpRG1Ldkg5ZA?oc=5": {
+      "title": "Fitch mantém rating da Enel Brasil após renovação da Enel Rio - CanalEnergia",
+      "summary": "A **Fitch** manteve o rating da **Enel Brasil** após a renovação da concessão da **Enel Rio** por 30 anos. A agência considera que a renovação reduz incertezas, mas uma melhora na classificação de crédito ainda depende de outras soluções.",
+      "source": "",
+      "added_at": "2026-12-10T18:54:01.841242-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxPdXlYa1lUZjItOHUzaGZKQjhISmVGZE53TDY0OC1EZlg2UlRRUjktTjZPc0VROE1RM2Q4UEd3cmxXc3FTSHZvX3B0YS1oQTRlYmplSkpaenZKNEtNMTZvLU1CTDROX2dlWms0QlRBYWtiRXIzN2FadXF6M0ptY2xiRDlLR2pTcTZBMXJ0dTB2WkVVLWdLOWVSN2VfV2RpQQ?oc=5": {
+      "title": "Liquidação do MCP movimenta R$ 1,94 bi em outubro - CanalEnergia",
+      "summary": "A liquidação do Mercado de Contratos de Energia (MCP) movimentou R$ 1,94 bilhão em outubro. Considerando os efeitos regulatórios de inadimplência, os agentes credores receberam aproximadamente 78,1% do valor devido.",
+      "source": "",
+      "added_at": "2026-12-10T18:54:01.841250-03:00"
     }
   }
 }
