@@ -1,12 +1,6 @@
 {
-  "last_updated": "2026-12-11T09:54:04.604645-03:00",
+  "last_updated": "2026-12-11T10:24:28.688087-03:00",
   "items": {
-    "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNeHZnSnFNQ1lmdkRXUklydUIwMElRbzZSeGsxWTZlVFFrX0VJbDZtR3RWNXJsLXhGc0xrTXpCbjBjMGs2V1RSOXRqbTZfWnpJYmhzUXdyN1hRZ0dTTm9wNi1ScVJFX1hpOUNOdlBKNlZheE5Jajl1cEcwaWYxRGJPXzBhOXdieGxMZngyTndDQTUzTDVPWWQ3Yml4WGpkYnZQd1Y4YWxGMlBMSE0yVktLMHZkbmdTTmtuejR3VHlNdzhja2drT213SUFWVjN0OWVKemdXS3JpSVlvUlZERWFxUWRsMEdhMjRkcFlZSzVHa2VrZmpXY1JIctIB-AFBVV95cUxNeHZnSnFNQ1lmdkRXUklydUIwMElRbzZSeGsxWTZlVFFrX0VJbDZtR3RWNXJsLXhGc0xrTXpCbjBjMGs2V1RSOXRqbTZfWnpJYmhzUXdyN1hRZ0dTTm9wNi1ScVJFX1hpOUNOdlBKNlZheE5Jajl1cEcwaWYxRGJPXzBhOXdieGxMZngyTndDQTUzTDVPWWQ3Yml4WGpkYnZQd1Y4YWxGMlBMSE0yVktLMHZkbmdTTmtuejR3VHlNdzhja2drT213SUFWVjN0OWVKemdXS3JpSVlvUlZERWFxUWRsMEdhMjRkcFlZSzVHa2VrZmpXY1JIcg?oc=5": {
-      "title": "Analistas veem impacto limitado de tarifa para Embraer; jatos executivos são a principal incerteza - Valor Econômico",
-      "summary": "Analistas preveem impacto limitado de tarifa de 10% dos EUA para a **Embraer**, com estimativas de redução no Ebitda entre **US$ 80 milhões** e **US$ 90 milhões**. A principal incerteza reside no tratamento de jatos executivos semiacabados, enquanto o segmento comercial deve ser menos afetado devido à falta de concorrência para o modelo E175.",
-      "source": "",
-      "added_at": "2026-11-27T10:03:46.914346-03:00"
-    },
     "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVTVuWU1jeWZKbG55aGVCbFdMeHluRGRIOFVDTEhoNVQ1bHY2ZjI3c2pNZ1M5cS1jYzhwR3RHbVAtM3hYRU5COFp4YThJMklBWU14aTR1LS0wbWZXYVJ6Z0lnMkxmYlJUMEFzcUhZYzhUVm9xejZSdWVYeUlseEs5dEZhd3pmSnhMaDFWSHdEd1M0NWcwYlJrc2pOQl9feWhjUkdCT3h0LWtuQmRQeVdlOFhhbDhuZw?oc=5": {
       "title": "Axia Energia aprova resgate de R$ 6 bilhões em ações preferenciais - CanalEnergia",
       "summary": null,
@@ -7353,7 +7347,7 @@
       "source": "",
       "added_at": "2026-12-11T09:23:43.536705-03:00",
       "error": "no_article",
-      "attempts": 2
+      "attempts": 3
     },
     "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOd05Wc0NvRzNkeElzc0d4RXliTGZLZU9URHREVTd1ZVVqY2xfeDVvczVLZ0pjeDY2MW5GOGVXclJGaTMxWGs0OGF1bDJQcHpmQ21YWlFYcVN5SEJjVFdoYW95UWpSNEllU1VFWGtqYkxyN0ZLOTZoajJfVXRmMGhpODdVNmhoUFA4N2xqbFVGenkyb3A4MDk2SFl5alNlMUo0d3dhWjM5X1dzamtKQjEyRWFlZ2lxWnJBeTRaUl81dEJvZFg4NERvbUhKT2h1UnRBRDBXYlkwRjVTekFQOGZMSVhUMFFVNzZtdEY0?oc=5": {
       "title": "Busca por eficiência leva à modernização de parques industriais | Transição energética - Valor Econômico",
@@ -7372,6 +7366,18 @@
       "summary": "O Congresso Nacional debate a **privatização da partilha** de petróleo e gás, a **contratação obrigatória de térmicas** e a **formulação de combustíveis**. A **MP 1.300** precisa ser aprovada até **17 de setembro** para não caducar, impactando os setores de energia elétrica e petróleo e gás.",
       "source": "",
       "added_at": "2026-12-11T09:54:04.591915-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNV2txemlSMmYxNG50cjUxdFlGNVNfM1gzd2VXRlNFSWh2bFRJX2hBN0dpdkJ4eFQwRzVtbER2N1FCYk9EM2UyN2g0bkkxZDBYdDNPLWFIM2RKNmtyRHYyam11YjFTbzNsbzRZV3RrYmJUa1dHMzRZcVdKdG5JSFpfUzB3TGVPaTJZWldFRE1zZk9qMmw0TWFnUURRU21nQVdITGpMWDQyb0swRDZXT1VLbGNvbE5OVExv0gHHAUFVX3lxTFBTdDJHc3JFMnZjbHdsSVZpcll4bkZHR0lPWlBkTGw2X0Z6Y1dTbVhkM3V4M29qMi1ZSzB3VlBRQURsS3hIWTRtaDFHX0JXTW5NaVBqeVBXbWFTdkNxUkZyWjFGV3dOVXlYTFJmZFQxTDVsU0RaOG5oYmJ6UEJ6SGVxZTV2dldwWmFfN0owSE5PYzZVa2otNjd2WWhKd2hXRG5WTEdDenptWnVITmxvOHRyRnlxT0lGQS1VN2JwS3gtNDNSZXZWMFE?oc=5": {
+      "title": "Governo federal leiloa a concessão da rodovia Rota do Pequi - Valor Econômico",
+      "summary": "O **governo federal** leiloou a concessão da rodovia Rota do Pequi, com **R$ 4,3 bilhões** em obras previstas para 28 anos. Três grupos participam da disputa pelo trecho de 212 km entre Brasília e Hidrolândia, com critério de maior desconto na tarifa de pedágio.",
+      "source": "",
+      "added_at": "2026-12-11T10:24:28.676923-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVFppek1CVjR0ZG9TZG5iblBabFNRLThJd1VJdDYwMFJha3NpeGlMRzZKbUs2VUVMTVJDdVZ2WFd0UjlkY0tfVDc0YUY2d1RUaFB6V2QyYVl3OURMZmI0VkdzaF9OLTcxMWlMMGtpNWlOamV1QjhQeEhXaHJjeGVIZV95SnZ3Q1ZJUHJXUmVKUWFIME00OHZJ?oc=5": {
+      "title": "Projeto com ‘minirreforma’ do setor de energia avança no Senado - Agência iNFRA",
+      "summary": "O **Senado** debate o PL 5.017/2019, uma \"minirreforma\" do setor elétrico que prevê a contratação de **4,9 GW** de pequenas hidrelétricas e mudanças nos contratos de termelétricas do Norte. A **Abrace** estima um custo acumulado de até **R$ 1,5 trilhão** para os consumidores com o projeto.",
+      "source": "",
+      "added_at": "2026-12-11T10:24:28.676973-03:00"
     }
   }
 }
