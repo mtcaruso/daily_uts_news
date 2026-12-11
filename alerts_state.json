@@ -4133,6 +4133,10 @@
       "desde": "2026-11-13T14:39:19+00:00",
       "erro": "acórdãos do TCU: Expecting value: line 1 column 1 (char 0)",
       "avisado": "2026-12-11"
+    },
+    "MME · consultas públicas": {
+      "desde": "2026-12-11T13:59:27+00:00",
+      "erro": "API do MME: HTTPSConnectionPool(host='consultas-publicas.mme.gov.br', port=443): Max retries exceeded with url: /consulta-publica/v1/public/listagem-sem-filtros?pageNumber=0&pageSize=40&sortBy=id&sort"
     }
   },
   "aneel_objetos": {
