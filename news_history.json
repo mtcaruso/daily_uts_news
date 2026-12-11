@@ -1,24 +1,6 @@
 {
-  "last_updated": "2026-12-10T20:55:37.901822-03:00",
+  "last_updated": "2026-12-10T21:26:03.723709-03:00",
   "items": {
-    "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOXF2NmhuMm5FbWEwWG94Z19DNktZQVdJNTJNUEN3M1gtS0o5VUQ1MWhjY2lPdVFVR2x0NG9WbkM0VkZuaXZVVGNoc21yWGFxaEQyTVpnbXlGZXhRdGlabkFaQy1wMWZuUlBzRl9SbXZlVENmYUFTaTRDOWxhMDFUb1N5Vzctc3dvQ05BRWtacjNXN2tzazV30gGcAUFVX3lxTE5UN2ZlLV9LTE4tV0pwekxsbGRxZ2FDckRzUDhkX212MDJscGRpTTBnR3BXbEZ1VHdQRTFvYW1MUzVHMFk5ZE56WGlxT3pjaEx0X3pqUDd4a0pwVHZPSDNzRUJCRmlLU3lhWENNdENFY3EyVXlNaEtlMEdCOFpOdEczRkw5T3VrNHdJQVJPN2dEVWdkWUFmWS11enlvOA?oc=5": {
-      "title": "Apagão atinge Manaus e Roraima após desligamento de linhas de transmissão - Estadão",
-      "summary": "Um apagão afetou Manaus, Roraima e municípios do Pará em **26 de outubro** após o desligamento de duas linhas de transmissão, interrompendo **2.323 megawatts (MW)** de carga. O **Operador Nacional do Sistema Elétrico (ONS)** iniciou o restabelecimento horas depois, com o **Ministério de Minas e Energia (MME)** e a **Aneel** acompanhando a apuração das causas.",
-      "source": "",
-      "added_at": "2026-11-26T21:11:19.576442-03:00"
-    },
-    "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMTZ5eEFEWEp0cUNiTUlNM2pnaEpCSkQyeUlHMHYxNkhVdmZYbEdrd1JSeDZjYlZ2enJVTG9mdWczdHljclRaa0VXektVQks2TjF4cHJsemR4Q3N3QzVXQmhHZjN5c2RiVnE2VGNwWU5LaDRuNGppTHRmcVNkWGkxN1hMaXRuQXZKUlJoVTVjSTBXUURu?oc=5": {
-      "title": "Entidades questionam uso de emendas para bancar tarifa zero - Agência iNFRA",
-      "summary": "Entidades como **NTU** e **ANTP** questionam o uso de emendas parlamentares para financiar a proposta de tarifa zero no transporte público aos fins de semana, argumentando que a fonte de recursos não é permanente. A **Aliança pelo Transporte Público Coletivo** foi lançada para unificar o setor e defender políticas nacionais de financiamento.",
-      "source": "",
-      "added_at": "2026-11-26T21:11:19.576485-03:00"
-    },
-    "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBOQ1ZVOXZvTHpNaXdFMWpHVVBjZlFPak10OEZ3c1NMNnJwd05wVkgybkVqZUtvekk0cWdidDQxdlJ3MUdyR2VTN2U0WFo3RzNxRWpkTm44R1BLWFhHUzFySkJaWmE?oc=5": {
-      "title": "Arquivos demanda por energia - Agência iNFRA",
-      "summary": "A demanda por energia elétrica no **Sistema Interligado Nacional (SIN)** atingiu um novo recorde em **25 de outubro**, marcando o terceiro dia consecutivo de picos inéditos de carga em **2026**, segundo o **ONS**.",
-      "source": "",
-      "added_at": "2026-11-26T21:11:19.576497-03:00"
-    },
     "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNWEdhWGxSUlF2VVlqMEdrMWE1VS1iQlNEQmpCeERLQ1lGcmJBVHZIUjFRQVBTcW9OLUZxY05GZ0VvN1JmN2JEamtjbHBBZGR0eWhTa3pTSGtoTjlJQ2ZtYm51YmpNdFNIRlBtMVViZkxHZFk0VGZmZ2QwZFdQWWdoQjdnaXJiUkNLQVF1Ry1qNjBRTy1JN1J0YXUzek1VM0VNT3ZSTlpjeHVJOXlqaWhEMmpVY2lKOXYtVnowaUhrX0VPS3BLQ1NnTWtsNmtGbkJaYTRlcUVaMkZVOHRZWk9LaUtWSUNrTzVXdFE?oc=5": {
       "title": "Transmissoras se afastam de leilão de baterias por compartilhamento de receita com consumidor - Estadão",
       "summary": null,
@@ -6139,7 +6121,7 @@
       "source": "",
       "added_at": "2026-12-09T07:47:22.450475-03:00",
       "error": "no_article",
-      "attempts": 7
+      "attempts": 8
     },
     "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNYVVSWnBQTGNPMXo3b0J1cnFfTkNoVEZybXZQbHJjU2RpeVptbzNVZWVxODlGWnJOd2RjdW9mdFpXN2pjTHJud3R5dmFmNWVna1JKeV84TzBSMTBiX2QwQ2VpN0FrbnUyNXlzbGR0d0U0U3pTN1A3eVdOalh1dllSY25iWjVSd2U5RnRVbUkwNXczVml6SDJYaGFyWmNvM203X1J6SzNMb04wSGpkTXpXNjNIMGdnd2NURTRFWWFSRC1kSUV4QXBZc3g3blU1aXVkd2RvMy1tT05jMWw2ZlY4TDdBSklYTDIzb2RILXAxZnpCWE9PWnfSAfYBQVVfeXFMTWFVUlpwUExjTzF6N29CdXJxX05DaFRGcm12UGxyY1NkaXlabW8zVWVlcTg5RlpyTndkY3VvZnRaVzdqY0xybnd0eXZhZjVlZ2tSSnlfOE8wUjEwYl9kMENlaTdBa251MjV5c2xkdHdFNFN6UzdQN3lXTmpYdXZZUmNuYlo1UndlOUZ0VW1JMDV3M1ZpekgyWGhhclpjbzNtN19SekszTG9OMEhqZE16VzYzSDBnZ3djVEU0RVlhUkQtZElFeEFwWXN4N25VNWl1ZHdkbzMtbU9OYzFsNmZWOEw3QUpJWEwyM29kSC1wMWZ6QlhPT1p3?oc=5": {
       "title": "Enel Rio diz que renovação do contrato de concessão reconhece cumprimento de requisitos legais - Valor Econômico",
@@ -7293,7 +7275,7 @@
       "source": "",
       "added_at": "2026-12-10T17:52:38.830713-03:00",
       "error": "no_article",
-      "attempts": 1
+      "attempts": 2
     },
     "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZnRLZmV0cFotX2VNdzN4MUpjVllCa0hMNTBZWTFISEpJOEx3NnM2RVJ0MFlONUpmdldfLVRjU09UTHhVdWt6T3BIU2FDMDhPWGd4RkhtblJOZnY2TU83TWZOUTEtdllCTk9ocFlQRzM0SkxldHNtbXA0WjlleVhhMHo4cUxEVlBxQjhkSTFlbTJQYldTQzZiTXhnT0ZETFlmTFlnU2VKdXBtdUZscGdOS0gwWHBCbWZJODRCTWp1T19ENXFKRmtYWWFZTkVvV3Q0Wkh4ZjVBQUZaNnhCOUtZODBpeFQxTTFT0gHuAUFVX3lxTE9sTjlIX2wtcHpmQ2E3c0RTeWwxWmhXU1Ficzg2R0RtUDJqRk1ab1lXZHM1clE2YkFZVldyYzFxV2hHYnVZVjg4TGtuR2k4YTRrWGZDVkZoLW9ldjh1MjV2RzNEUzFwSnlPejZfZ2UyQlJlRGJuNUJ4TC0xWE1VUDVZNEx2VU1xdHZqMTd4ZlpUUG92SVlDUFhCQW1RMVNBODFnRkRUWTlObE9uam1YdmhwMHZ0cmtPTC1kWFAxZmw4NEZhZTR2N3R4WlpXQkg3eVh5emUzUnFfS19JUUVzcXg0MGhMVlplZnhLemJiWlE?oc=5": {
       "title": "SLB e Petrobras levam o controle elétrico de reservatórios ao maior campo offshore do Brasil - Estado de Minas",
@@ -7349,7 +7331,7 @@
       "source": "",
       "added_at": "2026-12-10T18:53:59.958975-03:00",
       "error": "no_article",
-      "attempts": 3
+      "attempts": 4
     },
     "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbjNsbjNfR0ZldzVONTZXaTV6UTIzUWhwMXd4dXpLUXQ2RkhieVM2N210N2p3SjFGV2JhcTBlWFFHdENQVF9UQU5WWkgtZkF0T1lad2FWbUhKZE9xNjQ0VE1rWGdxY3oxQlY2Q3FiM2txQVJlZmZQZXg0NzYyYWQ0aXJWNmpjT29YckNmcjVNUG5fLTdWdDF5bFJBYktyMWpvQkt1ZFNsalZrakdWbGNEcDZ5bkZQTDRoM0NoOExGTFczN1ktY0RGM3lxQXBNWW1hekM5R1BFbm9Ob1REMk8zdVp0b9IB8gFBVV95cUxOeTZlX3Y1b1pRdGZpdXpYR1I5NFdJTVM1VjVPMnNpVm1RUkktWDNiTzVrQU02aFQ5MmJFM2w5aVRVeDNfemFwV1RwYWM2YlVpbVM2SFBoZ0cxTHBQY2xFOFU0ME1FOXp5UFcxUThFZG9vSkV6Sm5QMDdBRDJJVExHNTNENXhwa1l6SGFPOWxGZUJFTWtZZXF4Q3pUOC1IZDlJTTJkRXB3UFNhc2Z3aEhuSGFBbkRheE90RUwzY3dGazZZMVdlMGJ3S1I3ZjBOaUc4WDNRcGhWaXpOZlZzQ000QXBIaWhWUURld3pleG5tY3JmUQ?oc=5": {
       "title": "Governo pede suspensão do leilão rodoviário da Rota Agro Central após questionamentos no Senado - Valor Econômico",
@@ -7425,7 +7407,7 @@
       "source": "",
       "added_at": "2026-12-10T20:55:31.114462-03:00",
       "error": "no_article",
-      "attempts": 1
+      "attempts": 2
     }
   }
 }
