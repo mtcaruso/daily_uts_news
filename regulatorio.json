@@ -1,28 +1,26 @@
 {
- "gerado_em": "2026-12-11T10:20:43-03:00",
+ "gerado_em": "2026-12-11T10:35:35-03:00",
  "fontes": {
   "ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-11T10:20:43-03:00",
+   "lido_em": "2026-12-11T10:35:35-03:00",
    "listagem_pc": "2026-12-11T05:27:41.094171-03:00"
   },
   "MME": {
    "ok": true,
-   "lido_em": "2026-12-11T10:20:43-03:00"
+   "lido_em": "2026-12-11T10:35:35-03:00"
   },
   "ARSESP": {
    "ok": true,
-   "lido_em": "2026-12-11T10:20:43-03:00"
+   "lido_em": "2026-12-11T10:35:35-03:00"
   },
   "ARSAE": {
    "ok": true,
-   "lido_em": "2026-12-11T10:20:43-03:00"
+   "lido_em": "2026-12-11T10:35:35-03:00"
   },
   "Pauta ANEEL": {
-   "ok": false,
-   "erro": "HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /api/3/action/datastore_search?resource_id=43386a8b-4781-44ec-a082-fa7fdfe33186&limit=400&sort=DatReunia",
-   "lido_em": "2026-12-11T09:50:13-03:00",
-   "desde": "2026-12-11T10:20:43-03:00"
+   "ok": true,
+   "lido_em": "2026-12-11T10:35:35-03:00"
   },
   "SEI": {
    "ok": false,
@@ -31,7 +29,7 @@
   },
   "Projetos MME": {
    "ok": true,
-   "lido_em": "2026-12-11T10:20:43-03:00"
+   "lido_em": "2026-12-11T10:35:35-03:00"
   },
   "TCU": {
    "ok": true,
@@ -1303,10 +1301,10 @@
      "data": "2026-12-08",
      "reuniao": "25/2026 - RPO",
      "assunto": "Recurso Administrativo interposto pela TermoG SPE Ltda. contra o Despacho nº 1.944/2026, emitido pela Comissão Permanente de Leilões – CPL, que determinou sua inabilitação no Leilão nº 2/2026-ANEEL, denominado “Leilão de Reserva de Capacidade na Forma de Potência – LRCAP de 2026 – UTEs a Gás Natural, Carvão Mineral e UHEs”.",
-     "resultado": "",
+     "resultado": "Retirado da Pauta",
      "ato": "",
      "relator": "Fernando Luiz Mosna Ferreira da Silva",
-     "decisao": "#######(VOTO-VISTA do Diretor Willamy Moreira Frota na 24º RPO, 08 de dezembro de 2026) O Diretor Willamy Moreira Frota votou no sentido de: (i) conhecer do Recurso Administrativo interposto pela TermoG SPE Ltda. contra o Despacho nº 1.944/2026, emitido pela Comissão Permanente de Leilões – CPL, que determinou sua inabilitação no Leilão nº 2/2026-ANEEL, denominado “Leilão de Reserva de Capacidade…"
+     "decisao": "O processo foi retirado da pauta."
     },
     {
      "data": "2026-11-17",
@@ -2005,6 +2003,15 @@
    ],
    "pauta": [
     {
+     "data": "2026-12-16",
+     "reuniao": "1/2026 - RPC",
+     "assunto": "Retificação da Resolução Normativa nº 1.071/2023 e do Módulo 5 das Regras dos Serviços de Transmissão de Energia Elétrica.",
+     "resultado": "",
+     "ato": "",
+     "relator": "Gentil Nogueira de Sa Junior",
+     "decisao": ""
+    },
+    {
      "data": "2026-06-02",
      "reuniao": "11/2026 - RPO",
      "assunto": "Resultado da Consulta Pública nº 39/2023, instituída com vistas a colher subsídios e informações adicionais para o aprimoramento da regulação para o armazenamento de energia elétrica.",
@@ -2084,15 +2091,6 @@
      "ato": "",
      "relator": "Daniel Cardoso Danna",
      "decisao": "O Diretor Fernando Luiz Mosna Ferreira da Silva pediu vista deste processo. O Diretor-Relator, Daniel Cardoso Danna, acompanhado pelo Diretor Ivo Sechi Nazareno, votou no sentido de aprovar a regulamentação para o Armazenamento de Energia Elétrica, nos termos do voto do Diretor-Relator. O Diretor-Geral, Sandoval de Araújo Feitosa Neto, consignou seu voto antecipadamente, no sentido de também acom…"
-    },
-    {
-     "data": "2024-12-10",
-     "reuniao": "46/2024 - RPO",
-     "assunto": "Resultado da Primeira Fase da Consulta Pública nº 39/2023 e proposta de abertura de Segunda Fase da Consulta Pública com vistas a colher subsídios e informações adicionais para o aprimoramento da regulamentação para o armazenamento de energia elétrica, incluindo usinas reversíveis.",
-     "resultado": "Parcialmente Deliberado",
-     "ato": "Segunda Fase da Consulta Pública 39",
-     "relator": "Ricardo Lavorato Tili",
-     "decisao": "A Diretoria, por unanimidade, decidiu: (i) instaurar Segunda Fase da Consulta Pública nº 39/2023, pelo prazo de 50 (cinquenta) dias, no período entre 12 de dezembro de 2024 a 30 de janeiro de 2025, com vistas a colher contribuições para a minuta de Resolução Normativa para a regulação do Armazenamento de Energia Elétrica, incluindo Usinas Hidrelétricas Reversíveis- e (ii) determinar que a Superin…"
     }
    ],
    "n_documentos": 150,
@@ -2733,10 +2731,10 @@
      "data": "2026-12-08",
      "reuniao": "25/2026 - RPO",
      "assunto": "Proposta de abertura de Consulta Pública com vistas a colher subsídios e informações adicionais para o aprimoramento da metodologia e dos procedimentos de cálculo de perdas na distribuição elétrica previstos no Módulo 7, além de ajustes correlatos nos Módulos 2, 6 e 10, todos dos Procedimentos de Distribuição de Energia Elétrica no Sistema Elétrico Nacional – PRODIST.",
-     "resultado": "",
-     "ato": "",
+     "resultado": "Parcialmente Deliberado",
+     "ato": "Aviso de consulta Pública 51",
      "relator": "Ludimila Lima da Silva",
-     "decisao": ""
+     "decisao": "A Diretoria, por unanimidade, decidiu instaurar Consulta Pública, na modalidade intercâmbio documental, no período de 10 de dezembro de 2026 a 11 de fevereiro de 2027, com vistas a colher subsídios e informações adicionais para a minuta de Resolução Normativa que contém a proposta de aprimoramento da metodologia e dos procedimentos de cálculo de perdas na distribuição elétrica previstos no Módulo…"
     }
    ],
    "n_documentos": 10,
@@ -3145,6 +3143,19 @@
  "pauta_aberturas": [],
  "eventos": [
   {
+   "uid": "1ac0b4b3d709",
+   "dia": "2026-12-11",
+   "hora": "10:35",
+   "orgao": "SEI",
+   "tipo": "pauta",
+   "titulo": "Armazenamento de Energia (regulação SRG — base das CPs 39/2023 e 2/2025) na pauta de 16/12",
+   "detalhe": "1/2026 - RPC de 16/12 · relator(a): Gentil Nogueira de Sa Junior · Retificação da Resolução Normativa nº 1.071/2023 e do Módulo 5 das Regras dos Serviços de Transmissão de Energia Elétrica.",
+   "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?z3-naSmpl6_63qczD0vsEegOjw-LCorm020SWqclP62HKAZ52m_NOA3XovV2mCyVF59RvlCdEV6BmAE9PzKZ4qCnRIGB4NqjaOt7Lc-WVtAaTTMdlrs4ML5ibbixneIs",
+   "ref": "sei:armazenamento-904885-2020",
+   "detectado": true,
+   "visto_em": "2026-12-11T10:35:35-03:00"
+  },
+  {
    "uid": "d4039657de12",
    "dia": "2026-12-11",
    "hora": "04:39",
@@ -3247,6 +3258,30 @@
    "ref": "aneel-cp-001-2026",
    "detectado": true,
    "visto_em": "2026-12-09T02:47:21-03:00"
+  },
+  {
+   "uid": "e920b15e078b",
+   "dia": "2026-12-08",
+   "hora": null,
+   "orgao": "SEI",
+   "tipo": "resultado",
+   "titulo": "Leilão LRCAP 2025 (geração reserva de capacidade): Retirado da Pauta",
+   "detalhe": "25/2026 - RPO de 08/12 · O processo foi retirado da pauta.",
+   "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?wt7h6hFBI_9S3DJjGLl0dpQiiSEQL4RcICP821UP_Zu3te9Mz8pMgdSFPXZPRHsDc8jMQ17erGYJfOcrc-boqx36eC8gk5R8M9ege_5_uteiv5bhHCUJRjHAMcTv0Bn_",
+   "ref": "sei:lrcap-2025",
+   "visto_em": "2026-12-11T10:35:35-03:00"
+  },
+  {
+   "uid": "c59569f4c5fa",
+   "dia": "2026-12-08",
+   "hora": null,
+   "orgao": "SEI",
+   "tipo": "resultado",
+   "titulo": "Perdas na distribuição: regulação (NT 189/2026 STD): Parcialmente Deliberado",
+   "detalhe": "25/2026 - RPO de 08/12 · Aviso de consulta Pública 51 · A Diretoria, por unanimidade, decidiu instaurar Consulta Pública, na modalidade intercâmbio documental, no período de 10 de dezembro de 2026 a 11 de fevereiro de 2027, com vistas a colher subsídios e informações adicionais para a minuta de Resolução Normativa que contém a proposta de aprimoramento da metodologia e dos procedimentos de cálculo de perdas na distribuição elétrica previstos no Módulo…",
+   "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?0TxMIY7suxqYeS0_-bnQRzBgPmJAHdOAenqaRd0Bw6N_JHI13VRarriyPP9VduBLW_dPwMCTHY8Ir2IGWKTLaN6NHXuybNjmzn1mz8xjJSyHR82t8tMUza3olNQUCsE9",
+   "ref": "sei:sei_f5531bb8f1",
+   "visto_em": "2026-12-11T10:35:35-03:00"
   },
   {
    "uid": "8f3fcac551b5",
