@@ -1,26 +1,26 @@
 {
- "gerado_em": "2026-12-11T03:39:34-03:00",
+ "gerado_em": "2026-12-11T04:39:47-03:00",
  "fontes": {
   "ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-11T03:39:34-03:00",
+   "lido_em": "2026-12-11T04:39:47-03:00",
    "listagem_pc": "2026-12-10T13:45:27.414610-03:00"
   },
   "MME": {
    "ok": true,
-   "lido_em": "2026-12-11T03:39:34-03:00"
+   "lido_em": "2026-12-11T04:39:47-03:00"
   },
   "ARSESP": {
    "ok": true,
-   "lido_em": "2026-12-11T03:39:34-03:00"
+   "lido_em": "2026-12-11T04:39:47-03:00"
   },
   "ARSAE": {
    "ok": true,
-   "lido_em": "2026-12-11T03:39:34-03:00"
+   "lido_em": "2026-12-11T04:39:47-03:00"
   },
   "Pauta ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-11T03:39:34-03:00"
+   "lido_em": "2026-12-11T04:39:47-03:00"
   },
   "SEI": {
    "ok": false,
@@ -29,7 +29,7 @@
   },
   "Projetos MME": {
    "ok": true,
-   "lido_em": "2026-12-11T03:39:34-03:00"
+   "lido_em": "2026-12-11T04:39:47-03:00"
   },
   "TCU": {
    "ok": true,
@@ -806,6 +806,21 @@
    "sigla": "CP",
    "numero": "049/2026",
    "tema": "Proposta de alteração do Submódulo 9.4 dos Procedimentos de Regulação Tarifária - PRORET, destinada a regulamentar o inciso I do § 3º do art. 2º da Portaria Normativa GM/MME nº 87, de 30 de outubro de 2024, que trata do pagamento dos encargos de conexão pelos agentes autorizad",
+   "inicio": null,
+   "fim": "2027-01-25",
+   "situacao": "aberta",
+   "setor": "energia",
+   "link": "https://antigo.aneel.gov.br/consultas-publicas",
+   "docs": [],
+   "fonte": "DOU"
+  },
+  {
+   "id": "aneel-cp-053-2026",
+   "orgao": "ANEEL",
+   "tipo": "Consulta Pública",
+   "sigla": "CP",
+   "numero": "053/2026",
+   "tema": "Proposta de alteração do art. 57-A da Resolução Normativa nº 875, de 2020",
    "inicio": null,
    "fim": "2027-01-25",
    "situacao": "aberta",
@@ -3127,6 +3142,19 @@
  ],
  "pauta_aberturas": [],
  "eventos": [
+  {
+   "uid": "d4039657de12",
+   "dia": "2026-12-11",
+   "hora": "04:39",
+   "orgao": "ANEEL",
+   "tipo": "aberta",
+   "titulo": "CP 053/2026 aberta",
+   "detalhe": "Proposta de alteração do art. 57-A da Resolução Normativa nº 875, de 2020 · contribuições até 25/01",
+   "link": "https://antigo.aneel.gov.br/consultas-publicas",
+   "ref": "aneel-cp-053-2026",
+   "detectado": true,
+   "visto_em": "2026-12-11T04:39:47-03:00"
+  },
   {
    "uid": "a962e7c32601",
    "dia": "2026-12-10",
