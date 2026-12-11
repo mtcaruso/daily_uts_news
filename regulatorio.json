@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-11T13:01:17-03:00",
+ "gerado_em": "2026-12-11T14:01:22-03:00",
  "fontes": {
   "ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-11T13:01:17-03:00",
+   "lido_em": "2026-12-11T14:01:22-03:00",
    "listagem_pc": "2026-12-11T05:27:41.094171-03:00"
   },
   "MME": {
@@ -14,15 +14,17 @@
   },
   "ARSESP": {
    "ok": true,
-   "lido_em": "2026-12-11T13:01:17-03:00"
+   "lido_em": "2026-12-11T14:01:22-03:00"
   },
   "ARSAE": {
    "ok": true,
-   "lido_em": "2026-12-11T13:01:17-03:00"
+   "lido_em": "2026-12-11T14:01:22-03:00"
   },
   "Pauta ANEEL": {
-   "ok": true,
-   "lido_em": "2026-12-11T13:01:17-03:00"
+   "ok": false,
+   "erro": "HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /api/3/action/datastore_search?resource_id=43386a8b-4781-44ec-a082-fa7fdfe33186&limit=400&sort=DatReunia",
+   "lido_em": "2026-12-11T13:01:17-03:00",
+   "desde": "2026-12-11T14:01:22-03:00"
   },
   "SEI": {
    "ok": false,
@@ -976,76 +978,6 @@
    "link": "https://antigo.aneel.gov.br/consultas-publicas",
    "docs": [],
    "fonte": "listagem"
-  },
-  {
-   "id": "arsae-cp-72",
-   "orgao": "ARSAE",
-   "tipo": "Consulta e Audiência Pública",
-   "sigla": "CP",
-   "numero": "72/2026",
-   "ano": 2026,
-   "tema": "Metodologia da 8ª Revisão Tarifária Periódica da Copanor",
-   "inicio": null,
-   "fim": null,
-   "situacao": "em andamento",
-   "setor": "saneamento",
-   "link": "https://www.arsae.mg.gov.br/consultas-publicas-2026/#CP72",
-   "docs": [
-    {
-     "k": "arsae8403b77d7d",
-     "t": "Aviso da CP",
-     "u": "https://www.arsae.mg.gov.br/wp-content/uploads/2026/08/SEI_146086720_Aviso_78.pdf",
-     "final": false
-    },
-    {
-     "k": "arsae5551e56392",
-     "t": "Regulamento",
-     "u": "https://www.arsae.mg.gov.br/wp-content/uploads/2026/08/SEI_146086652_Regulamento___Aviso_n__72_2026.pdf",
-     "final": false
-    },
-    {
-     "k": "arsaee3a37d7bf4",
-     "t": "Formulário de Contribuição",
-     "u": "https://www.arsae.mg.gov.br/wp-content/uploads/2026/08/Formulario_Contribuicao_CP-e-AP-72-2026.docx",
-     "final": false
-    },
-    {
-     "k": "arsae110c0f67fb",
-     "t": "Nota Técnica CRE 03.2026",
-     "u": "https://www.arsae.mg.gov.br/wp-content/uploads/2026/08/NT-CRE-03.2026-8RTP-da-Copanor-Metodologia-PreCP.pdf",
-     "final": false
-    },
-    {
-     "k": "arsae59eed96845",
-     "t": "Anexo da NT CRE 03.2026",
-     "u": "https://www.arsae.mg.gov.br/wp-content/uploads/2026/08/ANEXO_NT_CRE_03_2026_Classificacao_Regulatoria_Copanor.xlsx.xlsx",
-     "final": false
-    },
-    {
-     "k": "arsae4e8700f26a",
-     "t": "Clique aqui para acessar a gravação da Audiência Pública que ocorreu ao vivo no dia 03 de setembro",
-     "u": "https://www.youtube.com/watch?v=6AmtSTOlLJ4&t=5s",
-     "final": false
-    },
-    {
-     "k": "arsae6e8432f313",
-     "t": "Nota Técnica CRE 07/2026 – Pós Consulta",
-     "u": "https://www.arsae.mg.gov.br/wp-content/uploads/2026/09/Nota-Tecnica-CRE-07-2026-Pos-Consulta.pdf",
-     "final": false
-    },
-    {
-     "k": "arsae0e07fda43c",
-     "t": "Relatório Técnico CRE 07/2026 – Metodologia da 8ª RTP Copanor",
-     "u": "https://www.arsae.mg.gov.br/wp-content/uploads/2026/09/Relatorio-Tecnico-CRE-07.2026-Metodologia-da-8a-RTP-Copanor.pdf",
-     "final": false
-    },
-    {
-     "k": "arsaeffb078b353",
-     "t": "Anexo NT CRE 03/2026 – Planilha de Classificação Regulatória da Copanor",
-     "u": "https://www.arsae.mg.gov.br/wp-content/uploads/2026/09/ANEXO_NT_CRE_03_2026_Classificacao_Regulatoria_Copanor.xlsx.xlsx",
-     "final": false
-    }
-   ]
   },
   {
    "id": "arsae-cp-75",
