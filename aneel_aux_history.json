@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T13:45:27.414610-03:00",
+  "last_updated": "2026-12-11T05:27:41.094171-03:00",
   "items": {
     "noticia_2026_nota-a-imprensa": {
       "type": "noticia",
@@ -2393,6 +2393,14 @@
       "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/energias-da-floresta-aneel-promove-sessao-de-cinema-sobre-os-desafios-do-acesso-a-energia-na-amazonia",
       "summary": "A **ANEEL** realizou um evento para debater o acesso à energia na Amazônia, no âmbito do Sandbox Regulatório Energias da Floresta. O encontro, com participação de comunidades, **Grupo Energisa** e outros parceiros, buscou soluções para a universalização do serviço em regiões remotas.",
       "added_at": "2026-12-09T22:26:06.911611-03:00"
+    },
+    "noticia_2026_aneel-abre-consulta-publica-sobre-monitoramento-do-mercado-de-energia-e-fiscalizacao-setorial": {
+      "type": "noticia",
+      "title": "ANEEL abre consulta pública sobre monitoramento do mercado de energia e fiscalização setorial",
+      "date": "10/12/2026",
+      "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-abre-consulta-publica-sobre-monitoramento-do-mercado-de-energia-e-fiscalizacao-setorial",
+      "summary": "A **ANEEL** abriu consulta pública para aprimorar o monitoramento e fiscalização do mercado de energia elétrica, com foco em estrutura, barreiras e comportamento do consumidor. As contribuições podem ser enviadas até **2 de fevereiro de 2027**.",
+      "added_at": "2026-12-11T05:27:40.593875-03:00"
     }
   }
 }
