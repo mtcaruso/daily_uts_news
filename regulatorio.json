@@ -1,26 +1,26 @@
 {
- "gerado_em": "2026-12-10T23:14:21-03:00",
+ "gerado_em": "2026-12-11T00:14:12-03:00",
  "fontes": {
   "ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-10T23:14:21-03:00",
+   "lido_em": "2026-12-11T00:14:12-03:00",
    "listagem_pc": "2026-12-10T13:45:27.414610-03:00"
   },
   "MME": {
    "ok": true,
-   "lido_em": "2026-12-10T23:14:21-03:00"
+   "lido_em": "2026-12-11T00:14:12-03:00"
   },
   "ARSESP": {
    "ok": true,
-   "lido_em": "2026-12-10T23:14:21-03:00"
+   "lido_em": "2026-12-11T00:14:12-03:00"
   },
   "ARSAE": {
    "ok": true,
-   "lido_em": "2026-12-10T23:14:21-03:00"
+   "lido_em": "2026-12-11T00:14:12-03:00"
   },
   "Pauta ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-10T23:14:21-03:00"
+   "lido_em": "2026-12-11T00:14:12-03:00"
   },
   "SEI": {
    "ok": false,
@@ -29,7 +29,7 @@
   },
   "Projetos MME": {
    "ok": true,
-   "lido_em": "2026-12-10T23:14:21-03:00"
+   "lido_em": "2026-12-11T00:14:12-03:00"
   },
   "TCU": {
    "ok": true,
@@ -516,7 +516,7 @@
    "tema": "Proposta de diretrizes para a elaboração do Plano de Outorgas de Transmissão de Energia Elétrica (POTEE) do Ministério de Minas e Energia (MME), desde a concepção dos Estudos de Planejamento da Transmissão até a realização dos Leilões para a Ampliação dos Sistemas de Transmissão, bem como para a autorização de Reforços e Melhorias em Instalações de Transmissão existentes.",
    "inicio": "2026-10-29",
    "fim": "2026-12-10",
-   "situacao": "aberta",
+   "situacao": "encerrada",
    "setor": "energia",
    "area": "SNTEP/DPOTI",
    "link": "https://consultas-publicas.mme.gov.br/",
@@ -556,7 +556,7 @@
    "tema": "Proposta de revisão do Manual de Operacionalização do Programa Nacional de Universalização do Acesso e Uso da Energia Elétrica - Luz para Todos",
    "inicio": "2026-11-10",
    "fim": "2026-12-10",
-   "situacao": "aberta",
+   "situacao": "encerrada",
    "setor": "energia",
    "area": "SNEE/DUPS",
    "link": "https://consultas-publicas.mme.gov.br/",
@@ -4860,18 +4860,6 @@
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?wt7h6hFBI_9S3DJjGLl0dpQiiSEQL4RcICP821UP_Zu3te9Mz8pMgdSFPXZPRHsDc8jMQ17erGYJfOcrc-boqx36eC8gk5R8M9ege_5_uteiv5bhHCUJRjHAMcTv0Bn_",
    "ref": "sei:lrcap-2025",
    "visto_em": "2026-11-10T17:20:08-03:00"
-  },
-  {
-   "uid": "c2e7218e2a3a",
-   "dia": "2026-09-11",
-   "hora": null,
-   "orgao": "SEI",
-   "tipo": "documento",
-   "titulo": "Curtailment - Inclusão de EVT: Memória",
-   "detalhe": "GAB - APOIO · 48500.900375/2019-83",
-   "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzPdCVGxL6A1g7771iQKjvgE6dxXnkjcEocYZg2X5z-Uuc0GmPSdstKIM4P4hS1E28ALWWflpNMkn_3904jWqeI7",
-   "ref": "sei:sei_a3c744a071",
-   "visto_em": "2026-11-10T17:27:11-03:00"
   }
  ]
 }
