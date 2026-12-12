@@ -1,26 +1,26 @@
 {
- "gerado_em": "2026-12-11T23:07:28-03:00",
+ "gerado_em": "2026-12-12T00:07:29-03:00",
  "fontes": {
   "ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-11T23:07:28-03:00",
+   "lido_em": "2026-12-12T00:07:29-03:00",
    "listagem_pc": "2026-12-11T05:27:41.094171-03:00"
   },
   "MME": {
    "ok": true,
-   "lido_em": "2026-12-11T23:07:28-03:00"
+   "lido_em": "2026-12-12T00:07:29-03:00"
   },
   "ARSESP": {
    "ok": true,
-   "lido_em": "2026-12-11T23:07:28-03:00"
+   "lido_em": "2026-12-12T00:07:29-03:00"
   },
   "ARSAE": {
    "ok": true,
-   "lido_em": "2026-12-11T23:07:28-03:00"
+   "lido_em": "2026-12-12T00:07:29-03:00"
   },
   "Pauta ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-11T23:07:28-03:00"
+   "lido_em": "2026-12-12T00:07:29-03:00"
   },
   "SEI": {
    "ok": false,
@@ -29,7 +29,7 @@
   },
   "Projetos MME": {
    "ok": true,
-   "lido_em": "2026-12-11T23:07:28-03:00"
+   "lido_em": "2026-12-12T00:07:29-03:00"
   },
   "TCU": {
    "ok": true,
@@ -37,54 +37,6 @@
   }
  },
  "consultas": [
-  {
-   "id": "mme-cp-238",
-   "orgao": "MME",
-   "tipo": "Consulta Pública",
-   "sigla": "CP",
-   "numero": "238",
-   "tema": "Proposta de Metas para o Programa Energias da Amazônia",
-   "inicio": "2026-10-23",
-   "fim": "2026-11-11",
-   "situacao": "encerrada",
-   "setor": "energia",
-   "area": "SNTEP/DTE",
-   "link": "https://consultas-publicas.mme.gov.br/",
-   "docs": [
-    {
-     "k": "mme15984",
-     "t": "Minuta de Resolução CNPE - Metas Programa Energias da Amazônia"
-    },
-    {
-     "k": "mme15993",
-     "t": "FORMULARIO PARA CONTRIBUICAO CP Minuta Resolucao CNPE Metas Energias da Amazonia"
-    },
-    {
-     "k": "mme15994",
-     "t": "PORTARIA SNTEP MME Nº 3.251, DE 22 DE OUTUBRO DE 2026 - PORTARIA SNTEP MME Nº 3.251, DE 22 DE OUTUBRO DE 2026 - DOU - Imprensa Nacional"
-    },
-    {
-     "k": "mme15996",
-     "t": "NOTA TÉCNICA Nº 14 2026 CGSI DTE SNTEP"
-    },
-    {
-     "k": "mme15997",
-     "t": "Nota Tecnica NT EPE DEE 031 2024 rev0"
-    },
-    {
-     "k": "mme15998",
-     "t": "Informativo Tecnico IT EPE DPG 01 2024"
-    },
-    {
-     "k": "mme16001",
-     "t": "Informativo TecnicoIT EPE DEA 05 2024"
-    },
-    {
-     "k": "mme16002",
-     "t": "FSET ELB040 Relatorio de Investimentos Final Retorno a FSET rev"
-    }
-   ]
-  },
   {
    "id": "aneel-cp-034-2026",
    "orgao": "ANEEL",
