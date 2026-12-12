@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11T21:56:16.098814-03:00",
+  "last_updated": "2026-12-11T22:26:38.608308-03:00",
   "items": {
     "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZ1lveEgzSHFoRnlyWktuQzhYTmdIQlpPUjdKMzI0S2U1bnBXUE1uc1RwZmtRRjU0TmZnUmxtTUVqUDVIWnhYdDBna3ZHS2xjWEdJME1TX1lOdW45MGsxaGhiNk5YbjM1WV9aOUQwaFhwLVlkclNWbGtqbHVaSUhHbmowYjg5N0ZFbGhnQjgweGtBSzMwZ2kyaU0wd3lBcjhrSDlfdkdsVzFkZmZLdkpJUmhHbXdzamJQYzZpcHdHcGtaQnNZZFdWNjBZRjNXaTBB?oc=5": {
       "title": "Axia Energia movimenta R$ 2,1 bilhões em venda de ações da ISA Energia - Estadão",
@@ -7562,6 +7562,32 @@
       "summary": "A definição da tarifa de **Itaipu** para **2027** pode ser adiada para o próximo ano, segundo o diretor-geral da **ANEEL**, Sandoval Feitosa. Uma nota técnica propõe a redução provisória da tarifa de **US$ 17,66/kW.mês** para **US$ 12,76**, pois o acordo atual entre Brasil e Paraguai se encerra em 2026.",
       "source": "",
       "added_at": "2026-12-11T20:25:14.869665-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQnNiSTVYdlZIXzYwSU5zeDBGb1RzSXdGN1JCNXZLa1JOdGJ6Skk0azQxTENEbngtOFF2VmZLdWczTl9ENk5yN0VlSWQxeWpPbWJPOFdJWE5CR2Y2bEU1Z2ZzVTFMVUJxVlkyUlBQdUExbkZzekEzQ2V0SHhaS2lxb3BqN3gtU3NVLW1CajNFMkQzQ3R0OF9DT1hnQ28zS3A2RXJiU0JyZTk0eHhzXzg4?oc=5": {
+      "title": "Irã decreta paralisação nacional de atividades por um dia para lidar com gripe e crise energética - Estadão",
+      "summary": null,
+      "source": "",
+      "added_at": "2026-12-11T22:26:34.266831-03:00",
+      "error": "no_article",
+      "attempts": 1
+    },
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMmRqNVppMUdtMGJVd2hvakhFbGxrdi1ocXR3alI0dHN5R0pEc1RQWDlZbDZ6ZFZpeXdtMTA0SWJiX1ExTi1kUmJlM2dvRmxkaW5MSnpfS01RRlpzbVdSX0UzN1hCNmpoMDJVNUZmblo1aC0tbXFZSVZJVVV2LS1feWhIaUJKaEVtck5CSmUyRjZfVFZhT1lFSEdTemxVTEgxZ1Y4cXVybDBaYTVuNlBOV2JfbGpFRzl6SFV0bnVCQnM5NGs0?oc=5": {
+      "title": "Opinião - Edvaldo Santana: A tarifa de energia elétrica deve variar conforme o horário de consumo? SIM - Folha de S.Paulo",
+      "summary": "A **Aneel** aprovou a Tarifa Hora Certa, que varia o preço da energia elétrica conforme o horário de consumo. A medida visa corrigir distorções tarifárias, com energia mais cara na ponta (17h-20h) e mais barata na madrugada e meio-dia, com potencial de economia de **dezenas de bilhões de reais**.",
+      "source": "",
+      "added_at": "2026-12-11T22:26:38.598132-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxOajE5dWkwbTh2SWw0Y3FjX2pOd3NEcjgyRXozZ2l4WnhHZ1NEck9wd2RoQkY0Y1hMT1VtalZ3TFFGRlNtZnRkTUZhSnhuZGVPVGFHS3ItWnlzdC0yTnVsZTU0RlI5QWl0NXVLb1F1dTZHYm1EZnh6N09Xc3g2LWNvMFlxVU9kblRZODFycFo2NWpjOUVvMmI0WlowWHd2WmNxNnhWZk5aUGdPT3Zqd2dzcHJrYjJOY28tX0VVdkVmUjJwOUZG?oc=5": {
+      "title": "Opinião - Bárbara Rubim: A tarifa de energia elétrica deve variar conforme o horário de consumo? NÃO - Folha de S.Paulo",
+      "summary": "A Tarifa Hora Certa da **Aneel** é criticada por não garantir condições para o consumidor reagir aos novos preços, como a falta de incentivos para novas tecnologias e a incerteza sobre os valores definitivos. A isonomia e o respeito à lei, especialmente as garantias tarifárias até **2045** para consumidores com geração própria, também são pontos de preocupação.",
+      "source": "",
+      "added_at": "2026-12-11T22:26:38.598167-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdnktdEVBSDVOWFRqaTMtNEpxQ2hDcHZ0R3pfZHlGWHZXRjVPZ3RqNXhZRFh4S2IwRkhLY0x4Y3BzZnJxVGJzLTR1M0J5clMwUUNvY2c2Mm9COGthWjhEVDhoa0NCaFBxT1NpWDRmd0pUUTFzSzZxMTRESE00UDlLTG5idUJsSmdfRFU0RHh1Rzg1Qmg2b29aa20yZnVUUEtCMGlRWU5mbw?oc=5": {
+      "title": "Governo transfere para MME administração do Conselho de Minerais Críticos - Agência iNFRA",
+      "summary": "O governo federal transferiu a Secretaria-Executiva do **Cimce** (Conselho Nacional para Industrialização de Minerais Críticos e Estratégicos) do **MDIC** para o **MME**, conforme o Decreto **13.203/2026**. A mudança visa aproximar a gestão dos minerais críticos do Ministério de Minas e Energia, com a nova estrutura entrando em vigor em **25 de dezembro**.",
+      "source": "",
+      "added_at": "2026-12-11T22:26:38.598174-03:00"
     }
   }
 }
