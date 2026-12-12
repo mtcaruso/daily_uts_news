@@ -4157,6 +4157,10 @@
       "desde": "2026-11-13T14:39:19+00:00",
       "erro": "acórdãos do TCU: Expecting value: line 1 column 1 (char 0)",
       "avisado": "2026-12-11"
+    },
+    "ARSESP": {
+      "desde": "2026-12-12T17:18:23+00:00",
+      "erro": "API do SharePoint: HTTPSConnectionPool(host='www.arsesp.sp.gov.br', port=443): Max retries exceeded with url: /_api/web/GetList('/Lists/bdAudienciasPublicasDocumentos')/items?%24top=100&%24orderby=ID+"
     }
   },
   "aneel_objetos": {
