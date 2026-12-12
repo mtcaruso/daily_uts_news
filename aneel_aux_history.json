@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11T05:27:41.094171-03:00",
+  "last_updated": "2026-12-12T00:12:41.483749-03:00",
   "items": {
     "noticia_2026_nota-a-imprensa": {
       "type": "noticia",
@@ -2401,6 +2401,30 @@
       "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-abre-consulta-publica-sobre-monitoramento-do-mercado-de-energia-e-fiscalizacao-setorial",
       "summary": "A **ANEEL** abriu consulta pública para aprimorar o monitoramento e fiscalização do mercado de energia elétrica, com foco em estrutura, barreiras e comportamento do consumidor. As contribuições podem ser enviadas até **2 de fevereiro de 2027**.",
       "added_at": "2026-12-11T05:27:40.593875-03:00"
+    },
+    "noticia_2026_entenda-o-que-muda-na-sua-conta-de-energia-com-a-aprovacao-da-tarifa-hora-certa": {
+      "type": "noticia",
+      "title": "Entenda o que muda na sua conta de energia com a aprovação da Tarifa Hora Certa",
+      "date": "11/12/2026",
+      "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/entenda-o-que-muda-na-sua-conta-de-energia-com-a-aprovacao-da-tarifa-hora-certa",
+      "summary": "A **ANEEL** aprovou a **Tarifa Hora Certa**, que cobrará preços diferentes de energia por horário de consumo, com implementação gradual a partir de **abril de 2028**. A maioria dos consumidores (cerca de 95%) não será enquadrada automaticamente, e muitos terão redução na conta, com simulações indicando economia média de **R$ 18/mês** para alguns grupos.",
+      "added_at": "2026-12-12T00:12:30.848187-03:00"
+    },
+    "noticia_2026_como-fica-a-tarifa-hora-certa-para-quem-tem-geracao-propria": {
+      "type": "noticia",
+      "title": "Como fica a Tarifa Hora Certa para quem tem geração própria",
+      "date": "11/12/2026",
+      "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/como-fica-a-tarifa-hora-certa-para-quem-tem-geracao-propria",
+      "summary": "A **ANEEL** aprovou a **Tarifa Hora Certa**, que ajusta o valor da energia conforme o horário de consumo para unidades com geração própria. A mudança impactará cerca de **730 mil unidades** com geração distribuída, com estimativa de aumento médio de **R$ 118/mês** em 2028 para 66% delas.",
+      "added_at": "2026-12-12T00:12:35.934178-03:00"
+    },
+    "noticia_2026_termeletrica-portocem-i-no-para-recebe-aval-para-comecar-geracao-comercial": {
+      "type": "noticia",
+      "title": "Termelétrica Portocém I, no Pará, recebe aval para começar geração comercial",
+      "date": "11/12/2026",
+      "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/termeletrica-portocem-i-no-para-recebe-aval-para-comecar-geracao-comercial",
+      "summary": "A **ANEEL** autorizou o início da geração comercial da primeira unidade da **Termelétrica Portocém I**, no Pará, com **392,97 MW**. A unidade, gerida pela **ARXEN**, integra um complexo de quatro unidades que totalizarão **1,57 GW**.",
+      "added_at": "2026-12-12T00:12:40.983484-03:00"
     }
   }
 }
