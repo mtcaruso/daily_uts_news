@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T07:57:45.238249-03:00",
+  "last_updated": "2026-12-12T08:28:07.659971-03:00",
   "items": {
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTEx0dEpRU3VyOG54cHVtS3JremZDalBUYmI1dklBZzUwQ3R2bWc2VC1leW0wZGZhSGpibHVXV05lU3p4Uy1QWURaUHFQN0NrbzB5eTkxc2JuMTFPZTJ2SWZ0VnFpYlB6UFVMSXR5VnF6LU4xazJTdTlGUWl1SE52Y3R4aXkxZG9xcF9IcURDdDZqR1ZuNEtuag?oc=5": {
       "title": "IPCA-15 tem alívio, mas deve ser temporário - CanalEnergia",
@@ -7339,7 +7339,7 @@
       "source": "",
       "added_at": "2026-12-11T22:26:34.266831-03:00",
       "error": "no_article",
-      "attempts": 7
+      "attempts": 8
     },
     "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMmRqNVppMUdtMGJVd2hvakhFbGxrdi1ocXR3alI0dHN5R0pEc1RQWDlZbDZ6ZFZpeXdtMTA0SWJiX1ExTi1kUmJlM2dvRmxkaW5MSnpfS01RRlpzbVdSX0UzN1hCNmpoMDJVNUZmblo1aC0tbXFZSVZJVVV2LS1feWhIaUJKaEVtck5CSmUyRjZfVFZhT1lFSEdTemxVTEgxZ1Y4cXVybDBaYTVuNlBOV2JfbGpFRzl6SFV0bnVCQnM5NGs0?oc=5": {
       "title": "Opinião - Edvaldo Santana: A tarifa de energia elétrica deve variar conforme o horário de consumo? SIM - Folha de S.Paulo",
@@ -7381,7 +7381,7 @@
       "source": "",
       "added_at": "2026-12-12T07:00:28.498432-03:00",
       "error": "no_article",
-      "attempts": 3
+      "attempts": 4
     },
     "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbWRkRjFEcjNSbzRkLWJ0VkhtLVhOanJqMkNMQ3czS1RZQWh0TEtJaGpneW9XdVo5NDFNVFJ3alF5TTBMREZTc2RIVEhKaWgwNm9IODYyZFQ2S1ZXM0I1aEJNN1l1MmRPR0hqeVJrc3FVTC13S0N1VEhEMzFFNmZSODJsMlIzclEzX2xvUWRrVzh3YVhpR2JGODhmNVZxTGxTZ1psM2RHdVY3VWhGSHRBWVlheTdYSHlQa0xZSEZEcERHSjRP?oc=5": {
       "title": "Vídeo: reunião da Agência Nacional de Energia Elétrica é interrompida por falta de luz - Estadão",
@@ -7389,7 +7389,19 @@
       "source": "",
       "added_at": "2026-12-12T07:00:31.536401-03:00",
       "error": "no_article",
-      "attempts": 3
+      "attempts": 4
+    },
+    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUVJLa0hUWXoyem9KT3FNTTBjaVM0STY2WUtydGtIN2phRVNCZDRWU094XzM5RUhJYnpiYmZWMmdKUmlfa2FhNWJLVE1wNkVQRHlHRmVKbEQydXVRMHJJLV91clI1Y1lyMXZvWkZrT3p6djJlbkszX0ZmX0I2SEYzSnJpLUVxNmx4Sy1OSU9EOW82Skd6YXNWRFhEb2U1eFJpN1RJcFE0OVRLdldJdU9BTGVtdk83T1RzOTI4Uk41SkYzMlllcVpmYlYyeEJpT211M1V5UA?oc=5": {
+      "title": "Bancos levam mais de 700 imóveis a leilão na reta final do ano, com descontos de até 92% - Folha de S.Paulo",
+      "summary": "Os bancos **Itaú** e **Santander** realizarão leilões de mais de **700 imóveis** em dezembro, com descontos de até **92%**. As propriedades incluem casas, apartamentos e terrenos, com opções de financiamento em até **420 meses**.",
+      "source": "",
+      "added_at": "2026-12-12T08:28:07.648771-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYTVoVHY3akZKS1dYQXdHQlRBZmRaaFZwc0owLU9uMnMzSlE0UnFpQVVnVzY0VXZwYzZaVUg4TG4tci03VzJnSTlmVkhfSkZlQVJ0enBPMkQ1RjBqSUkzbDZDOEJBcTlFQ3BBLU1PaDlWWFhwZzMtUDBlMHE3eTdvR19MWjlMNEs3YXQtZDhPcw?oc=5": {
+      "title": "Axia converte 74,9 milhões de ações preferenciais e resgata 55,1 mi de papéis por R$ 2,542 bi - Estadão RI",
+      "summary": "A **Axia Energia** concluiu a conversão de **74,9 milhões** de ações preferenciais em ordinárias e o resgate de **55,1 milhões** de papéis, totalizando um desembolso de **R$ 2,542 bilhões**. A operação visa simplificar a estrutura acionária da companhia.",
+      "source": "",
+      "added_at": "2026-12-12T08:28:07.648813-03:00"
     }
   }
 }
