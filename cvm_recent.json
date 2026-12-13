@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T12:09:32.629664-03:00",
+  "last_updated": "2026-12-13T02:55:58.594450-03:00",
   "items": [
     {
       "cnpj_short": "01444-3",
@@ -5778,42 +5778,6 @@
       "empresa_label": "Eneva",
       "codigo_cvm": "21237",
       "first_seen": "2026-11-13T07:57:30.888712"
-    },
-    {
-      "cnpj_short": "02001-0",
-      "empresa_nome": "EQUATORIAL S.A.",
-      "categoria": "Comunicado ao Mercado",
-      "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
-      "especie": "Apresentação de Resultados 3T26 -",
-      "data_referencia": "20261112 12/11/2026",
-      "data_entrega": "20261112 12/11/2026 13:46",
-      "status": "Ativo",
-      "versao": "1",
-      "modalidade": "AP",
-      "assunto": "Apresentação de Resultados 3T26",
-      "protocolo": "1588307",
-      "link_pdf": "https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1588307",
-      "empresa_label": "Equatorial",
-      "codigo_cvm": "20010",
-      "first_seen": "2026-11-12T20:24:57.891965"
-    },
-    {
-      "cnpj_short": "02025-7",
-      "empresa_nome": "TRANSMISSORA ALIANÇA DE ENERGIA ELÉTRICA S.A.",
-      "categoria": "Relatório Proventos",
-      "tipo": "-",
-      "especie": "-",
-      "data_referencia": "20261111 11/2026",
-      "data_entrega": "20261112 12/11/2026 09:51",
-      "status": "Ativo",
-      "versao": "1",
-      "modalidade": "AP",
-      "assunto": "",
-      "protocolo": "1588180",
-      "link_pdf": "https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1588180",
-      "empresa_label": "Taesa",
-      "codigo_cvm": "20257",
-      "first_seen": "2026-11-12T20:25:18.223381"
     }
   ]
 }
