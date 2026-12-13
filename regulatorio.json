@@ -1,26 +1,26 @@
 {
- "gerado_em": "2026-12-12T23:35:10-03:00",
+ "gerado_em": "2026-12-13T00:05:15-03:00",
  "fontes": {
   "ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-12T23:35:10-03:00",
+   "lido_em": "2026-12-13T00:05:15-03:00",
    "listagem_pc": "2026-12-12T00:12:41.483749-03:00"
   },
   "MME": {
    "ok": true,
-   "lido_em": "2026-12-12T23:35:10-03:00"
+   "lido_em": "2026-12-13T00:05:15-03:00"
   },
   "ARSESP": {
    "ok": true,
-   "lido_em": "2026-12-12T23:35:10-03:00"
+   "lido_em": "2026-12-13T00:05:15-03:00"
   },
   "ARSAE": {
    "ok": true,
-   "lido_em": "2026-12-12T23:35:10-03:00"
+   "lido_em": "2026-12-13T00:05:15-03:00"
   },
   "Pauta ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-12T23:35:10-03:00"
+   "lido_em": "2026-12-13T00:05:15-03:00"
   },
   "SEI": {
    "ok": false,
@@ -29,7 +29,7 @@
   },
   "Projetos MME": {
    "ok": true,
-   "lido_em": "2026-12-12T23:35:10-03:00"
+   "lido_em": "2026-12-13T00:05:15-03:00"
   },
   "TCU": {
    "ok": true,
@@ -37,21 +37,6 @@
   }
  },
  "consultas": [
-  {
-   "id": "aneel-cp-034-2026",
-   "orgao": "ANEEL",
-   "tipo": "Consulta Pública",
-   "sigla": "CP",
-   "numero": "034/2026",
-   "tema": "Aprimoramento da classificação de modalidades de operação de usinas conectadas ao sistema, com alteração dos Procedimentos de Rede e contemplando diversos submódulos, conforme minuta do ONS.",
-   "inicio": "2026-09-17",
-   "fim": "2026-11-12",
-   "situacao": "encerrada",
-   "setor": "energia",
-   "link": "https://antigo.aneel.gov.br/consultas-publicas",
-   "docs": [],
-   "fonte": "listagem"
-  },
   {
    "id": "aneel-ts-030-2026",
    "orgao": "ANEEL",
