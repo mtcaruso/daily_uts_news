@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13T16:10:07.437350-03:00",
+  "last_updated": "2026-12-13T16:32:58.252873-03:00",
   "items": {
     "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQdGZMM2Q3TC1FTGpVNjB4VTJIb25DR1FOMGxpN3RqamJyM0NELTkyMTRvOWJfWC1OSDhSbkdwZ1k2eUZUNjRfbVpCMUdIZWd2MWZEYU1OQkhLOW5zMjAzd1h0UExRMUREWklHbDhRajhWX0pIR2lxT0o0ZGtVTWlQcGozTzdqM3Jxbko3X0F5QWxKVzI4Nk9VbTVMVzJpbnF2TWZkTDFCaW4zNzVCc3BvNzNzdDJvbFNGMFVqVjdGLTRDYjhRRkh5TEItbGNTdEpPZ0hmRDBiRHlGMHhaV0J1eA?oc=5": {
       "title": "Carros elétricos mais pesados exigem outra categoria de CNH - Estadão",
@@ -7241,7 +7241,7 @@
       "source": "",
       "added_at": "2026-12-13T07:00:48.650137-03:00",
       "error": "no_article",
-      "attempts": 6
+      "attempts": 7
     },
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxONDJVOHhOMktudTBnandJbVJJZDQtZ3kweHlKUnF5c01Hdlh3QlVXbG9JT3plOHpaYUNQYUtsYVV3bE9qRi1lVkwyU1ZyREVwTjlvb2k2azZaQVV0MGxCZ3EycTRvYU12eU9FYk1fX0RjRDF5bHdXYjFEOUxyVkNieXkya3I?oc=5": {
       "title": "Copasa: Fundos Perfin atingem participação de 19,82% - Estadão RI",
@@ -7261,13 +7261,27 @@
       "source": "",
       "added_at": "2026-12-13T08:31:50.026696-03:00",
       "error": "no_article",
-      "attempts": 5
+      "attempts": 6
     },
     "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNNzJUMGR2Z3dLN09Ec3RabTZHOHdyellQdGNFcldMd1VIQ09XZmNXSmV2b0NyUklpSUxhSTRGTTZkSE1wUC15RGFJc3hDMlNkNXBYWGVpdGdVZ3ZLamNCZ3NfbC1PU2hVT2VvZ3laX0U3ZXJ1WWthVU5oVkVmZUF4OW5Gcm1iUzByUjNUa1RIdVFhNHJFdy1YS1ZPYnhYQXo2XzFGZHUyTnBURUw3VWh4LTVIYUdCcWhxaWZVZXdBYmVOLW5jY01rbVFDblBrUWJ0ZE1WSU5qNjdzSTVxQWdrYWM1YnJjX18ydGZxN3pn?oc=5": {
       "title": "Painel S.A.: Elas no setor elétrico: coalização de mulheres lança livro sobre desafios jurídicos desse mercado - Folha de S.Paulo",
       "summary": "Um livro sobre desafios jurídicos no setor elétrico, escrito por 23 mulheres especialistas, será lançado em **15 de agosto** pela **Editora Lumen Juris** e a Comissão Especial de Energia do **Conselho Federal da OAB**. A obra, organizada pela advogada **Fernanda de Paula**, aborda temas como leilões de energia e transição energética.",
       "source": "",
       "added_at": "2026-12-13T09:32:34.054497-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcURQTnJmeWVnejdkMlMzZ2RxZUo1Z0FmTnNTTUJlSHE3MUlaSFZNdTlQR1FjdHRGekxGQnB4MERDUnFyOXo5ay05LVF5Mm83Z3lNM3B2RkM1Z1B0dUM5S3F1dEsyZGNiaHpvQm5XM1E0dndwZUxjZUhWWGt5OHR3aUZWbEUtc3h0YlFhZGN3MkY3ZzF1dUJXWkowMlFkYVNwYWV0dlZHQjhTRTF1NGNj?oc=5": {
+      "title": "Aeroportos: Concessionárias veem onda de pedidos de reequilíbrio contratual com novas tecnologias - Estadão",
+      "summary": null,
+      "source": "",
+      "added_at": "2026-12-13T16:32:51.234832-03:00",
+      "error": "no_article",
+      "attempts": 1
+    },
+    "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNnZmaThDQjJvZjFVSXd3SVdtTC1UYUwxNWZJLXZFS3NnOE5ra3IwYi1OMjMzbENWWWRWYUQ4NFBpakpjdVhaYVV6ZVNrQV9RVFdjTEtzbWFHUEZ1WURiR1FjVHdGY3d6eDFBYUN5QXpybUdUMVpmSldkRGk3eXRmUUdoNXNLRVJCamdiRWU5Mm1aZ3cwSC1KTGUzN1MxelpoYS1TMkRuSmdFZEJ5OGZMX3BRRjhCQl85c3R5X0htTmJKc09fUm1kX3hCanNacGFmVzk3WHlPYWJPRFViVnh2Rg?oc=5": {
+      "title": "Defendida por Lula, energia nova para data centers ganha força no mundo, mas divide setor no Brasil - c-level.folha.uol.com.br",
+      "summary": "O governo espanhol e a Irlanda implementaram regras para que data centers usem energia de fontes renováveis novas, seguindo uma tendência global. No Brasil, o presidente Lula defende a \"adicionalidade energética\", mas o setor elétrico está dividido: empresas eólicas apoiam a ideia para impulsionar novos negócios, enquanto grandes consumidores industriais a consideram um entrave diante da atual sobreoferta de energia renovável no país.",
+      "source": "",
+      "added_at": "2026-12-13T16:32:58.241345-03:00"
     }
   }
 }
