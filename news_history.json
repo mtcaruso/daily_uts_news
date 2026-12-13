@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13T09:02:11.340521-03:00",
+  "last_updated": "2026-12-13T09:32:34.062582-03:00",
   "items": {
     "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUUFHdTdqUjVjOFZsQVFaLVhLSUZTVGhOVW5jOHFjNnlHcEtIbWtIRmNWdEh0VzRYdS1DbnVSVUZ6NHdSMmdVNi1qemdISFNjUXA1VVN5em02NmhNM05FTU9sOEpNNVVNc3k5Ymo3dlA4UlB4dFFET2t6SlhfSHZOQkFQWnVkTXVmZndESzU1ZkVVYTRkZ0Vfc0loR2YzN1kxczZtcTBjaS1HZW02dUVZdUZlV2J6dkcyNHlLVEFrMzFUc3BONXVZ0gHWAUFVX3lxTFB3aVd0Nm5TaVY1UWl1cFJwVFZzUzlSTWRSX2RzUzlYTmR5V2xScUFENUlwRDdXMEpOejVWaGlBeEhZLUZHX1BwMXB4UWZQU3RxVkJMTFNmV041eW1OS3VkTEpBMXFzbnJCTWU5NGxFZ1BtSTZyeWV0VTJfOGJ4OUdoS0NjeWhBY0F5dEM2OGJfRGtSaEZSbGJ6Y3Y2N2NkVXBNdWJFc1Z5SnZjTTZndTdRQ2xrMXhLWjFlYjhKUWM5LW5sU05JZlh6X3VnenNzVEN4Sm4wbFE?oc=5": {
       "title": "Análise: Inédito, leilão de baterias avança mesmo marcado por incertezas - Valor Econômico",
@@ -7295,7 +7295,7 @@
       "source": "",
       "added_at": "2026-12-13T07:00:45.118724-03:00",
       "error": "no_article",
-      "attempts": 5
+      "attempts": 6
     },
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oMnh3dW45bUZ6Y3ZIY0FQdGl6d29tVnNIQlZxV3pZdnRRTk1oUFBwWGJYZnpraVZHejlEbXVaZVF2TlpfeEZneW9IbVBrWi15VzYzeUJzVnhQSTA?oc=5": {
       "title": "Tudo sobre PEC-DA-COPASA - - Estado de Minas",
@@ -7303,7 +7303,7 @@
       "source": "",
       "added_at": "2026-12-13T07:00:48.650137-03:00",
       "error": "no_article",
-      "attempts": 3
+      "attempts": 4
     },
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxONDJVOHhOMktudTBnandJbVJJZDQtZ3kweHlKUnF5c01Hdlh3QlVXbG9JT3plOHpaYUNQYUtsYVV3bE9qRi1lVkwyU1ZyREVwTjlvb2k2azZaQVV0MGxCZ3EycTRvYU12eU9FYk1fX0RjRDF5bHdXYjFEOUxyVkNieXkya3I?oc=5": {
       "title": "Copasa: Fundos Perfin atingem participação de 19,82% - Estadão RI",
@@ -7323,7 +7323,15 @@
       "source": "",
       "added_at": "2026-12-13T08:31:50.026696-03:00",
       "error": "no_article",
-      "attempts": 2
+      "attempts": 3
+    },
+    "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNNzJUMGR2Z3dLN09Ec3RabTZHOHdyellQdGNFcldMd1VIQ09XZmNXSmV2b0NyUklpSUxhSTRGTTZkSE1wUC15RGFJc3hDMlNkNXBYWGVpdGdVZ3ZLamNCZ3NfbC1PU2hVT2VvZ3laX0U3ZXJ1WWthVU5oVkVmZUF4OW5Gcm1iUzByUjNUa1RIdVFhNHJFdy1YS1ZPYnhYQXo2XzFGZHUyTnBURUw3VWh4LTVIYUdCcWhxaWZVZXdBYmVOLW5jY01rbVFDblBrUWJ0ZE1WSU5qNjdzSTVxQWdrYWM1YnJjX18ydGZxN3pn?oc=5": {
+      "title": "Painel S.A.: Elas no setor elétrico: coalização de mulheres lança livro sobre desafios jurídicos desse mercado - Folha de S.Paulo",
+      "summary": "A Editora Lumen Juris e a Comissão Especial de Energia do Conselho Federal da OAB (Ordem dos Advogados do Brasil) lançam, na próxima terça-feira (15), o livro \"Elas no Setor Elétrico: Contribuições Femininas ao Direito da Energia – Volume I\". O lançamento será feito em um coquetel na Biblioteca do Senado Federal, em Brasília, a partir das 18h30.",
+      "source": "",
+      "added_at": "2026-12-13T09:32:34.054497-03:00",
+      "summary_source": "extractive",
+      "reresume_attempts": 1
     }
   }
 }
