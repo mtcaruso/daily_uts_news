@@ -1,34 +1,34 @@
 {
- "gerado_em": "2026-12-14T07:54:23-03:00",
+ "gerado_em": "2026-12-14T08:09:26-03:00",
  "fontes": {
   "ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-14T07:54:23-03:00",
-   "listagem_pc": "2026-12-14T07:38:33.782212-03:00"
+   "lido_em": "2026-12-14T08:09:26-03:00",
+   "listagem_pc": "2026-12-14T07:59:35.973900-03:00"
   },
   "MME": {
    "ok": true,
-   "lido_em": "2026-12-14T07:54:23-03:00"
+   "lido_em": "2026-12-14T08:09:26-03:00"
   },
   "ARSESP": {
    "ok": true,
-   "lido_em": "2026-12-14T07:54:23-03:00"
+   "lido_em": "2026-12-14T08:09:26-03:00"
   },
   "ARSAE": {
    "ok": true,
-   "lido_em": "2026-12-14T07:54:23-03:00"
+   "lido_em": "2026-12-14T08:09:26-03:00"
   },
   "Pauta ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-14T07:54:23-03:00"
+   "lido_em": "2026-12-14T08:09:26-03:00"
   },
   "SEI": {
    "ok": true,
-   "lido_em": "2026-12-14T07:38:55.591942-03:00"
+   "lido_em": "2026-12-14T07:59:56.710022-03:00"
   },
   "Projetos MME": {
    "ok": true,
-   "lido_em": "2026-12-14T07:54:23-03:00"
+   "lido_em": "2026-12-14T08:09:26-03:00"
   },
   "TCU": {
    "ok": true,
@@ -741,14 +741,14 @@
    "tipo": "Consulta Pública",
    "sigla": "CP",
    "numero": "048/2026",
-   "tema": "Proposta de alteração das Regras e Procedimentos de Comercialização para atendimento às disposições contratuais dos Leilões de Energia Existente \"A-1\", \"A-2\" e \"A-3\", de 2026",
-   "inicio": null,
+   "tema": "Alteração das Regras e Procedimentos de Comercialização para atendimento aos contratos dos Leilões de Energia Existente A-1, A-2 e A-3 de 2026.",
+   "inicio": "2026-12-10",
    "fim": "2027-01-25",
    "situacao": "aberta",
    "setor": "energia",
    "link": "https://antigo.aneel.gov.br/consultas-publicas",
    "docs": [],
-   "fonte": "DOU"
+   "fonte": "listagem"
   },
   {
    "id": "aneel-cp-049-2026",
@@ -756,14 +756,14 @@
    "tipo": "Consulta Pública",
    "sigla": "CP",
    "numero": "049/2026",
-   "tema": "Proposta de alteração do Submódulo 9.4 dos Procedimentos de Regulação Tarifária - PRORET, destinada a regulamentar o inciso I do § 3º do art. 2º da Portaria Normativa GM/MME nº 87, de 30 de outubro de 2024, que trata do pagamento dos encargos de conexão pelos agentes autorizad",
-   "inicio": null,
+   "tema": "Alteração do Submódulo 9.4 do PRORET para regulamentar pagamento de encargos de conexão por importadores de energia do Paraguai. Ação visa adequar-se à Portaria Normativa GM/MME nº 87/2024.",
+   "inicio": "2026-12-10",
    "fim": "2027-01-25",
    "situacao": "aberta",
    "setor": "energia",
    "link": "https://antigo.aneel.gov.br/consultas-publicas",
    "docs": [],
-   "fonte": "DOU"
+   "fonte": "listagem"
   },
   {
    "id": "aneel-cp-053-2026",
@@ -771,14 +771,14 @@
    "tipo": "Consulta Pública",
    "sigla": "CP",
    "numero": "053/2026",
-   "tema": "Proposta de alteração do art. 57-A da Resolução Normativa nº 875, de 2020",
-   "inicio": null,
+   "tema": "Alteração do art. 57-A da RN nº 875/2020 para obter subsídios sobre a proposta.",
+   "inicio": "2026-12-11",
    "fim": "2027-01-25",
    "situacao": "aberta",
    "setor": "energia",
    "link": "https://antigo.aneel.gov.br/consultas-publicas",
    "docs": [],
-   "fonte": "DOU"
+   "fonte": "listagem"
   },
   {
    "id": "aneel-cp-052-2026",
@@ -786,14 +786,14 @@
    "tipo": "Consulta Pública",
    "sigla": "CP",
    "numero": "052/2026",
-   "tema": "Aprimorar a proposta referente a Revisão Tarifária Periódica da Light Serviços de Eletricidade S.A., a vigorar a partir de 22 de março de 2027",
-   "inicio": null,
+   "tema": "Revisão Tarifária Periódica da Light Serviços de Eletricidade S.A. — proposta para vigor a partir de 22 de março de 2027. Busca subsídios para aprimoramento da proposta.",
+   "inicio": "2026-12-10",
    "fim": "2027-01-28",
    "situacao": "aberta",
    "setor": "energia",
    "link": "https://antigo.aneel.gov.br/consultas-publicas",
    "docs": [],
-   "fonte": "DOU"
+   "fonte": "listagem"
   },
   {
    "id": "aneel-cp-046-2026",
@@ -861,14 +861,14 @@
    "tipo": "Consulta Pública",
    "sigla": "CP",
    "numero": "050/2026",
-   "tema": "Proposta de regulação do monitoramento do mercado de energia elétrica e discussão de medidas voltadas ao acompanhamento da dinâmica concorrencial, da estrutura de mercado e do aperfeiçoamento da fiscalização setorial",
-   "inicio": null,
+   "tema": "Regulamenta monitoramento do mercado de energia elétrica e aprimora fiscalização setorial. Busca subsídios para acompanhar dinâmica concorrencial e estrutura de mercado.",
+   "inicio": "2026-12-10",
    "fim": "2027-02-02",
    "situacao": "aberta",
    "setor": "energia",
    "link": "https://antigo.aneel.gov.br/consultas-publicas",
    "docs": [],
-   "fonte": "DOU"
+   "fonte": "listagem"
   },
   {
    "id": "aneel-cp-051-2026",
@@ -876,14 +876,14 @@
    "tipo": "Consulta Pública",
    "sigla": "CP",
    "numero": "051/2026",
-   "tema": "Minuta de Resolução Normativa que contém a proposta de aprimoramento da metodologia e dos procedimentos de cálculo de perdas na distribuição elétrica previstos no Módulo 7 dos Procedimentos de Distribuição de Energia Elétrica no Sistema Elétrico Nacional - PRODIST, além de aj",
-   "inicio": null,
+   "tema": "Aprimoramento da metodologia e procedimentos de cálculo de perdas na distribuição elétrica, com ajustes nos Módulos 2, 6, 7 e 10 do PRODIST.",
+   "inicio": "2026-12-10",
    "fim": "2027-02-11",
    "situacao": "aberta",
    "setor": "energia",
    "link": "https://antigo.aneel.gov.br/consultas-publicas",
    "docs": [],
-   "fonte": "DOU"
+   "fonte": "listagem"
   },
   {
    "id": "aneel-cp-001-2026",
@@ -1002,7 +1002,7 @@
    "numero": "48500.032821/2025-67",
    "tipo": "Leilão de Geração: Reserva de Capacidade",
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?wt7h6hFBI_9S3DJjGLl0dpQiiSEQL4RcICP821UP_Zu3te9Mz8pMgdSFPXZPRHsDc8jMQ17erGYJfOcrc-boqx36eC8gk5R8M9ege_5_uteiv5bhHCUJRjHAMcTv0Bn_",
-   "lido_em": "2026-12-14T07:38:38.340475-03:00",
+   "lido_em": "2026-12-14T07:59:39.647394-03:00",
    "documentos": [
     {
      "data": "2026-12-09",
@@ -1279,7 +1279,7 @@
    "numero": "48500.906080/2022-16",
    "tipo": "Regulação da Geração: Normatização",
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?0TxMIY7suxqYeS0_-bnQRzBgPmJAHdOAenqaRd0Bw6N_JHI13VRarriyPP9VduBLW_dPwMCTHY8Ir2IGWKTLaMN8JVK-1-UHcPawEitVkiuoC9E-UYoeXKJRnr7olPMl",
-   "lido_em": "2026-12-14T07:38:40.726051-03:00",
+   "lido_em": "2026-12-14T07:59:42.030755-03:00",
    "documentos": [
     {
      "data": "2025-04-17",
@@ -1502,7 +1502,7 @@
    "numero": "48500.902708/2024-76",
    "tipo": "Regulação da Geração: Tratativas sobre Programas e Contas Setoriais",
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?z3-naSmpl6_63qczD0vsEegOjw-LCorm020SWqclP62HKAZ52m_NOA3XovV2mCyVF59RvlCdEV6BmAE9PzKZ4gs20sfR2gPdfywmn7_Dcd203eFbMe5fksCoDMrWWXQs",
-   "lido_em": "2026-12-14T07:38:43.134799-03:00",
+   "lido_em": "2026-12-14T07:59:44.488621-03:00",
    "documentos": [
     {
      "data": "2025-12-09",
@@ -1707,7 +1707,7 @@
    "numero": "48500.904885/2020-63",
    "tipo": "Regulação da Geração: Normatização",
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?z3-naSmpl6_63qczD0vsEegOjw-LCorm020SWqclP62HKAZ52m_NOA3XovV2mCyVF59RvlCdEV6BmAE9PzKZ4qCnRIGB4NqjaOt7Lc-WVtAaTTMdlrs4ML5ibbixneIs",
-   "lido_em": "2026-12-14T07:38:46.465430-03:00",
+   "lido_em": "2026-12-14T07:59:47.808568-03:00",
    "documentos": [
     {
      "data": "2026-12-07",
@@ -1984,7 +1984,7 @@
    "numero": "48500.900375/2019-83",
    "tipo": "Participação Pública: Consulta Pública",
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?z3-naSmpl6_63qczD0vsEegOjw-LCorm020SWqclP62HKAZ52m_NOA3XovV2mCyVF59RvlCdEV6BmAE9PzKZ4jrRCBX9KJd_Tc-8HyV58im8HRB2Hv-NnlX3gLH-XUWs",
-   "lido_em": "2026-12-14T07:38:50.601234-03:00",
+   "lido_em": "2026-12-14T07:59:51.814353-03:00",
    "documentos": [
     {
      "data": "2026-10-26",
@@ -2432,7 +2432,7 @@
    "numero": "48500.906028/2021-89",
    "tipo": "Regulação da Distribuição: Normatização",
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?0TxMIY7suxqYeS0_-bnQRzBgPmJAHdOAenqaRd0Bw6N_JHI13VRarriyPP9VduBLW_dPwMCTHY8Ir2IGWKTLaN6NHXuybNjmzn1mz8xjJSyHR82t8tMUza3olNQUCsE9",
-   "lido_em": "2026-12-14T07:38:52.941791-03:00",
+   "lido_em": "2026-12-14T07:59:54.112712-03:00",
    "documentos": [
     {
      "data": "2026-12-09",
@@ -2628,7 +2628,7 @@
    "numero": "48500.900599/2019-95",
    "tipo": "Gestão Tarifária: Distribuição - Revisão Tarifária Extraordinária - RTE",
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?0TxMIY7suxqYeS0_-bnQRzBgPmJAHdOAenqaRd0Bw6N_JHI13VRarriyPP9VduBLW_dPwMCTHY8Ir2IGWKTLaPCpQ_Wr8Tb55r3U3cZ2Bj0SN_mEwLi9QuIM2TEhkL08",
-   "lido_em": "2026-12-14T07:38:55.591942-03:00",
+   "lido_em": "2026-12-14T07:59:56.710022-03:00",
    "documentos": [
     {
      "data": "2026-12-04",
