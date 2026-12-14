@@ -35,7 +35,9 @@ _PERIODO = re.compile(rf"({_DATA})\s*(?:\d{{1,2}}h\d{{0,2}}\s*)?(?:a|at[ée])\s*
 _AUDIENCIA = re.compile(rf"Audi[êe]ncia\s+p[úu]blica\s*:?\s*({_DATA})", re.IGNORECASE)
 _CORTE_OBJ = re.compile(r"\s(?:Consulta\s+p[úu]blica\s*:|(?:Data\s+da\s+)?Audi[êe]ncia\s+p[úu]blica\s*:|"
                         r"Per[íi]odo\b|de\s+\d{1,2}/\d{1,2}/\d{4}|publicado\s+\d)", re.IGNORECASE)
-_NAO_DOC = re.compile(r"sharer|share|whatsapp|twitter|linkedin|facebook|mailto:|^#|javascript:", re.IGNORECASE)
+# Botões de compartilhar, e-mail e âncoras; "share" solto pegaria SharePoint
+_NAO_DOC = re.compile(r"facebook\.com/sharer|twitter\.com/intent|x\.com/intent|linkedin\.com/(?:share|shareArticle)|"
+                      r"whatsapp|mailto:|^#|javascript:", re.IGNORECASE)
 
 
 class FonteFora(Exception):
@@ -99,14 +101,17 @@ def _get(url: str, s=None) -> str:
     return r.text
 
 
-def listar(lista: str, ano: int, s=None) -> list:
+def listar(lista: str, ano: int, s=None, opcional: bool = False) -> list:
     """Itens de uma listagem: [{id, tipo, sigla, numero, ano, objetivo, inicio, fim,
-    audiencia, link, texto}]. Ano sem página (ex.: janeiro) devolve []."""
+    audiencia, link, texto}]. Página que não existe devolve [] para consulta prévia
+    e tomada de subsídios (não têm página todo ano) e, com opcional=True, também
+    para a listagem principal (ano corrente: em janeiro a página dá 404 até a 1ª
+    consulta do ano, visto em 14/12/2026 com /2027)."""
     try:
         pagina = _get(f"{BASE}{lista}/{ano}", s)
     except FonteFora:
-        if lista != LISTAS[0]:
-            return []  # consulta prévia e tomada de subsídios não têm página todo ano
+        if opcional or lista != LISTAS[0]:
+            return []
         raise
     corpo = _corpo(pagina)
     links = {}

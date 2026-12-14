@@ -963,7 +963,10 @@ def main():
                else [c for c in prev.get("biometano", []) if c.get("orgao") == "MME"])
     bio_anp = consultas_anp(st_alertas, hoje)
     falha_anp = saude.get("ANP · consultas (biometano)")
-    fontes["ANP"] = {"ok": not falha_anp, "lido_em": (st_alertas.get("anp_cp") or {}).get("lido_em"),
+    lido_anp = (st_alertas.get("anp_cp") or {}).get("lido_em")
+    if not falha_anp and alerts._horas_desde(lido_anp) > 2:  # o alerts.py lê de 15 em 15 min
+        falha_anp = {"erro": "consultas da ANP sem leitura recente" if lido_anp else "ainda sem a primeira leitura"}
+    fontes["ANP"] = {"ok": not falha_anp, "lido_em": lido_anp,
                      **({"erro": (falha_anp.get("erro") or "")[:200], "desde": falha_anp.get("desde")} if falha_anp else {})}
     consultas += bio_anp
     biometano = bio_anp + bio_mme

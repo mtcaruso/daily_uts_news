@@ -362,25 +362,37 @@ def alert_anp_cp(state: dict, dry: bool) -> int:
     st = state.get("anp_cp")
     seed = not isinstance(st, dict) or not st.get("cps")
     st = {"cps": {}, "bio": {}} if seed else json.loads(json.dumps(st))  # cópia
-    if not seed and _horas_desde(st.get("lido_em")) * 60 < ANP_CP_LEITURA_MIN:
+    # Trava vale também para tentativa que falhou (ANP fora): não insiste a cada 5 min.
+    if not seed and min(_horas_desde(st.get("lido_em")), _horas_desde(st.get("tentativa_em"))) * 60 \
+            < ANP_CP_LEITURA_MIN:
         return 0
     agora = datetime.now(brt)
     hoje = agora.strftime("%Y-%m-%d")
+    if isinstance(state.get("anp_cp"), dict):  # gravado mesmo se a leitura falhar abaixo
+        state["anp_cp"]["tentativa_em"] = st["tentativa_em"] = agora.isoformat(timespec="seconds")
     s = requests.Session()
     itens = []
     for ano in (agora.year, agora.year - 1):
         for lista in anp_cp.LISTAS:
-            itens += anp_cp.listar(lista, ano, s)  # FonteFora sobe: fonte cega vira aviso
+            # Ano corrente sem página (janeiro, até a 1ª consulta do ano): lista vazia
+            itens += anp_cp.listar(lista, ano, s, opcional=ano == agora.year)  # FonteFora sobe: fonte cega
     if not any(i["ano"] == str(agora.year - 1) for i in itens):
         raise FonteFora("ANP: listagem sem nenhuma consulta do ano passado (layout mudou?)")
 
+    # Consulta de biometano de dois anos atrás (fora das listagens lidas) ainda
+    # dentro do ano de acompanhamento: lê a página dela pelo link guardado.
+    corte_acomp = (agora - timedelta(days=ANP_CP_ACOMPANHA_DIAS)).strftime("%Y-%m-%d")
+    lidos = {i["id"] for i in itens}
+    itens += [{**b, "texto": ""} for b in st["bio"].values()
+              if b["id"] not in lidos and _anp_situacao_dia(b) >= corte_acomp]
+
     # Páginas a ler: 1º as de biometano (documentos, de hora em hora, até um ano
     # depois do prazo), depois as abertas ainda não classificadas pela página.
-    corte_acomp = (agora - timedelta(days=ANP_CP_ACOMPANHA_DIAS)).strftime("%Y-%m-%d")
     bio, fila = {}, []
     for it in itens:
         prev = st["cps"].get(it["id"]) or {}
-        bio[it["id"]] = anp_cp.cita_biometano(f"{it['objetivo']} {it['texto']}") or bool(prev.get("bio"))
+        bio[it["id"]] = (anp_cp.cita_biometano(f"{it['objetivo']} {it['texto']}") or bool(prev.get("bio"))
+                         or it["id"] in st["bio"])
         if bio[it["id"]]:
             if _anp_situacao_dia(it) >= corte_acomp and _horas_desde(prev.get("det")) * 60 >= ANP_CP_DETALHE_MIN:
                 fila.append((0, it["id"]))

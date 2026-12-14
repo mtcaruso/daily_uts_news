@@ -980,13 +980,14 @@ def main():
 
     print(f"Buscando DOU {args.date} (seção 1)…", file=sys.stderr)
     atos = atos_inlabs(datetime.strptime(args.date, "%d-%m-%Y").date())
-    hits = [hit_do_ato(a) for a in atos]
+    # E-mail (e o --email-if-new) só MME/ANEEL; os de biometano entram só no histórico.
+    hits = [hit_do_ato(a) for a in atos if e_mme(a)]
     history = _carrega_history()
     added, _ = mescla(history, hits)
+    mescla(history, [hit_do_ato(a) for a in atos if not e_mme(a)])
     if not args.dry_run:
         resumir_atos(history, atos, limite=MAX_SUMMARIZE_PER_RUN)
         _save_history(history)
-    hits = [hit_do_ato(a) for a in atos if e_mme(a)]  # e-mail: só MME/ANEEL
     tree = group_by_taxonomy(hits)
     print(f"  {len(hits)} atos do MME/ANEEL ({added} novos no histórico)", file=sys.stderr)
 
