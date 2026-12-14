@@ -1,26 +1,26 @@
 {
- "gerado_em": "2026-12-14T03:13:21-03:00",
+ "gerado_em": "2026-12-14T03:28:27-03:00",
  "fontes": {
   "ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-14T03:13:21-03:00",
+   "lido_em": "2026-12-14T03:28:27-03:00",
    "listagem_pc": "2026-12-12T00:12:41.483749-03:00"
   },
   "MME": {
    "ok": true,
-   "lido_em": "2026-12-14T03:13:21-03:00"
+   "lido_em": "2026-12-14T03:28:27-03:00"
   },
   "ARSESP": {
    "ok": true,
-   "lido_em": "2026-12-14T03:13:21-03:00"
+   "lido_em": "2026-12-14T03:28:27-03:00"
   },
   "ARSAE": {
    "ok": true,
-   "lido_em": "2026-12-14T03:13:21-03:00"
+   "lido_em": "2026-12-14T03:28:27-03:00"
   },
   "Pauta ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-14T03:13:21-03:00"
+   "lido_em": "2026-12-14T03:28:27-03:00"
   },
   "SEI": {
    "ok": false,
@@ -29,7 +29,7 @@
   },
   "Projetos MME": {
    "ok": true,
-   "lido_em": "2026-12-14T03:13:21-03:00"
+   "lido_em": "2026-12-14T03:28:27-03:00"
   },
   "TCU": {
    "ok": true,
@@ -720,6 +720,21 @@
      "t": "Portaria n 3268-2026"
     }
    ]
+  },
+  {
+   "id": "aneel-cp-054-2026",
+   "orgao": "ANEEL",
+   "tipo": "Consulta Pública",
+   "sigla": "CP",
+   "numero": "054/2026",
+   "tema": "Alteração da Resolução Normativa nº 1.125/2025, com escopo restrito à proposta constante da minuta de resolução normativa anexa e da Nota Técnica nº 180/2026-STD/ANEEL",
+   "inicio": null,
+   "fim": "2027-01-12",
+   "situacao": "aberta",
+   "setor": "energia",
+   "link": "https://antigo.aneel.gov.br/consultas-publicas",
+   "docs": [],
+   "fonte": "DOU"
   },
   {
    "id": "aneel-cp-048-2026",
@@ -3009,6 +3024,19 @@
  ],
  "pauta_aberturas": [],
  "eventos": [
+  {
+   "uid": "2ecafe99d306",
+   "dia": "2026-12-14",
+   "hora": "03:28",
+   "orgao": "ANEEL",
+   "tipo": "aberta",
+   "titulo": "CP 054/2026 aberta",
+   "detalhe": "Alteração da Resolução Normativa nº 1.125/2025, com escopo restrito à proposta constante da minuta de resolução normativa anexa e da Nota Técnica nº 180/2026-STD/ANEEL · contribuições até 12/01",
+   "link": "https://antigo.aneel.gov.br/consultas-publicas",
+   "ref": "aneel-cp-054-2026",
+   "detectado": true,
+   "visto_em": "2026-12-14T03:28:27-03:00"
+  },
   {
    "uid": "1ac0b4b3d709",
    "dia": "2026-12-11",
