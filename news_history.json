@@ -1,24 +1,6 @@
 {
-  "last_updated": "2026-12-14T14:36:50.656475-03:00",
+  "last_updated": "2026-12-14T15:07:37.185523-03:00",
   "items": {
-    "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQ0NUNGt5VlkweDhDWV9XbGdhQVdEX2lFMkNtbUx5ZmJOUmwySF9EcTZsTWM1QkFHTmJQd29YQWFkcElGckJaYXJYUks0a0xnTWtYWWFkSUtLcS04V2tQNWdpaVBtano5SXc3dkE4Ml9GT2YxNWt5Z010eC1rNlpMOGRTUVlIR3Y1Wnc?oc=5": {
-      "title": "Área técnica da Aneel recomenda validar R$ 5,6 bilhões oferecidos por Minas no Propag, com royalties de Itaipu - O Fator",
-      "summary": "A área técnica da **Aneel** recomendou validar **R$ 5,63 bilhões** em receitas de Minas Gerais para abater dívida no **Propag**, incluindo **R$ 884 milhões** em royalties de Itaipu. A validação, que segue para a diretoria, não garante o aceite dos royalties pela União, dependendo ainda do Ministério de Minas e Energia e do Tesouro Nacional. O prazo para assinatura do contrato definitivo é 31 de dezembro.",
-      "source": "",
-      "added_at": "2026-11-30T14:43:45.062949-03:00"
-    },
-    "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUlQtYzZKQ0Q3bXE4bklYQVlGc19tNkFDYTFUMVk4cVAybGtVUk1OOUs1d3VmcnR4eWNxZzlMY0JyTzZXaFdUT1AtWHM4ZTU0VTJoRnRhbDV4ZEdUMUxtVnY1MnBKRFRyc0M0V3g1NEtTbFJXelV0alVmZC05cHVaNGxxSDVwWWF2SkQzWWJYUHpqeFZJbHV0OU9PQWdFRXRRUE5IWVhpTlBTTTFLR1E?oc=5": {
-      "title": "Governo estende subsídio de R$ 2,12 ao diesel por mais 30 dias - MegaWhat",
-      "summary": "O Ministério da Fazenda prorrogou por mais 30 dias o subsídio de **R$ 2,12** por litro de diesel A para produtores e importadores. A medida, publicada em 27 de novembro, visa mitigar impactos de conflitos geopolíticos nos preços. A **ANP** é responsável pela operacionalização e monitoramento.",
-      "source": "",
-      "added_at": "2026-11-30T14:43:45.062989-03:00"
-    },
-    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNd1V3TG1iT3o2Wi1PRnE4UXVNMFJQZkpfTVZBazhOaGlSX0ZDdEcySEJKTWl5Nml6WEVFMkxhTWZXaUlhQjJ0VTFuakxsdXhMMEx4YjZoUzRQc1FrSVM2ZmJRVmdrX01zR19ZeWxJZ1JDQnVzT3B2ZW9oNU9aU0d0QjUtR3V2bHNSRG1JcUNYR1lGc0xaR25sZXFJeUpsaUdDeEZwMm40aGh5T3c?oc=5": {
-      "title": "Multa à Renault é mantida em R$ 42,3 mil após apagão de 2023 - MegaWhat",
-      "summary": "A **Aneel** manteve multa de **R$ 42.339,15** à **Renault** por descumprimento de prazos para providências do **ONS** após apagão de 15 de agosto de 2023. A infração mantida refere-se ao atraso no fornecimento de dados e ajustes em equipamentos da usina fotovoltaica Castilho 5.",
-      "source": "",
-      "added_at": "2026-11-30T14:43:45.062997-03:00"
-    },
     "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUnpwWVlMMENlaDhUSnFNMmRYdTNfLVBoS1MzdnMyQzJWMWppTE55TVBZLURabVp2WVZLRmNoS2I3S2ZfR05ZVWJVWS1EQmtZOGFMai1rQWF1TThOUzlJOE95Q0dCRkNoUmY5M1ByeFIyM3oyeUhyaEFhdnpYTTJfTWtiYTEtM2I3VjdpMGE1YlJZZkR6RnJZekE3VzNUc1E?oc=5": {
       "title": "Tarifa horária deve elevar conta com GD solar e reduzir as demais - Agência iNFRA",
       "summary": "A área técnica da **ANEEL** propôs uma tarifa horária que pode aumentar em média **4,5%** a conta de usuários com geração solar distribuída, enquanto a maioria dos demais consumidores veria redução de **1,5%**. A mudança, que afeta **5,7 milhões** de unidades, deve entrar em vigor a partir de **2028** e depende de decisão da diretoria.",
@@ -6971,7 +6953,7 @@
       "source": "",
       "added_at": "2026-12-14T10:36:48.101772-03:00",
       "error": "no_article",
-      "attempts": 7
+      "attempts": 8
     },
     "https://news.google.com/rss/articles/CBMihwJBVV95cUxNdXpkVDdiQTRSZ0cwYnZYM0FUdXlSaVdidVE1NzBxQ2I3ZV9OM2FKemhzd09jLVMzMWVrUUcwRl90U3p3eFZhUG9oNE5vVlYwS1FibFYxVGNwalJOaUtxTE9YR2VfRk83TVVTSHhmUm1WQjZhdVBSTDFYeWdmQnl0QTJudTFtXzFEZmxQdnUyVUtBYUdEVEVDY0JoUlFwdmRKV1FjQ1ZpZkRqRnFWclk1Ql93bHBNdTNWTkpVQVFyclhacmJLWkJubU9EakpHUzRwSkdmenlENXZkUm5wTDEwNnZCY3p3cm5ldVR1TmhQeXVONkRVTzdVbjhXSFZFNnRNS1FocE9uc9IBlgJBVV95cUxQanpiNjBGZjhTY2k1dm1xVjdLOWs3eWVXbDF2eGdleVJCN3NIVHA2WENWQzlVdEVLcXh2cEdtd1dLdUpFYWNFLXZFRDhWbUlPdjhaYXZqYkVPcDB6d1BMVnY5U1Y0cjk3bWNjWFpRT29XM1V0ZDh0NTRmM0xzMUhmWG1rQ3VSRTFWNkF0bDJ2WUpwN2YyNDdISTczbTZkSFhjN2RVVkdhbHAwMExrV2c0ZzJYdkxKdU5oMEY5Uk1EOXdRU3J0U1VJS0VqR3pTN3plb2NTa3RLdHVDLWlESDBteVVMNnBUNGZYXzZQdVdFS0wzVVBUS19ZdUE4T3JTLVF0akxKQW1PSWsxQmZpMnZkRTVnVDB3QQ?oc=5": {
       "title": "Agências de energia, espacial e de patentes dos EUA são atingidas por nova onda de ataques hackers com IA, mostram dados - Valor Econômico",
@@ -7069,7 +7051,7 @@
       "source": "",
       "added_at": "2026-12-14T11:38:03.876699-03:00",
       "error": "no_article",
-      "attempts": 7
+      "attempts": 8
     },
     "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSVRycmw5ZGd0M1I5Tm5LcFJnRXVOVmVEa1lYMFZVR2htWnRBN0RmcmJZY3czakNad1ZITkhoaWthNzFQNXlBaEswZnZpY1B1dnVJZjZRN2xMakVjWDhSQWhuNkFKMFpuelFfRUJQN0JVVmc0azlLNmpoclE3S2Riai1tbmZReXhFbmI0Nl9peFVMbDVQTEpET2lvNUI1bWM4T3ltQkQ2LWlsQ2x0NGhwZEN1UVJDN1B5QmE0dVVwWEE4ck53ZGJWTFZyRDItRHF6eERFNjJ0UnZHalFKSk9V0gHkAUFVX3lxTE9rTkEwamVaeUZvNUVCeDlGRVl3aWtIN0NMV0lVNnROd09tdUVXaUhadkRKTG9vaUFuUjdUaWdSZTh3Qk92TkxrMDZXam1VcWt5MmowUjVhUXpLT3dCc0JMN18wNzBBbDZvZHF3amMwek9LYlpmdlpvQ20tV1Juc3NmcWRMbVBqTzE4amN5VU9LV1pfRnprenU4LW84VW5vUzZxV21IYlBzRVdMNXJxbTRWZU1MZ1BEdzVGV3AxNVpjR3RQSS1VMDY3TklTckc1QmlxdXNsam1Mc3E2Um5KRzZidWxROQ?oc=5": {
       "title": "Carro solar da Aptera começa a ser produzido e promete rodar 60 km por dia sem recarga - Estadão",
@@ -7151,7 +7133,7 @@
       "source": "",
       "added_at": "2026-12-14T14:10:50.260836-03:00",
       "error": "no_article",
-      "attempts": 1
+      "attempts": 2
     },
     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSUR6c0dBVUVHY05IVlY1UUtFWE02RU5aeWVybnZiM3lYeEk5X1VRQklCM3JDYmxfQnRFWWlrZHRUeG1vZzlMeWxWZVdMZnVzX3Z0b0pIcW5iZGs5NjJRVm52V1E0T0REeGg3cG4yOVpRd01UZmR6Z0wyRGpmZ29ZSGNyc3Q5RWVUTm5aRENNdGM4NGtib1hfZFU3N2Q4WGdCMllESEZrem55RjlkWE5JNW51TjFFcnhKdHBCVzdRWHdvUQ?oc=5": {
       "title": "Lula discursa no G20 sob presidência de Trump e critica tarifaço e guerras - Folha de S.Paulo",
@@ -7164,6 +7146,32 @@
       "summary": "O **Consórcio Energia em Movimento**, composto por **Tecnogera** e **Pirapora BESS**, desistiu de uma ação na **ANEEL** para anular um lance de R$ 1 em um leilão de baterias. O consórcio alegou erro material no lance, que deveria ser de R$ 26 milhões, mas foi registrado como R$ 0,03/MW por ano. A desistência se refere apenas ao pedido de cautelar.",
       "source": "",
       "added_at": "2026-12-14T14:36:50.645262-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNa2dBQm1ZV1g5SEM1d2w5ZlVOTnV1SzY0cWdONHBRRnNJdnRhQ2dQR3NvWlktUGxVaE52aC1uTU5TdGRsUUNfQWNnTGFaVk5nYnhfeVdET0VLaXRBOFl1YmN6Nmd4QmFhZ2xDTzVuelpsYm1WaUNrNWRvNjlJNjhwcXJuNTVfbmh6RmRCTTcxY3VvSFoxRVRZb0I3RThtR2h6TDBocTFIZEFJR3hRVTV1ODhWUlRfTk1LTGlxc0hidXdvUFdFa3dqNktYRTc5UnVLdTI4bXNLYw?oc=5": {
+      "title": "Cemig anuncia pagamento de quase R$ 650 milhões em JCP; veja valor por ação - Estadão",
+      "summary": null,
+      "source": "",
+      "added_at": "2026-12-14T15:07:07.022606-03:00",
+      "error": "no_article",
+      "attempts": 1
+    },
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPV0g1SjV4SHY4STdXeElUSDFZbVdnRTdhTG9jNE1RaDJrRGh4dzFiLW5HbWs2b3FpbjVrZ2JkdHliY2ExWHRZYkprNWczclBNSHlmNmNjc0l2TWRtcWU5UXZ2YTB2cVJoYS1URkl5Q2ZBRW5GY052dG1oQkwwNVo0T2dFSXlUZlVBV0J2Z3VHc1N6aDVnNUdyOXhmSWhHTUFaZjZfLThQczJya0xNbE1HU1NTOGs1VkdDQ1V0TGt0SG4?oc=5": {
+      "title": "Tarifaço e guerras causam instabilidade e dificultam crescimento econômico, diz Lula no G-20 - Estadão",
+      "summary": "O presidente Lula criticou no G-20 as guerras e tarifas que geram instabilidade econômica, inflação e desemprego, alertando para riscos financeiros na inteligência artificial. Ele também criticou a ausência da África do Sul na cúpula e as políticas de Donald Trump.",
+      "source": "",
+      "added_at": "2026-12-14T15:07:37.173663-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTFM3RWZ5ZUFtT0lGZUlQMkk5UXFUczZjcHhHeVpuczhOQU9RYmhjSW80Y19LZXRiN0VnQ3lZTllGSUQzdUZJaXR5N3duWjRWRkg4WDMzMUdDOHVYWUM3NTlhNXJjUTJZMEhuM09rUkR0bnkzSDFRSHZWZzdWbXdfRmhXLTlRQ25MdUFaZVJIQS1ueDFnT0xsUXpTS2lUc1hpU0djUkZHdlRLdHptT0owN3BWM05ZU2s?oc=5": {
+      "title": "Eventos climáticos superam 2025 em interrupções na rede elétrica - CanalEnergia",
+      "summary": "Eventos climáticos extremos causaram 2,2 milhões de interrupções na rede elétrica até setembro, superando as projeções para 2025. As distribuidoras planejam investir R$ 260 bilhões em suas redes até 2030 para lidar com esses eventos.",
+      "source": "",
+      "added_at": "2026-12-14T15:07:37.173711-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxONUZwUk9WY3pmT0tDbWdDeTFQMzJXM3JfUmNjdVJKX1VzV1pBaXRqNFY5VkptMktrU2dNVG10czBCdTVIcFhmWXE0R0F4bjVhOE55WTBzdjQ5RmN6TXhSQjE3VXFnOEJNTUJFM0daU1ZUbE5vQWYya2tFenFFSTFyckwwX1hnekRwb3JrSUdmMXN2YUNEcV9pYTRURmM4MEhJZzlPRXpMeEhWOEtUUnhyUkMyOU1Ldw?oc=5": {
+      "title": "Minas Gerais pode usar R$ 4,8 bi de hidrelétricas para abater dívida com União - MegaWhat",
+      "summary": "A **Aneel** validou a projeção de R$ **4,75 bilhões** em recebíveis de hidrelétricas de **Minas Gerais** entre 2026 e 2055 para abater dívida com a União. A agência também validou R$ **883,8 milhões** de royalties de Itaipu, mas sem garantir o uso para amortização da dívida.",
+      "source": "",
+      "added_at": "2026-12-14T15:07:37.173722-03:00"
     }
   }
 }
