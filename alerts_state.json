@@ -4657,23 +4657,23 @@
     "cps": {
       "anp-cp-31-2026": {
         "bio": false,
-        "det": null
+        "det": "2026-12-14T08:58:02-03:00"
       },
       "anp-cp-30-2026": {
         "bio": false,
-        "det": null
+        "det": "2026-12-14T08:58:02-03:00"
       },
       "anp-cp-29-2026": {
         "bio": false,
-        "det": null
+        "det": "2026-12-14T08:58:02-03:00"
       },
       "anp-cp-28-2026": {
         "bio": false,
-        "det": null
+        "det": "2026-12-14T08:58:02-03:00"
       },
       "anp-cp-27-2026": {
         "bio": false,
-        "det": null
+        "det": "2026-12-14T08:58:02-03:00"
       },
       "anp-cp-26-2026": {
         "bio": false,
@@ -4986,7 +4986,7 @@
             "visto_em": null
           }
         ],
-        "visto_em": null
+        "visto_em": "2026-12-14"
       },
       "anp-cp-15-2025": {
         "id": "anp-cp-15-2025",
@@ -5139,7 +5139,7 @@
             "visto_em": null
           }
         ],
-        "visto_em": null
+        "visto_em": "2026-12-14"
       },
       "anp-cp-13-2025": {
         "id": "anp-cp-13-2025",
@@ -5250,9 +5250,9 @@
             "visto_em": null
           }
         ],
-        "visto_em": null
+        "visto_em": "2026-12-14"
       }
     },
-    "lido_em": "2026-12-14T08:38:26-03:00"
+    "lido_em": "2026-12-14T08:58:02-03:00"
   }
 }
