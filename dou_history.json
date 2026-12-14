@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T09:03:36.209756-03:00",
+  "last_updated": "2026-12-14T09:09:31.911960-03:00",
   "items": [
     {
       "id": "inlabs-24744865",
@@ -11924,6 +11924,19 @@
       "summary": "**Resumo:** O Ministério de Minas e Energia, via ANEEL, retificou o Despacho nº 3.848 de 01/10/2026. A alteração corrige a titularidade de um empreendimento, que passa a ser da **Sol de Brotas 16 S.A.** em vez da Statkraft Energias Renováveis S.A."
     },
     {
+      "id": "inlabs-24463794",
+      "title": "AUTORIZAÇÃO SBQ-ANP Nº 568, DE 6 DE OUTUBRO DE 2026",
+      "pubDate": "07/10/2026",
+      "displayDate": "20261007000000",
+      "artType": "Autorização",
+      "orgao": "Agência Nacional do Petróleo, Gás Natural e Biocombustíveis",
+      "hierarchy": "Ministério de Minas e Energia/Agência Nacional do Petróleo, Gás Natural e Biocombustíveis",
+      "content": "Art. 1º Autorizar, em caráter especial e exclusivo, o fornecimento de biometano fora de especificação pela empresa Metagás Biogás e Energia S.A. à Ecourbis Ambiental S.A., condicionado à obtenção das autorizações ANP para instalação de abastecimento e de comercialização de biometano. §1º Admite-se a característica Poder Calorífico Superior (PCS) com limite mínimo de 34.000 kJ/m³ e o Índice de Wobbe com limite mínimo de 40.500 kJ/m³, preservados os respectivos limites superiores desses parâmetros, conforme especificação estabelecida para a Região Sudeste no Anexo I da Resolução ANP nº 1.006, de 11 de agosto de 2026. §2º Permanecem inalterados os limites aplicáveis aos demais parâmetros da…",
+      "link": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/10/2026&jornal=515&pagina=107",
+      "tema": "biometano",
+      "summary": "Autoriza o fornecimento de biometano fora de especificação pela Metagás Biogás e Energia S.A. à Ecourbis Ambiental S.A. até 31 de março de 2027, com limites específicos para Poder Calorífico Superior e Índice de Wobbe."
+    },
+    {
       "id": "despacho-n-3.808-de-30-de-setembro-de-2026-736582021",
       "title": "DESPACHO Nº 3.808, DE 30 DE SETEMBRO DE 2026",
       "pubDate": "06/10/2026",
@@ -15955,5 +15968,5 @@
   "cura_em": "2026-12-04T16:19:43-03:00",
   "email_tentativa": "2026-12-14T07:04:22-03:00",
   "email_enviado": "2026-12-14",
-  "retro_biometano": "2026-10-10"
+  "retro_biometano": "2026-10-05"
 }
