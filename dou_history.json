@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T08:03:48.103386-03:00",
+  "last_updated": "2026-12-14T08:09:24.237373-03:00",
   "items": [
     {
       "id": "inlabs-24744865",
@@ -1394,6 +1394,19 @@
       "content": "homologar, nos termos do art. 16 do Anexo à Resolução Conjunta ANEEL/ANATEL/ANP nº 001, de 24 de novembro de 1999, o Contrato de Compartilhamento de Infraestrutura, que entre si celebram a Cooperativa de Energização e de Desenvolvimento do Vale do Mogi - CERVAM , CNPJ nº 55.188.502/0001-80, e Desktop - Sigmanet Comunicação Multimídia S.A., CNPJ nº 08.170.849/0001-15; (ii) a receita proveniente do contrato homologado no item \"i\" deverá favorecer a modicidade das tarifas praticadas pela CERVAM, conforme disposto no art. 11, parágrafo único, da Lei nº 8.987, de 13 de fevereiro de 1995. ANDRÉ MEISTER",
       "link": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=151",
       "summary": "Homologa o Contrato de Compartilhamento de Infraestrutura entre a CERVAM e a Desktop, com a receita proveniente favorecendo a modicidade das tarifas da CERVAM."
+    },
+    {
+      "id": "inlabs-24728695",
+      "title": "AUTORIZAÇÃO ANP Nº 682, DE 8 DE DEZEMBRO DE 2026",
+      "pubDate": "09/12/2026",
+      "displayDate": "20261209000000",
+      "artType": "Autorização",
+      "orgao": "Agência Nacional do Petróleo, Gás Natural e Biocombustíveis",
+      "hierarchy": "Ministério de Minas e Energia/Agência Nacional do Petróleo, Gás Natural e Biocombustíveis",
+      "content": "Art.1º Fica Orizon Biometano Tremembé Limitada, com registro no Cadastro Nacional da Pessoa Jurídica - CNPJ sob o nº 54.620.894/0001-41, autorizada a exercer a atividade de comercialização de gás natural na esfera de competência da União, mediante a celebração de contratos registrados na ANP, como Agente Vendedor de gás natural sob o registro de nº 03.35.35.54620894. Art.2º A presente Autorização não contempla a autorização para o exercício da atividade de distribuição de Gás Natural Comprimido (GNC) a granel e para a realização de Projeto para Uso Próprio e de Projeto Estruturante, cuja outorga é disciplinada pela Resolução ANP nº 973, de 26 de julho de 2024, publicada no Diário Oficial da…",
+      "link": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=151",
+      "tema": "biometano",
+      "summary": "Autoriza a Orizon Biometano Tremembé Limitada a comercializar gás natural como Agente Vendedor, mediante contratos registrados na ANP. Esta autorização não inclui a distribuição de GNC ou GNL a granel, nem projetos para uso próprio ou estruturantes."
     },
     {
       "id": "inlabs-24724419",
@@ -15886,5 +15899,5 @@
   "cura_em": "2026-12-04T16:19:43-03:00",
   "email_tentativa": "2026-12-14T07:04:22-03:00",
   "email_enviado": "2026-12-14",
-  "retro_biometano": "2026-12-09"
+  "retro_biometano": "2026-12-04"
 }
