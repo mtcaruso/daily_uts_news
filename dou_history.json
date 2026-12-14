@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T07:13:35.246199-03:00",
+  "last_updated": "2026-12-14T08:03:48.103386-03:00",
   "items": [
     {
       "id": "inlabs-24744865",
@@ -344,6 +344,21 @@
       "content": "RETIFICAÇÃO Na Resolução Normativa nº 1.174, de 27 de outubro de 2026, constante no Processo n° 48500.900503/2024-56, publicada no DOU nº 207, de 4 de novembro de 2026, seção 1, página 68, v.164; no art. 2º, alteração do art. 186, Onde se lê: \"§9º\" Leia-se: \"§10\" A íntegra da Resolução consta dos autos e está disponível no endereço eletrônico legislacao.aneel.gov.br.",
       "link": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=14/12/2026&jornal=515&pagina=106",
       "summary": "Retifica a Resolução Normativa nº 1.174, de 27 de outubro de 2026, alterando o §9º para §10 no art. 2º, conforme Processo nº 48500.900503/2024-56."
+    },
+    {
+      "id": "inlabs-24746049",
+      "title": "DESPACHO ANP Nº 1.912, DE 11 DE DEZEMBRO DE 2026",
+      "pubDate": "14/12/2026",
+      "displayDate": "20261214000000",
+      "artType": "Despacho",
+      "orgao": "Agência Nacional do Petróleo, Gás Natural e Biocombustíveis",
+      "hierarchy": "Ministério de Minas e Energia/Agência Nacional do Petróleo, Gás Natural e Biocombustíveis",
+      "content": "O valor a ser pago ao SERPRO para uso do sistema informatizado pelo emissor primário referente à utilização da Plataforma CGOB, no âmbito do Programa Nacional de Descarbonização do Produtor e Importador de Gás Natural e de Incentivo ao Biometano, será de R$ 7,31 (sete reais e trinta e um centavos) a partir de 10/12/2026. ARTUR WATT NETO Diretor-Geral",
+      "link": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=14/12/2026&jornal=515&pagina=107",
+      "tema": "biometano",
+      "summary": "O valor a ser pago ao SERPRO para uso do sistema informatizado pelo emissor primário referente à utilização da Plataforma CGOB, no âmbito do Programa Nacional de Descarbonização do Produtor e Importador de Gás Natural e de Incentivo ao Biometano, será de R$ 7,31 (sete reais e trinta e um centavos) a partir de 10/12/2026. ARTUR WATT NETO Diretor-Geral",
+      "summary_source": "extractive",
+      "reresume_attempts": 3
     },
     {
       "id": "inlabs-24744095",
@@ -1061,6 +1076,21 @@
       "content": "autorizar o Interessado a acessar a Rede Básica do Sistema Interligado Nacional no estado do Pará. A íntegra deste Despacho consta dos autos e estará disponível em legislacao.aneel.gov.br. ANDRÉ MEISTER Gerente",
       "link": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=122",
       "summary": "Autoriza a MINA SALOBO a acessar a Rede Básica do Sistema Interligado Nacional no estado do Pará."
+    },
+    {
+      "id": "inlabs-24734023",
+      "title": "DESPACHO Nº 59, DE 9 DE DEZEMBRO DE 2026",
+      "pubDate": "10/12/2026",
+      "displayDate": "20261210000000",
+      "artType": "Ato Normativo",
+      "orgao": "Conselho Nacional de Política Fazendária",
+      "hierarchy": "Ministério da Fazenda/Conselho Nacional de Política Fazendária",
+      "content": "…AJUSTE SINIEF Nº 45, DE 4 DE DEZEMBRO DE 2026 Altera o Ajuste SINIEF nº 19, de 3 de julho de 2026, que concede tratamento diferenciado às operações de circulação e prestações de serviço de transporte de gás natural e biometano por meio de gasoduto. O Conselho Nacional de Política Fazendária - CONFAZ e a Secretaria Especial da Receita Federal do Brasil, na 203ª Reunião Ordinária do Conselho, realizada em Fortaleza, CE, no dia 4 de dezembro de 2026, tendo em vista o disposto no art. 199 do Código Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966), resolvem celebrar o seguinte AJUSTE Cláusula primeira O inciso I da cláusula vigésima do Ajuste SINIEF nº 19, de 3 de julho de 2026…",
+      "link": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=86",
+      "tema": "biometano",
+      "summary": "…o Ajuste SINIEF nº 19, de 3 de julho de 2026, que concede tratamento diferenciado às operações de circulação e prestações de serviço de transporte de gás natural e biometano por meio de gasoduto. O Conselho Nacional de Política Fazendária - CONFAZ e a Secretaria Especial da Receita Federal do Brasil, na 203ª Reunião Ordinária do Conselho, realizada em Fortaleza, CE, no dia 4 de dezembro de 2026, tendo em vista o disposto no art. 199 do Código Tributário Nacional (Lei nº 5.172, de 25 de outubro…",
+      "summary_source": "extractive",
+      "reresume_attempts": 3
     },
     {
       "id": "inlabs-24725690",
@@ -15855,5 +15885,6 @@
   ],
   "cura_em": "2026-12-04T16:19:43-03:00",
   "email_tentativa": "2026-12-14T07:04:22-03:00",
-  "email_enviado": "2026-12-14"
+  "email_enviado": "2026-12-14",
+  "retro_biometano": "2026-12-09"
 }
