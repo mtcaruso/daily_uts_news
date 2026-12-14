@@ -12,6 +12,7 @@ import io
 import json
 import os
 import re
+import unicodedata
 import zipfile
 from datetime import datetime, timedelta, timezone
 from html import unescape
@@ -113,13 +114,41 @@ def texto(html: str) -> str:
     return "\n".join(l for l in linhas if l)
 
 
+def _sem_acento(s: str) -> str:
+    s = unicodedata.normalize("NFKD", s or "")
+    return "".join(c for c in s if not unicodedata.combining(c)).lower()
+
+
+# Biometano (pedido de 14/12/2026, para mapear o mercado): destes órgãos entra
+# QUALQUER ato que cite "biometano" (título, ementa, texto ou anexo). O MME e a
+# ANEEL continuam entrando inteiros. Escolhas dele: aba DOU + Telegram, sem e-mail.
+ORGAOS_BIOMETANO = {
+    "agencia nacional do petroleo": "ANP",
+    "conselho nacional de politica fazendaria": "CONFAZ",
+    "conselho nacional de politica energetica": "CNPE",
+}
+
+
+def _orgao_biometano(orgao: str) -> str:
+    o = _sem_acento(orgao)
+    return next((sigla for chave, sigla in ORGAOS_BIOMETANO.items() if chave in o), "")
+
+
+def cita_biometano(ato: dict) -> bool:
+    return "biometano" in _sem_acento(" ".join((ato["titulo"], ato["ementa"], ato["texto"])))
+
+
 def fonte(ato: dict) -> str:
-    return "ANEEL" if "Agência Nacional de Energia Elétrica" in ato["orgao"] else "MME"
+    if "Agência Nacional de Energia Elétrica" in ato["orgao"]:
+        return "ANEEL"
+    return _orgao_biometano(ato["orgao"]) or "MME"
 
 
 def parse_zip(conteudo: bytes) -> list:
-    """Atos do MME/ANEEL do .zip (mesmo filtro de órgão do dou_mme). Anexo e tabela
-    vêm em arquivos separados, com o mesmo idMateria: entram no texto do ato."""
+    """Atos do MME/ANEEL do .zip (mesmo filtro de órgão do dou_mme), mais os da
+    ANP/CONFAZ/CNPE que citam biometano (ato["biometano"] marca todo ato que cita,
+    de qualquer órgão). Anexo e tabela vêm em arquivos separados, com o mesmo
+    idMateria: entram no texto do ato."""
     import dou_mme  # tardio: dou_mme também importa este módulo
 
     atos = {}
@@ -133,12 +162,14 @@ def parse_zip(conteudo: bytes) -> list:
             if art is None:
                 continue
             orgao = art.get("artCategory") or ""
-            if not dou_mme.is_mme({"hierarchyStr": orgao, "hierarchyList": orgao.split("/")}):
+            mme = dou_mme.is_mme({"hierarchyStr": orgao, "hierarchyList": orgao.split("/")})
+            if not mme and not _orgao_biometano(orgao):
                 continue
             campo = lambda c: texto(art.findtext(f"body/{c}") or "")
             uid = art.get("idMateria") or art.get("id")
             ato = atos.setdefault(uid, {"id": uid, "titulo": "", "tipo": "", "ementa": "", "textos": [],
-                                        "orgao": orgao, "data": art.get("pubDate") or "", "link": ""})
+                                        "orgao": orgao, "data": art.get("pubDate") or "", "link": "",
+                                        "so_biometano": not mme})
             titulo = " ".join(campo("Identifica").split())
             if titulo and not ato["titulo"]:
                 ato.update(titulo=titulo, tipo=art.get("artType") or "", ementa=campo("Ementa"),
@@ -148,9 +179,15 @@ def parse_zip(conteudo: bytes) -> list:
     for ato in atos.values():
         ato["texto"] = "\n".join(t for t in ato.pop("textos") if t)
         ato["titulo"] = ato["titulo"] or ato["tipo"] or "Ato sem título"
+        cita = cita_biometano(ato)
+        if ato.pop("so_biometano") and not cita:
+            continue
+        if cita:
+            ato["biometano"] = True
         out.append(ato)
-    # MME primeiro, depois ANEEL; dentro de cada um, na ordem do número
-    return sorted(out, key=lambda a: (fonte(a) == "ANEEL", a["titulo"].lower(), a["id"]))
+    # MME primeiro, depois ANEEL, depois os de biometano; dentro de cada um, na ordem do número
+    ordem = {"MME": 0, "CNPE": 0, "ANEEL": 1}
+    return sorted(out, key=lambda a: (ordem.get(fonte(a), 2), a["titulo"].lower(), a["id"]))
 
 
 def edicao(dia: str, secao: str, sessao: list) -> list | None:

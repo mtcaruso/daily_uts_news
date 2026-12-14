@@ -1,5 +1,7 @@
 """
 Digest diário do DOU (seção 1) — atos do MME e ANEEL, exceto ANM/ANP/SNGMTM.
+Desde 14/12/2026 a aba DOU (dou_history.json) também recebe os atos da ANP, do
+CONFAZ e do CNPE que citam biometano (item["tema"] = "biometano"); o e-mail não.
 
 FONTE (desde 01/12/2026): INLABS (inlabs.py), porque o in.gov.br passou a recusar
 robôs. Só o Actions tem a conta: no PC este script não coleta nada (e não escreve
@@ -18,7 +20,7 @@ import os
 import re
 import sys
 import time
-from datetime import datetime, timedelta
+from datetime import date, datetime, timedelta
 from html import unescape
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -193,7 +195,13 @@ def hit_do_ato(ato):
         "objeto": re.sub(r"\s+", " ", m.group(1)).strip()[:1500] if m else "",
         "link": ato["link"],
         "summary": dou_telegram.trecho(ato, SUMMARY_MAX),  # e-mail: texto original, sem LLM
+        **({"tema": "biometano"} if ato.get("biometano") else {}),
     }
+
+
+def e_mme(ato):
+    """Ato do MME/ANEEL (os de sempre); o resto veio pela regra do biometano."""
+    return is_mme({"hierarchyStr": ato["orgao"], "hierarchyList": ato["orgao"].split("/")})
 
 
 def atos_inlabs(dia, s=None):
@@ -718,6 +726,8 @@ def mescla(history, hits):
         }
         if hit.get("objeto"):
             item["objeto"] = hit["objeto"]
+        if hit.get("tema"):
+            item["tema"] = hit["tema"]
         history["items"].append(item)
         ids.add(id_)
         added += 1
@@ -806,6 +816,35 @@ def _cura(history, hoje, cobertos):
             inlabs._grava_json(f"cura-{d.isoformat()}.json", {"atos": atos})
 
 
+RETRO_CHAVE = "retro_biometano"
+RETRO_DIAS_POR_CICLO = 5  # ~4 edições (~20 s): cabe folgado no timeout de 200 s do ciclo
+
+
+def _retro_biometano(history, hoje):
+    """Uma vez só (14/12/2026): os atos de biometano (ANP/CONFAZ/CNPE) dos dias que
+    o histórico já tinha antes da regra nova. Varre de hoje para trás até o corte de
+    retenção, RETRO_DIAS_POR_CICLO dias por ciclo, e só acrescenta esses atos: os do
+    MME/ANEEL já estão lá. Não manda nada para o Telegram (só daqui para a frente).
+    history[RETRO_CHAVE] = próximo dia a varrer, ou "fim"."""
+    prox = history.get(RETRO_CHAVE) or hoje.isoformat()
+    if prox == "fim":
+        return []
+    corte = hoje - timedelta(days=HISTORY_RETENTION_DAYS)
+    d, s, achados = date.fromisoformat(prox), inlabs.login(), []
+    for _ in range(RETRO_DIAS_POR_CICLO):
+        if d < corte:
+            break
+        try:
+            achados += [a for a in atos_inlabs(d, s) if not e_mme(a)]
+        except Exception as e:  # tenta o mesmo dia no próximo ciclo
+            print(f"::warning::DOU biometano (dias anteriores) {d}: {type(e).__name__} {str(e)[:120]}")
+            break
+        d -= timedelta(days=1)
+    history[RETRO_CHAVE] = "fim" if d < corte else d.isoformat()
+    print(f"[dou] biometano, dias anteriores: {len(achados)} atos; próximo = {history[RETRO_CHAVE]}")
+    return achados
+
+
 def loop():
     """Ciclo do alerts-loop, depois do dou_telegram: lê as edições que ele baixou
     (.dou_cache), atualiza o histórico da aba DOU e manda o e-mail (1x por dia)."""
@@ -833,19 +872,29 @@ def loop():
     curados = [a for f in sorted(inlabs.CACHE_DIR.glob(CURA_GLOB)) for a in inlabs._le_json(f.name).get("atos") or []]
     atos += curados
 
-    added, pruned = mescla(history, [hit_do_ato(a) for a in atos])
+    try:
+        retro = _retro_biometano(history, hoje)
+    except Exception as e:
+        retro = []
+        print(f"::warning::DOU biometano (dias anteriores): {type(e).__name__} {str(e)[:120]}")
+
+    added, pruned = mescla(history, [hit_do_ato(a) for a in atos + retro])
     # Ato ainda na fila do Telegram espera: o resumo dele sai no mesmo ciclo em que for enviado.
     enviados = set(dou_telegram.load_state()["enviados"]) | {a["id"] for a in curados}
     feitos = resumir_atos(history, atos, limite=dou_telegram.CAP_POR_CICLO,
                           prontos=inlabs._le_json("resumos.json"), so=enviados)
+    # Os de dias anteriores não passam pelo Telegram: resumo aqui (são poucos por ciclo).
+    feitos += resumir_atos(history, retro, limite=len(retro))
 
-    # E-mail: 1x por dia, quando a edição normal de hoje foi lida e tem ato.
+    # E-mail: 1x por dia, quando a edição normal de hoje foi lida e tem ato. Só MME/ANEEL
+    # (o biometano vai para a aba e o Telegram, escolha dele).
     do1 = edicoes.get(f"{hoje.isoformat()}-DO1")
     if do1 and history.get("email_enviado") != hoje.isoformat() \
             and inlabs._minutos_desde(history.get("email_tentativa")) >= 60:
         history["email_tentativa"] = agora.isoformat(timespec="seconds")
         try:
-            hits = [hit_do_ato(a) for k, l in edicoes.items() if k.startswith(hoje.isoformat()) for a in l]
+            hits = [hit_do_ato(a) for k, l in edicoes.items() if k.startswith(hoje.isoformat())
+                    for a in l if e_mme(a)]
             pretty = hoje.strftime("%d/%m/%Y")
             send_email(f"DOU MME/ANEEL — {pretty}", render_html(group_by_taxonomy(hits), pretty))
             history["email_enviado"] = hoje.isoformat()
@@ -937,6 +986,7 @@ def main():
     if not args.dry_run:
         resumir_atos(history, atos, limite=MAX_SUMMARIZE_PER_RUN)
         _save_history(history)
+    hits = [hit_do_ato(a) for a in atos if e_mme(a)]  # e-mail: só MME/ANEEL
     tree = group_by_taxonomy(hits)
     print(f"  {len(hits)} atos do MME/ANEEL ({added} novos no histórico)", file=sys.stderr)
 

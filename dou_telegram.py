@@ -4,6 +4,9 @@ do ato em negrito e o resumo embaixo (a pedido, 01/12/2026):
     Despacho nº 4.440, de 24 de novembro de 2026:
     Libera para operação em teste as unidades UG01 e UG02 da UFV Fortlev Sede I…
 
+Desde 14/12/2026 também os atos da ANP, do CONFAZ e do CNPE que citam biometano
+(filtro em inlabs.parse_zip); a linha de origem diz "ANP · biometano · …".
+
 Só para o Telegram do dono: não vai pra ntfy, WhatsApp, grupo nem canal do time
 (notify.send_telegram_privado).
 
@@ -87,7 +90,10 @@ def _minutos_desde(iso) -> float:
 # ============== MENSAGEM ==============
 
 _SIGLAS = {"mme", "gm", "se", "sntep", "snee", "snpgb", "sngm", "sngmtm", "aneel", "ansn", "cnpe", "cmse",
-           "cgpal", "epe", "ccee", "ons", "enbpar", "cprm", "dpog", "spe", "sgm", "s.a."}
+           "cgpal", "epe", "ccee", "ons", "enbpar", "cprm", "dpog", "spe", "sgm", "s.a.",
+           "anp", "confaz", "sinief", "icms", "cgob",
+           # superintendências da ANP ("AUTORIZAÇÃO SBQ-ANP Nº 568", "DESPACHO SPC-ANP Nº 1.427")
+           "sbq", "spc", "sdl", "sep", "sdp", "sso", "spg", "sdt", "spl", "sfi"}
 _NUM = re.compile(r"\bn\s*[ºo°]\s*\.?\s*(?=\d)", re.IGNORECASE)
 
 
@@ -119,19 +125,34 @@ def cabecalho(ato: dict) -> str:
     return t + ":"
 
 
+def _foco_biometano(ato: dict) -> bool:
+    """Ato que só entrou por citar biometano (ANP/CONFAZ/CNPE): o que interessa nele
+    é a parte do biometano. O CONFAZ, por exemplo, publica vários ajustes num
+    despacho só, e o resumo comum falava só dos outros (teste de 14/12/2026)."""
+    return bool(ato.get("biometano")) and fonte(ato) not in ("MME", "ANEEL")
+
+
 def _prompt(ato: dict) -> str:
+    foco = _foco_biometano(ato)
+    texto = ato["texto"]
+    m = re.search(r"biometano", texto, re.IGNORECASE) if foco else None
+    if m and m.start() > 7000:  # a parte do biometano ficaria fora dos 8000 caracteres
+        texto = texto[:3000] + "\n[…]\n" + texto[m.start() - 2500:]
     return (
-        "Você é um analista do setor elétrico brasileiro resumindo um ato do Diário Oficial para um colega.\n\n"
+        f"Você é um analista do setor {'de energia (gás e biocombustíveis)' if ato.get('biometano') else 'elétrico'} "
+        "brasileiro resumindo um ato do Diário Oficial para um colega.\n\n"
         "REGRAS:\n"
         "- 1 a 3 frases em português, texto corrido, sem markdown, sem título e sem listas.\n"
         "- COMECE pelo verbo da decisão (Autoriza, Aprova, Nega, Homologa, Libera, Altera, Abre consulta…). "
         "NÃO repita o tipo, o número nem a data do ato: eles já estão no cabeçalho da mensagem.\n"
         "- Diga o que foi decidido, para quem e com quais valores, potências, prazos e datas.\n"
         "- Cite empresas, usinas e processos pelo nome. Use SÓ o que está no texto; não invente nem conclua.\n"
-        "- Pule o boilerplate jurídico ('no uso de suas atribuições', 'tendo em vista o que consta').\n\n"
+        + ("- Quem lê acompanha o mercado de BIOMETANO. Se o ato trata de vários assuntos, resuma SÓ a parte "
+           "que envolve biometano e diga o que ela decide.\n" if foco else "")
+        + "- Pule o boilerplate jurídico ('no uso de suas atribuições', 'tendo em vista o que consta').\n\n"
         f"Título: {ato['titulo']}\nÓrgão: {ato['orgao']}\n"
         + (f"Ementa: {ato['ementa']}\n" if ato["ementa"] else "")
-        + f"\nTexto do ato:\n{ato['texto'][:8000]}\n\nResumo:"
+        + f"\nTexto do ato:\n{texto[:8000]}\n\nResumo:"
     )
 
 
@@ -151,6 +172,15 @@ def trecho(ato: dict, limite: int = 500) -> str:
         m = (re.search(r"\bDecis[ãa]o\s*:\s*", t)
              or re.search(r"\b(?:resolve|decide|torna\s+p[úu]blic[oa])\b\s*(?:que\s*)?[:,]?\s*(?:\([ivx]+\)\s*)?", t, re.IGNORECASE))
         base = t[m.end():] if m and len(t) - m.end() > 30 else t
+    if _foco_biometano(ato) and not re.search(r"biometano", base[:limite], re.IGNORECASE):
+        # Ato que entrou pelo biometano: o trecho começa na frase que cita
+        t = " ".join(ato["texto"].split())
+        m = re.search(r"biometano", t, re.IGNORECASE)
+        if m:
+            ini = max(0, m.start() - limite // 3)
+            p = t.rfind(". ", ini, m.start())
+            ini = p + 2 if p >= 0 else (t.find(" ", ini) + 1 if ini else 0)
+            base = ("…" if ini else "") + t[ini:]
     if len(base) > limite:
         base = base[:base.rfind(" ", 0, limite)].rstrip(",;:. ") + "…"
     return base
@@ -250,10 +280,16 @@ def _guarda_resumo(ato: dict) -> None:
 
 def mensagem(ato: dict) -> tuple:
     """(cabeçalho, corpo, link)"""
-    niveis = ato["orgao"].split("/")
-    area = niveis[2] if fonte(ato) == "ANEEL" and len(niveis) > 2 else (niveis[1] if len(niveis) > 1 else "")
-    area = " ".join(area.split())
-    origem = "ANEEL" + (f" · {area}" if area else "") if fonte(ato) == "ANEEL" else "MME" + (f" · {area}" if area else "")
+    niveis = [" ".join(n.split()) for n in ato["orgao"].split("/")]
+    f = fonte(ato)
+    if f in ("ANEEL", "ANP"):  # MME/agência/superintendência: a área é o 3º nível
+        area = niveis[2] if len(niveis) > 2 else ""
+    elif f == "MME":
+        area = niveis[1] if len(niveis) > 1 else ""
+    else:  # CONFAZ, CNPE: o nome do conselho já diz tudo
+        area = ""
+    tema = "biometano" if ato.get("biometano") and f not in ("MME", "ANEEL") else ""
+    origem = " · ".join(x for x in (f, tema, area) if x)
     return cabecalho(ato), f"{resumo(ato)}\n\n{origem} · DOU de {ato['data']}", ato["link"] or None
 
 
