@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T08:09:24.237373-03:00",
+  "last_updated": "2026-12-14T08:13:55.857672-03:00",
   "items": [
     {
       "id": "inlabs-24744865",
@@ -3362,6 +3362,19 @@
       "content": "Altera o Regimento Interno do Comitê Gestor do Programa de Redução Estrutural de Custos de Geração de Energia na Amazônia Legal e de Navegabilidade do Rio Madeira e do Rio Tocantins - Pró-Amazônia Legal - CGPAL.",
       "link": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=602&pagina=26",
       "summary": "Altera o Regimento Interno do Comitê Gestor do Pró-Amazônia Legal, definindo que os membros serão designados pelo Presidente do Comitê, com substituição ou destituição em caso de faltas injustificadas, e que a vacância será preenchida pelo Presidente, observadas as indicações das instituições representadas."
+    },
+    {
+      "id": "inlabs-24696992",
+      "title": "AUTORIZAÇÃO ANP Nº 664, DE 2 DE DEZEMBRO DE 2026",
+      "pubDate": "03/12/2026",
+      "displayDate": "20261203000000",
+      "artType": "Autorização",
+      "orgao": "Agência Nacional do Petróleo, Gás Natural e Biocombustíveis",
+      "hierarchy": "Ministério de Minas e Energia/Agência Nacional do Petróleo, Gás Natural e Biocombustíveis",
+      "content": "Art. 1º Fica a ATVOS BIOMETANO SANTA LUZIA S.A., com registro no Cadastro Nacional da Pessoa Jurídica - CNPJ sob o nº 58.343.763/0001-15, autorizada a exercer a atividade de comercialização de biometano na esfera de competência da União, mediante a celebração de contratos registrados na ANP, como Agente Vendedor de biometano sob o registro de nº 03.50.35.58343763. Art. 2º A presente Autorização não contempla a autorização para o exercício da atividade de distribuição de biometano comprimido a granel e para a realização de Projeto para Uso Próprio e de Projeto Estruturante, cuja outorga é disciplinada pela Resolução ANP nº 973, de 26 de julho de 2024, publicada no Diário Oficial da União em…",
+      "link": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=173",
+      "tema": "biometano",
+      "summary": "Autoriza a ATVOS BIOMETANO SANTA LUZIA S.A. a comercializar biometano na esfera da União, mediante contratos registrados na ANP, como Agente Vendedor sob o registro 03.50.35.58343763. Esta autorização não abrange a distribuição de biometano comprimido ou liquefeito a granel, nem projetos para uso próprio ou estruturante."
     },
     {
       "id": "inlabs-24690611",
@@ -15899,5 +15912,5 @@
   "cura_em": "2026-12-04T16:19:43-03:00",
   "email_tentativa": "2026-12-14T07:04:22-03:00",
   "email_enviado": "2026-12-14",
-  "retro_biometano": "2026-12-04"
+  "retro_biometano": "2026-11-29"
 }
