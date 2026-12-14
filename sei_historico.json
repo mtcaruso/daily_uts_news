@@ -4,6 +4,56 @@
   "tipo": "Leilão de Geração: Reserva de Capacidade",
   "documentos": [
    {
+    "protocolo": "0525160",
+    "tipo": "Requerimento de Inclusão em Pauta",
+    "data": "09/12/2026",
+    "data_inclusao": "09/12/2026",
+    "unidade": "GAB V - WMF",
+    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzMIo8Ge8oeZpNnl4afuv1DoE8BAa4sPADRC4HgeFaafamd8Yu3b736oC_o7R1YLQGEagAshFBfytChV-AJKWfpr",
+    "unidade_nome": "Gabinete de Assessoramento ao Diretor Willamy Moreira Frota",
+    "restrito": false
+   },
+   {
+    "protocolo": "0525230",
+    "tipo": "Registro de Reunião 49",
+    "data": "09/12/2026",
+    "data_inclusao": "09/12/2026",
+    "unidade": "SEL",
+    "link": null,
+    "unidade_nome": "Secretaria de Leilões",
+    "restrito": true
+   },
+   {
+    "protocolo": "0527087",
+    "tipo": "Recibo",
+    "data": "09/12/2026",
+    "data_inclusao": "09/12/2026",
+    "unidade": "CPL",
+    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzP_5gJrLqP1An1g24mft4cC4zopH3Vw7gPf1zSEbryiPSIHFYYL5N8qFmLOIrowzwU_Mrpw8e4rMwPcsnlXbfSe",
+    "unidade_nome": "Comissão Permanente de Leilões",
+    "restrito": false
+   },
+   {
+    "protocolo": "0525351",
+    "tipo": "Relatório Registro de reunião 49",
+    "data": "27/11/2026",
+    "data_inclusao": "08/12/2026",
+    "unidade": "SEL",
+    "link": null,
+    "unidade_nome": "Secretaria de Leilões",
+    "restrito": true
+   },
+   {
+    "protocolo": "0526213",
+    "tipo": "Ofício 112",
+    "data": "08/12/2026",
+    "data_inclusao": "08/12/2026",
+    "unidade": "CPL",
+    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzM08VbCgO-pVbOQe2jCWlM6htNyimNiCnoIK5Gi2xOSq4UGcvDELfag5GEnUtq2vEWXwDWF06GC2ZnsfQtNqdm4",
+    "unidade_nome": "Comissão Permanente de Leilões",
+    "restrito": false
+   },
+   {
     "protocolo": "0524915",
     "tipo": "Memória",
     "data": "07/12/2026",
@@ -4955,6 +5005,30 @@
    }
   ],
   "andamentos": [
+   {
+    "datahora": "10/12/2026 12:27",
+    "unidade": "SGE - PUBLICAÇÃO",
+    "descricao": "Reabertura do processo na unidade",
+    "hash": "1858d456caef"
+   },
+   {
+    "datahora": "08/12/2026 16:48",
+    "unidade": "GAB - APOIO",
+    "descricao": "Conclusão do processo na unidade",
+    "hash": "08743201795b"
+   },
+   {
+    "datahora": "08/12/2026 09:45",
+    "unidade": "SEL",
+    "descricao": "Reabertura do processo na unidade",
+    "hash": "0cdc9a316a79"
+   },
+   {
+    "datahora": "08/12/2026 09:06",
+    "unidade": "GAB V - WMF",
+    "descricao": "Reabertura do processo na unidade",
+    "hash": "0cc080b7149b"
+   },
    {
     "datahora": "07/12/2026 16:48",
     "unidade": "GAB - APOIO",
@@ -11068,6 +11142,12 @@
   ],
   "andamentos": [
    {
+    "datahora": "08/12/2026 08:03",
+    "unidade": "GAB IV - GNSJ",
+    "descricao": "Processo recebido na unidade",
+    "hash": "91341d1640b4"
+   },
+   {
     "datahora": "07/12/2026 17:43",
     "unidade": "GAB IV - GNSJ",
     "descricao": "Processo remetido pela unidade STD",
@@ -15154,6 +15234,42 @@
   ],
   "andamentos": [
    {
+    "datahora": "11/12/2026 10:56",
+    "unidade": "GAB - APOIO",
+    "descricao": "Conclusão do processo na unidade",
+    "hash": "4111fd061716"
+   },
+   {
+    "datahora": "11/12/2026 10:43",
+    "unidade": "GAB - APOIO",
+    "descricao": "Reabertura do processo na unidade",
+    "hash": "92d11a44cd34"
+   },
+   {
+    "datahora": "11/12/2026 10:41",
+    "unidade": "GAB - APOIO",
+    "descricao": "Conclusão do processo na unidade",
+    "hash": "66d517f125c1"
+   },
+   {
+    "datahora": "11/12/2026 10:39",
+    "unidade": "GAB - APOIO",
+    "descricao": "Reabertura do processo na unidade",
+    "hash": "0d48e4655657"
+   },
+   {
+    "datahora": "10/12/2026 11:44",
+    "unidade": "GAB - APOIO",
+    "descricao": "Conclusão do processo na unidade",
+    "hash": "22aaefd343d4"
+   },
+   {
+    "datahora": "10/12/2026 11:39",
+    "unidade": "GAB - APOIO",
+    "descricao": "Reabertura do processo na unidade",
+    "hash": "49697cccbcb3"
+   },
+   {
     "datahora": "12/11/2026 10:55",
     "unidade": "GAB I - SAFN",
     "descricao": "Conclusão do processo na unidade",
@@ -17008,6 +17124,36 @@
   "tipo": "Regulação da Distribuição: Normatização",
   "documentos": [
    {
+    "protocolo": "0524183",
+    "tipo": "Requerimento de Inclusão em Pauta",
+    "data": "09/12/2026",
+    "data_inclusao": "09/12/2026",
+    "unidade": "GAB III - LLS",
+    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzO9oTeE7I-Vsq4qLO5VjVRtKEoyNqdUJzaGr3MjnDZB-4Zwy8h44TQHPdtrjCvRnxKRJEdwiSR4kK-t025ewFOQ",
+    "unidade_nome": "Gabinete de Assessoramento à Diretora Ludimila Lima da Silva",
+    "restrito": false
+   },
+   {
+    "protocolo": "0525829",
+    "tipo": "Voto",
+    "data": "09/12/2026",
+    "data_inclusao": "09/12/2026",
+    "unidade": "GAB III - LLS",
+    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzMbdt9vAoCs957sAggtV0dBHf525qTSF33mzQXzodQtdKM0_PYir_7UH6HKjpYHJW0qS5xzzH-5YNYQ_ELi_rYA",
+    "unidade_nome": "Gabinete de Assessoramento à Diretora Ludimila Lima da Silva",
+    "restrito": false
+   },
+   {
+    "protocolo": "0525821",
+    "tipo": "Aviso de Consulta Pública 51",
+    "data": "09/12/2026",
+    "data_inclusao": "09/12/2026",
+    "unidade": "SMA",
+    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzMDm3uJD_TyleNe81DdJoa0durogYUoeOVNambepsE4Jrk8LGkJMIGtio-e6gFYHgx996gGbKPozHA_JESsXiCM",
+    "unidade_nome": "Superintendência de Mediação Administrativa e das Relações de Consumo",
+    "restrito": false
+   },
+   {
     "protocolo": "0502251",
     "tipo": "Despacho de Distribuição de Processo",
     "data": "09/11/2026",
@@ -17109,6 +17255,18 @@
    }
   ],
   "andamentos": [
+   {
+    "datahora": "11/12/2026 11:15",
+    "unidade": "SGE - PUBLICAÇÃO",
+    "descricao": "Processo recebido na unidade",
+    "hash": "589b67464838"
+   },
+   {
+    "datahora": "11/12/2026 09:23",
+    "unidade": "SGE - PUBLICAÇÃO",
+    "descricao": "Processo remetido pela unidade GAB III - LLS",
+    "hash": "3be735f5e3ee"
+   },
    {
     "datahora": "03/12/2026 15:46",
     "unidade": "SMA",
