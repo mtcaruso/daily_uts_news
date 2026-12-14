@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T08:58:33.051701-03:00",
+  "last_updated": "2026-12-14T09:03:36.209756-03:00",
   "items": [
     {
       "id": "inlabs-24744865",
@@ -10548,6 +10548,19 @@
       "summary": "A ANEEL registrou o Recebimento dos Requerimentos de Outorgas (DROs) da RENOBRAX SMV ENERGIA RENOVAVEL LTDA. para Centrais Geradoras Eólicas (EOLs) no município de Chuí, Rio Grande do Sul. O despacho, datado de 13 de outubro de 2026, detalha os projetos específicos no anexo."
     },
     {
+      "id": "inlabs-24492542",
+      "title": "DESPACHO ANP Nº 1.578, DE 14 DE OUTUBRO DE 2026",
+      "pubDate": "15/10/2026",
+      "displayDate": "20261015000000",
+      "artType": "Despacho",
+      "orgao": "Agência Nacional do Petróleo, Gás Natural e Biocombustíveis",
+      "hierarchy": "Ministério de Minas e Energia/Agência Nacional do Petróleo, Gás Natural e Biocombustíveis",
+      "content": "a seguinte decisão: Fica aprovado o credenciamento da empresa abaixo discriminada como Entidade Registradora de Certificado de Garantia de Origem do Biometano (CGOB) para realizar registro de todas as transações de CGOB realizadas após a sua emissão, conforme estabelecido na Resolução ANP nº 996, de 3 de março de 2026. Nº de Credenciamento Razão Social CNPJ Processo 03 B3 S.A. - BRASIL, BOLSA, BALCAO 09.346.601/0001-25 48610.224943/2026-11 ARTUR WATT NETO Diretor-Geral",
+      "link": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=15/10/2026&jornal=515&pagina=44",
+      "tema": "biometano",
+      "summary": "Aprova o credenciamento da B3 S.A. - BRASIL, BOLSA, BALCAO como Entidade Registradora de Certificado de Garantia de Origem do Biometano (CGOB) para registrar transações de CGOB emitidas após 3 de março de 2026."
+    },
+    {
       "id": "resolucao-normativa-aneel-n-1.169-de-6-de-outubro-de-2026-738055751",
       "title": "RESOLUÇÃO NORMATIVA <span class='highlight' style='background:#FFA;'>ANEEL</span> Nº 1.169, DE 6 DE OUTUBRO DE 2026",
       "pubDate": "14/10/2026",
@@ -15942,5 +15955,5 @@
   "cura_em": "2026-12-04T16:19:43-03:00",
   "email_tentativa": "2026-12-14T07:04:22-03:00",
   "email_enviado": "2026-12-14",
-  "retro_biometano": "2026-10-15"
+  "retro_biometano": "2026-10-10"
 }
