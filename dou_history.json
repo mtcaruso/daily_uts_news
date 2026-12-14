@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T08:43:31.853184-03:00",
+  "last_updated": "2026-12-14T08:48:42.271727-03:00",
   "items": [
     {
       "id": "inlabs-24744865",
@@ -8604,6 +8604,21 @@
       "reresume_attempts": 3
     },
     {
+      "id": "inlabs-24563801",
+      "title": "DESPACHO Nº 52, DE 28 DE OUTUBRO DE 2026",
+      "pubDate": "29/10/2026",
+      "displayDate": "20261029000000",
+      "artType": "Ato Normativo",
+      "orgao": "Conselho Nacional de Política Fazendária",
+      "hierarchy": "Ministério da Fazenda/Conselho Nacional de Política Fazendária",
+      "content": "…que especifica; CCLXI - Convênio ICMS nº 129, de 6 de dezembro de 2024, que autoriza a concessão de redução na base de cálculo do ICMS incidente nas operações realizadas pelos estabelecimentos industriais produtores de biogás ou biometano; CCLXII - Convênio ICMS nº 132, de 6 de dezembro de 2024, que autoriza a dispensa do recolhimento do ICMS diferido na hipótese que especifica; CCLXIII - Convênio ICMS nº 136, de 6 de dezembro de 2024, que autoriza a concessão de isenção do ICMS nas operações com borracha natural, nas hipóteses em que especifica; CCLXIV - Convênio ICMS nº 11, de 27 de fevereiro de 2025, que autoriza a concessão de isenção do ICMS nas saídas internas, promovidas por…",
+      "link": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=29/10/2026&jornal=515&pagina=26",
+      "tema": "biometano",
+      "summary": "…2024, que autoriza a concessão de redução na base de cálculo do ICMS incidente nas operações realizadas pelos estabelecimentos industriais produtores de biogás ou biometano; CCLXII - Convênio ICMS nº 132, de 6 de dezembro de 2024, que autoriza a dispensa do recolhimento do ICMS diferido na hipótese que especifica; CCLXIII - Convênio ICMS nº 136, de 6 de dezembro de 2024, que autoriza a concessão de isenção do ICMS nas operações com borracha natural, nas hipóteses em que especifica; CCLXIV -…",
+      "summary_source": "extractive",
+      "reresume_attempts": 3
+    },
+    {
       "id": "despacho-n-4.108-de-26-de-outubro-de-2026-740662601",
       "title": "DESPACHO Nº 4.108, DE 26 DE OUTUBRO DE 2026",
       "pubDate": "28/10/2026",
@@ -15927,5 +15942,5 @@
   "cura_em": "2026-12-04T16:19:43-03:00",
   "email_tentativa": "2026-12-14T07:04:22-03:00",
   "email_enviado": "2026-12-14",
-  "retro_biometano": "2026-10-30"
+  "retro_biometano": "2026-10-25"
 }
