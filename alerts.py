@@ -334,8 +334,10 @@ def alert_mme_cp(state: dict, dry: bool) -> int:
 # nova, prazo alterado e documento novo (contribuições, relatório, resolução).
 # Parser em anp_cp.py. O regulatorio.py lê state['anp_cp']['bio'] (Monitor e
 # aba Consultas do clipping), então aqui fica tudo o que o site mostra.
-ANP_CP_LEITURA_MIN = 15      # listagens (6 páginas, ~4 s): a ANP publica pouco
-ANP_CP_DETALHE_MIN = 60      # página de cada CP de biometano acompanhada
+# Margem de 1-5 min: o loop roda de 5 em 5 min e o 3º ciclo cai segundos antes
+# dos 15 (com 15 exatos, a leitura saía de 20 em 20; visto em 14/12/2026).
+ANP_CP_LEITURA_MIN = 14      # listagens (6 páginas, ~4 s): a ANP publica pouco
+ANP_CP_DETALHE_MIN = 55      # página de cada CP de biometano acompanhada (~1 h)
 ANP_CP_ACOMPANHA_DIAS = 365  # depois do prazo ainda saem contribuições, relatório e resolução
 ANP_CP_DETALHES_POR_RUN = 6  # páginas de consulta lidas por execução (classificar/documentos)
 
