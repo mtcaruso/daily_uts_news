@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T07:38:33.782212-03:00",
+  "last_updated": "2026-12-14T07:59:35.973900-03:00",
   "items": {
     "noticia_2026_aneel-reconhece-aprovacao-de-proposta-que-fortalece-a-autonomia-das-agencias-reguladoras": {
       "type": "noticia",
@@ -2393,6 +2393,90 @@
       "link": "https://www2.aneel.gov.br/aplicacoes_liferay/noticias_area/dsp_detalheNoticia.cfm?idNoticia=14852&idAreaNoticia=425",
       "summary": "- **Tarifas de Distribuição (Grupo B)**: Aprovação da modernização com Tarifas Horárias automáticas para consumidores com mais de 500 kWh/mês, com exclusões específicas.\n- **Tarifa Plana Temporária (GD I)**: Unidades consumidoras GD I poderão optar pela Tarifa Plana Temporária até 2045.\n- **Plano de Conscientização Tarifária**: Aprovação do projeto-piloto educacional para conscientização sobre tarifas horárias, com custeio via Programa de Eficiência Energética.\n- **Medição Inteligente**: Instalação de medidores inteligentes para tarifa horária atende a critérios de eficiência e modernização.",
       "added_at": "2026-12-14T07:38:33.281123-03:00"
+    },
+    "partic_cp_053_2026": {
+      "type": "partic_cp",
+      "title": "Consulta Pública nº 053/2026",
+      "date": null,
+      "link": "https://antigo.aneel.gov.br/web/guest/consultas-publicas?p_auth=67FDjlXC&p_p_id=participacaopublica_WAR_participacaopublicaportlet&p_p_lifecycle=1&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_pos=1&p_p_col_count=2&_participacaopublica_WAR_participacaopublicaportlet_ideParticipacaoPublica=4094&_participacaopublica_WAR_participacaopublicaportlet_javax.portlet.action=visualizarParticipacaoPublica",
+      "summary": "Alteração do art. **57-A** da **RN nº 875/2020** para obter subsídios sobre a proposta.",
+      "added_at": "2026-12-14T07:59:10.279187-03:00",
+      "objeto": "obter subsídios sobre a proposta de alteração do art. 57-A da Resolução Normativa nº 875, de 2020.",
+      "deadline": "25/01/2027",
+      "deadline_source": "detalhe",
+      "start_date": "11/12/2026",
+      "fonte": "ANEEL",
+      "first_seen": "2026-12-14T07:59:10.279219-03:00"
+    },
+    "partic_cp_052_2026": {
+      "type": "partic_cp",
+      "title": "Consulta Pública nº 052/2026",
+      "date": null,
+      "link": "https://antigo.aneel.gov.br/web/guest/consultas-publicas?p_auth=67FDjlXC&p_p_id=participacaopublica_WAR_participacaopublicaportlet&p_p_lifecycle=1&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_pos=1&p_p_col_count=2&_participacaopublica_WAR_participacaopublicaportlet_ideParticipacaoPublica=4093&_participacaopublica_WAR_participacaopublicaportlet_javax.portlet.action=visualizarParticipacaoPublica",
+      "summary": "Revisão Tarifária Periódica da **Light Serviços de Eletricidade S.A.** — proposta para vigor a partir de **22 de março de 2027**. Busca subsídios para aprimoramento da proposta.",
+      "added_at": "2026-12-14T07:59:15.296782-03:00",
+      "objeto": "obter subsídios para aprimorar a proposta referente a Revisão Tarifária Periódica da Light Serviços de Eletricidade S.A., a vigorar a partir de 22 de março de 2027.",
+      "deadline": "28/01/2027",
+      "deadline_source": "detalhe",
+      "start_date": "10/12/2026",
+      "fonte": "ANEEL",
+      "first_seen": "2026-12-14T07:59:15.296815-03:00"
+    },
+    "partic_cp_051_2026": {
+      "type": "partic_cp",
+      "title": "Consulta Pública nº 051/2026",
+      "date": null,
+      "link": "https://antigo.aneel.gov.br/web/guest/consultas-publicas?p_auth=67FDjlXC&p_p_id=participacaopublica_WAR_participacaopublicaportlet&p_p_lifecycle=1&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_pos=1&p_p_col_count=2&_participacaopublica_WAR_participacaopublicaportlet_ideParticipacaoPublica=4092&_participacaopublica_WAR_participacaopublicaportlet_javax.portlet.action=visualizarParticipacaoPublica",
+      "summary": "Aprimoramento da metodologia e procedimentos de cálculo de perdas na distribuição elétrica, com ajustes nos Módulos 2, 6, 7 e 10 do PRODIST.",
+      "added_at": "2026-12-14T07:59:20.289117-03:00",
+      "objeto": "obter subsídios sobre a minuta de Resolução Normativa que contém a proposta de aprimoramento da metodologia e dos procedimentos de cálculo de perdas na distribuição elétrica previstos no Módulo 7 dos Procedimentos de Distribuição de Energia Elétrica no Sistema Elétrico Nacional – PRODIST, além de ajustes correlatos nos Módulos 2, 6 e 10 do mesmo regulamento.",
+      "deadline": "11/02/2027",
+      "deadline_source": "detalhe",
+      "start_date": "10/12/2026",
+      "fonte": "ANEEL",
+      "first_seen": "2026-12-14T07:59:20.289155-03:00"
+    },
+    "partic_cp_050_2026": {
+      "type": "partic_cp",
+      "title": "Consulta Pública nº 050/2026",
+      "date": null,
+      "link": "https://antigo.aneel.gov.br/web/guest/consultas-publicas?p_auth=67FDjlXC&p_p_id=participacaopublica_WAR_participacaopublicaportlet&p_p_lifecycle=1&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_pos=1&p_p_col_count=2&_participacaopublica_WAR_participacaopublicaportlet_ideParticipacaoPublica=4091&_participacaopublica_WAR_participacaopublicaportlet_javax.portlet.action=visualizarParticipacaoPublica",
+      "summary": "Regulamenta monitoramento do mercado de energia elétrica e aprimora fiscalização setorial. Busca subsídios para acompanhar dinâmica concorrencial e estrutura de mercado.",
+      "added_at": "2026-12-14T07:59:25.292455-03:00",
+      "objeto": "obter subsídios para a proposta de regulação do monitoramento do mercado de energia elétrica e discussão de medidas voltadas ao acompanhamento da dinâmica concorrencial, da estrutura de mercado e do aperfeiçoamento da fiscalização setorial. Atenção: As contribuições referentes à presente Consulta Pública poderão ser encaminhadas por meio de formulário eletrônico (Forms) ou pelo endereço de e-mail disponibilizado para a consulta. Endereço de e-mail: [email protected]",
+      "deadline": "02/02/2027",
+      "deadline_source": "detalhe",
+      "start_date": "10/12/2026",
+      "fonte": "ANEEL",
+      "first_seen": "2026-12-14T07:59:25.292484-03:00"
+    },
+    "partic_cp_049_2026": {
+      "type": "partic_cp",
+      "title": "Consulta Pública nº 049/2026",
+      "date": null,
+      "link": "https://antigo.aneel.gov.br/web/guest/consultas-publicas?p_auth=67FDjlXC&p_p_id=participacaopublica_WAR_participacaopublicaportlet&p_p_lifecycle=1&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_pos=1&p_p_col_count=2&_participacaopublica_WAR_participacaopublicaportlet_ideParticipacaoPublica=4090&_participacaopublica_WAR_participacaopublicaportlet_javax.portlet.action=visualizarParticipacaoPublica",
+      "summary": "Alteração do Submódulo 9.4 do PRORET para regulamentar pagamento de encargos de conexão por importadores de energia do Paraguai. Ação visa adequar-se à Portaria Normativa GM/MME nº **87/2024**.",
+      "added_at": "2026-12-14T07:59:30.460905-03:00",
+      "objeto": "obter subsídios para a proposta de alteração do Submódulo 9.4 dos Procedimentos de Regulação Tarifária – PRORET, destinada a regulamentar o inciso I do § 3º do art. 2º da Portaria Normativa GM/MME nº 87, de 30 de outubro de 2024, que trata do pagamento dos encargos de conexão pelos agentes autorizados a importar energia elétrica da República do Paraguai.",
+      "deadline": "25/01/2027",
+      "deadline_source": "detalhe",
+      "start_date": "10/12/2026",
+      "fonte": "ANEEL",
+      "first_seen": "2026-12-14T07:59:30.460932-03:00"
+    },
+    "partic_cp_048_2026": {
+      "type": "partic_cp",
+      "title": "Consulta Pública nº 048/2026",
+      "date": null,
+      "link": "https://antigo.aneel.gov.br/web/guest/consultas-publicas?p_auth=67FDjlXC&p_p_id=participacaopublica_WAR_participacaopublicaportlet&p_p_lifecycle=1&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_pos=1&p_p_col_count=2&_participacaopublica_WAR_participacaopublicaportlet_ideParticipacaoPublica=4089&_participacaopublica_WAR_participacaopublicaportlet_javax.portlet.action=visualizarParticipacaoPublica",
+      "summary": "Alteração das Regras e Procedimentos de Comercialização para atendimento aos contratos dos Leilões de Energia Existente **A-1, A-2 e A-3 de 2026**.",
+      "added_at": "2026-12-14T07:59:35.472944-03:00",
+      "objeto": "obter subsídios sobre a proposta de alteração das Regras e Procedimentos de Comercialização para atendimento às disposições contratuais dos Leilões de Energia Existente “A-1”, “A-2” e “A-3”, de 2026.",
+      "deadline": "25/01/2027",
+      "deadline_source": "detalhe",
+      "start_date": "10/12/2026",
+      "fonte": "ANEEL",
+      "first_seen": "2026-12-14T07:59:35.472973-03:00"
     }
   }
 }
