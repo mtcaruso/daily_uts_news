@@ -1,34 +1,38 @@
 {
- "gerado_em": "2026-12-14T08:09:26-03:00",
+ "gerado_em": "2026-12-14T08:39:40-03:00",
  "fontes": {
   "ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-14T08:09:26-03:00",
-   "listagem_pc": "2026-12-14T07:59:35.973900-03:00"
+   "lido_em": "2026-12-14T08:39:40-03:00",
+   "listagem_pc": "2026-12-14T08:33:24.811303-03:00"
   },
   "MME": {
    "ok": true,
-   "lido_em": "2026-12-14T08:09:26-03:00"
+   "lido_em": "2026-12-14T08:39:40-03:00"
   },
   "ARSESP": {
    "ok": true,
-   "lido_em": "2026-12-14T08:09:26-03:00"
+   "lido_em": "2026-12-14T08:39:40-03:00"
+  },
+  "ANP": {
+   "ok": true,
+   "lido_em": "2026-12-14T08:38:26-03:00"
   },
   "ARSAE": {
    "ok": true,
-   "lido_em": "2026-12-14T08:09:26-03:00"
+   "lido_em": "2026-12-14T08:39:40-03:00"
   },
   "Pauta ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-14T08:09:26-03:00"
+   "lido_em": "2026-12-14T08:39:40-03:00"
   },
   "SEI": {
    "ok": true,
-   "lido_em": "2026-12-14T07:59:56.710022-03:00"
+   "lido_em": "2026-12-14T08:34:03.597763-03:00"
   },
   "Projetos MME": {
    "ok": true,
-   "lido_em": "2026-12-14T08:09:26-03:00"
+   "lido_em": "2026-12-14T08:39:40-03:00"
   },
   "TCU": {
    "ok": true,
@@ -995,6 +999,514 @@
    ]
   }
  ],
+ "biometano": [
+  {
+   "id": "mme-cp-234",
+   "orgao": "MME",
+   "tipo": "Consulta Pública",
+   "sigla": "CP",
+   "numero": "234",
+   "tema": "Proposta de metas de redução de emissões de Gases de Efeito Estufa (GEE) no mercado de gás natural (ciclo 2027 - 2030)",
+   "inicio": "2026-10-06",
+   "fim": "2026-11-06",
+   "situacao": "encerrada",
+   "setor": "gás",
+   "area": "SNPGB/DBIO",
+   "link": "https://consultas-publicas.mme.gov.br/",
+   "docs": [
+    {
+     "k": "mme15951",
+     "t": "Portaria MME Nº 942, DE 02 DE outubro DE 2026"
+    },
+    {
+     "k": "mme15952",
+     "t": "AIR - BIOMETANO"
+    },
+    {
+     "k": "mme15953",
+     "t": "NOTA EPE - BIOMETANO"
+    },
+    {
+     "k": "mme15954",
+     "t": "Matriz de Riscos AIR Biometano 2027"
+    }
+   ],
+   "biometano": true
+  },
+  {
+   "id": "anp-cp-16-2025",
+   "orgao": "ANP",
+   "tipo": "Consulta e Audiência Públicas",
+   "sigla": "CP",
+   "numero": "16/2025",
+   "tema": "Minuta de resolução que altera as Resoluções ANP nº 886 e nº 906, ambas de 2022, que tratam, respectivamente, das especificações do biometano oriundo de biogás de aterros sanitários e estações de tratamento de esgoto; e de resíduos orgânicos agrossilvopastoris e comerciais.",
+   "inicio": "2025-12-30",
+   "fim": "2026-02-13",
+   "situacao": "encerrada",
+   "audiencia_dia": "2026-03-03",
+   "setor": "gás",
+   "link": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2025/consulta-e-audiencia-publicas-no-16",
+   "biometano": true,
+   "docs": [
+    {
+     "k": "9527935712",
+     "t": "Aviso de Consulta e Audiência Públicas nº 16/2025",
+     "u": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2025/arquivos-consultas-audiencias-publicas-2025/cp-ap-16-2025/dou-cp-ap-16-2025.pdf",
+     "data": null,
+     "silencioso": true
+    },
+    {
+     "k": "7d1789fd55",
+     "t": "Relatório de Análise de Impacto Regulatório",
+     "u": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2025/arquivos-consultas-audiencias-publicas-2025/cp-ap-16-2025/sei_5434592_relatorio_de_analise_de_impacto_regulatorio_3.pdf",
+     "data": null,
+     "silencioso": true
+    },
+    {
+     "k": "089537a948",
+     "t": "Minuta de Resolução",
+     "u": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2025/arquivos-consultas-audiencias-publicas-2025/cp-ap-16-2025/sei_5434551_minuta_de_resolucao.pdf",
+     "data": null,
+     "silencioso": true
+    },
+    {
+     "k": "fc234e86fb",
+     "t": "Parecer nº 00350/2025",
+     "u": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2025/arquivos-consultas-audiencias-publicas-2025/cp-ap-16-2025/parecer_n__00350_2025.pdf",
+     "data": null,
+     "silencioso": true
+    },
+    {
+     "k": "e01ff58f3d",
+     "t": "Formulário para envio de contribuições para a Consulta Pública nº 16/2025",
+     "u": "https://forms.office.com/Pages/ResponsePage.aspx?id=__SZRKYkQku37xJK_K3JEysZznCTk49EjLLWSv6impBUOEYxOUZMTk1QQTMyNFA1M0ZWMDA3QU4wMi4u",
+     "data": null,
+     "silencioso": true
+    },
+    {
+     "k": "70165c8dc9",
+     "t": "Formulário de inscrições na Audiência Pública nº 16/2025",
+     "u": "https://forms.office.com/Pages/ResponsePage.aspx?id=__SZRKYkQku37xJK_K3JE2EliIZ88G9LvR6mPG0NA4pUQzBDSTBFMEVJSDlKTVNFRzg0TEE4QUFDMC4u",
+     "data": null,
+     "silencioso": true
+    },
+    {
+     "k": "7d5a32f2a1",
+     "t": "Número do Processo: 48610.223954/2022-51",
+     "u": "https://sei.anp.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?iI3OtHvPArITY997V09rhsSkbDKbaYSycOHqqF2xsM0IaDkkEyJpus7kCPb435VNEAb16AAxmJKUdrsNWVIqQ1mzLlnjAa0V8-yyKSKXAATcLknY6viz13_iqMuhaoKv",
+     "data": null,
+     "silencioso": true
+    },
+    {
+     "k": "ef1c328137",
+     "t": "Relatório da Consulta Pública ANP n° 16/2025",
+     "u": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2025/arquivos-consultas-audiencias-publicas-2025/cp-ap-16-2025/sei-5732838-relatorio-cp-16-2025.pdf",
+     "data": null,
+     "silencioso": true
+    },
+    {
+     "k": "9ed1df99e7",
+     "t": "Contribuições recebidas da ABiogás",
+     "u": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2025/arquivos-consultas-audiencias-publicas-2025/cp-ap-16-2025/contribuicao-abiogas-cp-16-2025.pdf",
+     "data": null,
+     "silencioso": true
+    },
+    {
+     "k": "114c51e2a4",
+     "t": "Contribuições recebidas da ABRACE",
+     "u": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2025/arquivos-consultas-audiencias-publicas-2025/cp-ap-16-2025/contribuicao-abrace-16-2025.pdf",
+     "data": null,
+     "silencioso": true
+    },
+    {
+     "k": "b74282e6b5",
+     "t": "Contribuições recebidas da Comgás (1)",
+     "u": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2025/arquivos-consultas-audiencias-publicas-2025/cp-ap-16-2025/contribuicao-comgas-1-cp-16-2025.pdf",
+     "data": null,
+     "silencioso": true
+    },
+    {
+     "k": "503c45be19",
+     "t": "Contribuições recebidas da Comgás (2)",
+     "u": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2025/arquivos-consultas-audiencias-publicas-2025/cp-ap-16-2025/contribuicao-comgas-2-cp-16-2025.pdf",
+     "data": null,
+     "silencioso": true
+    },
+    {
+     "k": "39df3e964f",
+     "t": "Contribuições recebidas de OneBio",
+     "u": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2025/arquivos-consultas-audiencias-publicas-2025/cp-ap-16-2025/contribuicao-onebio-cp-16-2025.pdf",
+     "data": null,
+     "silencioso": true
+    },
+    {
+     "k": "1c5b8a5e1b",
+     "t": "Relatório da Audiência Pública nº 16/2025",
+     "u": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2025/arquivos-consultas-audiencias-publicas-2025/cp-ap-16-2025/relatorio-ap-16-2026-sei-5850397.pdf",
+     "data": null,
+     "silencioso": true
+    },
+    {
+     "k": "3015e554ab",
+     "t": "Relatório contendo o posicionamento final da ANP",
+     "u": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2025/arquivos-consultas-audiencias-publicas-2025/cp-ap-16-2025/relatorio-posicionamento-final-anp.pdf",
+     "data": null,
+     "silencioso": true
+    },
+    {
+     "k": "860a161448",
+     "t": "Link para assistir à Audiência Pública no Teams",
+     "u": "https://teams.microsoft.com/l/meetup-join/19%3ameeting_MzM4NTI5ZGQtOTY5Yy00NDYzLWEwOWMtODg1NjMyNmI1MjY5%40thread.v2/0?context=%7b%22Tid%22%3a%224499f4ff-24a6-4b42-b7ef-124afcadc913%22%2c%22Oid%22%3a%2274faf572-f8b6-40fb-8af3-ffd15d999dfc%22%7d",
+     "data": null,
+     "silencioso": true
+    }
+   ]
+  },
+  {
+   "id": "anp-cp-15-2025",
+   "orgao": "ANP",
+   "tipo": "Consulta e Audiência Públicas",
+   "sigla": "CP",
+   "numero": "15/2025",
+   "tema": "Minuta de resolução que tem por objetivo regulamentar os procedimentos operacionais e os requisitos técnicos para a emissão do Certificado de Garantia de Origem do Biometano (CGOB), no âmbito do Programa Nacional de Descarbonização do Produtor e Importador de Gás Natural e de Incentivo ao Biometano, instituído pela Lei nº 14.993, de 8 de outubro de 2024, e regulamentado pelo Decreto nº 12.614, de…",
+   "inicio": "2025-12-15",
+   "fim": "2026-01-05",
+   "situacao": "encerrada",
+   "audiencia_dia": "2026-01-21",
+   "setor": "gás",
+   "link": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2025/consulta-e-audiencia-publicas-no-15-2025",
+   "biometano": true,
+   "docs": [
+    {
+     "k": "f4ec4ed32b",
+     "t": "Aviso de retificação de Consulta e Audiência Públicas nº 15/2025",
+     "u": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2025/arquivos-consultas-audiencias-publicas-2025/cp-ap-15-2025/retificacao-cp-ap-15-2025-dou12-01-26.pdf",
+     "data": null,
+     "silencioso": true
+    },
+    {
+     "k": "16bb4551a2",
+     "t": "Aviso de Consulta e Audiência Públicas nº 15/2025",
+     "u": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2025/arquivos-consultas-audiencias-publicas-2025/cp-ap-15-2025/aviso-dou.pdf",
+     "data": null,
+     "silencioso": true
+    },
+    {
+     "k": "e0d743413a",
+     "t": "Nota Técnica de Regulação nº 4/2025/SBQ-CGR/SBQ/ANP-RJ",
+     "u": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2025/arquivos-consultas-audiencias-publicas-2025/cp-ap-15-2025/nota-tecnica.pdf",
+     "data": null,
+     "silencioso": true
+    },
+    {
+     "k": "712f875a5f",
+     "t": "Minuta de Resolução",
+     "u": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2025/arquivos-consultas-audiencias-publicas-2025/cp-ap-15-2025/minuta-resolucao.pdf",
+     "data": null,
+     "silencioso": true
+    },
+    {
+     "k": "c8c66f545e",
+     "t": "Parecer nº 00381/2025/PFANP/PGF/AGU",
+     "u": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2025/arquivos-consultas-audiencias-publicas-2025/cp-ap-15-2025/parecer-n00381-2025.pdf",
+     "data": null,
+     "silencioso": true
+    },
+    {
+     "k": "07c61c26e8",
+     "t": "Formulário de inscrições na Audiência Pública",
+     "u": "https://forms.office.com/r/EHHtiYyLkq",
+     "data": null,
+     "silencioso": true
+    },
+    {
+     "k": "616bd8d480",
+     "t": "Formulário para envio de contribuições para a Consulta Pública",
+     "u": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2025/arquivos-consultas-audiencias-publicas-2025/cp-ap-15-2025/formulario-envio-contribuicoes.xlsx",
+     "data": null,
+     "silencioso": true
+    },
+    {
+     "k": "60b7807e55",
+     "t": "48610.229121/2024-65",
+     "u": "https://sei.anp.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?iI3OtHvPArITY997V09rhsSkbDKbaYSycOHqqF2xsM0IaDkkEyJpus7kCPb435VNEAb16AAxmJKUdrsNWVIqQyRgjI6lFxnPFpEEXxq687Jx7OOdY_Z2LAqXVLpd5m-M",
+     "data": null,
+     "silencioso": true
+    },
+    {
+     "k": "931dea1602",
+     "t": "Contribuições Consolidadas Consulta Pública nº 15/2025",
+     "u": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2025/arquivos-consultas-audiencias-publicas-2025/cp-ap-15-2025/contribuicoesconsolidadascp152025.xlsx",
+     "data": null,
+     "silencioso": true
+    },
+    {
+     "k": "d646eb977d",
+     "t": "Contribuições adicionais da Bioenergia",
+     "u": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2025/arquivos-consultas-audiencias-publicas-2025/cp-ap-15-2025/bioenergia-brasil.pdf",
+     "data": null,
+     "silencioso": true
+    },
+    {
+     "k": "bbe836f774",
+     "t": "Contribuições adicionais da Totum",
+     "u": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2025/arquivos-consultas-audiencias-publicas-2025/cp-ap-15-2025/instituto-totum-declaracao.pdf",
+     "data": null,
+     "silencioso": true
+    },
+    {
+     "k": "74c27bd72a",
+     "t": "Contribuições adicionais da ABREMA",
+     "u": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2025/arquivos-consultas-audiencias-publicas-2025/cp-ap-15-2025/abrema.pdf",
+     "data": null,
+     "silencioso": true
+    },
+    {
+     "k": "df0e709115",
+     "t": "Contribuições adicionais da Gás Verde S.A. - Veirano",
+     "u": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2025/arquivos-consultas-audiencias-publicas-2025/cp-ap-15-2025/veirano.pdf",
+     "data": null,
+     "silencioso": true
+    },
+    {
+     "k": "cc728c1144",
+     "t": "Contribuições adicionais da Gás Verde S.A. - BLOCKC T",
+     "u": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2025/arquivos-consultas-audiencias-publicas-2025/cp-ap-15-2025/block-c.pdf",
+     "data": null,
+     "silencioso": true
+    },
+    {
+     "k": "d2158684dd",
+     "t": "Contribuições adicionais da ABPIP",
+     "u": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2025/arquivos-consultas-audiencias-publicas-2025/cp-ap-15-2025/abpip.pdf",
+     "data": null,
+     "silencioso": true
+    },
+    {
+     "k": "2d6057b552",
+     "t": "Contribuições adicionais do MDC Energia - Totum",
+     "u": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2025/arquivos-consultas-audiencias-publicas-2025/cp-ap-15-2025/inst-totum-nota-tecnica.pdf",
+     "data": null,
+     "silencioso": true
+    },
+    {
+     "k": "32addfd170",
+     "t": "Contribuições adicionais do IBP",
+     "u": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2025/arquivos-consultas-audiencias-publicas-2025/cp-ap-15-2025/ibp.pdf",
+     "data": null,
+     "silencioso": true
+    },
+    {
+     "k": "d7446c320b",
+     "t": "Contribuições adicionais da Abiogás",
+     "u": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2025/arquivos-consultas-audiencias-publicas-2025/cp-ap-15-2025/contribuicoes-adicionais-abiogas.pdf",
+     "data": null,
+     "silencioso": true
+    },
+    {
+     "k": "0e1c240902",
+     "t": "Relatório da Consulta Pública nº 15/2025",
+     "u": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2025/arquivos-consultas-audiencias-publicas-2025/cp-ap-15-2025/relatorio-cp.pdf",
+     "data": null,
+     "silencioso": true
+    },
+    {
+     "k": "600366ee17",
+     "t": "Relatório da Audiência Pública nº 15/2025",
+     "u": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2025/arquivos-consultas-audiencias-publicas-2025/cp-ap-15-2025/relatorio-41-ap-15-2025.pdf",
+     "data": null,
+     "silencioso": true
+    },
+    {
+     "k": "0a0750b100",
+     "t": "Planilha de acatamento da Audiência Pública nº 15/2025",
+     "u": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2025/arquivos-consultas-audiencias-publicas-2025/cp-ap-15-2025/analise-contribuicoes-cp-15-2025.xlsx",
+     "data": null,
+     "silencioso": true
+    },
+    {
+     "k": "4f10e5c9b5",
+     "t": "Link para a gravação da Audiência Pública no Youtube",
+     "u": "https://youtu.be/Aw45oyuMRHY",
+     "data": null,
+     "silencioso": true
+    },
+    {
+     "k": "2ce102bd71",
+     "t": "Resolução ANP nº 996/2026 (publicada no Diário Oficial da União de 04/03/2026)",
+     "u": "https://atosoficiais.com.br/anp/resolucao-n-996-2026-regulamenta-a-certificacao-do-produtor-e-importador-de-biometano-com-vistas-a-emissao-do-certificado-de-garantia-de-origem-de-biometano-cgob-os-procedimentos-para-geracao-de-lastro-necessarios-para-emissao-primaria-de-cgob-o-credenciamento-de-agentes-certificadores-de-origem-e-da-outras-providencias?origin=instituicao&q=996",
+     "data": null,
+     "silencioso": true
+    }
+   ]
+  },
+  {
+   "id": "anp-cp-13-2025",
+   "orgao": "ANP",
+   "tipo": "Consulta e Audiência Públicas",
+   "sigla": "CP",
+   "numero": "13/2025",
+   "tema": "Minuta que regulamenta a individualização das metas de Certificado de Garantia de Origem (CGOB) para produtores e importadores de gás natural no âmbito do Programa Nacional de Descarbonização do Produtor de Importador de Gás Natural e de Incentivo ao Biometano instituído pela Lei nº 14.993, de 8 de outubro de 2024.",
+   "inicio": "2025-11-11",
+   "fim": "2025-12-26",
+   "situacao": "encerrada",
+   "audiencia_dia": "2026-01-12",
+   "setor": "gás",
+   "link": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2025/consulta-e-audiencia-publicas-no-13-2025",
+   "biometano": true,
+   "docs": [
+    {
+     "k": "1cd75881b0",
+     "t": "Aviso de Consulta e Audiência Públicas nº 13/2025",
+     "u": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2025/arquivos-consultas-audiencias-publicas-2025/cp-ap-13-2025/aviso-cp-ap-13-2025.pdf",
+     "data": null,
+     "silencioso": true
+    },
+    {
+     "k": "ddc28fcb75",
+     "t": "Retificação Aviso de Consulta e Audiência Públicas nº 13/2025",
+     "u": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2025/arquivos-consultas-audiencias-publicas-2025/cp-ap-13-2025/dou-retificacao-08012026.pdf",
+     "data": null,
+     "silencioso": true
+    },
+    {
+     "k": "3f9d1e5fda",
+     "t": "Nota Técnica de Regulação",
+     "u": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2025/arquivos-consultas-audiencias-publicas-2025/cp-ap-13-2025/sei_5384202_nota_tecnica_de_regulacao_3.pdf",
+     "data": null,
+     "silencioso": true
+    },
+    {
+     "k": "8d74eca75b",
+     "t": "Minuta de Resolução",
+     "u": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2025/arquivos-consultas-audiencias-publicas-2025/cp-ap-13-2025/sei_5459893_minuta_de_resolucao.pdf",
+     "data": null,
+     "silencioso": true
+    },
+    {
+     "k": "1a91436505",
+     "t": "Formulário de inscrições na Audiência Pública",
+     "u": "https://forms.office.com/r/KhUSMjNBFG",
+     "data": null,
+     "silencioso": true
+    },
+    {
+     "k": "802ddb9257",
+     "t": "Formulário para envio de contribuições para a Consulta Pública",
+     "u": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2025/arquivos-consultas-audiencias-publicas-2025/cp-ap-13-2025/formulario-envio-contribuicoes-cp-13-2025.xlsx",
+     "data": null,
+     "silencioso": true
+    },
+    {
+     "k": "e94386b520",
+     "t": "48610.213379/2025-21",
+     "u": "https://sei.anp.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?iI3OtHvPArITY997V09rhsSkbDKbaYSycOHqqF2xsM0IaDkkEyJpus7kCPb435VNEAb16AAxmJKUdrsNWVIqQwI041qstUUbrXy7TzeGqOdNTUbG8dh1ffTafg1kNex1",
+     "data": null,
+     "silencioso": true
+    },
+    {
+     "k": "b076ae0ae3",
+     "t": "Contribuições Consolidadas Consulta Pública nº 13/2025",
+     "u": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2025/arquivos-consultas-audiencias-publicas-2025/cp-ap-13-2025/contribuicoes-consolidadas_cp_13_2025.xlsx",
+     "data": null,
+     "silencioso": true
+    },
+    {
+     "k": "9613a981cc",
+     "t": "Contribuições adicionais da ABiogás",
+     "u": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2025/arquivos-consultas-audiencias-publicas-2025/cp-ap-13-2025/contribuicoes-adicionais-abiogas-cp-13-2025.pdf",
+     "data": null,
+     "silencioso": true
+    },
+    {
+     "k": "acb5515c40",
+     "t": "Contribuições adicionais da ENEVA",
+     "u": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2025/arquivos-consultas-audiencias-publicas-2025/cp-ap-13-2025/contribuicoes-adicionais-eneva-cp-13-2025.pdf",
+     "data": null,
+     "silencioso": true
+    },
+    {
+     "k": "5970a12522",
+     "t": "Contribuições adicionais do IBP",
+     "u": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2025/arquivos-consultas-audiencias-publicas-2025/cp-ap-13-2025/contribuicoes-adicionais-ibp-cp-13-2025.pdf",
+     "data": null,
+     "silencioso": true
+    },
+    {
+     "k": "04cfada3fa",
+     "t": "Relatório da Consulta Pública nº 13/2025",
+     "u": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2025/arquivos-consultas-audiencias-publicas-2025/cp-ap-13-2025/relatorio-cp-13-sei-48610-213379.pdf",
+     "data": null,
+     "silencioso": true
+    },
+    {
+     "k": "5bcc9a0d2c",
+     "t": "Relatório da Audiência Pública nº 13/2025",
+     "u": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2025/arquivos-consultas-audiencias-publicas-2025/cp-ap-13-2025/relatorio-37-ap-13-2025.pdf",
+     "data": null,
+     "silencioso": true
+    },
+    {
+     "k": "40908bbbb1",
+     "t": "Planilha de acatamento da Audiência Pública nº 13/2025",
+     "u": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2025/arquivos-consultas-audiencias-publicas-2025/cp-ap-13-2025/analise-contribuicoes-cp-13-2025.xlsx",
+     "data": null,
+     "silencioso": true
+    },
+    {
+     "k": "4452e62d44",
+     "t": "Link para a gravação da Audiência Pública",
+     "u": "https://www.youtube.com/watch?v=AMwlAKZmjgA",
+     "data": null,
+     "silencioso": true
+    },
+    {
+     "k": "410650afc4",
+     "t": "Resolução ANP nº 995/2026 (publicada no Diário Oficial da União de 04/03/2026)",
+     "u": "https://atosoficiais.com.br/anp/resolucao-n-995-2026-dispoe-sobre-a-individualizacao-das-metas-compulsorias-anuais-para-produtores-e-importadores-de-gas-natural-pelo-uso-de-biometano-no-ambito-do-programa-nacional-de-descarbonizacao-do-produtor-e-importador-de-gas-natural-e-de-incentivo-ao-biometano-instituido-pela-lei-no-14-993-de-8-de-outubro-de-2024?origin=instituicao&q=995",
+     "data": null,
+     "silencioso": true
+    }
+   ]
+  },
+  {
+   "id": "mme-cp-199",
+   "orgao": "MME",
+   "tipo": "Consulta Pública",
+   "sigla": "CP",
+   "numero": "199",
+   "tema": "Proposta de meta de redução de emissões de Gases de Efeito Estufa (GEE) para o ano de 2026, a ser cumprida pelos agentes obrigados no mercado de gás natural, por meio da participação do biometano em seu consumo.",
+   "inicio": "2025-10-17",
+   "fim": "2025-11-30",
+   "situacao": "encerrada",
+   "setor": "gás",
+   "area": "SNPGB/DBIO",
+   "link": "https://consultas-publicas.mme.gov.br/",
+   "docs": [
+    {
+     "k": "mme5722",
+     "t": "Portaria MME 874 16 10 25 Consulta Pública Biometano"
+    },
+    {
+     "k": "mme5723",
+     "t": "SEI 1118902 Relatorio"
+    },
+    {
+     "k": "mme5724",
+     "t": "NE EPE DPG 2025 02 Estimativa biometano CTP CF FINAL"
+    },
+    {
+     "k": "mme5778",
+     "t": "NE EPE DPG 2025 02 Estimativa biometano ATUALIZADA"
+    },
+    {
+     "k": "mme5883",
+     "t": "CP199-2025 Análise das contribuições MME"
+    }
+   ],
+   "biometano": true
+  }
+ ],
  "processos": [
   {
    "id": "lrcap-2025",
@@ -1002,7 +1514,7 @@
    "numero": "48500.032821/2025-67",
    "tipo": "Leilão de Geração: Reserva de Capacidade",
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?wt7h6hFBI_9S3DJjGLl0dpQiiSEQL4RcICP821UP_Zu3te9Mz8pMgdSFPXZPRHsDc8jMQ17erGYJfOcrc-boqx36eC8gk5R8M9ege_5_uteiv5bhHCUJRjHAMcTv0Bn_",
-   "lido_em": "2026-12-14T07:59:39.647394-03:00",
+   "lido_em": "2026-12-14T08:33:28.641152-03:00",
    "documentos": [
     {
      "data": "2026-12-09",
@@ -1279,7 +1791,7 @@
    "numero": "48500.906080/2022-16",
    "tipo": "Regulação da Geração: Normatização",
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?0TxMIY7suxqYeS0_-bnQRzBgPmJAHdOAenqaRd0Bw6N_JHI13VRarriyPP9VduBLW_dPwMCTHY8Ir2IGWKTLaMN8JVK-1-UHcPawEitVkiuoC9E-UYoeXKJRnr7olPMl",
-   "lido_em": "2026-12-14T07:59:42.030755-03:00",
+   "lido_em": "2026-12-14T08:33:34.534995-03:00",
    "documentos": [
     {
      "data": "2025-04-17",
@@ -1502,7 +2014,7 @@
    "numero": "48500.902708/2024-76",
    "tipo": "Regulação da Geração: Tratativas sobre Programas e Contas Setoriais",
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?z3-naSmpl6_63qczD0vsEegOjw-LCorm020SWqclP62HKAZ52m_NOA3XovV2mCyVF59RvlCdEV6BmAE9PzKZ4gs20sfR2gPdfywmn7_Dcd203eFbMe5fksCoDMrWWXQs",
-   "lido_em": "2026-12-14T07:59:44.488621-03:00",
+   "lido_em": "2026-12-14T08:33:40.120476-03:00",
    "documentos": [
     {
      "data": "2025-12-09",
@@ -1707,7 +2219,7 @@
    "numero": "48500.904885/2020-63",
    "tipo": "Regulação da Geração: Normatização",
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?z3-naSmpl6_63qczD0vsEegOjw-LCorm020SWqclP62HKAZ52m_NOA3XovV2mCyVF59RvlCdEV6BmAE9PzKZ4qCnRIGB4NqjaOt7Lc-WVtAaTTMdlrs4ML5ibbixneIs",
-   "lido_em": "2026-12-14T07:59:47.808568-03:00",
+   "lido_em": "2026-12-14T08:33:46.480220-03:00",
    "documentos": [
     {
      "data": "2026-12-07",
@@ -1984,7 +2496,7 @@
    "numero": "48500.900375/2019-83",
    "tipo": "Participação Pública: Consulta Pública",
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?z3-naSmpl6_63qczD0vsEegOjw-LCorm020SWqclP62HKAZ52m_NOA3XovV2mCyVF59RvlCdEV6BmAE9PzKZ4jrRCBX9KJd_Tc-8HyV58im8HRB2Hv-NnlX3gLH-XUWs",
-   "lido_em": "2026-12-14T07:59:51.814353-03:00",
+   "lido_em": "2026-12-14T08:33:50.421933-03:00",
    "documentos": [
     {
      "data": "2026-10-26",
@@ -2432,7 +2944,7 @@
    "numero": "48500.906028/2021-89",
    "tipo": "Regulação da Distribuição: Normatização",
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?0TxMIY7suxqYeS0_-bnQRzBgPmJAHdOAenqaRd0Bw6N_JHI13VRarriyPP9VduBLW_dPwMCTHY8Ir2IGWKTLaN6NHXuybNjmzn1mz8xjJSyHR82t8tMUza3olNQUCsE9",
-   "lido_em": "2026-12-14T07:59:54.112712-03:00",
+   "lido_em": "2026-12-14T08:33:52.830135-03:00",
    "documentos": [
     {
      "data": "2026-12-09",
@@ -2628,7 +3140,7 @@
    "numero": "48500.900599/2019-95",
    "tipo": "Gestão Tarifária: Distribuição - Revisão Tarifária Extraordinária - RTE",
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?0TxMIY7suxqYeS0_-bnQRzBgPmJAHdOAenqaRd0Bw6N_JHI13VRarriyPP9VduBLW_dPwMCTHY8Ir2IGWKTLaPCpQ_Wr8Tb55r3U3cZ2Bj0SN_mEwLi9QuIM2TEhkL08",
-   "lido_em": "2026-12-14T07:59:56.710022-03:00",
+   "lido_em": "2026-12-14T08:34:03.597763-03:00",
    "documentos": [
     {
      "data": "2026-12-04",
@@ -4567,6 +5079,18 @@
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?z3-naSmpl6_63qczD0vsEegOjw-LCorm020SWqclP62HKAZ52m_NOA3XovV2mCyVF59RvlCdEV6BmAE9PzKZ4jrRCBX9KJd_Tc-8HyV58im8HRB2Hv-NnlX3gLH-XUWs",
    "ref": "sei:sei_a3c744a071",
    "visto_em": "2026-11-10T17:27:11-03:00"
+  },
+  {
+   "uid": "c1fd7d83b82c",
+   "dia": "2026-10-06",
+   "hora": null,
+   "orgao": "MME",
+   "tipo": "aberta",
+   "titulo": "CP 234 aberta",
+   "detalhe": "Biometano · Proposta de metas de redução de emissões de Gases de Efeito Estufa (GEE) no mercado de gás natural (ciclo 2027 - 2030) · contribuições até 06/11",
+   "link": "https://consultas-publicas.mme.gov.br/",
+   "ref": "mme-cp-234",
+   "visto_em": "2026-12-14T08:39:40-03:00"
   },
   {
    "uid": "afc76d3e341b",
