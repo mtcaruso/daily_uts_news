@@ -1,6 +1,8 @@
 """Monitor Regulatório (site/): junta num arquivo só, regulatorio.json, as
-consultas abertas e recentes (ANEEL, MME, ARSESP, ARSAE), os processos SEI do
-sei_watch.txt e uma linha do tempo do que mudou. Roda no alerts-loop a cada
+consultas abertas e recentes (ANEEL, MME, ARSESP, ARSAE e, de biometano, ANP),
+os processos SEI do sei_watch.txt e uma linha do tempo do que mudou. A lista
+"biometano" (ANP e MME, inclusive encerradas) também alimenta a aba Consultas
+do clipping. Roda no alerts-loop a cada
 15min, DEPOIS do alerts.py (lê o alerts_state.json que ele acabou de gravar).
 Não notifica nada: os alertas continuam só no alerts.py.
 
@@ -183,24 +185,62 @@ def consultas_mme(hoje: str) -> list:
         if cp.get("isDeleted"):
             continue
         area = (cp.get("area") or "").split("/")[0].strip().upper()
-        if area in alerts.MME_CP_EXCLUDED_AREAS:
+        # Petróleo/gás fora, menos as de biometano (pedido de 14/12/2026)
+        if area in alerts.MME_CP_EXCLUDED_AREAS and not alerts.mme_cp_biometano(cp):
             continue
-        fim, ini = _dmy(cp.get("dtFim")), _dmy(cp.get("dtInicio"))
-        situacao = _situacao(fim, hoje, "aberta" if cp.get("status") == "ABERTA" else "encerrada")
-        # Título do arquivo às vezes é o nome cru ("Nota_Tecnica___NT_EPE_031_rev0_").
-        docs = [{"k": f"mme{a['id']}",
-                 "t": _limpa(re.sub(r"\.pdf$", "", re.sub(r"_+", " ", a.get("titulo") or ""), flags=re.IGNORECASE), 160)
-                      or "(documento)"}
-                for a in cp.get("arquivosConsultasPublicas") or [] if not a.get("deletar")]
-        c = {
-            "id": f"mme-cp-{cp['id']}", "orgao": "MME", "tipo": "Consulta Pública", "sigla": "CP",
-            "numero": str(cp["id"]),
-            "tema": _tema(cp.get("titulo") or cp.get("assuntoResumido")),
-            "inicio": ini, "fim": fim, "situacao": situacao, "setor": "energia",
-            "area": cp.get("area"), "link": alerts.MME_CP_SITE, "docs": docs,
-        }
+        c = _mme_consulta(cp, hoje)
         if _no_painel(c, hoje):
             out.append(c)
+    return out
+
+
+def _mme_consulta(cp: dict, hoje: str) -> dict:
+    fim, ini = _dmy(cp.get("dtFim")), _dmy(cp.get("dtInicio"))
+    situacao = _situacao(fim, hoje, "aberta" if cp.get("status") == "ABERTA" else "encerrada")
+    # Título do arquivo às vezes é o nome cru ("Nota_Tecnica___NT_EPE_031_rev0_").
+    docs = [{"k": f"mme{a['id']}",
+             "t": _limpa(re.sub(r"\.pdf$", "", re.sub(r"_+", " ", a.get("titulo") or ""), flags=re.IGNORECASE), 160)
+                  or "(documento)"}
+            for a in cp.get("arquivosConsultasPublicas") or [] if not a.get("deletar")]
+    bio = alerts.mme_cp_biometano(cp)
+    return {
+        "id": f"mme-cp-{cp['id']}", "orgao": "MME", "tipo": "Consulta Pública", "sigla": "CP",
+        "numero": str(cp["id"]),
+        "tema": _tema(cp.get("titulo") or cp.get("assuntoResumido")),
+        "inicio": ini, "fim": fim, "situacao": situacao, "setor": "gás" if bio else "energia",
+        "area": cp.get("area"), "link": alerts.MME_CP_SITE, "docs": docs,
+        **({"biometano": True} if bio else {}),
+    }
+
+
+def biometano_mme(hoje: str) -> list:
+    """Todas as CPs do MME que citam biometano (abertas e encerradas: é o
+    mapeamento do mercado). Lê o _MME_TODAS que consultas_mme acabou de encher."""
+    return [_mme_consulta(cp, hoje) for cp in _MME_TODAS.values() if alerts.mme_cp_biometano(cp)]
+
+
+_ANP_TIPO = {"CP": "Consulta e Audiência Públicas", "AP": "Audiência Pública",
+             "CPrévia": "Consulta Prévia", "TS": "Tomada de Subsídios"}
+
+
+def consultas_anp(st_alertas: dict, hoje: str) -> list:
+    """CPs de biometano da ANP: quem lê o site da ANP é o alerts.alert_anp_cp
+    (de 15 em 15 min), que guarda tudo em alerts_state['anp_cp']['bio']. Todas,
+    abertas e encerradas. Documento sem "visto_em" já estava lá quando a página
+    foi lida pela 1ª vez: entra na lista, não na linha do tempo."""
+    out = []
+    for it in ((st_alertas.get("anp_cp") or {}).get("bio") or {}).values():
+        fim = it.get("fim") or (it.get("audiencia") if it.get("sigla") == "AP" else None)
+        out.append({
+            "id": it["id"], "orgao": "ANP", "tipo": _ANP_TIPO.get(it.get("sigla"), it.get("tipo") or ""),
+            "sigla": "CP" if it.get("sigla") == "CPrévia" else it.get("sigla") or "CP",
+            "numero": it["numero"], "tema": _tema(it.get("objetivo")),
+            "inicio": it.get("inicio"), "fim": fim, "situacao": _situacao(fim, hoje),
+            "audiencia_dia": it.get("audiencia") if it.get("sigla") != "AP" else None,
+            "setor": "gás", "link": it.get("link"), "biometano": True,
+            "docs": [{"k": d["k"], "t": _limpa(d["t"], 160), "u": d.get("u"), "data": d.get("visto_em"),
+                      **({} if d.get("visto_em") else {"silencioso": True})} for d in it.get("docs") or []],
+        })
     return out
 
 
@@ -769,6 +809,7 @@ def candidatos(consultas, processos, aberturas, prev, hoje, semente, vistos) -> 
     prev_c = {c["id"]: c for c in prev.get("consultas", [])}
     for c in consultas:
         rot = _rotulo(c)
+        tema = ("Biometano · " if c.get("biometano") else "") + c["tema"]  # a busca do site acha
         antes = prev_c.get(c["id"])
         nova = not semente and _chave(f"aberta|{c['id']}") not in vistos
         prazo = ""
@@ -781,23 +822,23 @@ def candidatos(consultas, processos, aberturas, prev, hoje, semente, vistos) -> 
             aberta_em = None  # audiência futura: o início é a sessão, não a publicação
         evs.append(_ev(f"aberta|{c['id']}", aberta_em, c["orgao"], "aberta",
                        f"{rot} aberta" if c["sigla"] != "AP" else f"{rot} marcada",
-                       c["tema"] + prazo, c["link"], c["id"]))
+                       tema + prazo, c["link"], c["id"]))
         if antes and antes.get("fim") and c.get("fim") and antes["fim"] != c["fim"]:
             delta = abs((datetime.strptime(c["fim"], "%Y-%m-%d") - datetime.strptime(antes["fim"], "%Y-%m-%d")).days)
             if delta >= 2:  # ANEEL: DOU e listagem às vezes divergem 1 dia (não é prorrogação)
                 f0, f1 = antes["fim"], c["fim"]
                 evs.append(_ev(f"prazo|{c['id']}|{f1}", None, c["orgao"], "prazo",
                                f"{rot}: prazo {'prorrogado' if f1 > f0 else 'alterado'}",
-                               f"{f0[8:10]}/{f0[5:7]} → {f1[8:10]}/{f1[5:7]} · {c['tema']}", c["link"], c["id"]))
+                               f"{f0[8:10]}/{f0[5:7]} → {f1[8:10]}/{f1[5:7]} · {tema}", c["link"], c["id"]))
         for d in c.get("docs", []):
             dia = d.get("data")
             titulo = f"{rot}: documento novo" + (" (resultado)" if d.get("final") else "")
             e = _ev(f"doc|{c['id']}|{d['k']}", dia, c["orgao"], "documento", titulo,
-                    f"{d['t']} · {c['tema']}", d.get("u") or c["link"], c["id"],
+                    f"{d['t']} · {tema}", d.get("u") or c["link"], c["id"],
                     grupo=(rot, d["t"], c["link"]))
             # Documento da abertura já está no "aberta": só marca como visto
             # (consulta nova nesta leitura, ou 1ª run com documento do mesmo dia).
-            if nova or (semente and dia and aberta_em and dia <= aberta_em):
+            if nova or d.get("silencioso") or (semente and dia and aberta_em and dia <= aberta_em):
                 e["_silencioso"] = True
             evs.append(e)
     for p in processos:
@@ -915,6 +956,17 @@ def main():
         if res is None:
             res = [c for c in prev.get("consultas", []) if c.get("orgao") == nome]
         consultas += res
+    # Biometano (pedido de 14/12/2026): ANP (o site da ANP é lido pelo alerts.py) e
+    # MME, abertas e encerradas, na lista "biometano" (mapeamento do mercado); as
+    # abertas e recentes também no painel, como as outras consultas.
+    bio_mme = (biometano_mme(hoje) if (fontes.get("MME") or {}).get("ok")
+               else [c for c in prev.get("biometano", []) if c.get("orgao") == "MME"])
+    bio_anp = consultas_anp(st_alertas, hoje)
+    falha_anp = saude.get("ANP · consultas (biometano)")
+    fontes["ANP"] = {"ok": not falha_anp, "lido_em": (st_alertas.get("anp_cp") or {}).get("lido_em"),
+                     **({"erro": (falha_anp.get("erro") or "")[:200], "desde": falha_anp.get("desde")} if falha_anp else {})}
+    consultas += bio_anp
+    biometano = bio_anp + bio_mme
     # ARSAE: todas as consultas das 2 páginas entram na linha do tempo (documento
     # final novo = resultado); no painel, só as em andamento.
     arsae_cache = st.get("arsae") or {}
@@ -963,7 +1015,7 @@ def main():
                    for p in extras if p["tipo_projeto"] == "MME"]
 
     # Situação recalculada (a consulta da leitura anterior pode ter vencido hoje).
-    for c in consultas:
+    for c in consultas + biometano:
         if c.get("fim"):
             c["situacao"] = _situacao(c["fim"], hoje)
     consultas = [c for c in consultas if _no_painel(c, hoje)]
@@ -971,7 +1023,12 @@ def main():
 
     vistos = list(st.get("vistos", []))
     arsesp_fixadas = [c for p in extras if p["tipo_projeto"] == "ARSESP" for c in p["itens"]]
-    cands = candidatos(consultas + arsae_todas + mme_fixadas + arsesp_fixadas, processos, aberturas, prev, hoje, semente, set(vistos))
+    # Biometano encerrada há mais tempo (fora do painel): documento novo (relatório,
+    # resolução final) ainda entra na linha do tempo.
+    ids_painel = {c["id"] for c in consultas}
+    bio_fora = [c for c in biometano if c["id"] not in ids_painel]
+    cands = candidatos(consultas + arsae_todas + mme_fixadas + arsesp_fixadas + bio_fora,
+                       processos, aberturas, prev, hoje, semente, set(vistos))
     cands += candidatos_extra(extras, hoje, semente, set(vistos))
     eventos, vistos, n_novos = atualiza_eventos(cands, prev.get("eventos", []), vistos, hoje, semente, momento)
     # Processo que saiu do sei_watch.txt sai também da linha do tempo (a pedido,
@@ -1000,6 +1057,10 @@ def main():
         "gerado_em": momento.isoformat(timespec="seconds"),
         "fontes": fontes,
         "consultas": consultas,
+        # Abertas primeiro (prazo mais próximo), depois encerradas (mais recente primeiro)
+        "biometano": sorted((c for c in biometano if c["situacao"] == "aberta"), key=lambda c: c.get("fim") or "")
+                     + sorted((c for c in biometano if c["situacao"] != "aberta"), key=lambda c: c.get("fim") or "",
+                              reverse=True),
         "processos": [resumo_processo(p) for p in processos],
         "projetos_extra": [resumo_extra(p, hoje) for p in extras],
         "pauta_aberturas": aberturas,

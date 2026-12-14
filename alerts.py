@@ -248,6 +248,21 @@ MME_CP_SITE = "https://consultas-publicas.mme.gov.br/"
 MME_CP_EXCLUDED_AREAS = {"SNPGB", "SPG", "SGM"}
 
 
+def mme_cp_biometano(cp: dict) -> bool:
+    """CP do MME que trata de biometano (pedido de 14/12/2026): título, assunto ou
+    nome de algum arquivo. A CP 234 (metas de GEE do gás natural) só cita no nome
+    dos arquivos ("AIR - BIOMETANO"). Essas entram mesmo da SNPGB."""
+    partes = [cp.get("titulo"), cp.get("assuntoResumido")]
+    partes += [a.get("titulo") for a in cp.get("arquivosConsultasPublicas") or [] if not a.get("deletar")]
+    return "biometano" in _sem_acento(" ".join(p or "" for p in partes))
+
+
+def _sem_acento(s: str) -> str:
+    import unicodedata
+    s = unicodedata.normalize("NFKD", s or "")
+    return "".join(c for c in s if not unicodedata.combining(c)).lower()
+
+
 def alert_mme_cp(state: dict, dry: bool) -> int:
     """CP nova, prazo alterado/reaberta e documento novo em CP existente.
 
@@ -278,32 +293,167 @@ def alert_mme_cp(state: dict, dry: bool) -> int:
         prev = seen.get(key)
         seen[key] = cur
         area = (cp.get("area") or "").split("/")[0].strip().upper()
-        if seed or area in MME_CP_EXCLUDED_AREAS:
+        bio = mme_cp_biometano(cp)
+        if seed or (area in MME_CP_EXCLUDED_AREAS and not bio):
             continue
-
+        # Biometano de área fora (SNPGB): só o Telegram dele (escolha de 14/12/2026)
+        so_dono = area in MME_CP_EXCLUDED_AREAS
         num = f"CP MME nº {cp['id']}"
         titulo = (cp.get("titulo") or "").strip()[:250]
+        icone = lambda i: "🌱" if bio else i
         if prev is None:
             if cp["id"] > max_seen:
-                msgs.append((f"🗳️ {num} · nova",
-                             f"{titulo}\nContribuições até {cp.get('dtFim')} · {cp.get('area')}"))
+                msgs.append((f"{icone('🗳️')} {num} · nova",
+                             f"{titulo}\nContribuições até {cp.get('dtFim')} · {cp.get('area')}", so_dono))
             continue
         if prev.get("fim") != cur["fim"]:
             reaberta = prev.get("status") != "ABERTA" and cur["status"] == "ABERTA"
-            msgs.append((f"⏳ {num} · {'reaberta' if reaberta else 'prazo alterado'}",
-                         f"{titulo}\nPrazo: {prev.get('fim')} → {cur['fim']}"))
+            msgs.append((f"{icone('⏳')} {num} · {'reaberta' if reaberta else 'prazo alterado'}",
+                         f"{titulo}\nPrazo: {prev.get('fim')} → {cur['fim']}", so_dono))
         novos = [docs[d] for d in cur["docs"] if d not in set(prev.get("docs", []))]
         if novos:
             lista = "\n".join(f"• {t[:120]}" for t in novos[:5])
-            msgs.append((f"📎 {num} · {len(novos)} documento{'s' if len(novos) > 1 else ''} novo{'s' if len(novos) > 1 else ''}",
-                         f"{titulo}\n{lista}"))
+            msgs.append((f"{icone('📎')} {num} · {len(novos)} documento{'s' if len(novos) > 1 else ''} novo{'s' if len(novos) > 1 else ''}",
+                         f"{titulo}\n{lista}", so_dono))
 
     if not dry:
-        for title, body in msgs[:PUSH_CAP_PER_RUN]:
-            notify.send(title, body, click=MME_CP_SITE, tags=["ballot_box"], equipe=True)
+        for title, body, so_dono in msgs[:PUSH_CAP_PER_RUN]:
+            if so_dono:
+                notify.send_telegram_privado(title, body, click=MME_CP_SITE)
+            else:
+                notify.send(title, body, click=MME_CP_SITE, tags=["ballot_box"], equipe=True)
 
     state["mme_cp"] = seen
     print(f"[mme_cp] {len(cps)} CPs lidas, {len(msgs)} alertas" + (" (seed silencioso)" if seed else ""))
+    return len(msgs)
+
+
+# ============== ANP CONSULTAS PÚBLICAS (só biometano) ==============
+# Pedido de 14/12/2026: consultas, audiências, consultas prévias e tomadas de
+# subsídios da ANP que tratam de biometano. Escolhas dele: só o Telegram dele;
+# nova, prazo alterado e documento novo (contribuições, relatório, resolução).
+# Parser em anp_cp.py. O regulatorio.py lê state['anp_cp']['bio'] (Monitor e
+# aba Consultas do clipping), então aqui fica tudo o que o site mostra.
+ANP_CP_LEITURA_MIN = 15      # listagens (6 páginas, ~4 s): a ANP publica pouco
+ANP_CP_DETALHE_MIN = 60      # página de cada CP de biometano acompanhada
+ANP_CP_ACOMPANHA_DIAS = 365  # depois do prazo ainda saem contribuições, relatório e resolução
+ANP_CP_DETALHES_POR_RUN = 6  # páginas de consulta lidas por execução (classificar/documentos)
+
+
+def _corta(t: str, n: int) -> str:
+    return t if len(t) <= n else t[:n - 1].rstrip(" ,;") + "…"
+
+
+def _anp_situacao_dia(it: dict) -> str:
+    return it.get("fim") or it.get("audiencia") or f"{it.get('ano', '0000')}-12-31"
+
+
+def alert_anp_cp(state: dict, dry: bool) -> int:
+    """State['anp_cp'] = {"lido_em", "cps": {id: {"bio", "det"}} (todas as da
+    listagem), "bio": {id: item + "docs" + "visto_em"} (só biometano, guardadas
+    para sempre: é o mapeamento que ele pediu)}. Classifica pelo texto da
+    listagem e, para consulta aberta, também pela página dela (o objetivo nem
+    sempre diz "biometano"). 1ª leitura (sem state) só semeia, em silêncio."""
+    import anp_cp
+
+    brt = timezone(timedelta(hours=-3))
+    st = state.get("anp_cp")
+    seed = not isinstance(st, dict) or not st.get("cps")
+    st = {"cps": {}, "bio": {}} if seed else json.loads(json.dumps(st))  # cópia
+    if not seed and _horas_desde(st.get("lido_em")) * 60 < ANP_CP_LEITURA_MIN:
+        return 0
+    agora = datetime.now(brt)
+    hoje = agora.strftime("%Y-%m-%d")
+    s = requests.Session()
+    itens = []
+    for ano in (agora.year, agora.year - 1):
+        for lista in anp_cp.LISTAS:
+            itens += anp_cp.listar(lista, ano, s)  # FonteFora sobe: fonte cega vira aviso
+    if not any(i["ano"] == str(agora.year - 1) for i in itens):
+        raise FonteFora("ANP: listagem sem nenhuma consulta do ano passado (layout mudou?)")
+
+    # Páginas a ler: 1º as de biometano (documentos, de hora em hora, até um ano
+    # depois do prazo), depois as abertas ainda não classificadas pela página.
+    corte_acomp = (agora - timedelta(days=ANP_CP_ACOMPANHA_DIAS)).strftime("%Y-%m-%d")
+    bio, fila = {}, []
+    for it in itens:
+        prev = st["cps"].get(it["id"]) or {}
+        bio[it["id"]] = anp_cp.cita_biometano(f"{it['objetivo']} {it['texto']}") or bool(prev.get("bio"))
+        if bio[it["id"]]:
+            if _anp_situacao_dia(it) >= corte_acomp and _horas_desde(prev.get("det")) * 60 >= ANP_CP_DETALHE_MIN:
+                fila.append((0, it["id"]))
+        elif _anp_situacao_dia(it) >= hoje and not prev.get("det"):
+            fila.append((1, it["id"]))
+    ler = {i for _, i in sorted(fila)[:ANP_CP_DETALHES_POR_RUN]}
+    dets = {}
+    for it in itens:
+        if it["id"] in ler:
+            try:
+                dets[it["id"]] = anp_cp.detalhe(it, s)  # None: link não é a página desta CP
+            except anp_cp.FonteFora as e:
+                print(f"[anp_cp] {it['id']}: {e}", file=sys.stderr)
+
+    msgs, cps = [], {}
+    for it in itens:
+        prev = st["cps"].get(it["id"])
+        det = dets.get(it["id"])
+        if det and anp_cp.cita_biometano(det["texto"]):
+            bio[it["id"]] = True
+        cps[it["id"]] = {"bio": bio[it["id"]],
+                         "det": agora.isoformat(timespec="seconds") if it["id"] in dets else (prev or {}).get("det")}
+        if not bio[it["id"]]:
+            continue
+
+        antigo = st["bio"].get(it["id"])
+        docs = (antigo or {}).get("docs", [])
+        docs_antes = {d["k"]: d.get("visto_em") for d in docs}
+        if det:
+            # 1ª leitura da página: os documentos já existiam (sem data de "visto")
+            docs = [{**d, "visto_em": docs_antes[d["k"]] if d["k"] in docs_antes else (hoje if docs_antes else None)}
+                    for d in det["docs"]]
+        # Prazo que some numa leitura (texto da listagem mudou) não apaga o anterior
+        for k in ("fim", "audiencia", "inicio"):
+            if not it[k] and (antigo or {}).get(k):
+                it[k] = antigo[k]
+        st["bio"][it["id"]] = {**{k: v for k, v in it.items() if k != "texto"}, "docs": docs,
+                               "visto_em": (antigo or {}).get("visto_em") or (None if seed else hoje)}
+        if seed:
+            continue
+
+        rot = f"ANP · {it['sigla']} {it['numero']}"
+        prazo = " · ".join(filter(None, [
+            f"contribuições até {it['fim'][8:]}/{it['fim'][5:7]}/{it['fim'][:4]}" if it["fim"] else "",
+            f"audiência {it['audiencia'][8:]}/{it['audiencia'][5:7]}" if it["audiencia"] else ""]))
+        objetivo = _corta(it["objetivo"], 400)
+        if not antigo:
+            # Já existia sem ser de biometano (classificada só agora pela página)
+            # e já encerrada: entra no site, sem alerta.
+            if prev is None or _anp_situacao_dia(it) >= hoje:
+                msgs.append((f"🌱 {rot} · nova", f"{objetivo}\n{prazo}".strip(), it["link"]))
+            continue
+        if (antigo.get("fim"), antigo.get("audiencia")) != (it["fim"], it["audiencia"]):
+            de = " · ".join(filter(None, [
+                f"contribuições até {antigo['fim'][8:]}/{antigo['fim'][5:7]}" if antigo.get("fim") else "",
+                f"audiência {antigo['audiencia'][8:]}/{antigo['audiencia'][5:7]}" if antigo.get("audiencia") else ""]))
+            msgs.append((f"🌱 {rot} · prazo alterado", f"{_corta(objetivo, 250)}\nAntes: {de or '—'}\nAgora: {prazo}", it["link"]))
+        novos = [d for d in docs if d["k"] not in docs_antes] if det and docs_antes else []
+        if novos:
+            lista = "\n".join(f"• {d['t'][:120]}" for d in novos[:6]) + \
+                (f"\n…e mais {len(novos) - 6}" if len(novos) > 6 else "")
+            msgs.append((f"🌱 {rot} · {len(novos)} documento{'s' if len(novos) > 1 else ''} novo{'s' if len(novos) > 1 else ''}",
+                         f"{_corta(objetivo, 250)}\n{lista}", it["link"]))
+
+    if not dry:
+        for title, body, link in msgs[:PUSH_CAP_PER_RUN]:
+            notify.send_telegram_privado(title, body, click=link)
+    # Só as consultas da listagem atual (ano corrente e anterior); as de biometano
+    # ficam em "bio" para sempre. Uma que volte à listagem depois de sumir não
+    # realerta: "nova" exige não estar em "bio".
+    st["cps"] = cps
+    st["lido_em"] = agora.isoformat(timespec="seconds")
+    state["anp_cp"] = st
+    print(f"[anp_cp] {len(itens)} consultas lidas, {len(st['bio'])} de biometano, {len(dets)} páginas, "
+          f"{len(msgs)} alertas" + (" (seed silencioso)" if seed else ""))
     return len(msgs)
 
 
@@ -1442,6 +1592,7 @@ def alert_programas(state: dict, dry: bool) -> int:
 # versão com prazo. Todas a pedido (07-08/10/2026); só a listagem depende do PC.
 CONSULTAS = [
     ("MME · consultas públicas", alert_mme_cp),
+    ("ANP · consultas (biometano)", alert_anp_cp),  # lê de 15 em 15 min (14/12/2026)
     ("ARSESP", alert_arsesp),
     ("ARSAE-MG", alert_arsae),
     ("ANEEL · listagem do PC", alert_aneel_partic),

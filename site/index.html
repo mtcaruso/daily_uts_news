@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#090c10">
 <script>try { var t = localStorage.getItem("monitor-reg-tema"); if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t); if (t === "light") document.querySelector('meta[name="theme-color"]').setAttribute("content", "#f5f6f8"); } catch (e) {}</script>
 <title>Monitor Regulatório</title>
-<meta name="description" content="Prazos de consultas públicas e tomadas de subsídios (ANEEL, MME, ARSESP, ARSAE) e processos SEI de energia e saneamento.">
+<meta name="description" content="Prazos de consultas públicas e tomadas de subsídios (ANEEL, MME, ANP, ARSESP, ARSAE) e processos SEI de energia, saneamento e biometano.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232563eb'/%3E%3Cpath d='M8 23V12l8-4 8 4v11M11 23v-7M16 23v-7M21 23v-7M7 23h18' stroke='white' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <style>
 :root {
@@ -14,7 +14,7 @@
   --bg: #f5f6f8; --panel: #fff; --ink: #111827; --muted: #5b6475; --faint: #8b93a1;
   --line: #e2e5ea; --hover: #f2f4f7; --focus: #2563eb;
   --urg: #dc2626; --soon: #c2410c; --ok: #16a34a; --warn: #d97706;
-  --aneel: #2563eb; --mme: #047857; --arsesp: #0e7490; --arsae: #7c3aed; --sei: #a16207; --tcu: #be185d; --programa: #0f766e; --sp: #0f766e;
+  --aneel: #2563eb; --mme: #047857; --anp: #c2410c; --arsesp: #0e7490; --arsae: #7c3aed; --sei: #a16207; --tcu: #be185d; --programa: #0f766e; --sp: #0f766e;
   --shadow: 0 1px 2px rgba(16,24,40,.05);
 }
 @media (prefers-color-scheme: dark) {
@@ -23,7 +23,7 @@
     --bg: #090c10; --panel: #10141a; --ink: #e6edf3; --muted: #9aa4b2; --faint: #7d8794;
     --line: #222932; --hover: #171d25; --focus: #6ea8fe;
     --urg: #f87171; --soon: #fb923c; --ok: #3fb950; --warn: #e3b341;
-    --aneel: #6ea8fe; --mme: #3ddc97; --arsesp: #38c7e6; --arsae: #b197fc; --sei: #e3b341; --tcu: #f472b6; --programa: #2dd4bf; --sp: #2dd4bf;
+    --aneel: #6ea8fe; --mme: #3ddc97; --anp: #fb923c; --arsesp: #38c7e6; --arsae: #b197fc; --sei: #e3b341; --tcu: #f472b6; --programa: #2dd4bf; --sp: #2dd4bf;
     --shadow: none;
   }
 }
@@ -32,7 +32,7 @@
   --bg: #090c10; --panel: #10141a; --ink: #e6edf3; --muted: #9aa4b2; --faint: #7d8794;
   --line: #222932; --hover: #171d25; --focus: #6ea8fe;
   --urg: #f87171; --soon: #fb923c; --ok: #3fb950; --warn: #e3b341;
-  --aneel: #6ea8fe; --mme: #3ddc97; --arsesp: #38c7e6; --arsae: #b197fc; --sei: #e3b341; --tcu: #f472b6; --programa: #2dd4bf; --sp: #2dd4bf;
+  --aneel: #6ea8fe; --mme: #3ddc97; --anp: #fb923c; --arsesp: #38c7e6; --arsae: #b197fc; --sei: #e3b341; --tcu: #f472b6; --programa: #2dd4bf; --sp: #2dd4bf;
   --shadow: none;
 }
 * { box-sizing: border-box; }
@@ -132,6 +132,7 @@ button { font: inherit; color: inherit; }
 .docs { margin: 0 0 10px; padding-left: 18px; }
 .docs li { margin: 2px 0; }
 .tag { font-size: 11px; padding: 0 6px; border-radius: 4px; background: var(--hover); color: var(--muted); }
+.tag.bio { color: var(--anp); font-weight: 600; }
 .btn { display: inline-flex; align-items: center; gap: 4px; padding: 5px 10px; border: 1px solid var(--line); border-radius: 8px; text-decoration: none; font-size: 13px; background: var(--panel); }
 .btn:hover { background: var(--hover); }
 .sub-h { padding: 12px 16px 6px; font-size: 12.5px; font-weight: 600; color: var(--muted); border-top: 1px solid var(--line); }
@@ -280,7 +281,7 @@ footer.foot p { margin: 0 0 4px; }
   <div class="wrap">
     <div class="brand">
       <h1>Monitor Regulatório</h1>
-      <p>Energia e saneamento · ANEEL, MME, ARSESP, ARSAE, SEI e TCU</p>
+      <p>Energia, saneamento e biometano · ANEEL, MME, ANP, ARSESP, ARSAE, SEI e TCU</p>
     </div>
     <div class="top-dir">
       <div class="status" id="status" aria-live="polite"></div>
@@ -298,7 +299,7 @@ footer.foot p { margin: 0 0 4px; }
 </main>
 <div class="wrap" id="view-projetos" hidden></div>
 <footer class="wrap foot">
-  <p>Fontes: listagem de consultas e avisos no DOU Seção 3 (ANEEL), consultas-publicas.mme.gov.br (MME, com as contribuições públicas das consultas acompanhadas), consultas e audiências da ARSESP (só saneamento), páginas de consultas da ARSAE-MG, Pesquisa Pública do SEI, pauta da Diretoria nos dados abertos da ANEEL e sessões de julgamento nos dados abertos do TCU.</p>
+  <p>Fontes: listagem de consultas e avisos no DOU Seção 3 (ANEEL), consultas-publicas.mme.gov.br (MME, com as contribuições públicas das consultas acompanhadas; de petróleo e gás, só as de biometano), consultas, audiências, consultas prévias e tomadas de subsídios da ANP (só as de biometano), consultas e audiências da ARSESP (só saneamento), páginas de consultas da ARSAE-MG, Pesquisa Pública do SEI, pauta da Diretoria nos dados abertos da ANEEL e sessões de julgamento nos dados abertos do TCU.</p>
   <p>Os dados são conferidos a cada 15 minutos. Datas e horários de Brasília. A ARSAE não informa o prazo no site, só no aviso de cada consulta.</p>
 </footer>
 
@@ -319,10 +320,10 @@ footer.foot p { margin: 0 0 4px; }
     return w.location.origin + w.location.pathname.replace(/\/~\/\+\/?.*$/, "/");
   }
   var SRC = params.get("src") || "https://raw.githubusercontent.com/mtcaruso/daily_uts_news/main/regulatorio.json";
-  var ORGAOS = ["ANEEL", "MME", "ARSESP", "ARSAE", "SEI", "TCU"];
-  var NOME_SITE = { ANEEL: "da ANEEL", MME: "do MME", ARSESP: "da ARSESP", ARSAE: "da ARSAE" };
+  var ORGAOS = ["ANEEL", "MME", "ANP", "ARSESP", "ARSAE", "SEI", "TCU"];
+  var NOME_SITE = { ANEEL: "da ANEEL", MME: "do MME", ANP: "da ANP", ARSESP: "da ARSESP", ARSAE: "da ARSAE" };
   var TIPOS = { aberta: "Nova", prazo: "Prazo", documento: "Documento", andamento: "Andamento", pauta: "Pauta", resultado: "Decisão", contribuicao: "Contribuição", noticia: "Notícia" };
-  var FONTES = [["ANEEL", "ANEEL"], ["MME", "MME"], ["ARSESP", "ARSESP"], ["ARSAE", "ARSAE"], ["Pauta ANEEL", "Pauta"], ["SEI", "SEI"], ["TCU", "TCU"]];
+  var FONTES = [["ANEEL", "ANEEL"], ["MME", "MME"], ["ANP", "ANP"], ["ARSESP", "ARSESP"], ["ARSAE", "ARSAE"], ["Pauta ANEEL", "Pauta"], ["SEI", "SEI"], ["TCU", "TCU"]];
   var DOW = ["dom", "seg", "ter", "qua", "qui", "sex", "sáb"];
 
   // Aba Projetos: histórico completo dos processos SEI, num arquivo à parte que só
@@ -335,7 +336,7 @@ footer.foot p { margin: 0 0 4px; }
     histTipo: "tudo", histQ: "", rotina: false, histLimite: 100,
     orgao: ORGAOS.indexOf(params.get("orgao")) >= 0 ? params.get("orgao") : "Todos",
     q: params.get("q") || "",
-    abertos: new Set(), encAberto: false,
+    abertos: new Set(), encAberto: false, bioAberto: false,
     limiteTl: window.innerWidth < 1120 ? 20 : 60,  // no celular a linha do tempo fica entre prazos e processos
     ultimaVisita: null
   };
@@ -454,10 +455,10 @@ footer.foot p { margin: 0 0 4px; }
 
   // ---------- consultas ----------
   function textoConsulta(c) {
-    return [c.orgao, c.sigla, c.numero, c.tipo, c.tema, c.area, (c.docs || []).map(function (d) { return d.t; }).join(" ")];
+    return [c.orgao, c.sigla, c.numero, c.tipo, c.tema, c.area, c.biometano ? "biometano" : "", (c.docs || []).map(function (d) { return d.t; }).join(" ")];
   }
 
-  function linha(c, hj) {
+  function linha(c, hj, pref) {
     var aberto = st.abertos.has(c.id);
     var prazo, falta;
     if (c.fim) {
@@ -475,13 +476,13 @@ footer.foot p { margin: 0 0 4px; }
       falta = "";  // a seção já diz "em andamento, sem prazo"
     }
     var sub = c.sigla === "AP" ? (c.audiencia ? "audiência " + c.audiencia.split(" ")[1] : "audiência") : c.tipo;
-    return '<div class="row' + (aberto ? " open" : "") + '" id="c-' + esc(c.id) + '" style="--c:' + cor(c.orgao) + '">' +
+    return '<div class="row' + (aberto ? " open" : "") + '" id="' + (pref || "c-") + esc(c.id) + '" style="--c:' + cor(c.orgao) + '">' +
       '<button type="button" class="row-main" data-toggle="' + esc(c.id) + '" aria-expanded="' + aberto + '">' +
       '<span class="prazo">' + prazo + "</span>" +
       '<span class="falta-c">' + falta + "</span>" +
       '<span class="badge">' + esc(c.orgao) + "</span>" +
       '<span class="num"><b>' + esc(c.sigla + " " + c.numero) + "</b><span>" + esc(sub) + "</span></span>" +
-      '<span class="tema">' + esc(c.tema) + "</span>" +
+      '<span class="tema">' + (c.biometano ? '<span class="tag bio">biometano</span> ' : "") + esc(c.tema) + "</span>" +
       '<span class="chev" aria-hidden="true"></span>' +
       "</button>" + (aberto ? detalhe(c) : "") + "</div>";
   }
@@ -492,6 +493,7 @@ footer.foot p { margin: 0 0 4px; }
     else if (c.inicio && c.fim) periodo = "Contribuições de " + dmy(c.inicio) + " a " + dmy(c.fim);
     else if (c.fim) periodo = "Contribuições até " + dmy(c.fim);
     else periodo = "O prazo está no aviso da consulta (o site do órgão não informa)";
+    if (c.audiencia_dia) periodo += " · audiência pública em " + dmy(c.audiencia_dia);
     var docs = (c.docs || []).slice().reverse();
     var h = '<div class="row-det"><p>' + esc(c.tema) + '</p><p class="muted">' + esc(periodo) +
       (c.area ? " · " + esc(c.area) : "") + "</p>";
@@ -547,6 +549,13 @@ footer.foot p { margin: 0 0 4px; }
     if (enc.length) {
       h += '<details class="enc"' + (st.encAberto ? " open" : "") + ' id="det-enc"><summary>Encerradas nos últimos 30 dias (' + enc.length + ")</summary>" +
         '<div class="rows">' + enc.map(function (c) { return linha(c, hj); }).join("") + "</div></details>";
+    }
+    // Biometano (pedido de 14/12/2026): todas as da ANP e do MME, inclusive as
+    // encerradas há mais de 30 dias, para o mapeamento do mercado.
+    var bio = (DATA.biometano || []).filter(function (c) { return doOrgao(c.orgao) && casa(textoConsulta(c)); });
+    if (bio.length) {
+      h += '<details class="enc"' + (st.bioAberto ? " open" : "") + ' id="det-bio"><summary>Biometano: todas as consultas da ANP e do MME, abertas e encerradas (' + bio.length + ")</summary>" +
+        '<div class="rows">' + bio.map(function (c) { return linha(c, hj, "b-"); }).join("") + "</div></details>";
     }
     document.getElementById("prazos").innerHTML = h + "</div>";
   }
@@ -1189,12 +1198,15 @@ footer.foot p { margin: 0 0 4px; }
       return;
     } else {
       var c = (DATA.consultas || []).filter(function (x) { return x.id === ref; })[0];
-      if (!c) return;
+      var naBio = !c && (DATA.biometano || []).filter(function (x) { return x.id === ref; })[0];
+      if (!c && !naBio) return;
+      c = c || naBio;
       st.abertos.add(ref);
-      if (c.situacao === "encerrada") st.encAberto = true;
+      if (naBio) st.bioAberto = true;
+      else if (c.situacao === "encerrada") st.encAberto = true;
       if (!doOrgao(c.orgao)) st.orgao = "Todos";
       renderTudo();
-      alvo = document.getElementById("c-" + ref);
+      alvo = document.getElementById((naBio ? "b-" : "c-") + ref);
     }
     atualizaUrl();
     if (alvo) {
@@ -1235,6 +1247,8 @@ footer.foot p { margin: 0 0 4px; }
       if (st.abertos.has(id)) st.abertos.delete(id); else st.abertos.add(id);
       var det = document.getElementById("det-enc");
       st.encAberto = !!(det && det.open);
+      var dbio = document.getElementById("det-bio");
+      st.bioAberto = !!(dbio && dbio.open);
       renderPrazos(hoje());
       var b = document.querySelector('[data-toggle="' + CSS.escape(id) + '"]');
       if (b) b.focus();
@@ -1246,6 +1260,7 @@ footer.foot p { margin: 0 0 4px; }
   });
   document.addEventListener("toggle", function (ev) {
     if (ev.target && ev.target.id === "det-enc") st.encAberto = ev.target.open;
+    if (ev.target && ev.target.id === "det-bio") st.bioAberto = ev.target.open;
   }, true);
   document.addEventListener("change", function (ev) {
     if (ev.target && ev.target.id === "hist-rot") { st.rotina = ev.target.checked; renderProjetos(); }
