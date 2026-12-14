@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11T23:08:22.968307-03:00",
+  "last_updated": "2026-12-14T07:05:38.035399-03:00",
   "items": {
     "portarias_portaria-mme-n-1-2026": {
       "category": "portarias",
@@ -6105,6 +6105,20 @@
       "summary": "Designa **DÊNIS DE MOURA SOARES** como substituto do Secretário-Executivo Adjunto.",
       "added_at": "2026-12-09T09:03:15.460878-03:00",
       "summarized_at": "2026-12-09T09:03:31.768317-03:00",
+      "notify_skipped": "pessoal"
+    },
+    "portarias_portaria-mme-n-188-2026": {
+      "category": "portarias",
+      "label": "Portaria MME",
+      "slug": "portaria-mme-n-188-2026",
+      "title": "Portaria MME nº 188/2026",
+      "url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-mme-n-188-2026.pdf/view",
+      "pdf_url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-mme-n-188-2026.pdf",
+      "date_modified": "14/12/2026",
+      "ementa": "Designa em caráter excepcional, FLAVIA CARVALHO CARREIRA, matrícula SIAPE nº 1258281, para exercer o encargo de substituta eventual do Diretor do Departamento de Políticas para o Mercado da Secretaria Nacional de Energia Elétrica, código FCE 1.15, no período de 14 de dezembro de 2026 a 12 de janeiro de 2027, em razão dos impedimentos legais ou regulamentares do titular e do substituto eventual.",
+      "summary": "Designa **FLAVIA CARVALHO CARREIRA** como substituta eventual do Diretor do Departamento de Políticas para o Mercado da Secretaria Nacional de Energia Elétrica, no período de **14/12/2026** a **12/01/2027**.",
+      "added_at": "2026-12-14T07:05:26.036601-03:00",
+      "summarized_at": "2026-12-14T07:05:37.532710-03:00",
       "notify_skipped": "pessoal"
     }
   },
