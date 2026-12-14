@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13T00:12:11.791335-03:00",
+  "last_updated": "2026-12-13T23:37:16.884218-03:00",
   "years_covered": [
     2024,
     2025,
@@ -952,6 +952,48 @@
             "net_brl": -555144.0
           }
         }
+      },
+      "2026-10": {
+        "buy_brl": 134731.3,
+        "sell_brl": 0.0,
+        "net_brl": 134731.3,
+        "buy_qty": 2311,
+        "sell_qty": 0,
+        "n_trades_buy": 1,
+        "n_trades_sell": 0,
+        "by_cargo": {
+          "Conselho de Administração ou Vinculado": {
+            "buy_brl": 134731.3,
+            "sell_brl": 0.0,
+            "net_brl": 134731.3
+          }
+        }
+      },
+      "2026-11": {
+        "buy_brl": 48311837.58,
+        "sell_brl": 992370.0,
+        "net_brl": 47319467.58,
+        "buy_qty": 1004592,
+        "sell_qty": 19500,
+        "n_trades_buy": 5,
+        "n_trades_sell": 2,
+        "by_cargo": {
+          "Conselho Fiscal ou Vinculado": {
+            "buy_brl": 1994.58,
+            "sell_brl": 0.0,
+            "net_brl": 1994.58
+          },
+          "Conselho de Administração ou Vinculado": {
+            "buy_brl": 48309843.0,
+            "sell_brl": 0.0,
+            "net_brl": 48309843.0
+          },
+          "Diretor ou Vinculado": {
+            "buy_brl": 0.0,
+            "sell_brl": 992370.0,
+            "net_brl": -992370.0
+          }
+        }
       }
     },
     "Energisa": {
@@ -1175,6 +1217,22 @@
             "buy_brl": 88120.0,
             "sell_brl": 0.0,
             "net_brl": 88120.0
+          }
+        }
+      },
+      "2026-11": {
+        "buy_brl": 5640.0,
+        "sell_brl": 0.0,
+        "net_brl": 5640.0,
+        "buy_qty": 200,
+        "sell_qty": 0,
+        "n_trades_buy": 1,
+        "n_trades_sell": 0,
+        "by_cargo": {
+          "Conselho Fiscal ou Vinculado": {
+            "buy_brl": 5640.0,
+            "sell_brl": 0.0,
+            "net_brl": 5640.0
           }
         }
       }
@@ -2152,6 +2210,27 @@
             "net_brl": -4494639.17
           }
         }
+      },
+      "2026-11": {
+        "buy_brl": 0.0,
+        "sell_brl": 287022.4,
+        "net_brl": -287022.4,
+        "buy_qty": 0,
+        "sell_qty": 7768,
+        "n_trades_buy": 0,
+        "n_trades_sell": 6,
+        "by_cargo": {
+          "Conselho de Administração ou Vinculado": {
+            "buy_brl": 0.0,
+            "sell_brl": 222000.0,
+            "net_brl": -222000.0
+          },
+          "Diretor ou Vinculado": {
+            "buy_brl": 0.0,
+            "sell_brl": 65022.4,
+            "net_brl": -65022.4
+          }
+        }
       }
     },
     "Light": {
@@ -2269,6 +2348,22 @@
             "buy_brl": 458215.0,
             "sell_brl": 0.0,
             "net_brl": 458215.0
+          }
+        }
+      },
+      "2026-11": {
+        "buy_brl": 9090511.0,
+        "sell_brl": 0.0,
+        "net_brl": 9090511.0,
+        "buy_qty": 3200000,
+        "sell_qty": 0,
+        "n_trades_buy": 5,
+        "n_trades_sell": 0,
+        "by_cargo": {
+          "Diretor ou Vinculado": {
+            "buy_brl": 9090511.0,
+            "sell_brl": 0.0,
+            "net_brl": 9090511.0
           }
         }
       }
@@ -2751,6 +2846,22 @@
             "buy_brl": 0.0,
             "sell_brl": 19272.0,
             "net_brl": -19272.0
+          }
+        }
+      },
+      "2026-11": {
+        "buy_brl": 0.0,
+        "sell_brl": 19180.0,
+        "net_brl": -19180.0,
+        "buy_qty": 0,
+        "sell_qty": 700,
+        "n_trades_buy": 0,
+        "n_trades_sell": 1,
+        "by_cargo": {
+          "Conselho Fiscal ou Vinculado": {
+            "buy_brl": 0.0,
+            "sell_brl": 19180.0,
+            "net_brl": -19180.0
           }
         }
       }
