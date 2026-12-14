@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T09:25:00.110891-03:00",
+  "last_updated": "2026-12-14T09:28:32.937027-03:00",
   "items": [
     {
       "id": "inlabs-24744865",
@@ -15420,6 +15420,19 @@
       "summary": "A Aneel reconheceu os investimentos de R$ 713.200,00 da **Ampla Energia e Serviços S.A.** referentes ao Projeto de Pesquisa e Desenvolvimento PD-0383-0014/2009. Foi declarado o encerramento deste projeto."
     },
     {
+      "id": "inlabs-24376129",
+      "title": "DESPACHO SPC-ANP Nº 1.427, DE 16 DE SETEMBRO DE 2026",
+      "pubDate": "17/09/2026",
+      "displayDate": "20260917000000",
+      "artType": "Despacho",
+      "orgao": "Agência Nacional do Petróleo, Gás Natural e Biocombustíveis",
+      "hierarchy": "Ministério de Minas e Energia/Agência Nacional do Petróleo, Gás Natural e Biocombustíveis/Superintendência de Produção de Combustíveis",
+      "content": "1 Fica alterada a razão social da GÁS VERDE S.A., CNPJ nº 11.131.464/0001-53, para GÁS VERDE SEROPÉDICA S.A., mantendo o mesmo CNPJ, na Autorização ANP nº 489, de 16 de julho de 2020, publicada no DOU de 17 de julho de 2020, relativa ao exercício da atividade de produção de biocombustíveis. 2.Fica alterada a razão social da GÁS VERDE S.A., CNPJ nº 11.131.464/0001-53, para GÁS VERDE SEROPÉDICA S.A., mantendo o mesmo CNPJ, na Autorização ANP nº 490 de 16 de julho de 2020, publicada no DOU de 17 de julho de 2020, relativa à instalação produtora de biometano localizada na Estrada Santa Rosa, Piranema, Seropédica - RJ. 3 Este despacho entra em vigor na data de sua publicação. MARCUS VINÍCIUS…",
+      "link": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=17/09/2026&jornal=515&pagina=98",
+      "tema": "biometano",
+      "summary": "Altera a razão social da GÁS VERDE S.A. para GÁS VERDE SEROPÉDICA S.A., mantendo o mesmo CNPJ, nas autorizações ANP nº 489 e 490 de 2020, sendo a última referente à instalação produtora de biometano em Seropédica - RJ."
+    },
+    {
       "id": "despacho-n-3.597-de-14-de-setembro-de-2026-732131265",
       "title": "DESPACHO Nº 3.597, DE 14 DE SETEMBRO DE 2026",
       "pubDate": "16/09/2026",
@@ -15968,5 +15981,5 @@
   "cura_em": "2026-12-04T16:19:43-03:00",
   "email_tentativa": "2026-12-14T07:04:22-03:00",
   "email_enviado": "2026-12-14",
-  "retro_biometano": "2026-09-20"
+  "retro_biometano": "2026-09-15"
 }
