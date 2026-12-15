@@ -1,74 +1,6 @@
 {
-  "last_updated": "2026-12-15T16:45:10.830314-03:00",
+  "last_updated": "2026-12-15T17:15:26.959537-03:00",
   "items": {
-    "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPR0l6aVFkOFd4NjZHMG93M2VUQ0ZxYUFLdVA1TFJMTHRoTVpaeHhMeTZJcG96bXh4czFlWUdlWEp6UV84bS1LRVZ6NHhLU0xfMHMzZWZlV29sSkJ4ODIwRTN3NnhIOTFzcG1naUtMT3NBbW9CSXZUOC0yN2hnNnZxdTNTTVdqcGdaaTliY09uYjdWcXpGRTVxSTQ2NEh4cVNzdkw2Vmt4ZzhSUkhtZmRobUlRbTFpTGd6aWpRU2VBSVppUXlnQnh3Sk5Rc3lfYXNtZFpmSWhMdXV0OFVk?oc=5": {
-      "title": "BMW Série 3 elétrico estreia na China com mais de 1.000 km de autonomia - Estadão",
-      "summary": null,
-      "source": "",
-      "added_at": "2026-12-01T16:51:54.128499-03:00",
-      "error": "no_article",
-      "attempts": 8
-    },
-    "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSXYwR0JlRElIM1g0UTU5LVFnejg3ekFyejNzQ3VVVWlBekRmNXZTWnhpblU4eV9BbGM2NWJEang0ZFJucUtIc3FLRjhFZmJObmFQMjRZSGhzNGxpcXBqT2dVbkZadTQ0WUZvVVJqRFVCVl9MTm91Y01SZ1VBdW1IZkdNeWtHTzZnVjJPSWVHYjU?oc=5": {
-      "title": "ONS atualiza página sobre curtailment - CanalEnergia",
-      "summary": "O **ONS** atualizou sua página sobre curtailment, introduzindo novas funcionalidades que visam facilitar a consulta de dados e fornecer mais detalhes sobre os cortes de energia.",
-      "source": "",
-      "added_at": "2026-12-01T16:52:12.466954-03:00"
-    },
-    "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVWdCWjBpLWhaY0NjcnM5OUFYdmVfRk9iY0RaaUJCVFZXRmxwNV9mYTl3WmM0anVWUUI5WERhYzF6LVE5OXNHT0tFSWtiMU9MQndGeUdtUUd5UzhuQzBVUDVXRVNLVUo1Y2N6RnUycm1ObnlkVW9odjczZE1aS20zZmtLWUtocDNkNVdUSm5kcTBCMl82aHhOZjhyX2FkSEI1QUkxLWVjSTJNY3FobGh0T1o0U2EzWjAyM3NNMFowMTNvUmFZNUEzWmNxZVp5MW56dXhiWnY3TkdUWnQxekk5T0ln0gHwAUFVX3lxTE5tMV9jQjBRVmhad1ROTVdLekoyLS0tS2xFaV80ekFzejBsOWpkWlZneWNwaGhjaFFpU2NrN0RGeHFyVUEtbV9VUjlXR1VOX19yYXZEcF82U0ZFWTNDYk5GS3JDY2NYalJiaHM1NE9JYlk0TmFwZm9GMHVXMkJSbUZnSml4R0hzbU5uSlNTd0ZMRGZqaVdubG4xVk5ZMVdvWHp2c1hNNWtmS0s2VGlEY2VhQU9iempPeEVyM0kydHpfNmo1Zk5qcGZERVJDMllhSEVPOUx4VUN5TU5mSUxpVW5adkNyd2kwbU55eGt1dEVRMg?oc=5": {
-      "title": "Aneel prorroga prazo para famílias regularizarem cadastro e manterem desconto na conta de luz - Valor Econômico",
-      "summary": "A **Aneel** prorrogou o prazo para famílias da Tarifa Social regularizarem o cadastro e manterem o desconto na conta de luz até **30 de abril de 2027**. Cerca de **2,7 milhões de famílias** ainda precisam atualizar seus dados, e a agência estima um impacto de **R$ 550 milhões** para a Conta de Desenvolvimento Energético (CDE) com a extensão.",
-      "source": "",
-      "added_at": "2026-12-01T16:52:19.727367-03:00"
-    },
-    "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOaC1uNTNYcWZQRnpYZnhQVEJnbGFPdFJuSUtKbXVvR3hEU3dYUWFoSWctZUk3bHpZVndaUk96cjBsVHlmZHlnQ2xXblNiN0R3RnpoNno0bjYzOHRCMFBlVkNGM09fdW1NcWtCNklmVmtDZ1hndWhKMHplWjZ4eW5sVldGb3JhVV9nV1ZmQzJHQlJOSEVXdjFKR3RybC1GenRHWTQyaUpwN2lSS3AxZDBCX0hsOVE5T2FBX0podl9nR1otQUFEQ1VMU2lad0Y5bFgzMUtMa3hkVkNiS2lzQmRpMHgwTXR6Tmd6NEtsQ2tHLUVQUdIBgAJBVV95cUxOZG1UZjQtMG4xWE84NWx6emZLM2VHc2t1VHF2RFBBbWQyaVd0OTVBdFZ0bG9lVUNmWVVLRnpZXzFyY3JKZUcySUxDQzUzbzhBZWhfNEhkTUZLQVhuNjF4cUkydHFnMW5SdG5ENlk4TmdMUFVSMHhmUXdHZ2VWeDBlMnBGZnlKYVJuS1Y0Q2ZhMFRYdGt0MmRoRzB4MDJfc25OTkhYUHZ6UVVnOTN1TTdWYUt5Rmh5a3RHN0plS3R1TDVNZ1dta2VjYXdudmgzTzIxbWRfdGRacU5vM25NYzJaQzdWbDRxQjF6RzZLRE0yNzE5ZnE4d19XdmJGRlJpYTBS?oc=5": {
-      "title": "Entenda como subsídio estatal de R$ 4 bi limita a alta da conta da Sabesp para o consumidor a 6,2% - Valor Econômico",
-      "summary": "O governo de São Paulo concederá um subsídio de **R$ 4 bilhões** para a **Sabesp**, privatizada em julho de 2024, limitando o aumento da conta de água a **6,2%**. O valor será pago através do Fundo de Apoio à Universalização do Saneamento (Fausp), cobrindo a diferença entre a tarifa de equilíbrio e a cobrada do consumidor.",
-      "source": "",
-      "added_at": "2026-12-01T16:52:19.727406-03:00"
-    },
-    "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdmx1TWxQNXFmMGlXTzZsbXVWamFuRmQ2Z1JWaEtNc3c2X0J1S3JHQnRSSDBrcXJFTGIzaWZhY3BRYXJzRUJnN3RtdDE1RkhndU85eGVSWk5oSVVWNGd5U3RoQ2lkd1FiU2kwSWVVbDRxMXdLMmZ6akIwNjMxOTBwQ1B1NUtwb2RhcjAtUlpUc01nelU4bTc4OC1ORTB1aGpSM0FuVmIzV2pEbnF3QlhLOU55SURnTjhJSDhRM05Id19mNWN2S3MtZjVQY1ExQdIBzgFBVV95cUxOdmx1TWxQNXFmMGlXTzZsbXVWamFuRmQ2Z1JWaEtNc3c2X0J1S3JHQnRSSDBrcXJFTGIzaWZhY3BRYXJzRUJnN3RtdDE1RkhndU85eGVSWk5oSVVWNGd5U3RoQ2lkd1FiU2kwSWVVbDRxMXdLMmZ6akIwNjMxOTBwQ1B1NUtwb2RhcjAtUlpUc01nelU4bTc4OC1ORTB1aGpSM0FuVmIzV2pEbnF3QlhLOU55SURnTjhJSDhRM05Id19mNWN2S3MtZjVQY1ExQQ?oc=5": {
-      "title": "Reajuste da conta de água em SP: ‘Tarifa atual é menor do que seria se a Sabesp fosse pública’ - Estadão",
-      "summary": "A **Sabesp** reajustará a tarifa de água em **6,2%**, acima da inflação, devido a investimentos de **R$ 15,2 bilhões** previstos para 2025. A diretora Samanta Souza explica que o Fundo de Apoio à Universalização do Saneamento (Fausp) amortece o impacto, mantendo a tarifa **15% menor** do que seria se a empresa permanecesse pública.",
-      "source": "",
-      "added_at": "2026-12-01T16:52:19.727414-03:00"
-    },
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qSjl5b0NITmdYUTRtdGxDZXNla2k0QjlXVGVPR01jUkliSmdLZ3NfZzlDR0pjUm5HLXhFQ3h6UDd1THp1VVpRWXhXUFd6MmZTeWIzbC1fdGtucTg?oc=5": {
-      "title": "Arquivos Eneva - Agência iNFRA",
-      "summary": "O CEO da **Eneva**, Lino Cançado, alertou que o atraso no Leilão de Reserva de Capacidade (LRCAP) coincide com a inflação de equipamentos para termelétricas, o que pressionará os preços. A **Eneva** também anunciou um aumento de capital de até **R$ 4,2 bilhões** para comprar quatro termelétricas do **BTG Pactual**.",
-      "source": "",
-      "added_at": "2026-12-01T16:52:19.727420-03:00"
-    },
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5XTG11d2JkWUtCZ0NMNzAxS0tkT1BxbzYyaEZ5dk9hSDdjajlkdjNmM0lUU3JDUHFtMTdNcGFabDZUZjVOTEdrRmwyMFpLcTJ5TnJCV2syT29Mdk44dlg1YnlEaHpWeHc?oc=5": {
-      "title": "Arquivos complexo termelétrico - Agência iNFRA",
-      "summary": "A **Eneva** e a **Vports** assinaram contratos para viabilizar o Hub Espírito Santo no Porto de Barra do Riacho, em Aracruz (ES), integrando projetos contratados pela Eneva no LRCAP.",
-      "source": "",
-      "added_at": "2026-12-01T16:52:19.727426-03:00"
-    },
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ERm5MMHJCOUJoUGx6VGE3bXN2cFA2NFVxVE9EYWkzRG5hM1lFT1l4NzRqMUt1YW92eUFWU0xLNnpnS3BvbXQ5djJ2bTFrZ1ZzYTI0Q0dPeS11WUU?oc=5": {
-      "title": "Arquivos ccee - Agência iNFRA",
-      "summary": "O STJ adiou o julgamento de liminares do GSF que travam R$ **8,5 bilhões** em liquidações no mercado de energia da **CCEE**. A Conta-Covid, um empréstimo para o setor elétrico, foi oficializada por decreto presidencial. O CEO da Thymos avalia que a recuperação da carga de energia deve ocorrer até 2022, antes do previsto pelo **ONS**. O impacto da Covid-19 no setor em abril foi de R$ **2,79 bilhões**, segundo a **ANEEL**. O PLD baixo deve elevar a Conta de Energia de Reserva (**Coner**) de R$ **1,2 bilhão** para R$ **4,3 bilhões**. A **ANEEL** propôs renegociação de contratos entre distribuidoras e geradoras. A **CCEE** terá nova assembleia para eleger conselheiros. Reservatórios do Sul registram o pior nível histórico, com **18,3%** de capacidade.",
-      "source": "",
-      "added_at": "2026-12-01T16:52:26.453875-03:00"
-    },
-    "https://news.google.com/rss/articles/CBMitwFBVV95cUxOY2pUdE1JZ0IzMWFNOXh5ZGthVUFCbkFqcVNIMjEyNjVNNFBXaExCS2p6S0lQZXZSVnlESWU3ZkxHWll5UkpUdDROaWVwdlFtTUtBNVJmZy1NRHhVWUpDaDR3bnY0Rmw3MkROMUFoR3dabjhhNHdweURSQ3dBTFRGSUdMdVZ0V1BGSWx5aG93bDR3aHhadnk5NGdyVU1zTWdFVWZ3VVRtaWVxSDJCd0o2c3AtejFIcFHSAbwBQVVfeXFMTTdOaGxyaGNXTWl2YUlTMFduTzBzcmtfN185alJFeUJFMlRXLUUyLWdDcmdZUWw1dVhKRW5laVdqM1VDdktYTjVuQWF0ZndGV3VMNjE4dVFUcnpNbWtuRTUtWUZJcldsRXVKeXpEUnZUaEl4dmtteHZXQURXTTdJMkpySVRKT2lZM3lKWWZDY0tvSXdUR3FyeGdnV2tFenFCNk9sUENJREFPRmFybllTZDBXTENkamJUY3JVYlo?oc=5": {
-      "title": "Tempo médio sem luz passou de 9 horas em 2025, diz Aneel - Estado de Minas",
-      "summary": "O tempo médio sem energia elétrica no Brasil em 2025 foi de **9 horas e 18 minutos** por unidade consumidora, com **4,66** interrupções. As distribuidoras pagaram R$ **1,002 bilhão** em compensações. Um temporal no Rio de Janeiro mobilizou **920** equipes para restabelecer o fornecimento. Equipamentos de segurança como alarmes e iluminação de emergência dependem de bateria, que deve durar pelo menos uma hora.",
-      "source": "",
-      "added_at": "2026-12-01T16:52:26.453913-03:00"
-    },
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxPY0hOSm9GMTdmdWVpTkpJTkpRSkJkR1dfclZrQm0weURNSWotUDAtUG5jdDhxeHdJWnFPTU1TZUtZaFVOejU3MHJsaEgyX21Ba0Vsd3poOXRzc0FpWkdpN2tKWTF6RGt1cEFRNHlrb0dVdjIyRnVHaFlYUTNrajd5SzRSc0pIOWpjWkpxUWNYTEwtbU9yMlBCTkk2Y21uc3ZkOFE?oc=5": {
-      "title": "Chinesas contestam juros do Fundo Clima para leilão de baterias - MegaWhat",
-      "summary": "Empresas de armazenamento de energia, incluindo chinesas como **Trina Solar** e **Jinko Energy Storage**, contestam a **Aneel** sobre juros do Fundo Clima para leilão de baterias. Pedem que a taxa de juros de **3%** ao ano se aplique a todos os projetos com nacionalização, não apenas aos que usam packs produzidos no Brasil. O leilão de reserva de capacidade em baterias, com contratos de 15 anos, ocorrerá em **2 de dezembro** (com conteúdo nacional) e **4 de dezembro** (sem exigência).",
-      "source": "",
-      "added_at": "2026-12-01T16:52:26.453920-03:00"
-    },
-    "https://news.google.com/rss/articles/CBMivAFBVV95cUxOX3RjQ3d5WWtNQUxBckltYldzLWQ0TzdMWFNMQXAxX290TDBWa01hTlR3TzVNV1Q1aWRTTm9oR0pyWGVPVW5SVGVudnJyNHZJOG1MRlEwRmhuNHZ5bTJBRDF0Vm8wNW1fbUlHd0FPbXpFT1JQd2RoVm8yQ3FVS0JSQXNJZjhPZGJtSzVBZTBBSExhOS11Smhta1NwdDR6ZEpFbF9vLVNnRVRVUnF0NDVWc1FBaGhjT0NxaE5aMQ?oc=5": {
-      "title": "Aneel amplia prazo para 2,7 milhões de famílias manterem a tarifa social - MegaWhat",
-      "summary": "A **Aneel** prorrogou até **30 de abril de 2027** o prazo para que **2,7 milhões** de famílias regularizem seu cadastro para manter a Tarifa Social de Energia Elétrica (TSEE). Sem a prorrogação, essas famílias poderiam perder o desconto na conta de luz a partir de janeiro devido a pendências cadastrais.",
-      "source": "",
-      "added_at": "2026-12-01T16:52:26.453925-03:00"
-    },
     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdEFZZzNNSktNM0NFbGQtRjltVFU5T1NPU0VKZk9NckN4Uk16UjBaWW14eUR3cXJTLXM4MkVyTC1zSGVYVGQySHdoWmFtMGN2MDczMDlydkV0dVdnbmNYTGFtVVE4Q0M2VDliekpxenJQLWttTWdEYlBOVUJlcmN4NmF5NkJsdDZtUHNRMk5GT2FQaFdDME42SHBGazNuNDVwS2tDUFdCMlFLcERmT3NHeTFoS0h1Nlc4YmNNSzI0emdiQdIB0AFBVV95cUxPenFkUXB0ZFctYVh2YmxYTGRreFlLLU5iNm9HTkJQTDhUeDNKU1QydlhGSlRmbllrTWo3emp2UUtWN3dKU2lIWW1Sb1dnVTJxX3BOX0stcG13d2VtTG5xZWdXNVZwaGxSaXFmZkFKeHJNUUF0N29uSkJiYnp2M1pub3lveG9WNzFzRV9Fam9ONEJQTnM1Y0NjQjFXYzJ1bld1dkVoWFp1SnJPZE5rTG9ydnBjZS02bTZYLXdFYU95c1VxeUpfWGJyMjI1WWFTSG9r?oc=5": {
       "title": "EDP descarta participação em leilão de baterias do governo federal - Valor Econômico",
       "summary": "A **EDP** informou que não participará do leilão de baterias da **Aneel**, que visa contratar sistemas de armazenamento por 15 anos a partir de agosto de 2028. A empresa condicionou sua participação à definição clara do regramento de pagamento do encargo para custear os sistemas.",
@@ -6707,7 +6639,7 @@
       "source": "",
       "added_at": "2026-12-15T13:11:49.544422-03:00",
       "error": "no_article",
-      "attempts": 7
+      "attempts": 8
     },
     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUFR6VUluOFlOVDFhNG96ZmhhT1ZZc3ROVGxsdTAzNFJ1aHQ2bUVfdEVwQzJjX0w4SXlhNWtBejA3clRZZFd1ZkZwUzdxZ2tFVkZaeHRxLURYSmE3WmlxSllKcHJUNTdZZTQ2UTR6akJCLXRlWG9IVTdVU05MeXBURXRoVXBEd0tIdURKNWVVOUx4aFYyZHYzbzBMRlJ6aHJLd2pLYmFQa1NLZw?oc=5": {
       "title": "Aneel publica editais para 3a turma de curso de formação - CanalEnergia",
@@ -6785,7 +6717,7 @@
       "source": "",
       "added_at": "2026-12-15T15:44:04.895291-03:00",
       "error": "no_article",
-      "attempts": 3
+      "attempts": 4
     },
     "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNSEY2SmpvemVrUk9Pc1U5ZkFXTzVuRTRmVm9USkFJLU5OYkJnYWxtLU95R2t3bW9qdS1GS1lNU0E4LUJRSTItQjQ2OU8yQnplbml0eDlvNGRuMTh3TlFpaGxySEliMXdDbmRUQjJnaEJiUXp0WmM4RHJISFBmaUo1dkFpcDJ2Nm5vcGxEaG1XS0VEZkdiUlZuMDFNeGZHaHFNcWxtY0Z1WFh5TU5CVU1nbTlqWFYyR2l2UHEwTHdqQlIxemprV0NNbjhKUUlDNEx3NUxhRUZVZEMtMDREUmZ1Wnc5T0xfMTRmdXJYNlJRODdvejlD0gGDAkFVX3lxTFBtV0lTbk9xcVltaEpaTmJXWjZqTk5wVjVKX01EdGhhQTFUQ3dmOTkzVjhUenhEOGllZWNLUFBEUGFpdktndFItc0ZRSWxveXBLdzhzamx2Q1V6NkRJV0haTFVnekRuOExON3NoTUp1eGFjLTZ1RUVqZ2NreVB2Z005UXluWlg1N0VXSDd6RnRreHlUU1EtY2h6eVl2UTFzOVZtYnpaQmdWTndCNXY4enBFNnc3MVVpZkFRcXNCbVpGSGtiYnZucWw0M19rMUFnZnBsNW82WnF0NWExTDNWaUZCUnhRUmVMa1JIMGt5aXZDRTMyRGF0RTNNS3B6NXc1M2JJcm8?oc=5": {
       "title": "Rascunho de declaração final do G20 tem nota de rodapé do Brasil sobre energia e ‘superinteligência’ em vez de IA - Valor Econômico",
