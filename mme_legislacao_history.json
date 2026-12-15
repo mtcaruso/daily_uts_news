@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15T08:02:35.841846-03:00",
+  "last_updated": "2026-12-15T08:35:33.248043-03:00",
   "items": {
     "portarias_portaria-mme-n-1-2026": {
       "category": "portarias",
@@ -6133,6 +6133,34 @@
       "summary": "Designa **EDUARDO JOSÉ FERNANDES PRATA** para substituir o Coordenador de Suporte à Organização Administrativa. O encargo é válido em afastamentos, impedimentos ou vacância do titular.",
       "added_at": "2026-12-15T08:02:23.738350-03:00",
       "summarized_at": "2026-12-15T08:02:35.339033-03:00",
+      "notify_skipped": "pessoal"
+    },
+    "portarias_portaria-gm-mme-n-134-2026": {
+      "category": "portarias",
+      "label": "Portaria MME",
+      "slug": "portaria-gm-mme-n-134-2026",
+      "title": "Portaria GM/MME nº 134/2026",
+      "url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-gm-mme-n-134-2026.pdf/view",
+      "pdf_url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-gm-mme-n-134-2026.pdf",
+      "date_modified": "15/12/2026",
+      "ementa": "Designa ISABEL CESAR RIBEIRO DE JESUS, matrícula SIAPE nº 2267990, para exercer o encargo de substituta do Coordenador de Governança das Entidades Vinculadas da Coordenação-Geral de Governança das Entidades Vinculadas, da Subsecretaria de Governança, da Secretaria-Executiva, código FCE 1.10, nos afastamentos, impedimentos legais ou regulamentares do titular e na vacância da função.",
+      "summary": "Designa **ISABEL CESAR RIBEIRO DE JESUS** para substituir o Coordenador de Governança das Entidades Vinculadas.",
+      "added_at": "2026-12-15T08:35:16.449158-03:00",
+      "summarized_at": "2026-12-15T08:35:27.946964-03:00",
+      "notify_skipped": "pessoal"
+    },
+    "portarias_portaria-gm-mme-n-135-2026": {
+      "category": "portarias",
+      "label": "Portaria MME",
+      "slug": "portaria-gm-mme-n-135-2026",
+      "title": "Portaria GM/MME nº 135/2026",
+      "url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-gm-mme-n-135-2026.pdf/view",
+      "pdf_url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-gm-mme-n-135-2026.pdf",
+      "date_modified": "15/12/2026",
+      "ementa": "Designa RAQUEL NASCIMENTO ELSING, matrícula SIAPE nº 1537844, para exercer o encargo de substituta do Coordenador de Desempenho da Governança da Coordenação-Geral de Governança Institucional, da Subsecretaria de Governança, da Secretaria-Executiva, código FCE 1.10, nos afastamentos, impedimentos legais ou regulamentares do titular e na vacância da função.",
+      "summary": "Designa **RAQUEL NASCIMENTO ELSING** como substituta do Coordenador de Desempenho da Governança.",
+      "added_at": "2026-12-15T08:35:16.449158-03:00",
+      "summarized_at": "2026-12-15T08:35:32.744568-03:00",
       "notify_skipped": "pessoal"
     }
   },
