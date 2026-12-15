@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15T13:04:02.859693-03:00",
+  "last_updated": "2026-12-15T13:59:38.999885-03:00",
   "items": {
     "portarias_portaria-mme-n-1-2026": {
       "category": "portarias",
@@ -6162,6 +6162,20 @@
       "added_at": "2026-12-15T08:35:16.449158-03:00",
       "summarized_at": "2026-12-15T08:35:32.744568-03:00",
       "notify_skipped": "pessoal"
+    },
+    "decretos_decreto-n-13-203-2026": {
+      "category": "decretos",
+      "label": "Decreto",
+      "slug": "decreto-n-13-203-2026",
+      "title": "Decreto nº 13.203/2026",
+      "url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/decretos/2026/decreto-n-13-203-2026.pdf/view",
+      "pdf_url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/decretos/2026/decreto-n-13-203-2026.pdf",
+      "date_modified": "15/12/2026",
+      "ementa": "Altera o Decreto nº 11.427, de 2 de março de 2023, que aprova a Estrutura Regimental e o Quadro Demonstrativo dos Cargos em Comissão e das Funções de Confiança do Ministério do Desenvolvimento, Indústria, Comércio e Serviços, o Decreto nº 11.492, de 17 de abril de 2023, que aprova a Estrutura Regimental e o Quadro Demonstrativo dos Cargos em Comissão e das Funções de Confiança do Ministério de Minas e Energia, e o Decreto nº 13.118, de 16 de setembro de 2026, que dispõe sobre o Conselho Nacional para Industrialização de Minerais Críticos e Estratégicos, e remaneja cargos em comissão e funções de confiança.",
+      "summary": "Altera estruturas regimentais e remaneja cargos em comissão nos Ministérios do Desenvolvimento, Indústria, Comércio e Serviços e de Minas e Energia. Dispõe sobre o Conselho Nacional para Industrialização de Minerais Críticos e Estratégicos.",
+      "added_at": "2026-12-15T13:59:19.759711-03:00",
+      "summarized_at": "2026-12-15T13:59:31.241571-03:00",
+      "notified_at": "2026-12-15T13:59:38.999673-03:00"
     }
   },
   "first_run_done": true
