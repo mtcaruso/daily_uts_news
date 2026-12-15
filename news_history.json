@@ -1,44 +1,6 @@
 {
-  "last_updated": "2026-12-15T09:42:02.451387-03:00",
+  "last_updated": "2026-12-15T10:12:21.942069-03:00",
   "items": {
-    "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQUGRpclZ5ZTJNdUQ2S1dmZUlPR1BFV1lIQXNkWTNvaGpNN0JKeGFCS0lQNGM2LWswZGtTVkFSejVuRjhKN3Y0cEotTWs0dlNlcjFpSzhLcExQek0xUTBleUJiOENpTmlSdkcwQW1fblF4N0ZnNzh4NzlOV2lvaW5yNGxvSGdpUkRCV29aSWtwdW5QeU5iTFM2dENxa3VBb0FUanVDVG1qRVpmYV83eERjbDFIU3lFY0htY01QSjVmM3VQMnhTR3FGZy1qbmViN1VGSUR1TVB0THFOMG9GMXJwdXk5X2p6dS1pOEdCQ2JYTWQ?oc=5": {
-      "title": "Equatorial anuncia pagamento de JCP; até quando comprar ações para receber parte dos R$ 289 milhões - Estadão",
-      "summary": null,
-      "source": "",
-      "added_at": "2026-12-01T10:04:38.639943-03:00",
-      "error": "no_article",
-      "attempts": 8
-    },
-    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUlZiVEx5by13YThJcHJHZll1bGc5Q1ZxQVJST0dDeloyb0hSVzFHbjVWQ0ZKeWVOLU9DV2c3Uk00U1hwbnNNeVBQRzJlY3F3V1VUMURqTmNnTUtrZjNxMmtPaVNNWGR4ZXJ2czF2SEZJMmdpQWR2Y3NIOFVJLXNNN01DYzM0b2hZSDU0Q3RoaHBjWkd1RUJsYWdDamk4NFUtYTdGT1Q0MUhCQQ?oc=5": {
-      "title": "Cemig elege Otto Reis como presidente da companhia - 01/12/2026 - Negócios - c-level.folha.uol.com.br",
-      "summary": "O conselho de administração da **Cemig** elegeu Otto Alexandre Levy Reis como novo presidente, com mandato a partir de 6 de janeiro de 2027. Reis, atual CIO da CSN Mineração, substituirá Marco Aurélio Martins da Costa Vasconcelos.",
-      "source": "",
-      "added_at": "2026-12-01T10:04:57.967417-03:00"
-    },
-    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9lMVduNTBTOTB1eXZFdk1FX3piR3BVOGJDcWNSczJ5OWFkYWJkdVdUV24zX3J0NFJmSnV3Tng3cmFZaVFZQlN3VjdNWk9CdFdFc2I5d1hBa0t1c3pwTENzQw?oc=5": {
-      "title": "Arquivos eleição na cemig - Agência iNFRA",
-      "summary": "O Conselho de Administração da **Cemig** elegeu Otto Alexandre Levy Reis para a presidência da companhia, com início do mandato em 6 de janeiro de 2027.",
-      "source": "",
-      "added_at": "2026-12-01T10:04:57.967460-03:00"
-    },
-    "https://news.google.com/rss/articles/CBMirwFBVV95cUxNd2Vzcmhrb2Y3UFNTZGF4eXhNWUFXbUNkaHc5TjQ0YjZlemM0T3ZuWEFueFVnTTJ6LU4tQjlQbk5rUHpLSUtQRkplZUFMbzdkVTV6Q0RwMzZISzQ2MnFpYkRlUThvNTJEeWtDcEdzdzVxbGpiS1dpc0g5VkZNbXE3cEhiT2tMUjRxaVctdldESl8tWmtyRlpZMWc1SWNrU2gtbTFDUHVocnh5RTdadm040gG0AUFVX3lxTFBFUXVSbDNVajNFTGItYVNYNmYzMnMyZE9vLS05SjNONncyZFFXOVpPYzB5bFhvOGpaQ2pJeHJldlJaZThWbEpTa21jWGE0aWRMQVlsY3lqY2xJS1hRWUhJbDBuWWVSV3ZuOHcyV2ktNFpiaTdKUlRPZ05UZ2stMVNpYS1GRFd4WlJEYkNtWWlNUzJRcFh0S2d0c2hjNUFRVEtKZnFIblk3QkNIRkc2aXBpMFVxNQ?oc=5": {
-      "title": "Copasa conclui reparo de adutora que deixou Buritis sem água - Estado de Minas",
-      "summary": "A **Copasa** concluiu o reparo de uma adutora rompida no Bairro Buritis, em Belo Horizonte, que afetou cerca de **12 mil** moradores. O rompimento ocorreu após uma empreiteira da Gasmig danificar a tubulação.",
-      "source": "",
-      "added_at": "2026-12-01T10:04:57.967471-03:00"
-    },
-    "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNMjI2SW0zZ0dzVlI4ZVU1R2JfbndHcEVYUWJid01RZThMOEItUmFLVTdvZmo5bXdEMjNVS2RNOThKWURINkdvcGN4dm5HRkhyRVBNMVkwUkNvSkI5WGZ6cmZBSXNyTzdBdEtNeXMyZlBCdWRuWWtjbVZOZmQzNUtlYllQTHNGSUlhNU9pVkJ3MDcwdl9YOWIyaDdEazNCaGpxbjFJZlR0MWNJeDNyNmh2TjRTTEtzdFpVT1h4RDc1YmRFU3A2aWxGMDV3MF9KN0xpS2l5X2NrZmlzcnVqam1ZZmZNTlNSWjFJb1daaTJZdWpUOHVy?oc=5": {
-      "title": "Leilão A-5/2025: da contratação à implantação — desafios e soluções para assegurar a entrega das novas hidrelétricas - CanalEnergia",
-      "summary": "O artigo discute os desafios e soluções para assegurar a entrega de novas hidrelétricas contratadas no Leilão A-5/2025, destacando sua importância para a diversificação da oferta e segurança energética.",
-      "source": "",
-      "added_at": "2026-12-01T10:04:57.967480-03:00"
-    },
-    "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZXVaY0h0VDBQbllmNjM0TldxbGNzamNrTVhhOVhIcHZOYmE5N2VRNkJHUzM4WUxYV1BQRjN2eTRsN29JVjJOMFFEUXVjUnBoWWN2Q3NiUVpkMjFVNENjNkxNdDRkdDB5d3k5eEQ5Tkotd2VwWnNpcVR0eWN4Rm5SalpyQ2lnYVNXcFR0QktHRDFDa2laREdTUzdhRkhCNGJvS3JhOEJ3WWdTMGV2NmtHTmNIOVNyaHV6cWdzYUU0Y1BRZHdWWG5XVXZ5M08?oc=5": {
-      "title": "Raízen vende participação de 27,4% na operação do Paraguai por US$ 60 milhões - MegaWhat",
-      "summary": "A **Raízen** vendeu sua participação de **27,4%** na **Raízen Paraguay S.A.** por **US$ 60 milhões**. A venda visa otimizar o portfólio e concentrar capital em mercados prioritários.",
-      "source": "",
-      "added_at": "2026-12-01T10:04:57.967487-03:00"
-    },
     "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNT0daS1pPU1FaalBIbEJON2RhZHFGdFgtbUlZaDZkX243Z2hTRUNKWF91dVVtUWlKLTd4U1VSVjF2WU1aR1RwYlFTckhDLTdITWRNYVFBX0FaLU5ySGJaNFVIZ3Rpam9nYnk2ZVlUNVlHMXlVR29aMHNEZzZRMU9vUXBrbXBqTnRNYXVKYVJVd1pWQlpqOG5qdlZwZ2JhSkpJdnRUS3Z6bXRxOUNveWJSZklPVTFGMEJDNVB2V2hDUHpBQzhfLW5ZbUE1cHFJd1NB?oc=5": {
       "title": "Massageador elétrico com mãozinha: conheça o item viral e compre com 65% off - Estadão",
       "summary": null,
@@ -7087,7 +7049,7 @@
       "source": "",
       "added_at": "2026-12-15T09:41:56.055439-03:00",
       "error": "no_article",
-      "attempts": 1
+      "attempts": 2
     },
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ24xVWlpOUQ0dkhZSnU5WmdUVGs2WXYtU2hOTXJsaTFyb240Y3cwV1N6b3hIYTRFVUR3S3dFZWJKa0hCcmdXbXZqM1N2WFBxbnlzT09PT1VhU20xNjlXRWhkcFhzWlVjOEEwcTRDTGljSEQyRDY2QndEc1BmcmZud0dIcHh3bEJoMW9wOXhZMUVGV2Q1ZGRIaWptaDZCMEV1VlRtV0JOWVd6Z0MxWkowaWVBOW8?oc=5": {
       "title": "Como energia solar e baterias transformaram uma comunidade isolada na Amazônia - MegaWhat",
@@ -7100,6 +7062,18 @@
       "summary": "A abertura do mercado livre de energia para pequenos comércios e indústrias, prevista para daqui a menos de um ano, gera expectativa de migração em massa, mas também dúvidas sobre a real economia na conta de luz, segundo reportagem da CNN.",
       "source": "",
       "added_at": "2026-12-15T09:42:02.441025-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMizgFBVV95cUxONVdaMnZ0S3ZnVXM1aGdCTDFvMUN2NmFmVnFOWmpyR0U3VGpXdTB1dDhuWllmTXhWSWFQTDJibmpSd0ZmLURJeExsdE5jQUQ1aWpRVEt2QnlrV0hFNnlINWxKMldLWmFvWEVrbnhTdWxHUHpobmF6T1dLZ3dMSTBRajFGUHFkcDliUmNKa2J5aDlGWE5ZVWk2Ykp0S0NQcDRVMUViVFBEMm1uREhUM3ZiR0w3U0NBYUtjR0FaTmFqQVlrR19Da0xiWmtvZnM3UdIB3AFBVV95cUxQaXJEUERjd29HVkxFNXhkMS1pV2NoTjRkc1h5WHZuMzF1MlAtczNES1VKMllGUXk1b3d0ckZlNThQMWVfS3ptRUVFM0dmTzYtSEpUZ3hXUWs1WjNoTExVTkp3ODFmTFgzWkVyZ2YxdC1LZ2xHVDZ3NDBGX3J0UE54a2VfVy1QbldaQm93dmR4WVp6em9paFl5YmM3eGJkVWNqSVhJSE5sazZrUXlTbUZvb1VBUTN2SWdmLVNXNmt2RXVPSmE2YUhuWlVtRHRHcXZ1bW52Q0pNcnpudVBP?oc=5": {
+      "title": "Trump defenderá maior produção de energia e avanços da IA no último dia do G20 - Valor Econômico",
+      "summary": "O presidente dos EUA, Donald Trump, defenderá maior produção de energia e avanços em IA no último dia do G20. Ele também se reunirá com líderes da Armênia, Azerbaijão, Cazaquistão e Uzbequistão para discutir paz e integração econômica regional, buscando estreitar laços com a Ásia Central.",
+      "source": "",
+      "added_at": "2026-12-15T10:12:21.932470-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRHVYZlFYeVhjeXF4MFpWdmlldlQyWWNFalR0M0tjQUNiTmcweHo5TzlKQlNHdTVvQnZYMkFMMGtjLUUyQjFqc0pxaEN3a3VpWm84NWFnRnZ6c1FaR01PVnpXR0hSSXR1ZTlqeUVLdUZITlAtOWRXdlR0V3hHOTNqSDFPbXo3czE1V0UyRU11YWRvLUhMYnhwU3lYMEdOQnRPWE9RbGJKZ2N2QUphM0hoa1J2cnhFa1VCdTlGemlFM1NIZ3VPZGpnOVpMN0J3Q2NCYmtBdEQyT1paNUlYV3RWN212b2hRNWPSAfYBQVVfeXFMTzY1UFF1QzJ6WlpJUTQ5bHl5OWh1Q1FtSWxCNmoxOUNSVTdXMUF4NVNLQXJsMlNoUHZCMHpIeHlZLWVfU3dXakM0VlYxZUg2Y3FzZWN6Z0NSYVNZS2NLUTJNYVNaYkN3T19uVHpkcVU2OEozQXVual9LRXEtRkt1cmdIN3NNSTZIRWdQUGVCYkp5MUlhbUpMaDhIM2puMUFJYkdyeXhXNlZBTFNCUVRpb1JEWkJBeWR5eUY1YnUycmRRZEVaNF9mQWRMTFdWRTgxWmVTTFVpTzA0YkhTci1Ld3lmMkF0VFdfbEo3dzZRNGNKZ05YN0pR?oc=5": {
+      "title": "Aegea desenvolve trabalho com eficiência e inclusão para reduzir perdas de água - Valor Econômico",
+      "summary": "A **Aegea**, por meio da **Águas do Rio**, combate perdas de água com ações distintas: fiscalização contra fraudes em grandes consumidores e inclusão social com regularização e tarifa social para populações vulneráveis. Cerca de **40,3%** da água produzida no Brasil é perdida, com fraudes e ligações clandestinas representando **R$ 3,6 bilhões** anuais em água não faturada.",
+      "source": "",
+      "added_at": "2026-12-15T10:12:21.932507-03:00"
     }
   }
 }
