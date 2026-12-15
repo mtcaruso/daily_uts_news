@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15T07:03:47.766548-03:00",
+  "last_updated": "2026-12-15T08:02:35.841846-03:00",
   "items": {
     "portarias_portaria-mme-n-1-2026": {
       "category": "portarias",
@@ -6119,6 +6119,20 @@
       "summary": "Designa **FLAVIA CARVALHO CARREIRA** como substituta eventual do Diretor do Departamento de Políticas para o Mercado da Secretaria Nacional de Energia Elétrica, no período de **14/12/2026** a **12/01/2027**.",
       "added_at": "2026-12-14T07:05:26.036601-03:00",
       "summarized_at": "2026-12-14T07:05:37.532710-03:00",
+      "notify_skipped": "pessoal"
+    },
+    "portarias_portaria-gm-mme-n-133-2026": {
+      "category": "portarias",
+      "label": "Portaria MME",
+      "slug": "portaria-gm-mme-n-133-2026",
+      "title": "Portaria GM/MME nº 133/2026",
+      "url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-gm-mme-n-133-2026.pdf/view",
+      "pdf_url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-gm-mme-n-133-2026.pdf",
+      "date_modified": "15/12/2026",
+      "ementa": "Designa EDUARDO JOSÉ FERNANDES PRATA, matrícula SIAPE nº 6455167, para exercer o encargo de substituto do Coordenador de Suporte à Organização Administrativa da Subsecretaria de Planejamento, Orçamento e Administração, da Secretaria-Executiva, código FCE 1.10, nos afastamentos, impedimentos legais ou regulamentares do titular e na vacância da função.",
+      "summary": "Designa **EDUARDO JOSÉ FERNANDES PRATA** para substituir o Coordenador de Suporte à Organização Administrativa. O encargo é válido em afastamentos, impedimentos ou vacância do titular.",
+      "added_at": "2026-12-15T08:02:23.738350-03:00",
+      "summarized_at": "2026-12-15T08:02:35.339033-03:00",
       "notify_skipped": "pessoal"
     }
   },
