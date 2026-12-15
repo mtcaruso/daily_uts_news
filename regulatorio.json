@@ -1,30 +1,30 @@
 {
- "gerado_em": "2026-12-14T23:56:17-03:00",
+ "gerado_em": "2026-12-15T00:11:18-03:00",
  "fontes": {
   "ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-14T23:56:17-03:00",
+   "lido_em": "2026-12-15T00:11:18-03:00",
    "listagem_pc": "2026-12-14T10:51:04.845582-03:00"
   },
   "MME": {
    "ok": true,
-   "lido_em": "2026-12-14T23:56:17-03:00"
+   "lido_em": "2026-12-15T00:11:18-03:00"
   },
   "ARSESP": {
    "ok": true,
-   "lido_em": "2026-12-14T23:56:17-03:00"
+   "lido_em": "2026-12-15T00:11:18-03:00"
   },
   "ANP": {
    "ok": true,
-   "lido_em": "2026-12-14T23:45:23-03:00"
+   "lido_em": "2026-12-15T00:00:25-03:00"
   },
   "ARSAE": {
    "ok": true,
-   "lido_em": "2026-12-14T23:56:17-03:00"
+   "lido_em": "2026-12-15T00:11:18-03:00"
   },
   "Pauta ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-14T23:56:17-03:00"
+   "lido_em": "2026-12-15T00:11:18-03:00"
   },
   "SEI": {
    "ok": true,
@@ -32,7 +32,7 @@
   },
   "Projetos MME": {
    "ok": true,
-   "lido_em": "2026-12-14T23:56:17-03:00"
+   "lido_em": "2026-12-15T00:11:18-03:00"
   },
   "TCU": {
    "ok": true,
@@ -544,7 +544,7 @@
    "tema": "Regulamentação do fim do desconto na TUSD/TUST aos consumidores, em razão do disposto no § 14 do art. 26 da Lei nº 9.427/1996, inserido pela Lei nº 15.269/2025.",
    "inicio": "2026-10-29",
    "fim": "2026-12-14",
-   "situacao": "aberta",
+   "situacao": "encerrada",
    "setor": "energia",
    "link": "https://antigo.aneel.gov.br/consultas-publicas",
    "docs": [],
