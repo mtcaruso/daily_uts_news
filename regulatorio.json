@@ -1,30 +1,32 @@
 {
- "gerado_em": "2026-12-15T00:11:18-03:00",
+ "gerado_em": "2026-12-15T01:11:29-03:00",
  "fontes": {
   "ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-15T00:11:18-03:00",
+   "lido_em": "2026-12-15T01:11:29-03:00",
    "listagem_pc": "2026-12-14T10:51:04.845582-03:00"
   },
   "MME": {
    "ok": true,
-   "lido_em": "2026-12-15T00:11:18-03:00"
+   "lido_em": "2026-12-15T01:11:29-03:00"
   },
   "ARSESP": {
    "ok": true,
-   "lido_em": "2026-12-15T00:11:18-03:00"
+   "lido_em": "2026-12-15T01:11:29-03:00"
   },
   "ANP": {
    "ok": true,
-   "lido_em": "2026-12-15T00:00:25-03:00"
+   "lido_em": "2026-12-15T01:00:24-03:00"
   },
   "ARSAE": {
    "ok": true,
-   "lido_em": "2026-12-15T00:11:18-03:00"
+   "lido_em": "2026-12-15T01:11:29-03:00"
   },
   "Pauta ANEEL": {
-   "ok": true,
-   "lido_em": "2026-12-15T00:11:18-03:00"
+   "ok": false,
+   "erro": "HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /api/3/action/datastore_search?resource_id=43386a8b-4781-44ec-a082-fa7fdfe33186&limit=400&sort=DatReunia",
+   "lido_em": "2026-12-15T00:11:18-03:00",
+   "desde": "2026-12-15T01:11:29-03:00"
   },
   "SEI": {
    "ok": true,
@@ -32,7 +34,7 @@
   },
   "Projetos MME": {
    "ok": true,
-   "lido_em": "2026-12-15T00:11:18-03:00"
+   "lido_em": "2026-12-15T01:11:29-03:00"
   },
   "TCU": {
    "ok": true,
