@@ -1,20 +1,20 @@
 {
-  "last_run": "2026-12-15T21:14:42.220706-03:00",
+  "last_run": "2026-12-15T21:44:56.480082-03:00",
   "source_counts": {
-    "Valor": 23,
+    "Valor": 22,
     "Pipeline": 0,
     "Brazil Journal": 0,
-    "Folha": 7,
-    "Estadão": 27,
+    "Folha": 6,
+    "Estadão": 25,
     "Agência Infra": 7,
     "O Fator": 1,
     "Estado de Minas": 5,
     "Canal Energia": 26,
-    "Megawhat": 18
+    "Megawhat": 16
   },
-  "all_items_total": 114,
+  "all_items_total": 108,
   "pending_count": 1,
   "done": 1,
-  "pruned": 1,
+  "pruned": 2,
   "fetch_fail_reasons": {}
 }
