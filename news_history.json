@@ -1,32 +1,6 @@
 {
-  "last_updated": "2026-12-16T09:03:05.030535-03:00",
+  "last_updated": "2026-12-16T09:33:41.634302-03:00",
   "items": {
-    "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbUsxNzhJN0pkdld6TmlyWkNodTlqa3FqWkVYS3pWdVZScElOQTFocF9tamlkRjBWMS0xYXVVZ3hWaDJtSy0yWUZvQzNxTGZaTW1HVlVyaXA5a0xkdENOLTFzWmMtci1oUkpVMDhUc2V1OFEwSjBHRlY3R3VpQVVZaUtSb0tYTC1vVU5kVUxvbjNuUkxoXzRPSmdLTG5fU1ZTSWxJa1lRUFU1a3U4VHlqSjducFI5Y01sVjVkbWg3d0RKYl9CbzFIYVBYbkVqT2M?oc=5": {
-      "title": "Há vagas: Foresea e Energisa abrem vagas de estágio, jovem aprendiz e cursos gratuitos - CanalEnergia",
-      "summary": null,
-      "source": "",
-      "added_at": "2026-12-02T09:32:47.227559-03:00",
-      "error": "no_article",
-      "attempts": 8
-    },
-    "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWWRjOW1SbHByU25HRm9sLUJQb0ZxZ1NOYk01RDVfMFNGa1ZlZUtBZnNzazFuRDF5RHlWanA2Qy00MUc3dE9XUzNoVU0xYUVucEZSVi1OWmFfcENfMmZNc0Z0ay1nb0NVQmpHS1pDMjU4OVpRZDh0T09Gb0J1RURidkQ0WnhLZkNVVFBxTjNyUWI3ZzRob0lwaExIQ19MOWJtNkVCcFBpamszNTFBQmVfdUJuS0hmSThOTmM4MVZvSmU4ekF0dkRsaVlhcmxtY3NRS1o4WE5ZcjdvM0M1cUHSAewBQVVfeXFMUHJ6YVV3eUo1SlhKS3hBejlnTWtNSWVBbWpRN0E0WnNPcmZWdDJVQVZGYURSOHo2d25FdzhORHBha1F0ektNUTdiWjQ3S21NMUhJV0dtdncyU1dkc1NyclBkbDFoVUlyYjBkUUxQY1M3MEZWRDdZWm1Wa29yNjJrcU0xNjNQT2FJV3drZWNSOUxGSWVVQWI3UGVWVV9PMmlKVkpkZWZZTVRtNFRzNXFMY0hDOF9FbEFMajY1MU4zUVNiTi1VdExEQjR0QjFSM2l0MjdLSXllOGI5Z3l6bDZmazI5T2tSTUJNQmFQXzQ?oc=5": {
-      "title": "Renault pede flexibilidade nas regras ‘Fabricado na Europa’ para incluir veículos elétricos - Valor Econômico",
-      "summary": "O Grupo **Renault** solicitou flexibilidade nas regras do programa \"Fabricado na Europa\" da União Europeia para evitar a exclusão de seus veículos elétricos produzidos no bloco, que poderiam ser prejudicados por importações chinesas de baixo custo.",
-      "source": "",
-      "added_at": "2026-12-02T09:32:53.905368-03:00"
-    },
-    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZ25MSEY4dHJYelhLUzNsVXhGRkJmRGVqQzNxdU8zVXVBOGxRakxId1dwVWV5eHRvdUduWGRKaC0xTHVwS3gtU0V5Qnhva1VUdzlFQlktR0cwYmxaa2IzMmdfaTE3dW1iVDJhbFVYMUpsS3M0N00xRE5mZXdmbVhnUGEwTUlJOVFUbTYyOU5FLVVrTG82RU5SU2hObzhvd1Y5ZjBieElFeHrSAbcBQVVfeXFMTnRRZHR1dGMzLTRkWC1OR1lUMGpYbElBOXFaVW9RZzFLc3JudzBWMWFVVEp2R2VGd2llRndManFwVFJTQ05SN041dm91VzcweW5rTVhwT3JYczY4dHpvSnRGT1ZxY0U1WUFjWWhZbWMtaHRlVWNCU19scnBOVXUtZUprNHh0N2UwdG54bWhxNmtQd0JWWTFmNGlBa0gwQlJhX1dndnZtd29qNFRwS21lVG9jSkdMUXNF?oc=5": {
-      "title": "Aneel realiza primeiro leilão de baterias do país - Valor Econômico",
-      "summary": "A **Aneel** realiza o primeiro leilão de sistemas de armazenamento de energia via baterias para o Sistema Interligado Nacional (SIN), com projetos que devem iniciar operação em agosto de 2028 e contratos de 15 anos. O leilão enfrenta contestações sobre quem arcará com os custos, com geradores buscando rateio entre consumidores.",
-      "source": "",
-      "added_at": "2026-12-02T09:32:53.905420-03:00"
-    },
-    "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZ3hTNU9oc2swWERWcTFIeTNTSUlVQkNrUl84MFZyQnNPR0FfUnNSRjZMVHZmUm9JWG9MV2xsSTRsR2FpTTFIamtIc1dHYjBybTI3Y0hGYXMzdFprUkt5aklPZk9FVXJBVWxEQ21fM0JjYmVzX3BHN0Jma1V4WXBNZm5zcVowdEdRVVFNcVdwMVBCV2l0VEJoYlRvT0g4X3oxbFByclpVS1NSVndpZ3MxblhZYUpYbUJsWXRvZklfOFpQVGNT?oc=5": {
-      "title": "Leilão de baterias atrai grandes grupos , mas estreia com baixas de peso – Edição do dia - MegaWhat",
-      "summary": "Grandes grupos do setor elétrico devem participar do primeiro leilão de baterias do Brasil, mas incertezas regulatórias podem limitar a competição e levar a propostas mais conservadoras.",
-      "source": "",
-      "added_at": "2026-12-02T09:32:53.905431-03:00"
-    },
     "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcW5Db1NMM0pPUHZmeUdlU2RlZGtMWS0zRF9wUkRtQ0JLUEUyaGdibXkzX1dWTWhFUTJGeGFLTlR2ZEJIdThIY1JZellCckFxLXpmTVViYkVnS3NaRjZsTUFlb3ZtYi1qN2Qxa2pocmdSSWVabXpFX2ZhbkF3bDA5S2dybDg2RDh4WWF3U3ppNVpxVDdGUEhSNk1EOER4THM?oc=5": {
       "title": "Leilão de baterias começa hoje (2) em meio a incertezas sobre custeio - Agência iNFRA",
       "summary": "O **governo federal** realizou hoje (2) a primeira sessão do **Leilão de Reserva de Capacidade de Armazenamento**, com expectativa de demanda entre **3 GW e 5 GW**. A **EDP** anunciou que não participará devido a incertezas sobre o custeio, enquanto outros agentes apontam apetite do mercado apesar de judicialização e indefinições sobre o encargo.",
@@ -6587,7 +6561,7 @@
       "source": "",
       "added_at": "2026-12-15T23:44:20.408972-03:00",
       "error": "no_article",
-      "attempts": 4
+      "attempts": 5
     },
     "https://news.google.com/rss/articles/CBMicEFVX3lxTE5SOHN0V2ZOcFh4NGxNX0l6Yi1NYW1FWE9WY3Ftcm9MdXVwNjdIMjFJWWFRVzlmMVp5OE5FVVZ4UmlUR2hNakRtYWJUaDdndlJqc1JTRldOcUQ4WHdxbHduUXlkSGY1ekxqN2llYVJjLVc?oc=5": {
       "title": "Arquivos transição energética - Agência iNFRA",
@@ -6667,15 +6641,25 @@
       "source": "",
       "added_at": "2026-12-16T09:02:58.409893-03:00",
       "error": "no_article",
-      "attempts": 1
+      "attempts": 2
     },
     "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVTQ3bXBzTlFVV0FKME9OQndHek1mTkJrTjdPbEY4VlR3YUhNMW0zMEFrRUw1aUUxUXptNFJSYU1nRUwxb3oyTTBTaTZtbGszZWRrT18xNUpVWG5tVEM0X3ZhMVplRFoxUDFKTmRPbzJSNmtROGNMZzhrVlFwenpEcENray1VeW8wUVM1SDJxMThxcnd3MW04U0dUbzNhb1o1OTR3RUVYSzNLamZKLU9YaVZsamx1V1RYUlBvSXBR?oc=5": {
       "title": "EDP acerta compra de distribuidora de energia no Espírito Santo - MegaWhat",
-      "summary": "A EDP Espírito Santo assinou contrato para comprar a Empresa Luz e Força Santa Maria (ELFSM), responsável pelo fornecimento de energia em 11 municípios da região Noroeste do Espírito Santo. Com a conclusão da operação, a companhia passará a atuar nos 78 municípios do Espírito Santo, ampliando sua presença em todo o território capixaba.",
+      "summary": "A **EDP Espírito Santo** assinou contrato para comprar a **Empresa Luz e Força Santa Maria (ELFSM)**, que atende cerca de **123 mil clientes** em 11 municípios. A **EDP** planeja investir **R$ 5 bilhões** no Espírito Santo entre **2025 e 2030**.",
       "source": "",
-      "added_at": "2026-12-16T09:03:05.023336-03:00",
-      "summary_source": "extractive",
-      "reresume_attempts": 1
+      "added_at": "2026-12-16T09:03:05.023336-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOamNYTHdlcTdueF9WZmJwX3BfLW1hSzloNWZzUmdVYmhXOXhHOGVhWklrOTE5eWNSNVI4aDQxVjFFT2lFUWRlUEZMTndscG5namhWVF9QSUd2Y3UtMkpseTNjSjJXcVN0cHVlQ1RLTW42Xy1kOF95QkEtSGlEZFhCS2x3UmpXaVpGZTFaZnU2ZUIwMVk2TnVkX3JLa1BIQU1qWk1YMHdfay1jLXgwUkExdGFrSGtxVEtXWmNiVUtpRTlPdw?oc=5": {
+      "title": "Gás natural não é viável para data centers, diz executivo do segmento – Edição do dia - MegaWhat",
+      "summary": "O vice-presidente da **Scala Data Centers**, Luciano Fialho, questionou a viabilidade do uso de gás natural e a exigência de novas usinas para data centers, o que tem atrasado a regulamentação do Redata.",
+      "source": "",
+      "added_at": "2026-12-16T09:33:41.627075-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYTJBWEpXdmZKdnkwUTRZbVp3YlBNbGcyNFN2U1Z3SUdDZjhjR2NPLVp4eTEzNkJ1bV9sdU1ZOTgtSFBua2VVbmEzV3RzZWhzTlotYTFfcFNtWTFONjVyTkFpblJtdUZFYWlwYWhLUGdfSFNXODhpX1c2R3loTXJVeXRtTXBCTy1LeTNJb2QxMVp5dXhrWENNYno4cEstWmxkczNiQUFnQzR2UGZKSEhqM09LZkhCV3VjY0ZtSzRiYmpleHZUUWtyc013?oc=5": {
+      "title": "Em meio ao calor, Brasil supera 112 GW e bate recorde de demanda de energia – Edição do dia - MegaWhat",
+      "summary": "O Brasil registrou um novo recorde de demanda de energia, superando **112 GW**, em meio a um período de calor intenso. O vice-presidente da **Scala Data Centers**, Luciano Fialho, comentou sobre a regulamentação do Redata.",
+      "source": "",
+      "added_at": "2026-12-16T09:33:41.627117-03:00"
     }
   }
 }
