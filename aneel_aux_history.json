@@ -1,22 +1,6 @@
 {
-  "last_updated": "2026-12-16T02:53:11.172975-03:00",
+  "last_updated": "2026-12-16T16:53:50.596536-03:00",
   "items": {
-    "pauta_14768": {
-      "type": "pauta_rd",
-      "title": "PAUTA DO 10º CIRCUITO DELIBERATIVO PÚBLICO ORDINÁRIO DA DIRETORIA DE 2026",
-      "date": "23/06/2026",
-      "link": "https://www2.aneel.gov.br/aplicacoes_liferay/noticias_area/dsp_detalheNoticia.cfm?idNoticia=14768&idAreaNoticia=425",
-      "summary": "- **Copel Distribuição**: Revisão Tarifária Periódica de 2026, com efeitos a partir de 24/06/2026, após consulta pública.\n- **Eficiência Energética**: Proposta de abertura de Consulta Pública para aprimoramento do programa voltado à Transição Energética.\n- **Equatorial Alagoas**: Recurso Administrativo contra Auto de Infração da ARSAL sobre qualidade do fornecimento.\n- **PCH Clairto Zonta**: Recurso Administrativo da Argentum Energia contra multa por descumprimento de cronograma de implantação.\n- **JPNR Goiás**: Pedido de Medida Cautelar para manutenção de Contrato de Uso do Sistema de Distribuição para conexão de UFVs.",
-      "added_at": "2026-06-19T11:29:59.692257"
-    },
-    "pauta_14767": {
-      "type": "pauta_rd",
-      "title": "PAUTA DA 4ª REUNIÃO PÚBLICA EXTRAORDINÁRIA DA DIRETORIA DE 2026",
-      "date": "22/06/2026",
-      "link": "https://www2.aneel.gov.br/aplicacoes_liferay/noticias_area/dsp_detalheNoticia.cfm?idNoticia=14767&idAreaNoticia=425",
-      "summary": "- **Leilão nº 4/2026**: Aprovação do Edital para contratação de concessões de transmissão de energia elétrica em sete estados, consolidado após consulta pública.\n- **Consulta Pública nº 45/2019**: Definição de critérios operativos para redução ou limitação de geração no SIN, com base no resultado da terceira fase.",
-      "added_at": "2026-06-19T11:30:26.225333"
-    },
     "noticia_2026_aneel-promove-educacao-sobre-consumo-de-energia-para-mais-de-370-criancas-no-distrito-federal": {
       "type": "noticia",
       "title": "ANEEL promove educação sobre consumo de energia para mais de 370 crianças no Distrito Federal",
@@ -2459,6 +2443,28 @@
       "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-publica-editais-da-3a-turma-do-curso-de-formacao-matriculas-serao-de-15-a-19-de-dezembro",
       "summary": "A **ANEEL** publicou editais para a 3ª turma do Curso de Formação de Especialistas em Regulação, com matrículas de **15 a 19 de dezembro de 2026**. O curso, com **140 horas**, ocorrerá presencialmente em Brasília/DF, com prova objetiva em **12 de março de 2027**.",
       "added_at": "2026-12-16T02:53:10.672677-03:00"
+    },
+    "noticia_2026_aneel-define-pld-e-tarifas-de-energia-de-otimizacao-e-de-servicos-ancilares-para-2027": {
+      "type": "noticia",
+      "title": "ANEEL define PLD e tarifas de energia de otimização e de serviços ancilares para 2027",
+      "date": "16/12/2026",
+      "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-define-pld-e-tarifas-de-energia-de-otimizacao-e-de-servicos-ancilares-para-2027",
+      "summary": "A **ANEEL** definiu os limites do **PLD** para 2027, com o mínimo em **R$ 46,32/MWh** e o máximo estrutural em **R$ 823,09/MWh**. Também foram estabelecidas a **TEO** em **R$ 19,10/MWh**, a **TEO Itaipu** em **R$ 46,32/MWh** (redução de 19,2%) e a **TSA** em **R$ 10,89/Mvar-h**.",
+      "added_at": "2026-12-16T16:53:45.260347-03:00"
+    },
+    "partic_mme_cp_10243": {
+      "type": "partic_mme_cp",
+      "title": "Consulta Pública MME nº 10243",
+      "date": null,
+      "link": "https://consultas-publicas.mme.gov.br/home/consulta/10243",
+      "summary": "Regulamenta coleta e cálculo de Fatores de Emissão de CO2 do SIN e SISOL conforme Portaria Interministerial **MME/MCTI**.",
+      "added_at": "2026-12-16T16:53:50.095910-03:00",
+      "objeto": "Portaria Interministerial MME/MCTI que dispõe sobre o procedimento de coleta, sistematização, cálculo e publicação dos Fatores de Emissão de CO2 do Sistema Interligado Nacional — SIN, sobre a coleta de dados dos Sistemas Isolados — SISOL",
+      "deadline": "04/01/2027",
+      "start_date": "16/12/2026",
+      "fonte": "MME",
+      "sei_processo": "48360.000037/2025-31",
+      "first_seen": "2026-12-16T16:53:50.095931-03:00"
     }
   }
 }
