@@ -4227,6 +4227,10 @@
       "desde": "2026-11-13T14:39:19+00:00",
       "erro": "acórdãos do TCU: Expecting value: line 1 column 1 (char 0)",
       "avisado": "2026-12-15"
+    },
+    "ARSESP": {
+      "desde": "2026-12-16T04:24:32+00:00",
+      "erro": "API do SharePoint: HTTPSConnectionPool(host='www.arsesp.sp.gov.br', port=443): Read timed out. (read timeout=30)"
     }
   },
   "aneel_objetos": {
