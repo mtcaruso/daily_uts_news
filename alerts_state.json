@@ -4227,7 +4227,7 @@
     "TCU · sessões e acórdãos": {
       "desde": "2026-11-13T14:39:19+00:00",
       "erro": "acórdãos do TCU: Expecting value: line 1 column 1 (char 0)",
-      "avisado": "2026-12-15"
+      "avisado": "2026-12-16"
     },
     "MME · consultas públicas": {
       "desde": "2026-12-16T09:15:45+00:00",
@@ -4236,6 +4236,10 @@
     "ANEEL · notícias": {
       "desde": "2026-12-16T09:16:31+00:00",
       "erro": "lista de notícias vazia (gov.br fora ou layout mudou?)"
+    },
+    "ANP · consultas (biometano)": {
+      "desde": "2026-12-16T12:04:56+00:00",
+      "erro": "ANP ['consulta-audiencia-publica', '2025']: ConnectionError"
     }
   },
   "aneel_objetos": {
@@ -5293,6 +5297,6 @@
       }
     },
     "lido_em": "2026-12-16T06:04:10-03:00",
-    "tentativa_em": "2026-12-16T08:45:33-03:00"
+    "tentativa_em": "2026-12-16T09:02:16-03:00"
   }
 }
