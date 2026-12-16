@@ -1,12 +1,6 @@
 {
-  "last_updated": "2026-12-16T15:19:45.702173-03:00",
+  "last_updated": "2026-12-16T15:50:09.942611-03:00",
   "items": {
-    "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMmd0cERfSThLWjFIa08xWHZzUjlqSzFYbVlMaE9YZm1LWHpDTkJwUS1LRnJZMzFJUmEwOW8zTVdRNXFma2NHVE5pckN4bVZuV0F0TkFKbDRWV2k3OXN2LVpRSGVRYVNMSjhHb3h0N2RrNGkyWkRqYUpVUGI0bFhtNnhYSXR3Yjc5SWxPVHhaRFdZQQ?oc=5": {
-      "title": "Nordeste supera 17 GW e bate novo recorde da carga - MegaWhat",
-      "summary": "O subsistema Nordeste atingiu um novo recorde de carga média diária de energia elétrica em **17.093 MW médios** em **1º de dezembro**, superando a marca anterior em **204 MW médios**. O **Operador Nacional do Sistema Elétrico (ONS)** registrou o feito, que segue uma série de recordes recentes no Sistema Interligado Nacional (SIN) e em outros subsistemas.",
-      "source": "",
-      "added_at": "2026-12-02T15:27:02.383797-03:00"
-    },
     "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTWVtYlhMNXVjdmQtS0M1NzZrSGRONXh4bzEyakFmWjBlQlNiOUZfSU9yV2I1RkxWUUNHMDVoUGRzLTc5X0J6Y1N1ZmtyQ0UzVmVTTFNDU2QxVEJkajl3am9Ic1lVdlgzcDBRdUFWVDVJS2FvSlNzRGhEMHZGV3JrTUFTNTMyakVoQjF4Vy1Xa2k0bTFUYzdacks5NWRqTnE2T2VtMEJGVEdXMm9KSG85SkUzVVZtUVpzemR3a1RWZFFIWV85RDRJcA?oc=5": {
       "title": "Lula escolhe Rui Costa para Ministério de Minas e Energia, dizem fontes - Valor Econômico",
       "summary": "O senador eleito Rui Costa (PT-BA) foi escolhido pelo presidente Lula para o Ministério de Minas e Energia, superando o atual ministro Alexandre Silveira. A pasta é estratégica para a exploração de minerais críticos e pode envolver a reestatização da BR Distribuidora. A escolha ocorreu apesar de investigações da PF sobre familiares do suplente de Costa.",
@@ -6515,7 +6509,7 @@
       "source": "",
       "added_at": "2026-12-16T14:18:47.558743-03:00",
       "error": "no_article",
-      "attempts": 2
+      "attempts": 3
     },
     "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMDhZUG9PTlZVVTdoWWItOHp5eTlxTDBnUF8wT3NBdnctY2dCV2l2UDk0YUJydG1MYklCVVA4aUoxN1QySEdYT2tvWG5qMnlYbUl1NEpCTGNpZFJ3REJ1aWF6TFZoblVqaEdFSkVpS1o1U1F0QWplSkt4MGsteTlSMjRTRlRIYTc0MnplRXdJdU9PcmpR?oc=5": {
       "title": "Região SE/CO opera com 61,4% da capacidade - CanalEnergia",
@@ -6523,7 +6517,7 @@
       "source": "",
       "added_at": "2026-12-16T14:18:50.406111-03:00",
       "error": "no_article",
-      "attempts": 3
+      "attempts": 4
     },
     "https://news.google.com/rss/articles/CBMif0FVX3lxTE16b3dhNE82Mzlib3lKaUpscTlzeTkwcEtJeHphRlV0SVZDTlNocVc0ZlI4blRxUUx3QnNLYmx6Ni1OblJsUWRqUmltQVlweHRwYV9vX25pVk54NjVQLS1MdGFzYXQ4OGljM21LMGRxMHFFQjdGYVB6dWhSVUlwTk0?oc=5": {
       "title": "Os lucros (enormes) da BP com o trading de energia - Brazil Journal",
@@ -6578,6 +6572,24 @@
       "summary": "A **Abragel** atuou em 2026 para defender hidrelétricas de até 50 MW, buscando espaço para novos investimentos e enfrentando desafios operacionais. Para 2027, a associação focará em dar previsibilidade aos investimentos em PCHs e CGHs, com cerca de **11,3 GW** previstos no PDE, e na integração dessas usinas ao Sistema Interligado Nacional (SIN).",
       "source": "",
       "added_at": "2026-12-16T15:19:45.690600-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaHZxbU1qRDc2Y1pTcFZteDRoWjRiRE9tM1V3VFR0N3hDX3lfUHJyb0dnd21QZkx1Y0MzLWk0Tm84WlVRd2I4b0dYRFQ0Ni1YYXBKZGFqSkcyR1JVRTQ4cGpsR3ZZbEpwZzd3WjUyR1RDT2I4bjQtU0xZUHdNYmkzVTc0eHVSUlJ0eFdFbGlkU202QTJUVUt1VFdyTHNLdG11VlVXUld1bUtzNGxDOEs3eUdhd2U0a3U1Nzlla1Rza1bSAc8BQVVfeXFMT093eVRhWkxOZDV2WU9UUHprNTNoSkJLRTlodzl4UXh0VXFxcE9uYWlDUGxVQ2pSVmxiQVA3UU1VckVEOWhYUVZqSHppM2dVV3daTmZwUnNEbU1lRzNYcTd4ZzBQcnpMN1VHNkhmamM3X0VmTERndzNwcTU3YVNOYmp2U3RuZEpfYjhCWEJscW1BTUMwOGcySnNwQU1ZWTFadHlXT0dSamMycnVWVXoyMjZ0SnFuSXhKVzR0SnNROTF6THBCSDN1QVlnc1luZ3lB?oc=5": {
+      "title": "Tecnologia ajuda a controlar gastos de energia no verão - Valor Econômico",
+      "summary": "A **Samsung** oferece soluções de automação residencial e monitoramento via celular, como o aplicativo **SmartThings**, para ajudar consumidores a controlar gastos de energia com ar-condicionado durante o verão. A tecnologia **AI Energy Mode** pode reduzir o desperdício de energia em até **30%**.",
+      "source": "",
+      "added_at": "2026-12-16T15:50:09.929283-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRFNHSjFvaGRoMGpYRVNTTW9RVTRFR1pGMzcwMmtraTA0M2NsbGpXUFFlNjJqeGJsbk5MNkplS2ZSUktsS3M2N2p5NjVlaGNJZkF0OFhrMG5rSzNvTDFpS2ZNUnlNWHZJbGlEb0xGeUZ2Q3p5cDFDU2RhZWlxTnBmUmthWDVReWcxYUNoLXhVbHlUcEJEbFNObjJ3aHV6SE1zM05aaUhzSE1NRVRWd1d1NVRTTzFaN1RDdFJQQVlmUS1iVDlLYXJtMW5GLXp4bkszTlZIMVVEY2lhQkp2WWkw?oc=5": {
+      "title": "Consórcios arrematam PPPs de esgoto do Ceará após governo do estado relançar projeto - c-level.folha.uol.com.br",
+      "summary": "Dois consórcios, **Jangadeiro** e **Carnaúba**, arremataram PPPs de esgoto no Ceará, totalizando **R$ 2,91 bilhões** em investimentos por 28 anos. Os projetos beneficiarão cerca de **579 mil habitantes** em 46 municípios do interior.",
+      "source": "",
+      "added_at": "2026-12-16T15:50:09.929332-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPQ1k4cUZOYlBvdXhua0lpRFUyeTFVRXVkWHY5cHdkam9MUDdwRmpycXMzMUE2U3FuLWJrVWlFMG80ZExKdkdQTEhMd2VPVE5DUVFZYUw5NHlwbUR3X2hIVkVwNkhTd1AtVGxaU0RtSnBUQWt0V0Y5YWE4ZHNVRklHWElEV1VzYXJad0xUOG44RXk3czRacDdXMWE3VjZ6U2JrN2pnNVpaT0xzeVkxTXRQTjk0aVZIOTNBQ3J3TVl4OTJ3emV0Vk9CQVBESXlsbTFuM0FQVkFJSlJOd1RCeG5tX2hGZGJsWm1iYVBQTGVVVE5iME0?oc=5": {
+      "title": "CGTN: a visão da China para um mundo de abundância energética compartilhada na ocasião do G20 - Estadão Blue Studio",
+      "summary": "A China, através do presidente **Xi Jinping**, propõe um mundo com abundância energética compartilhada, destacando o desenvolvimento de energia limpa e cooperação internacional. A capacidade instalada de energia eólica e solar da China atingiu **2,01 bilhões de quilowatts** até setembro de 2026.",
+      "source": "",
+      "added_at": "2026-12-16T15:50:09.929344-03:00"
     }
   }
 }
