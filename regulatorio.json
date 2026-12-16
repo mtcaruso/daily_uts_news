@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-16T10:57:28-03:00",
+ "gerado_em": "2026-12-16T11:18:18-03:00",
  "fontes": {
   "ANEEL": {
    "ok": false,
-   "lido_em": "2026-12-16T10:57:28-03:00",
+   "lido_em": "2026-12-16T11:18:18-03:00",
    "listagem_pc": "2026-12-16T02:53:11.172975-03:00",
    "erro": "ANEEL · notícias: lista de notícias vazia (gov.br fora ou layout mudou?)"
   },
@@ -15,17 +15,17 @@
   },
   "ARSESP": {
    "ok": true,
-   "lido_em": "2026-12-16T10:57:28-03:00"
+   "lido_em": "2026-12-16T11:18:18-03:00"
   },
   "ANP": {
    "ok": false,
    "lido_em": "2026-12-16T06:04:10-03:00",
-   "erro": "consultas da ANP sem leitura recente",
-   "desde": null
+   "erro": "ANP ['consulta-audiencia-publica', '2025']: ConnectionError",
+   "desde": "2026-12-16T14:14:32+00:00"
   },
   "ARSAE": {
    "ok": true,
-   "lido_em": "2026-12-16T10:57:28-03:00"
+   "lido_em": "2026-12-16T11:18:18-03:00"
   },
   "Pauta ANEEL": {
    "ok": false,
