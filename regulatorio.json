@@ -1,32 +1,30 @@
 {
- "gerado_em": "2026-12-16T12:34:03-03:00",
+ "gerado_em": "2026-12-16T12:48:38-03:00",
  "fontes": {
   "ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-16T12:34:03-03:00",
+   "lido_em": "2026-12-16T12:48:38-03:00",
    "listagem_pc": "2026-12-16T02:53:11.172975-03:00"
   },
   "MME": {
    "ok": true,
-   "lido_em": "2026-12-16T12:34:03-03:00"
+   "lido_em": "2026-12-16T12:48:38-03:00"
   },
   "ARSESP": {
    "ok": true,
-   "lido_em": "2026-12-16T12:34:03-03:00"
+   "lido_em": "2026-12-16T12:48:38-03:00"
   },
   "ANP": {
    "ok": true,
-   "lido_em": "2026-12-16T12:32:36-03:00"
+   "lido_em": "2026-12-16T12:47:36-03:00"
   },
   "ARSAE": {
    "ok": true,
-   "lido_em": "2026-12-16T12:34:03-03:00"
+   "lido_em": "2026-12-16T12:48:38-03:00"
   },
   "Pauta ANEEL": {
-   "ok": false,
-   "erro": "502 Server Error: Bad Gateway for url: https://dadosabertos.aneel.gov.br/api/3/action/datastore_search?resource_id=43386a8b-4781-44ec-a082-fa7fdfe33186&limit=400&sort=DatReuniao%20desc",
-   "lido_em": "2026-12-16T12:04:02-03:00",
-   "desde": "2026-12-16T12:34:03-03:00"
+   "ok": true,
+   "lido_em": "2026-12-16T12:48:38-03:00"
   },
   "SEI": {
    "ok": false,
@@ -35,7 +33,7 @@
   },
   "Projetos MME": {
    "ok": true,
-   "lido_em": "2026-12-16T12:34:03-03:00"
+   "lido_em": "2026-12-16T12:48:38-03:00"
   },
   "TCU": {
    "ok": true,
