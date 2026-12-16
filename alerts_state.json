@@ -4240,6 +4240,10 @@
     "ANEEL · pauta (processos SEI)": {
       "desde": "2026-12-16T12:35:58+00:00",
       "erro": "pauta nos dados abertos da ANEEL: 502 Server Error: Bad Gateway for url: https://dadosabertos.aneel.gov.br/api/3/action/datastore_search?resource_id=43386a8b-4781-44ec-a082-fa7fdfe33186&limit=400&sort"
+    },
+    "ANP · consultas (biometano)": {
+      "desde": "2026-12-16T12:48:57+00:00",
+      "erro": "ANP ['consulta-audiencia-publica', '2025']: ConnectionError"
     }
   },
   "aneel_objetos": {
@@ -5297,6 +5301,6 @@
       }
     },
     "lido_em": "2026-12-16T06:04:10-03:00",
-    "tentativa_em": "2026-12-16T09:32:01-03:00"
+    "tentativa_em": "2026-12-16T09:46:17-03:00"
   }
 }
