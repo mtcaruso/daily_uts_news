@@ -1,18 +1,21 @@
 {
- "gerado_em": "2026-12-16T06:05:04-03:00",
+ "gerado_em": "2026-12-16T06:19:23-03:00",
  "fontes": {
   "ANEEL": {
-   "ok": true,
-   "lido_em": "2026-12-16T06:05:04-03:00",
-   "listagem_pc": "2026-12-16T02:53:11.172975-03:00"
+   "ok": false,
+   "lido_em": "2026-12-16T06:19:23-03:00",
+   "listagem_pc": "2026-12-16T02:53:11.172975-03:00",
+   "erro": "ANEEL · notícias: lista de notícias vazia (gov.br fora ou layout mudou?)"
   },
   "MME": {
-   "ok": true,
-   "lido_em": "2026-12-16T06:05:04-03:00"
+   "ok": false,
+   "erro": "HTTPSConnectionPool(host='consultas-publicas.mme.gov.br', port=443): Max retries exceeded with url: /consulta-publica/v1/public/listagem-sem-filtros?pageNumber=0&pageSize=400&sortBy=id&sortDirection=d",
+   "lido_em": "2026-12-16T06:05:04-03:00",
+   "desde": "2026-12-16T06:19:23-03:00"
   },
   "ARSESP": {
    "ok": true,
-   "lido_em": "2026-12-16T06:05:04-03:00"
+   "lido_em": "2026-12-16T06:19:23-03:00"
   },
   "ANP": {
    "ok": true,
@@ -20,20 +23,16 @@
   },
   "ARSAE": {
    "ok": true,
-   "lido_em": "2026-12-16T06:05:04-03:00"
+   "lido_em": "2026-12-16T06:19:23-03:00"
   },
   "Pauta ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-16T06:05:04-03:00"
+   "lido_em": "2026-12-16T06:19:23-03:00"
   },
   "SEI": {
    "ok": false,
    "lido_em": "2026-12-14T09:01:55.422178-03:00",
    "erro": "o SEI bloqueia o GitHub; os processos só são lidos com o PC ligado"
-  },
-  "Projetos MME": {
-   "ok": true,
-   "lido_em": "2026-12-16T06:05:04-03:00"
   },
   "TCU": {
    "ok": true,
