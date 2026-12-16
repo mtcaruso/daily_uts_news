@@ -1,26 +1,6 @@
 {
-  "last_updated": "2026-12-16T14:49:15.661825-03:00",
+  "last_updated": "2026-12-16T15:19:45.702173-03:00",
   "items": {
-    "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQm5FbHZTWlMzanl6UGdIOTFpbnVEQUtFVFlVM3hJbkE0eHZhQmV1ZFJsb0lZM3ZWUU5xY3VFWGhBaHZtWjFtYlVHZUZQazUxdVcyTVA0dmlYYTVkbGxIY3lZZHEzV1VkWVNSa0VDM1ZlZ25ORHcyQ2Frai1pNERUa0ROLXd3ZGFHYklCaA?oc=5": {
-      "title": "LRCAP: deságio do leilão chega a 50% - CanalEnergia",
-      "summary": null,
-      "source": "",
-      "added_at": "2026-12-02T14:56:23.998737-03:00",
-      "error": "no_article",
-      "attempts": 8
-    },
-    "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSDFVX2gxa0hoWWtpRmJtYkkySkVZQ00zb3ZMMDByYmdKam5HZVlQLTV3UUNUSDlnUEtqZ3lCTjJBRWc2bi1jeW5zbTY0T0xla0NDakZFVi1QR3BqNnBYQU11bG4zTGNLb0FyR21zdUZhQ1NsVGN4Vkt5UGFUU0pXd2cwTEl6YWpfX1FUVzFGak1HT21lOWR5WDdEbUljZmRj?oc=5": {
-      "title": "Petrobras inicia perfuração do poço Mãe de Ouro, na Margem Equatorial - Agência iNFRA",
-      "summary": "A **Petrobras** iniciou a perfuração do poço Mãe de Ouro na Bacia Potiguar, Rio Grande do Norte, com investimento previsto de **US$ 3,3 bilhões** para 15 poços na Margem Equatorial. A estatal já descobriu petróleo em outro poço na área e planeja perfurar mais um, com potencial para cluster de águas profundas.",
-      "source": "",
-      "added_at": "2026-12-02T14:56:32.599883-03:00"
-    },
-    "https://news.google.com/rss/articles/CBMixgFBVV95cUxQR2gzYmdOUTAyc1hUcjMwMlJSUTYwbFBQMUprVzV4eHBaaUJJQnFSWDNnaHhjX0hHcENPUkJyNUUyT09HQVp1aWg4aWNZTGFlc1EwZ0JReHhESEIta1hneVk4U1ZqVzVQQ3plYWRJY0ZiNU9jemlWUjRpWVRXR1lEYUFFT2Y5Q0loMHUzZk5DQmc2Y2k1VmQ1ZEpnMmtTczhSNjNlVWFqcTR4OGE0YzA4Z3V1eWc2RGRTeHhfXzBFZFFHSV9NZHc?oc=5": {
-      "title": "Nova linha de transmissão de R$ 234 milhões reforça energia elétrica em Manaus - CanalEnergia",
-      "summary": "A **Energisa** concluiu uma nova linha de transmissão em Manaus, com custo de **R$ 234 milhões**, 11 meses antes do prazo. A obra, com 75% do trajeto subterrâneo, reforça o fornecimento de energia elétrica na capital amazonense e gerou cerca de **250 empregos**.",
-      "source": "",
-      "added_at": "2026-12-02T14:56:32.599910-03:00"
-    },
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMmd0cERfSThLWjFIa08xWHZzUjlqSzFYbVlMaE9YZm1LWHpDTkJwUS1LRnJZMzFJUmEwOW8zTVdRNXFma2NHVE5pckN4bVZuV0F0TkFKbDRWV2k3OXN2LVpRSGVRYVNMSjhHb3h0N2RrNGkyWkRqYUpVUGI0bFhtNnhYSXR3Yjc5SWxPVHhaRFdZQQ?oc=5": {
       "title": "Nordeste supera 17 GW e bate novo recorde da carga - MegaWhat",
       "summary": "O subsistema Nordeste atingiu um novo recorde de carga média diária de energia elétrica em **17.093 MW médios** em **1º de dezembro**, superando a marca anterior em **204 MW médios**. O **Operador Nacional do Sistema Elétrico (ONS)** registrou o feito, que segue uma série de recordes recentes no Sistema Interligado Nacional (SIN) e em outros subsistemas.",
@@ -6535,7 +6515,7 @@
       "source": "",
       "added_at": "2026-12-16T14:18:47.558743-03:00",
       "error": "no_article",
-      "attempts": 1
+      "attempts": 2
     },
     "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMDhZUG9PTlZVVTdoWWItOHp5eTlxTDBnUF8wT3NBdnctY2dCV2l2UDk0YUJydG1MYklCVVA4aUoxN1QySEdYT2tvWG5qMnlYbUl1NEpCTGNpZFJ3REJ1aWF6TFZoblVqaEdFSkVpS1o1U1F0QWplSkt4MGsteTlSMjRTRlRIYTc0MnplRXdJdU9PcmpR?oc=5": {
       "title": "Região SE/CO opera com 61,4% da capacidade - CanalEnergia",
@@ -6543,7 +6523,7 @@
       "source": "",
       "added_at": "2026-12-16T14:18:50.406111-03:00",
       "error": "no_article",
-      "attempts": 2
+      "attempts": 3
     },
     "https://news.google.com/rss/articles/CBMif0FVX3lxTE16b3dhNE82Mzlib3lKaUpscTlzeTkwcEtJeHphRlV0SVZDTlNocVc0ZlI4blRxUUx3QnNLYmx6Ni1OblJsUWRqUmltQVlweHRwYV9vX25pVk54NjVQLS1MdGFzYXQ4OGljM21LMGRxMHFFQjdGYVB6dWhSVUlwTk0?oc=5": {
       "title": "Os lucros (enormes) da BP com o trading de energia - Brazil Journal",
@@ -6574,6 +6554,30 @@
       "summary": "A **Aneel** manteve multa de **R$ 1,16 milhão** para a **UTE Canaã**, da **Cocal**, por insuficiência de lastro de energia de reserva. Este foi o terceiro recurso negado à empresa, que contestava decisão da **CCEE** sobre o contrato do 1º leilão de energia de reserva.",
       "source": "",
       "added_at": "2026-12-16T14:49:15.648714-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPd05KaWg3SGN3bC1sVFhWNHB6eWhvZzhVcl9mWHJKdU1IUmxWZkpqdWRYSjZWSnN1ZEJXVVc0d3VrT3JqcW50Tmw4VlRXVGF3cTRGNmt3RHR6MUM5azNCNU54ZFI1Y0oxeFdSOUFDcl9PcHlseHkwUThtWDkyLUh0bjVJNV80QVhUcTNQSkVqMUI0S0VETWo4QmVJMmhOTHU5UTloLURUVGRhQm95dEdlVXpZU1YzSjZmakVYcE9qaHBWWWRiQ1k1cW5Sam50VVY4QmZ4UHh1VkR3WVhxZmplRU5aTkRncWlVLXfSAfgBQVVfeXFMUE90ZjZVWkk2OTJlLW1xcE1VYTN3elBTTXdEcGkwd0Rla0FodzZKVGpTQzFPUUxHU0JoOVJ6RzZLS2JaZkhYeDQ1Q0o4bG03U0M1cHAtNDM1XzVXZVVPVGZ6VGh0UE9hMWpmYktTQjBTLVQ3WGVGR0FSTTBPMVYwWXY1dnRfRnlTZG4tYUpnd1lnZFFwNndLbm9MYmRnc3pULVp3dkZLNjdXV3lrRno5WlVnR0hQOVRpbk9JaExVNlVyclctd2ZHbFBTQThUSmc0MktGMmdWRVg1VlhDWUQtYmREYVd4WEZ2b0xvSkppaVN1S3hCd0xLOXY?oc=5": {
+      "title": "Leilão Saneamento: Jangadeiro opta pelo Bloco Três Climas-Maciço e Centro-Leste fica com Carnaúba - Valor Econômico",
+      "summary": "O Consórcio Jangadeiro (Raff Infra e Hydrosistem) e o Consórcio Carnaúba venceram lotes de PPPs de esgoto no Ceará, com investimentos totais de **R$ 2,9 bilhões**. Os lotes Três Climas-Maciço e Centro-Leste foram arrematados, enquanto os lotes Centro-Sul e Sertões de Crateús-Ibiapaba não receberam propostas.",
+      "source": "",
+      "added_at": "2026-12-16T15:19:45.690522-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPYnAtOWlNNDhJYWVteXFPNUQ1VFJEQTZZaTJYY21tUTF1TlU0Ri1rbmhyNVhSMUEtQzRpQVlXUzR1UUNpeENxRmh1enB5MGZuVFhvbnFkWUNZUWVyVU4tX1NkaWFDSFJ0Q2gwV2xKMnRnazVmRXZTU0FjQVAzOW9HUGdkZ3o1eUFDbGhSdGc1OEVJVWV6LVA5TzZKcXExRjU3OGpKVGdZS0U2RFlzcDROdVNFeGJuRk04Z18xYjVyOE1QY0ZOMnpUZGlQNEV0YUotemlmcjJYaFBGbWZob0FueGJ2WjN5dUc1bl9pNERpWERfQ0VCeEtFZjJHNGVIQdIBjAJBVV95cUxQbjdKVUZVR1k1dElFLVpWTl8zMVpLMDJMOS1OUTVMRXdEaE9uRC1BUWt2N1VCSXR6WWdMaEhlcEFmcHdESVYxbDZLRzYyOVZpRGVRVkFkd0lPRTJROTVmdnJVczhuWFg4ZTNjSm1ia0dvWDRoR01GMzNRZHN1QXoxS0pRaUVLdTRjazJDT1BzQnNmb1pVMk5IaGdEX0NNcXk4UTlaN1NtUHlOaDJ6NVo1UEI2dlZXNnYwYjBEWnR3enFZZ3VoWUtGTjlBWnhhbzlqMkZNUVJvRUV2YUpJdG1lMFIzLVhqaHFFOTlFZ0hhcXJPREp1V0RFVnB3NjUxVVM2dlJQZG5CVVBiZEZI?oc=5": {
+      "title": "Leilão Saneamento: Consórcio Jangadeiro vence disputa pelo Bloco Centro-Leste do Ceará com desconto de 6,5% - Valor Econômico",
+      "summary": "O Consórcio Jangadeiro, formado pela **Raff Infra** e **Hydrosistem**, venceu a disputa pelo Bloco Centro-Leste do Ceará em um leilão de saneamento, com um desconto de **6,5%**. O grupo prevê investir **R$ 1,55 bilhão** em serviços de esgoto para 23 municípios ao longo de 28 anos.",
+      "source": "",
+      "added_at": "2026-12-16T15:19:45.690576-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUEtzUWkxb3dQbk80ZjBlaF8xVUJiVWhFdHFNb0FlLXBJTVRsWXROOUVXT0FuM2lSbm82cnpnZHFJLWdTSjJkRjFMMDJpbTJsV1FzU0JVbDlXVkRWeUVPa2laZUZZX1hpVTNCd0ZFZzRvZjRxcVB3SDMwUVZiZGlCekxsZEY4dHlkWDYzWUpYWTlldzl1TmhVS1ZseElxRHlScXFMNWRJcFBSV19vZmdSbnFEYnQ?oc=5": {
+      "title": "Consulta pública padronizará dados de emissões no setor elétrico - CanalEnergia",
+      "summary": "Uma consulta pública foi aberta para padronizar dados de emissões no setor elétrico, com prazo para contribuições até **4 de janeiro de 2027**. Os interessados podem enviar suas sugestões através do Portal de Consultas Públicas.",
+      "source": "",
+      "added_at": "2026-12-16T15:19:45.690590-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPT3N2aEQ0WTZEOGlDbHVRWUoxZW5USk0wdTJNWXZHX3A4am9HSWREdjJYZFlWa3Y5U0s4eWxFVEppZzJVQXFnNW1sQV9rUFBmZlZkblY1OTQ5cVB1Tlo4R192S0k5TmdJQnZjajIzUjVUamdkc0xGMWp5WWxWUlNpWDFhYk00cUJManJ4bERPV1BoY1V5NUdNaEx3VmxONGc1eDFhSFBtdFA2YW5BaEtaWmRxVDdrUEJESEwwS0pVTDhzMzJnRVpMRQ?oc=5": {
+      "title": "Hidrelétricas de até 50 MW: balanço de 2026 e perspectivas para 2027 - MegaWhat",
+      "summary": "A **Abragel** atuou em 2026 para defender hidrelétricas de até 50 MW, buscando espaço para novos investimentos e enfrentando desafios operacionais. Para 2027, a associação focará em dar previsibilidade aos investimentos em PCHs e CGHs, com cerca de **11,3 GW** previstos no PDE, e na integração dessas usinas ao Sistema Interligado Nacional (SIN).",
+      "source": "",
+      "added_at": "2026-12-16T15:19:45.690600-03:00"
     }
   }
 }
