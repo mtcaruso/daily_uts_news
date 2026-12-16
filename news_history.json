@@ -1,18 +1,6 @@
 {
-  "last_updated": "2026-12-16T19:50:26.471874-03:00",
+  "last_updated": "2026-12-16T20:20:49.851772-03:00",
   "items": {
-    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOV3lJdndyR2c0bEN5LTBEVTQzSVNlQ0J1SVJZeVNJVDVFaHJkcjU2NjFPMVNoTzdfcXpIWEFKN1ZMR1Rpbzl3eC1NejJ6bFl4VGtCalRKeUJmQkw3d08yOWsyemdHZXJDRVlqVmtkRlFsbnRjSHJ4ZkpaUHZlbEtmQlhoczBLSFdHZHJPclBOZHJXZEoxYWsxT0pBTFc1dFMtUy1fZDBmemhfLVV6cGNodm1TSlZwcWNGby0tR0JTVUg3QUJzM0MyVDVWb2h2dGtTNFZJY3Jn0gHWAUFVX3lxTE5XeUl2d3JHZzRsQ3ktMERVNDNJU2VDQnVJUll5U0lUNUVocmRyNTY2MU8xU2hPN19xekhYQUo3VkxHVGlvOXd4LU16MnpsWXhUa0JqVEp5QmZCTDd3TzI5azJ6Z0dlckNFWWpWa2RGUWxudGNIcnhmSlpQdmVsS2ZCWGhzMEtIV0dkck9yUE5kcldkSjFhazFPSkFMVzV0Uy1TLV9kMGZ6aF8tVXpwY2h2bVNKVnBxY0ZvLS1HQlNVSDdBQnMzQzJUNVZvaHZ0a1M0Vkljcmc?oc=5": {
-      "title": "Silveira faz retrospectiva sobre Minas e Energia em discurso que soou como despedida; leia bastidor - Estadão",
-      "summary": "O Ministro de Minas e Energia, Alexandre Silveira, fez um balanço de sua gestão de quatro anos, destacando investimentos de mais de **R$ 150 bilhões** em transmissão e **R$ 130 bilhões** em distribuição. Ele também mencionou a retomada de Pequenas Centrais Hidrelétricas e a resolução do problema de curtailment através de uma portaria, com 95% de adesão. Rui Costa assumirá o ministério no próximo governo.",
-      "source": "",
-      "added_at": "2026-12-02T19:56:39.099036-03:00"
-    },
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdXdneThUdUVuQ0VNVEFMVWFqQUZkZlg5eUJwcjZHX1BTR01id0dfU3ZCY29ldnZ5QVowTzVMRGFfaE9sdUhVTXoxYmdreEhRSjJsWmJZTnVSX0lGWkhtRTdIblM2aTJoem0zZWprWmdTa1hCNXFsUEtQeUgxYkZtR0NhVjVCUnFLYUZQcGg3VndTSzB3WWRKa0FDbFowV3R3ZWQyUw?oc=5": {
-      "title": "Leilão de baterias ultrapassa nove horas com queda de 53% no preço - MegaWhat",
-      "summary": "O primeiro leilão de baterias do Brasil, realizado em **2 de dezembro**, ultrapassou nove horas de duração com uma queda de **52,7%** no preço, chegando a **R$ 832,6 mil** por MW/ano. O certame, operacionalizado pela CCEE e com regras da Aneel, visa contratar sistemas de armazenamento com requisitos de conteúdo nacional, com um segundo leilão previsto para **4 de dezembro**.",
-      "source": "",
-      "added_at": "2026-12-02T19:56:39.099076-03:00"
-    },
     "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWVJHQzREdUdOYTI2Wk1DaXRXV3RvaVVDa2Y4M2twUE5BUG4zakRkclFsYlJEOUR5OHYybzVZcWRZQ0dqQ0FnNmlsdGRKdEJQeVU4dWxKejdCYi1BWTVoSUJvLTFBOUhKVUg5ZDkwRnFHLWVSdGI0X0t6aW5iQ2dhX3J5YmlMc3E4RFcwTkppOXZWMWNULWNERjltdkhSb2lUci1RLUFiRHpkVjhnekU5UGRFUVJYdUlJTl8xVUl0TUZxQ21xczdMcV80RXlqYXlLYkt6cF9jTEpicGZsRnMwTExB?oc=5": {
       "title": "Deputado apresenta relatório para mudar conta das baterias durante o leilão e inclui jabutis - c-level.folha.uol.com.br",
       "summary": "O deputado Danilo Forte apresentou um relatório que propõe mudar a regra de custeio das baterias em leilões, dividindo o custo com todos os usuários do sistema, e inclui \"jabutis\" como a exigência de adicionalidade para data centers. O projeto de lei, que já tem urgência aprovada, está pronto para votação na Câmara.",
@@ -6455,7 +6443,7 @@
       "source": "",
       "added_at": "2026-12-16T16:47:36.119978-03:00",
       "error": "no_article",
-      "attempts": 7
+      "attempts": 8
     },
     "https://news.google.com/rss/articles/CBMizwFBVV95cUxNcTc5dkhBQy1yZE8yUjNDWEo1VHZKZXJrZ1lvRFktenNwZ2kxTkpDTTJpZFBTMnFsajgxeERVQ19kVzVnTUxRc1hjTTllVy1oMHRBVU55WGJrYUlVNExUYnA4Z2FhZmI1NUpYS2s4SzlKM2pGd2tDVVd0NVQzZnVmbGlfbW1nVTk2ZWY2QW54RHk5VF9wYXNQVGtzXzB4SWlKN21PcU91WUc5VzFqazNWSm1WQUtxQ0xtWDBFRWFqWm83QkE5a1psaURzazJGOEk?oc=5": {
       "title": "Câmara aprova reajuste para servidores da Casa e da Defensoria Pública da União - Valor Econômico",
@@ -6523,7 +6511,7 @@
       "source": "",
       "added_at": "2026-12-16T18:49:17.372399-03:00",
       "error": "no_article",
-      "attempts": 2
+      "attempts": 3
     },
     "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWVlzTTFJanFyRzI5OXFHVmx2OElMU2RqWFBEQmQtNnpuSmtXNjQzcEk5OWVsbExSbi13cGdNRnZ5RE13WHdtOEtjZXZhOTFrN29UcEp6TkVTS1FDd2FEcUxCYjBYc0gwUXJZNmUyTWpYdzZLb2JneFBaWXZyM2hTVU1kcXpnU1VRSWN2ZnRZMUpGdzY2eG10aFNuMXBGWC1KdUxOaXRR?oc=5": {
       "title": "Absolar amplia acordo com China para incluir baterias - CanalEnergia",
@@ -6584,6 +6572,18 @@
       "summary": "O **Consórcio Jangadeiro** arrematou um bloco de saneamento da **Cagece** (Ceará) por **R$ 4,63 bilhões** em leilão na B3, com contrato de 28 anos; outros dois blocos ficaram desertos.",
       "source": "",
       "added_at": "2026-12-16T19:50:26.462558-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNazZhb1kxTy1ybUMxbHk1N0FvWUVoMGh5TUtwWmRKM1VoeDE2QnNGOTFralAtSkhDZjF4UE11RFR2U2xCSmh3ajRtX2wwdkVrVFRVamlNSGwwQWpVMVZnSUFHQUNkbl9ud0xnUGtBdk9JU2huWDNSOXBqLXdsdzRUZzJkaGdCc3V5N0tZVmtzZnVDRS1BWnVRdENRVEJHempBaVBHOXFORHNzZHZWZFZWRHFDT2pSQ2lKYXZPMVNFUVNEampwelVQddIB1wFBVV95cUxNcU01V0J6Y0tRSUxsMThHY3pybHdfd2l2X1JwR3o0aFVpd2RMU0psME1YMVg0MDNnbEo0ZkR5WDBQRG9rWl9SMmlsYjVNNFRialFmUVJUUzR0RGNvQzhUSUh6WGMzZDMxbXFqUktzVzY5RThmQU50UnliNjMxYVJRX3k4VnVLN1BFOVA0dkhmWV9MZEV1MTNWNlA2emd2OExiOEZHMy10ZTlfM0Y0QTlhU3F6TXJPXy1qcXFUV2w1Qjc5Y1l6ZUJrMFNSZDkwc29sRVFuTklEVQ?oc=5": {
+      "title": "Axia revê nível de segurança da usina em Colíder de 'atenção' para ‘normal’ - Valor Econômico",
+      "summary": "A **Axia Energia** reclassificou o nível de segurança da barragem da usina hidrelétrica de Colíder de 'atenção' para 'normal', após a conclusão de trabalhos e avaliações técnicas que confirmaram a eficácia das medidas implementadas. O nível havia sido elevado para 'estado de alerta' em agosto do ano passado devido a danos em drenos.",
+      "source": "",
+      "added_at": "2026-12-16T20:20:49.842576-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQWp3V0lkM1g4cTNJd1RLeUlCSlE4QTBZbUxUdlBQRjBkT0tNNmYzWFhNTkM5Q1l1eGJQUjhrN2w2a2pwcFNEQlI4VEx1ZGEwTDhUYUEtZUtWOXRWOGZCN25UaEJiVklkeUJMRWJ0Q2lNNzFVWTB3M0QwRlVCMWlhUExkeDR4UHRaZWVuNnVqLWdnaWs1TVFmUXAyNzZhV205aXp3djU5bm5kdnRNeEhOemVyT3pld0Zkak9odzBLX3ZzMDFxVGJpRA?oc=5": {
+      "title": "Aneel aprova por unanimidade o orçamento da CDE e a tarifa provisória de Itaipu - CanalEnergia",
+      "summary": "A **Aneel** aprovou por unanimidade o orçamento da CDE e a tarifa provisória de **Itaipu**. A decisão ocorreu em circuito deliberativo extraordinário realizado na quarta-feira, 16 de dezembro, onde foram votados 33 processos.",
+      "source": "",
+      "added_at": "2026-12-16T20:20:49.842613-03:00"
     }
   }
 }
