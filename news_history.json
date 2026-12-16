@@ -1,18 +1,6 @@
 {
-  "last_updated": "2026-12-16T18:19:03.880939-03:00",
+  "last_updated": "2026-12-16T18:49:30.373164-03:00",
   "items": {
-    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWmpxNFFWUXBjbnlVY25EeGc3N1lERnJsYUpmbGtIX29YeUxRcEtxZEVrQ0xpWDZacE1UckhjdEMzbG5QbFFBajBfMTdfTXh1blBGT1o5V1UxTTNXLVltSnBnazNSQ0cxUXAzVFkxMEd5YWxKR3A0NEVrb2JobExjUXhSak11MzRrRS1nYWZHTkEwaUR5X0xoakFFejdqZzdtYkRNMVNTS2pvVXVUWU4yYlFFUmtORmdfTThzT3loUVo?oc=5": {
-      "title": "Lula escolhe Rui Costa para Minas e Energia após pressão do PT da Bahia - Folha de S.Paulo",
-      "summary": "O presidente Luiz Inácio Lula da Silva escolheu o senador eleito Rui Costa (PT-BA) para o Ministério de Minas e Energia, após pressão do PT da Bahia. Rui Costa já foi ministro da Casa Civil e busca um posto de destaque para uma possível candidatura em 2030.",
-      "source": "",
-      "added_at": "2026-12-02T18:25:04.655577-03:00"
-    },
-    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNmtfcTNqRHN2VkNjYnY0Y0dWMk9CdDNXTkdrXzdoVGJJMzRYaUNGWHpjVGx5RUFNRzNxTkN0UlhUOGNvcU94UHEtbVlqUUU1TEkxRkhLM3VHZnE4VWJlaU9RMVpLLUt0WEZvRVkzeXpmc092TVVBTjc5dmwyRGlrSzZ0Nm1VN290cDFKTDg4WS1hMUZLaWlFYUFKYllCSURhSzF3TElEQmZvWFpXanB4TVRuWFJJd3dpNkJJ?oc=5": {
-      "title": "Consumo de energia elétrica no Brasil cresce 2,4% em outubro, aponta EPE - CanalEnergia",
-      "summary": "O consumo de energia elétrica no Brasil apresentou um crescimento de **2,4%** em outubro, segundo a EPE. O setor residencial e comercial foram os principais impulsionadores, marcando a sétima alta consecutiva, enquanto a indústria registrou queda.",
-      "source": "",
-      "added_at": "2026-12-02T18:25:04.655617-03:00"
-    },
     "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUF9RUDRKcjZJZDk5M0ZaZWZyQUhUQklSUWRBVks3d0lCdmhCblpFVTVnSXFqRTltQmJmbTZ6cnlWZURQczVQalZ5UW82TlV3ZmpCNmJzcWtaT1oxb3hWUUxHUDFJVHBKdy1Xcy1waEFFNEVUODBOa1VNQ0VHQnJ4NXFFUFh3WDM3WW9WNkx5MktTWTNrVVNBSVJ5SEJDR2h2VlpkUXk3Sm0yNUR4U3JGMFltV0gzSi1aRjVnc0l4NlpsZFdZUklvQmhzTnk4Z1lXOVNfb1ZscmZ1dXM?oc=5": {
       "title": "Silveira faz retrospectiva sobre Minas e Energia em discurso que soa como despedida; leia bastidor - Estadão",
       "summary": null,
@@ -6513,7 +6501,7 @@
       "source": "",
       "added_at": "2026-12-16T16:47:36.119978-03:00",
       "error": "no_article",
-      "attempts": 4
+      "attempts": 5
     },
     "https://news.google.com/rss/articles/CBMizwFBVV95cUxNcTc5dkhBQy1yZE8yUjNDWEo1VHZKZXJrZ1lvRFktenNwZ2kxTkpDTTJpZFBTMnFsajgxeERVQ19kVzVnTUxRc1hjTTllVy1oMHRBVU55WGJrYUlVNExUYnA4Z2FhZmI1NUpYS2s4SzlKM2pGd2tDVVd0NVQzZnVmbGlfbW1nVTk2ZWY2QW54RHk5VF9wYXNQVGtzXzB4SWlKN21PcU91WUc5VzFqazNWSm1WQUtxQ0xtWDBFRWFqWm83QkE5a1psaURzazJGOEk?oc=5": {
       "title": "Câmara aprova reajuste para servidores da Casa e da Defensoria Pública da União - Valor Econômico",
@@ -6574,6 +6562,32 @@
       "summary": "A **MA Consultoria e Treinamentos** oferece curso presencial de **NR-10**, com foco em prática orientada e segurança elétrica. Em **2023**, a **Abracopel** registrou **2.089 acidentes** de origem elétrica e **781 mortes** no Brasil, reforçando a importância da capacitação.",
       "source": "",
       "added_at": "2026-12-16T18:19:03.871005-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNEJEY1pSaXdHNnk1NXNuVy1FaS1oazhScEVyTUNXblNsR0RuZ1JGbllEcHBmVVI4dUZlOXdaTmFITWRudGVIclZRdGpKSFdaNE5KekJrZExSeEFJZDBhNWhBUEdpOTl0UjZJTkdsQTNJWUZJUUw4WGlnU2ViU0kxYU15elAyYlVpak1VTEVVeU1BUmppTmw5RDV2aWRxQVVIQ2dEZktuQ3J2TjR1LUdPYXpwdGlETzExdHNtM01oc3dtUjJnVlBpMHBoWlc?oc=5": {
+      "title": "Leilão no Ceará: Consórcio Jangadeiro arremata bloco de saneamento por R$ 4,63 bi - Estadão",
+      "summary": null,
+      "source": "",
+      "added_at": "2026-12-16T18:49:17.372399-03:00",
+      "error": "no_article",
+      "attempts": 1
+    },
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWVlzTTFJanFyRzI5OXFHVmx2OElMU2RqWFBEQmQtNnpuSmtXNjQzcEk5OWVsbExSbi13cGdNRnZ5RE13WHdtOEtjZXZhOTFrN29UcEp6TkVTS1FDd2FEcUxCYjBYc0gwUXJZNmUyTWpYdzZLb2JneFBaWXZyM2hTVU1kcXpnU1VRSWN2ZnRZMUpGdzY2eG10aFNuMXBGWC1KdUxOaXRR?oc=5": {
+      "title": "Absolar amplia acordo com China para incluir baterias - CanalEnergia",
+      "summary": "A **Absolar** ampliou seu acordo com a China para incluir o segmento de baterias, estendendo a parceria por cinco anos. O objetivo é impulsionar investimentos e novos negócios em energia solar e armazenamento.",
+      "source": "",
+      "added_at": "2026-12-16T18:49:30.363946-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdGlvVXZBMXJ3NGtSQnNrUFhGUGN6SW5xNUpkSnFUb1V0TWFZdHJnT1VzdnhvaG9sQnJpZ0NncGZJUFNGQzVLa3dCbnAtQ0tIaDRfbXVra1h1YmU2a0I3TzNJc1lmbVQtV1BaWVBtQTllcjc0cFZGdU41UnpkclJsVkJSUTlzci1JNjNkdWRtaldHOVlyVFlIekpidzM4czJOTVc3ZkJ4MUJDOFpvVjJnR1BEWGc0a0xEQWkwVV9ZMU4xOHdQZ2Ztag?oc=5": {
+      "title": "Aneel permite novos produtos e agregação de cargas na resposta da demanda - MegaWhat",
+      "summary": "A **Aneel** aprovou a continuidade do projeto-piloto de resposta da demanda até 31 de dezembro de **2028**, com novas regras para ampliar a participação de consumidores, incluindo agregação de cargas. A regulamentação definitiva entrará em vigor em **1º de janeiro de 2029**.",
+      "source": "",
+      "added_at": "2026-12-16T18:49:30.363983-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxPV3pqMGF4Yk9Va2tPNGNNSTNDZ3NjMDF4cXdvVHNKVkRUMFRzdjVjWmVLRUZtYVNLcVlsYVNoSm5NRElWX2RKOXM4SEVzNWR3WXFxeUQ3dHA4OUxLY3VudjhSazI4czBDT1VZdEo5WF9iNjV5alhUYUs4NkVIM1JMSl9CaHFJb3JBajBWMDhVSUU0eTZ2VzF5RGdEUy1MZWRHdW56d2g1NEdWbDJvTkdUR2tjeHd5YU0?oc=5": {
+      "title": "Thopen segue em operação balanceada sem flexibilização de restrições - MegaWhat",
+      "summary": "A **Aneel** negou o pedido da **Thopen Comercializadora de Energia** para suspender seu enquadramento no regime de operação balanceada, imposto pela **CCEE** em **1º de setembro**. A empresa alegou interferência no fluxo de caixa, mas a agência considerou a medida prudencial. O patrimônio líquido da **Thopen** caiu **36%** entre dezembro de **2024** e **2025**.",
+      "source": "",
+      "added_at": "2026-12-16T18:49:30.363992-03:00"
     }
   }
 }
