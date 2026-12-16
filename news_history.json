@@ -1,38 +1,6 @@
 {
-  "last_updated": "2026-12-16T11:47:08.468511-03:00",
+  "last_updated": "2026-12-16T12:17:26.775939-03:00",
   "items": {
-    "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYnlNMldmZTAwdFc2Tk1RR21MMWtWeVF5UlhpZGtnWXJWNVppS2RNRDQ0SjFDUUtzaFN6TnVLXy0zUEhNcWpHZlc3WDY0RVVETU9XQ2lvcVptblVEcGJFWkJRR09zQWI2bnJ3NTdtMUV3UFBwS0kweWhmb2RQbXBmNW5mSEpaX1Nuc19fa05NbDJHQ1NpdkNrRjJSVm5uRk5LZFpmRGZhRzRQQ213bXhFTzFVUHRycS1RUkRWRjltNFVzbjM4d0NV?oc=5": {
-      "title": "Chevrolet apresenta Celta elétrico, principal rival do Dolphin Mini no Brasil - Estadão",
-      "summary": null,
-      "source": "",
-      "added_at": "2026-12-02T11:52:37.068232-03:00",
-      "error": "no_article",
-      "attempts": 1
-    },
-    "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNS1FkeUx0VXBnMGxvcjN4TG5aMklSdFlzLWlkSG9URGZIb1FiRTFRUXJKTUlIeGdyMGtHMUI2TklwZmtoQVo3ZFZEaU5EMXR6LVdRallyQlNNNkdLTjNjZ1NhQnF6OGVNS3Y5ekIyUUotbjZUTnpaZVJZVnY1TlM4ZURBMzlFeTM2S2FzX2Y4NlNZV1NsUjVWMXVkWGQtcE1OVDByTEU3SXBoTklreHM5SDVhNTJWNGpJb0t1cWZGMFNzUDN3cllzZWJIV09FRXpBU29uRmQ3UEhpRXpfR1U0VtIB7wFBVV95cUxNZVVENWt1eXBrcUU2QnEzVHY4RWlOaXUtd3FXWDYzOXQ0Ry0tMlpEU3BtWC1iUVN2QjJ1c3lnMTNLTE4wYk00T0ZmQ2FDVGRseXVMNjlib2M1cVVmU1p0YjNyanF5VjJ3UlVCOFFldmlqSXpWTmtaaXR0ZWVTUjlnUlFqS1h5N3RFbjFDakZSQVp5c2s2bG1aS1hsLWEtbjhTbTRMUjlzckZfRXNKbEVENm8tX3ZxRVFubmVEOEZQdEdLZWJCTEhBX2ZERzlBRG10OUJITjk2dk9qUklnVFV6bG8zSlpPVTExVUFpR291aw?oc=5": {
-      "title": "Leilão de baterias está temporariamente suspenso por dificuldade de acesso de participantes - Valor Econômico",
-      "summary": "O primeiro leilão de baterias do Brasil, organizado pela **Aneel** e **CCEE**, foi temporariamente suspenso devido a dificuldades de acesso dos participantes ao sistema. O Ministro de Minas e Energia, **Alexandre Silveira**, destacou a expectativa positiva, com mais de **25 GW** em projetos com garantias aportadas, visando solucionar o problema do curtailment.",
-      "source": "",
-      "added_at": "2026-12-02T11:52:54.427478-03:00"
-    },
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeUhYWmwxV0xmVllIUm1mYnNKckFvVUhJZDA4My1aTGpzcjNGUThxamIxWFpjN2xvcGZtMGxJU3dUdDVJc1lwdDZMSGtyNTJlYkhrT1J3ZHJNWWIzOWJaZ3VVcVM2ek9KN3J6ckJQSy1TZW9WeVh3NzRNRV9oU04tRkxFa3l3d0FCejNyVGNfWngtZU80QjFvVzZqUUVTajVidUFsTw?oc=5": {
-      "title": "Silveira: ‘Leilão de baterias teve garantias aportadas para mais de 25 GW’ - Agência iNFRA",
-      "summary": "O Ministro de Minas e Energia, **Alexandre Silveira**, anunciou que o leilão de baterias teve garantias aportadas para mais de **25 GW** em projetos. Ele ressaltou a importância histórica do leilão para solucionar o **curtailment** e otimizar o aproveitamento de fontes renováveis, posicionando-se contra a compensação integral aos afetados.",
-      "source": "",
-      "added_at": "2026-12-02T11:52:54.427517-03:00"
-    },
-    "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNDI5UnZRS1VaZXBaM2ZMLTg4alg3TzlxbzBuaDFKMmJYMnBTQlRUNjVYVmdJNjlZcERYV3Fwc29OdkhqdnlBeDlwZFQ0elNMSUhLYnpha04xNV8yb3FpdFJkWFBNZlVUcHdmMEFWU1FReHhmeUtSdFRXUXVEVFpRdnlQOUtnRDBuY1hJSEJFM2VsRW5peUxxTXpYU0I3U0kzVXk5OVhvUVJENW5vZEtYS2hCRTlQVEVTV1ZLNDl30gHDAUFVX3lxTE9SWmxKRDBZc0x2LUxDZFBvckpYT3lSSDhnUEdNdGJPUC1YRXdHNzR4QnAxVERibHJIM2VVcnMtZHBoa1U0QTRDQURHcHJMR3cyYnNnU2xsY0dDamxVZzRPX3g5TDJkVF9YUlpkbmpPQ1VwT0ppVXVIX3I2alJ6Z0dub1BjNk0xcDR2Qk5TeDM2aXV1Q0RlVG95ZXlocUx4dFFyYi1MVUdZTVlycEJ2Rm9XM1BaVm54LWFiSThnRWhRRHo2VQ?oc=5": {
-      "title": "Temporal derruba árvores e postes em Vespasiano e 13 mil seguem sem luz - Estado de Minas",
-      "summary": "Um temporal com ventos fortes atingiu Vespasiano e Lagoa Santa (MG) na noite de terça-feira (1º/12), causando queda de árvores e postes, e deixando cerca de **13 mil clientes** da **Cemig** sem luz na manhã de quarta-feira (2/12). A companhia mobilizou **270 técnicos** para normalizar o fornecimento de energia.",
-      "source": "",
-      "added_at": "2026-12-02T11:52:54.427525-03:00"
-    },
-    "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSUxOVTY0NWpYLWEzWWdycHk0VWtDNDRqeE91dzNYRXNWbnBuSXN1VnBSaDl0dEJmaHE2LTYwaWNJQTQwQnFuVkVUUmxUMzNaVXRsSjlvRktfVEhkVVB2OTU2RkNfRDFTZ2hTLWlCWVZITTdES3hkXzdMQVIzRW1URmlXRkgwaGdqSzRrVi1Pc3U5LU96QVd4Qw?oc=5": {
-      "title": "Reunião na terça define destino da Enel Rio - CanalEnergia",
-      "summary": "Uma reunião na terça-feira (2 de dezembro de 2026) definirá o futuro da concessão da **Enel Rio**, que vence em 9 de dezembro. Apesar do indicativo favorável da **Aneel**, a renovação ainda depende de decisão do **MME**.",
-      "source": "",
-      "added_at": "2026-12-02T11:52:54.427531-03:00"
-    },
     "https://news.google.com/rss/articles/CBMiY0FVX3lxTE51bnk3cGZYSjhkRzhWRUt4NlpWUk1SRFJyWkhLTUV2a2NHS3J3TEdoc01XQVNJWXRyXzlQdUh6X3hTX2lxMDg3ZGN3dU5FS3pCU0ZKenRYajRVTkRubWo4cllodw?oc=5": {
       "title": "Tudo sobre tarifa-maior - - Estado de Minas",
       "summary": null,
@@ -6563,7 +6531,7 @@
       "source": "",
       "added_at": "2026-12-16T09:02:58.409893-03:00",
       "error": "no_article",
-      "attempts": 7
+      "attempts": 8
     },
     "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVTQ3bXBzTlFVV0FKME9OQndHek1mTkJrTjdPbEY4VlR3YUhNMW0zMEFrRUw1aUUxUXptNFJSYU1nRUwxb3oyTTBTaTZtbGszZWRrT18xNUpVWG5tVEM0X3ZhMVplRFoxUDFKTmRPbzJSNmtROGNMZzhrVlFwenpEcENray1VeW8wUVM1SDJxMThxcnd3MW04U0dUbzNhb1o1OTR3RUVYSzNLamZKLU9YaVZsamx1V1RYUlBvSXBR?oc=5": {
       "title": "EDP acerta compra de distribuidora de energia no Espírito Santo - MegaWhat",
@@ -6660,6 +6628,12 @@
       "summary": "A **Arxen** (antiga NFE) recebeu autorização da **Aneel** para iniciar testes na última unidade geradora da termelétrica Portocém I, no Pará, totalizando **1,57 GW** autorizados. A empresa também obteve decisão judicial suspendendo a cobrança de **R$ 51,5 milhões** em encargos rescisórios.",
       "source": "",
       "added_at": "2026-12-16T11:47:08.458699-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxNamJkVmdIN2gxQzU2T09kakVnbEk3N296M2piZ0RpM24tckZIa1RuSk1fUHVzSlpMUEdvclQ0TmE5b1p4UV9saVpwbms4M0RvWjJZNDVmdm51WXJqeEhXYmxIV0VZem5PY0xhMWdMYU9jTGVvQnlJNVRBN05NOEI5LUU2anB1c19RZ21xc1JiTlJjOEE5VndxbnZ4UHE2X25lcjBLSjZxMUE5Tm5NRm41SEhnMNIBuAFBVV95cUxNWUdfUk84eHBySTQyeFhmei00MDhIVzFVUVRkUnM4NlhtVG1tUk1RM2t6V2xkR2pGNnhmVktscVV6QmNsV0Y5WHgwVFQ1dmd2M3VHNUlMVVJGRVl6dzBiXzY3b2pTUzdhbnlsWEhCYlBsWThvdGY2bGg1djY1RXkzV2hXY0x2TTlIVmw5N09yYkthMWNTM05sUzlFQVVnbEktcjV2T1ZRRWJwc1hUQ0lncngwVEhES2lC?oc=5": {
+      "title": "Falta de energia pode afetar abastecimento de água da Grande BH - Estado de Minas",
+      "summary": "A **Copasa** informou que a falta de energia elétrica afetou o sistema de distribuição de água em **19 bairros** de Confins, na Grande BH, nesta quarta-feira (16/12). A previsão é de retomada gradativa do serviço após o restabelecimento da energia.",
+      "source": "",
+      "added_at": "2026-12-16T12:17:26.765323-03:00"
     }
   }
 }
