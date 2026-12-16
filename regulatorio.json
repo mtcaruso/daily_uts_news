@@ -1,21 +1,18 @@
 {
- "gerado_em": "2026-12-16T11:35:13-03:00",
+ "gerado_em": "2026-12-16T11:48:48-03:00",
  "fontes": {
   "ANEEL": {
-   "ok": false,
-   "lido_em": "2026-12-16T11:35:13-03:00",
-   "listagem_pc": "2026-12-16T02:53:11.172975-03:00",
-   "erro": "ANEEL · notícias: lista de notícias vazia (gov.br fora ou layout mudou?)"
+   "ok": true,
+   "lido_em": "2026-12-16T11:48:48-03:00",
+   "listagem_pc": "2026-12-16T02:53:11.172975-03:00"
   },
   "MME": {
-   "ok": false,
-   "erro": "HTTPSConnectionPool(host='consultas-publicas.mme.gov.br', port=443): Max retries exceeded with url: /consulta-publica/v1/public/listagem-sem-filtros?pageNumber=0&pageSize=400&sortBy=id&sortDirection=d",
-   "lido_em": "2026-12-16T06:05:04-03:00",
-   "desde": "2026-12-16T06:19:23-03:00"
+   "ok": true,
+   "lido_em": "2026-12-16T11:48:48-03:00"
   },
   "ARSESP": {
    "ok": true,
-   "lido_em": "2026-12-16T11:35:13-03:00"
+   "lido_em": "2026-12-16T11:48:48-03:00"
   },
   "ANP": {
    "ok": false,
@@ -25,16 +22,20 @@
   },
   "ARSAE": {
    "ok": true,
-   "lido_em": "2026-12-16T11:35:13-03:00"
+   "lido_em": "2026-12-16T11:48:48-03:00"
   },
   "Pauta ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-16T11:35:13-03:00"
+   "lido_em": "2026-12-16T11:48:48-03:00"
   },
   "SEI": {
    "ok": false,
    "lido_em": "2026-12-14T09:01:55.422178-03:00",
    "erro": "o SEI bloqueia o GitHub; os processos só são lidos com o PC ligado"
+  },
+  "Projetos MME": {
+   "ok": true,
+   "lido_em": "2026-12-16T11:48:48-03:00"
   },
   "TCU": {
    "ok": true,
@@ -640,6 +641,26 @@
    "link": "https://antigo.aneel.gov.br/consultas-publicas",
    "docs": [],
    "fonte": "listagem"
+  },
+  {
+   "id": "mme-cp-10243",
+   "orgao": "MME",
+   "tipo": "Consulta Pública",
+   "sigla": "CP",
+   "numero": "10243",
+   "tema": "Portaria Interministerial de fatores de emissão de CO2",
+   "inicio": "2026-12-16",
+   "fim": "2027-01-04",
+   "situacao": "aberta",
+   "setor": "energia",
+   "area": "SNTEP/DIEE",
+   "link": "https://consultas-publicas.mme.gov.br/",
+   "docs": [
+    {
+     "k": "mme46037",
+     "t": "Minuta de Portaria Interministerial MME/MCTI"
+    }
+   ]
   },
   {
    "id": "arsesp-cp-18-2026",
@@ -3537,6 +3558,18 @@
  ],
  "pauta_aberturas": [],
  "eventos": [
+  {
+   "uid": "723ce604b954",
+   "dia": "2026-12-16",
+   "hora": null,
+   "orgao": "MME",
+   "tipo": "aberta",
+   "titulo": "CP 10243 aberta",
+   "detalhe": "Portaria Interministerial de fatores de emissão de CO2 · contribuições até 04/01",
+   "link": "https://consultas-publicas.mme.gov.br/",
+   "ref": "mme-cp-10243",
+   "visto_em": "2026-12-16T11:48:48-03:00"
+  },
   {
    "uid": "2ecafe99d306",
    "dia": "2026-12-14",
