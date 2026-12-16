@@ -1,58 +1,6 @@
 {
-  "last_updated": "2026-12-16T12:17:26.775939-03:00",
+  "last_updated": "2026-12-16T12:47:40.699186-03:00",
   "items": {
-    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE51bnk3cGZYSjhkRzhWRUt4NlpWUk1SRFJyWkhLTUV2a2NHS3J3TEdoc01XQVNJWXRyXzlQdUh6X3hTX2lxMDg3ZGN3dU5FS3pCU0ZKenRYajRVTkRubWo4cllodw?oc=5": {
-      "title": "Tudo sobre tarifa-maior - - Estado de Minas",
-      "summary": null,
-      "source": "",
-      "added_at": "2026-12-02T12:23:19.637209-03:00",
-      "error": "no_article",
-      "attempts": 8
-    },
-    "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZlZ0cnBfYUlsTVIxV1ItZzNvTXVuVnp5X3gtT1VEVHl5cld1RFQ1NXpsRjQtNXlpRENoUjFKR1VRaUFHVEwtU0pPaGhqb0VLV2NYYklfZzZ2WEp5dmE2RE5ZMGNXdWc1R0lRdV9qSjdzMi1uVmpsTzBvSWdDQkhxN29XTk9SZw?oc=5": {
-      "title": "Leilão de baterias é retomado - CanalEnergia",
-      "summary": null,
-      "source": "",
-      "added_at": "2026-12-02T12:23:23.243250-03:00",
-      "error": "no_article",
-      "attempts": 8
-    },
-    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMkVxVjlqakEzNUpxbWJwclpjaHcyWEYyS240ZU9aVkc0U2VIcnVFdS0ySjUyU3JURGwyQS1Ua3dzWTJZYWVReGJ4b09NbVh2eXRyR3RmWnkta0tacy1mS1FSRXZWSkhOUS1INkhETk1yZFZVTDBERTdRa1czT1ZtZ1RFWnY1Qkc2WHhYZXgzVXE0MHRVXzU1SFh2MHJVclQwbE9CY1lTT0FwSGM3NE1HeUdlY1AtaHhacnVB0gHKAUFVX3lxTE5pdUVPdHlTSmVqOXJHenpZVkUyWmZmRG1UeGF6d25jMlc5dlVXdzAtOXA4QXA1UnR2eXM2ZVVrZ2szWjMwMGhaZ2FEbWh4MFBGV3RqVEVnV01qV19ib3RZNWJycXh5OW9HREpmTWpsWmIzbzhHOGN6MHZhaUNpeW1iQVRwMkJYSXlxbEwzMm51T0w2cmVrS1FZMDNQNlcyeTlyeXRsZFlMNzFNQjBNNnNUUFVBUjJwWWgzel82UldsbVZDS2YxMGF6Z0E?oc=5": {
-      "title": "Em novo reajuste, Suzano aumenta preços de celulose em dezembro - Valor Econômico",
-      "summary": "A **Suzano** anunciou um novo aumento de preço para celulose de fibra curta de eucalipto, válido para pedidos feitos em dezembro.",
-      "source": "",
-      "added_at": "2026-12-02T12:23:32.099351-03:00"
-    },
-    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZTNkRGpaT1dJTXpaYkFnbURRQTQycXVDNEhWQ2tEck0tMWtxcDRBNTlWM190VDlDMWhHajZKaGRVZ3JJNE5peFJWZ3Rfc3JWYWZrZjNGNmMyRXF2eGxQOG0ycW9nbG5wMFJTTVc2a21SVkhMb3VMemRpY2d2MXp6SXVBVkN6b19tRm5NSFZOakZ2VHg5SEhUSnBudDhmQzhUTUtfNkVXVkxjSmxfb0ZoUEZubll6bFQ5SlRTZGhvcTVDNy1VLU9GWmFrWDVGTmZqcG5NZHhR?oc=5": {
-      "title": "Opinião - Eduardo Sodré: GM apresenta elétrico Joy EV, que vai concorrer com BYD Dolphin e Geely EX2 - Folha de S.Paulo",
-      "summary": "A **General Motors** apresentará o compacto elétrico **Joy EV**, montado no Brasil a partir do próximo ano, com investimento de **R$ 10,5 bilhões** até 2028, visando competir com modelos como o BYD Dolphin.",
-      "source": "",
-      "added_at": "2026-12-02T12:23:32.099396-03:00"
-    },
-    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUkVHZUhyejk3RHZVVDg2ekNYNmJodzRzR0E2Z0dmMFNzX29mRGo0aEN2c3dLcWZMVlhMRS1MdUI2SHdJRjY2bmNsS25PUzl0ck9neWoyUTdPdm9LYm9nOGJmbnFoQ2N1WmttRmlmNE1JbHFuQXl0RlhXNEhJb2w1cFFseGtjY0VMQ3lITnZXVmZQTUFsWEkwZTdINVJQRjJaN2s1bkdwYzdRZ05kYUxwaTNVQXREOEc3WTA1dGxqYTA3Y3dfRHF3TtIBzgFBVV95cUxPYW1aRnNDMFdKU1dZWjdsY0FXTGxkNk1CTEhVQzRRcXI0RHZaUjd5WjBwa2hQVUxGV3ZXYm5kdkRlZ21ac1dPSUFDZV9DM1FlT2hwUnUtY1FsUEhkeG8xWGVNRTVjczNuRHpkb0prRmoyYkNxbkVhWXVzRXQyZmV3WkNzNWZmT0RHbkRWWGlnSVgyNXppbzZtTHAwdWIxX2VUeldDUDlnek5meVNMczc1UTNENE5HR21XVGpCbXlHazR6NGRYS2g0OHFmeTJLQQ?oc=5": {
-      "title": "Minas e Energia é disputado por PT e PSD, e empresariado quer manter Silveira; leia bastidores - Estadão",
-      "summary": "O Ministério de Minas e Energia (MME) é disputado pelo **PT** e **PSD**, com o atual ministro **Alexandre Silveira** (PSD) buscando permanência, enquanto o setor empresarial defende sua continuidade devido à expertise em minerais críticos e terras raras.",
-      "source": "",
-      "added_at": "2026-12-02T12:23:32.099404-03:00"
-    },
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPN0xVSlVPcHBjWk1CcFgxaXdGTTVCSmF2TGRoVWNTaVZFRXhfSmcxSF9YQmtSa29qX0JjcDdHdWc1ZGZ4dExUTERFNUg2Q0dKZGtyY3VIdDZSbmIzZ0VvalpSVXUySU5FVXZ2Vk9XcTdTMkRwcDFuQzdWQ1haaUVab2gtRGxxNl9vS2oyRlR4LUJ5VHFwNkZXZ3BlQ2VFVXA4SE12Qg?oc=5": {
-      "title": "Leilão de baterias está temporariamente suspenso por problemas técnicos - Agência iNFRA",
-      "summary": "A primeira sessão do leilão de baterias, organizada pela **CCEE** e **ANEEL**, foi suspensa por quase duas horas devido a problemas técnicos na plataforma de negociação, com a participação do ministro **Alexandre Silveira**.",
-      "source": "",
-      "added_at": "2026-12-02T12:23:32.099409-03:00"
-    },
-    "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNU04SG5pTjBqYTRlWWlMQ0k4RnJiR29oaUYwYWVqTkZHVmR2Q0RDbGdNdzJ3QnZLYWVlVzhMT21GZEM1YkRLTW9EWWpDUVNjRWdyNWt2X3hqSEU1d1RCRzVRMmtMSkc1Yl9POXBLMnJGb3FPZVVFZzNCcW9naDlKQktFTlZJSW9ad1dwQjBDZGtfNjNmQW9Nc1U5Wll5ZFRaSktXN2I2VTRxT3hMMkMzQkFtZw?oc=5": {
-      "title": "Leilão de baterias será retomado com preservação dos lances já apresentados - MegaWhat",
-      "summary": "O leilão de reserva de capacidade para sistemas de armazenamento em baterias, com **mais de 25 GW** em projetos cadastrados, foi retomado pela **CCEE** após suspensão por instabilidade, preservando os lances já apresentados e com preço inicial de **R$ 1,76 milhão** por MW/ano.",
-      "source": "",
-      "added_at": "2026-12-02T12:23:32.099413-03:00"
-    },
-    "https://news.google.com/rss/articles/CBMiygFBVV95cUxNb05tSk1pMGg5ZnFSUlN3WHVfaG9CVWtmeWllSUhaWnFHUzVCbXJieEhZUnpWMkpPam52MS1xX093bldGbXZYVUFXMjN4TlVMZDYzVl9NekxOYnExckZLVkc1N3VDMkVUZ1llOVloRVcyX0EydmJNTHh6emRyTFRrSkFPRG9NUmFUSzh1X2pHU3VNcUx3dTBTeFZ3V1JvQWJEM3V3RjFmbTlQUzB1WEREQmpKT09vM2J6ZERNRnFOX0JENzF2ZUpOaWdn?oc=5": {
-      "title": "Nova meta de biometano pode encarecer gás natural em até 2,83%, alertam associações - MegaWhat",
-      "summary": "Oito associações do setor de gás natural enviaram carta ao CNPE pedindo a manutenção da meta de 0,5% de redução de emissões de GEE com biometano para 2026, alertando que a meta de 1% proposta pelo MME pode encarecer o gás em até **2,83%**. As entidades citam incertezas na operacionalização das compensações e a falta de emissão de Certificados de Garantia de Origem do Biometano (CGOBs) até o momento.",
-      "source": "",
-      "added_at": "2026-12-02T12:23:37.304708-03:00"
-    },
     "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEWFJmdkV0WmhjaG1NMjI1SXhxenFMQ2dpUDdFN2w0TVNBLXZtUk1vck42M1dJaFgycFFXVFpvR0xiUGlReHpSYk5mT0tJV3d1U0REcmExQVUtOURUNHJEeHBHdFRWcHVRMV9vRkdNQ3Q4UHkyMEw1ZS1sM1Jud2c?oc=5": {
       "title": "Reservatórios se recuperam, mas Sabesp mantém redução parcial da pressão noturna de água em SP - UOL",
       "summary": null,
@@ -6634,6 +6582,14 @@
       "summary": "A **Copasa** informou que a falta de energia elétrica afetou o sistema de distribuição de água em **19 bairros** de Confins, na Grande BH, nesta quarta-feira (16/12). A previsão é de retomada gradativa do serviço após o restabelecimento da energia.",
       "source": "",
       "added_at": "2026-12-16T12:17:26.765323-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMHdQbXlacnFjWlQ0TW1lYXN0U3JYcWR1eF9CQnZvbC1jRmZDMXhWMUp2WkhHdVJ4MU5YdkdnSkVxaGtnV3pTWHpzOTZLY3VJSFdUcWRBMDIzaFZNM1V5Q2Nod3NhelhfYTR5a3ZuNGF3QVdER2ozYlh1MVh1XzFmdy1GamJqZ0tNV1BPOWFoZmxPLW53M2ZqSktqaGVZQnpxNFhjSjNXZTZHb3cwM0pQQTBQeTM4c3NZWVJMdVdralRUTDZDZnVkMVRn?oc=5": {
+      "title": "Painel S.A.: Custo das baterias é 72% menor que o de termelétricas, diz Watt Capital - Folha de S.Paulo",
+      "summary": "Uma simulação da Watt Capital, empresa especializada na estruturação de financiamentos e associada da Absolar (Associação Brasileira de Energia Solar Fotovoltaica), mostra que o custo estimado nos sistemas de armazenamento de energia elétrica em baterias é 72,3% inferior ao das termelétricas. O valor ainda é menor mesmo em condições equivalentes de financiamento.",
+      "source": "",
+      "added_at": "2026-12-16T12:47:40.689203-03:00",
+      "summary_source": "extractive",
+      "reresume_attempts": 1
     }
   }
 }
