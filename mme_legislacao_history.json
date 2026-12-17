@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T07:01:29.845710-03:00",
+  "last_updated": "2026-12-17T08:01:51.897152-03:00",
   "items": {
     "portarias_portaria-mme-n-1-2026": {
       "category": "portarias",
@@ -6176,6 +6176,34 @@
       "added_at": "2026-12-15T13:59:19.759711-03:00",
       "summarized_at": "2026-12-15T13:59:31.241571-03:00",
       "notified_at": "2026-12-15T13:59:38.999673-03:00"
+    },
+    "portarias_portaria-mme-n-189-2026": {
+      "category": "portarias",
+      "label": "Portaria MME",
+      "slug": "portaria-mme-n-189-2026",
+      "title": "Portaria MME nº 189/2026",
+      "url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-mme-n-189-2026.pdf/view",
+      "pdf_url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-mme-n-189-2026.pdf",
+      "date_modified": "17/12/2026",
+      "ementa": "Fica designado o Chefe da Assessoria Especial de Coordenação Estratégica e Conselhos Governamentais para exercer a função de Secretário-Executivo do Conselho Nacional de Política Mineral - CNPM, observadas as competências estabelecidas no art. 13 do Decreto nº 11.108, de 29 de junho de 2022, e no art. 11-A, inciso I, do Decreto nº 11.492, de 17 de abril de 2023, sem prejuízo do exercício das funções inerentes ao cargo público que ocupa.",
+      "summary": "Designa o Chefe da Assessoria Especial de Coordenação Estratégica e Conselhos Governamentais como Secretário-Executivo do **CNPM**.",
+      "added_at": "2026-12-17T08:01:26.838182-03:00",
+      "summarized_at": "2026-12-17T08:01:38.349677-03:00",
+      "notify_skipped": "pessoal"
+    },
+    "portarias_portaria-mme-n-950-2026": {
+      "category": "portarias",
+      "label": "Portaria MME",
+      "slug": "portaria-mme-n-950-2026",
+      "title": "Portaria MME nº 950/2026",
+      "url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-mme-n-950-2026.pdf/view",
+      "pdf_url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-mme-n-950-2026.pdf",
+      "date_modified": "17/12/2026",
+      "ementa": "Delega competência ao Secretário Nacional de Transição Energética e Planejamento para a designação dos membros do Comitê Executivo do Fórum Nacional de Transição Energética, e altera a Portaria MME nº 853, de 29 de julho de 2025.",
+      "summary": "Delega competência ao Secretário Nacional de Transição Energética e Planejamento para designar membros do Comitê Executivo do Fórum Nacional de Transição Energética. Altera a Portaria MME nº **853/2025**.",
+      "added_at": "2026-12-17T08:01:26.838182-03:00",
+      "summarized_at": "2026-12-17T08:01:43.294413-03:00",
+      "notified_at": "2026-12-17T08:01:51.896949-03:00"
     }
   },
   "first_run_done": true
