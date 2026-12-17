@@ -4269,6 +4269,10 @@
     "ANEEL · DOU Seção 3": {
       "desde": "2026-12-17T17:44:37+00:00",
       "erro": "DOU Seção 3 (INLABS): login no INLABS recusado há menos de 30min, aguardando"
+    },
+    "ANP · consultas (biometano)": {
+      "desde": "2026-12-17T17:59:31+00:00",
+      "erro": "ANP ['consulta-audiencia-publica', '2025']: ConnectionError"
     }
   },
   "aneel_objetos": {
@@ -5326,6 +5330,6 @@
       }
     },
     "lido_em": "2026-12-17T09:24:50-03:00",
-    "tentativa_em": "2026-12-17T14:41:51-03:00"
+    "tentativa_em": "2026-12-17T14:56:50-03:00"
   }
 }
