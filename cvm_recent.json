@@ -1,6 +1,24 @@
 {
-  "last_updated": "2026-12-17T11:49:28.657094-03:00",
+  "last_updated": "2026-12-17T16:26:33.993953-03:00",
   "items": [
+    {
+      "cnpj_short": "01732-9",
+      "empresa_nome": "ENGIE BRASIL ENERGIA S.A.",
+      "categoria": "Regimento Interno do Comitê de Auditoria Estatutário",
+      "tipo": "-",
+      "especie": "-",
+      "data_referencia": "20191206 06/12/2019 12:30",
+      "data_entrega": "20261217 17/12/2026 16:12",
+      "status": "Ativo",
+      "versao": "5",
+      "modalidade": "RE",
+      "assunto": "",
+      "protocolo": "1601932",
+      "link_pdf": "https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1601932",
+      "empresa_label": "Engie",
+      "codigo_cvm": "17329",
+      "first_seen": "2026-12-17T19:26:23.030473"
+    },
     {
       "cnpj_short": "00245-3",
       "empresa_nome": "CIA ENERGETICA DE MINAS GERAIS - CEMIG",
