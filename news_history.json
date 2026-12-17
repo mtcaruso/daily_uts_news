@@ -1,32 +1,6 @@
 {
-  "last_updated": "2026-12-17T15:21:35.874722-03:00",
+  "last_updated": "2026-12-17T15:52:11.187229-03:00",
   "items": {
-    "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUU1EaXNsZF9tZ2RVOURZalh3LVc0SG5vNlJYU1paYi00ajdTbl93dFpCeHQwOUtjRVZwZGhzbHNpS1Uxc3VjNVhGNGlwbEF4c0NvYVFqV2NsaE5TUVZkY2JhY2lBSjhqa3FiZjY3MVN5cnlsRXFXeFZIdUlJMWZyTXZhdTRyb01UQVB3Z0cwejlBd3lPMnAydTVkQm1fdGRNMGpDdkFxWWRkbG42ZHlZa2w5dHNVZw?oc=5": {
-      "title": "Reservatórios do Norte sobem 1,2 p.p. e operam com 50% da capacidade - CanalEnergia",
-      "summary": null,
-      "source": "",
-      "added_at": "2026-12-03T15:27:15.540671-03:00",
-      "error": "no_article",
-      "attempts": 8
-    },
-    "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTVUtR2lLU1JFZFJ0QWVRRmhjTno3N1hXd3VxWTJXV2RSQ1ZTLUtfLVMwOE80MTFBc0NZc0hBMjF0a0RkUm9XYnY2SXJsT3ZETWdoWmt0SUYtb21vdDlrV1h3UlF5djBrTGJqM256RVhPaTVCQWNNNW80a0trOENwRHBwNVdGdjk5NHNuZkpNZEFRQnJNNWRFMjIyNl9LNmd6UEpyaExNdUZ5Zm1vVHQwRlZfZ1NNYjA4bUZERERDXzRORXdJdE1vNXFkdm_SAdsBQVVfeXFMTXRKM1VFc01fU3N3MXNGV0hWbUNuRUVzaWQ3NGZKUGFNdVdqb2UxM1phakdWQVZvU19fc0hkclRMMHU1bGh1TVRBaG1tZEd3MF82WFNiLW9HeHMwMV8zYkQ4dmdkTTFfYnN5VGo5OHRqVE9rVXNneGg4RU1UbDJEbUtkRnluOFJHU01hcThRWVZweHlubDJaZ2FmWENiMUh2R1RBT1ZteHF2eTJZdFJPT0tyX2Y2VHg2UGFRNHdYcldPSm8tYzhfODZFdmVGS01RRHRSb2RERXFiNnVz?oc=5": {
-      "title": "Leilão Logística: Sem disputa, Agrex conquista TPN04 com outorga de R$ 8 milhões - Valor Econômico",
-      "summary": "A **Agrex** venceu o leilão do Terminal de Grãos TPN04 na Ferrovia Norte-Sul, em Porto Nacional (TO), com uma proposta de **R$ 8 milhões**, valor significativamente acima do mínimo. A empresa já operava o terminal, garantindo a continuidade da concessão.",
-      "source": "",
-      "added_at": "2026-12-03T15:27:17.119958-03:00"
-    },
-    "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZVN4WkdXQ3FiMzFVd0tUd1BLTG1uTzNQVjdEVGp5UHIzWjkwZ1lBeEowMG9TNkpkV2pzUGNYSno1bmxNUVlEcTVOMW93dExzb0lHZU1EMkJ1UjFDa21lZDJ6OFJERFV3TmVMVmdubDRUMDRpV185UGl4UHM1NHdhQU5BOWdIbmhLYVRRelhab3VXVncwTTVsd0pCN2lycWkxUUFqNW9yaU5rU2tLMVpyONIBsAFBVV95cUxNZVN4WkdXQ3FiMzFVd0tUd1BLTG1uTzNQVjdEVGp5UHIzWjkwZ1lBeEowMG9TNkpkV2pzUGNYSno1bmxNUVlEcTVOMW93dExzb0lHZU1EMkJ1UjFDa21lZDJ6OFJERFV3TmVMVmdubDRUMDRpV185UGl4UHM1NHdhQU5BOWdIbmhLYVRRelhab3VXVncwTTVsd0pCN2lycWkxUUFqNW9yaU5rU2tLMVpyOA?oc=5": {
-      "title": "Leilão de baterias: disponibilidade de potência contratada soma 2.172 MW - Estadão",
-      "summary": "O primeiro leilão de sistemas de armazenamento por baterias no Brasil contratou **2.172 MW** em **69 projetos**, totalizando **R$ 14,9 bilhões** em investimentos. Empresas como **CPFL Energia**, **Delta Energia**, **EDF** e **Neoenergia** foram vencedoras, com início de operação previsto para agosto de 2028. O certame gerou uma economia de **R$ 33,574 bilhões** ao longo de 15 anos.",
-      "source": "",
-      "added_at": "2026-12-03T15:27:17.120001-03:00"
-    },
-    "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMjhJTDJBNU4waWpKYTdKeDRBSTZ2czdPYkRsSVZkdFZzYlhzWGhUaEJrQ2FqWnN2TEFiM3RJQVprQ3VIaGlsQUhVZ3BkUGpJeDMwQk1pZ3ptS2RURjk3bE5vSTY1MW5TQlhCT1Q5a2I3MVRGaUxUemNmRXFRYjgtRURJZnF3bFdEdFZwNXJUa2tmSWs4Zk9qT3NTU3Ztd3BYbmFPTW5qcTdobURhbVE?oc=5": {
-      "title": "IPDO – Informativo Preliminar Diário da Operação 03/12/2026 - CanalEnergia",
-      "summary": "A **Absolar** projeta uma queda de **34%** no setor solar e um aumento de **70%** no setor de armazenamento para 2027. Associações destacam as vantagens das baterias e o surgimento de um novo mercado para essa tecnologia.",
-      "source": "",
-      "added_at": "2026-12-03T15:27:17.120014-03:00"
-    },
     "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSkJUNE5SR0NrWTBsdDNnUkJXMjF0c0E0OUFjYk1SOWVVRzZ5cGIyMzhuOXV3dnZhZXppT0xEN1pBS2ZtbFp6UzBvZEZZYVFIS2FqdlBhR28zR1E2aTlSZnNsN2ZTNEY2SDBDRHVOS05obDVsYi1qQnROX3pUbm1xTEJnSFV6b05rbGM0ejNsNTJ6MnJsbml3bm95SGpUajB1YTI0TmhsOGp3NkUzLVNrOFg5a0g2SDFBNS1uVmxEWjczWmVDSlh0TVZHajdFcTNaNWfSAeABQVVfeXFMTzBsczNSQ3d3MENFUzhPZy1ucTVWcHZDdzJlU2FCZXdxSXNCb2R6T05tbndRSkVRYmZ0YjdFZ2VodXB0MWlHeXl1VEFFV1FOenlYOUZ3RlZ5dWprSzEyT2VSZWhXbHFuMVJiNVJONnFWTFNTV3N6aGVMNk9KeU56Wm01U21VNUNVaTJ6V0M2SkZnWjk3eTM1Mk1rRERGb19GZHdEaGhLNXdlZmJoNmc2Q2t6eEY3MF9hTHRxN1FBSXRpUVR0TUVraUJ3bWx4UE9qWEpHbG1EMk8xd1pDdmxqUEc?oc=5": {
       "title": "Leilão Logística: Consórcio Porto Nacional (Ipiranga e Petróleo Sabbá) conquista TPN03 - Valor Econômico",
       "summary": "O **Consórcio Porto Nacional**, formado por **Ipiranga** e **Petróleo Sabbá**, arrematou o Terminal Intermodal de Combustíveis TPN03 na Ferrovia Norte-Sul, em Porto Nacional (TO), com uma oferta de **R$ 95,4 milhões**.",
@@ -6395,7 +6369,7 @@
       "source": "",
       "added_at": "2026-12-17T13:55:51.609329-03:00",
       "error": "no_article",
-      "attempts": 4
+      "attempts": 5
     },
     "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONWdvZnAybkVTcGpyeDJBTEFUc1ZQQ0xFM0tkazFvVk42ZThoaE5zd1hrZENTeFVISGRySGZ0S195R0x1amtLVHFwVk4yQVF1TmZJYTBYMzk2SExHbExlemh5QlZQNDF1Qm5fRVJqT296azlIaUE5XzJELVVpTU9NMkhPTjlscjREMjBfUXJraEh2MElCZDRwYUthUlhGclBnTElaaHF3aTc5QVpMT3RmN1ZPLXpNQjFLOHJWZWlyT1I?oc=5": {
       "title": "Domingão Tarifa Zero - Estadão Expresso São Paulo",
@@ -6421,7 +6395,7 @@
       "source": "",
       "added_at": "2026-12-17T14:20:46.133409-03:00",
       "error": "no_article",
-      "attempts": 2
+      "attempts": 3
     },
     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRHpxWEFTb2xsTnVSdFV5c2F6QmFzZTFBME03UW5ZVngyaVJBMDhKdmJsc1NfQWstQlFabVltcEF5X09DdjlpbGw4aktBTmRTTUVVdm1jYWh4YzFmOXlSLXVxTWxxZUs4Z1NCUjZjZ2tjdXBtOGJwZ1ZuRW1MdHphUFY4Uk5Fb1lDMWx6OWRsMUh3R19pb19tanduNk5IWkpnRk55bC04cUN2MWJaMHRlYm5tYmNrMXlJY2V3?oc=5": {
       "title": "Raízen troca comando e credores assumem maioria nos conselhos - MegaWhat",
@@ -6441,7 +6415,7 @@
       "source": "",
       "added_at": "2026-12-17T15:21:28.398728-03:00",
       "error": "no_article",
-      "attempts": 1
+      "attempts": 2
     },
     "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPMVY2YzFoOFdvYzI3aWFPMDU0YWlmRWdLcUtXdW9Xald5QmV4T3NhSUNTakprVnBtSUZLRTY0V01tWDVlS2ZSVlhMaDRzbExMUDBRclpHQlpCVXpiXy03d2tINDNqM3FfWDE4c3d1dkdvZnF4dHVZaHZvWXk3T2ctWUFFbk9CNW5DZ2FOa2xNVzU2TTM4V2h1RWxiYjNmQ25mMDI2UWxwSm9zU0s1MzFoUHFhbzlheEpzaDBJWXVCaUw1T3EyM3pPRXRpb0pMR2pQeVAtLTdiS2dsc2dTUkZjemhnOEU3STVsWWZqTnJDMmVlc3lR?oc=5": {
       "title": "BYD desbanca Porsche e tem o elétrico mais rápido de Nürburgring - Estadão",
@@ -6449,7 +6423,25 @@
       "source": "",
       "added_at": "2026-12-17T15:21:35.574167-03:00",
       "error": "no_article",
-      "attempts": 1
+      "attempts": 2
+    },
+    "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNLUtjZVRGWUlfX2hmLTA0WnZuUUMtSjNFdkR3UG5OR3Q2OXh1MGxFVGVQSTRVNFlwQ2ZXYkdMVW9zeDR0c0VJSWRVb2gzd1FUWkRHOTA4YmJBdTl3bEUxSnUyT1FhTDNIWUVtRFhHOEEzdm5KTnJqaV9pU0FHTmlDVEE3dWk2WkxaUHpnekJQbGhmanEtMGR6UnRwQ0RGenpBVWl5MW1Sem91MGNxc1p2NUpsck1UWTRjRUZ3ZWkyY2pINEJya3Z6Vmc4Nkx2b1NOZlRGS2RBdWVibTZpVU9wTHBIbnVhUG4xcWfSAfgBQVVfeXFMUGlDdVdwcVM2V1pOdDVGUDJKUWphN2l4RHg1MkUtRU43ZmxweFlRUmtEM0dCSTFNX0dGalJ6bTdhSUllZkxHcDJhZjBTZ3FLQ3dSRmN4VzRFVFduejVIMndTWndXamlaNU9IVkxSWUNkVmxWQWZnTkQxcXpMZHA4WFVTRmlPQVBLUkpMUmE5cUdhaHZ0ZTEzZ1J5Ukt3S2NQZ1NzeG1fNE12aUVwbXFUYzZfazF6bk5ERXB2RThEaGhIVGwtTG5mb3dxcUtGT0ZBWUFKbUwyV21rSFZ4Z3MtdERqanhZRmJpMWx4aXBocldHWnIzQTNxWVE?oc=5": {
+      "title": "Leilão Ferrovia: Consórcio da Aliseo avalia transporte de passageiros por trem até Angra dos Reis - Valor Econômico",
+      "summary": "O consórcio **Aliseo**, **TPar** e **Raff Infra** estuda pedir ao Ministério dos Transportes para assumir o Lote 2 da malha ferroviária Minas Rio, um trecho de 130 km entre Barra Mansa (RJ) e Angra dos Reis (RJ), com possibilidade de transporte de passageiros.",
+      "source": "",
+      "added_at": "2026-12-17T15:52:11.177754-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxQT2xhZkN3elMyeUVLVEZkdkM0YkxFeEVyQVdQc2ZRb3JPSTd1ZGtmZGw0aTBrVFk3QWt2V2pXMXFpdTAzbGtmcF82cEdpRkhQZE5wN2dralFpWlVOWGxzMEtiU2RfVmp6OF8zME1NaG5CV1pGbFpsX2ZldUxxdXV5OVlPbGJGNTlJVEtaN0VoeV9JeDBBdWdpUGtmZHp3cG4tMkFfZ2l3?oc=5": {
+      "title": "MME troca secretário-executivo do Conselho Nacional de Política Mineral - Agência iNFRA",
+      "summary": "O ministro de Minas e Energia, Alexandre Silveira, nomeou Brenno Leopoldo Cavalcante de Paula como Secretário Executivo do CNPM, acumulando a função com a chefia da Assessoria Especial de Coordenação Estratégica e Conselhos Governamentais no MME.",
+      "source": "",
+      "added_at": "2026-12-17T15:52:11.177812-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxNT3A0N3BBd1NtWHBqbWdXYWNvUXI5aUJQSmVaa3l0VzIxTC0xczBLSTZuUDNRSm95OUxtQldJUDEzaVNQZ29jTDNuWDRzYTJLcy1PRXRYc0R4eDh2X1RzNlJGTkY0V1VmdlFpM2hNeWtvYnJOOHdwNE83bGpjcEU5cGVLcVdZR0ljS1U5U2ViMUNGQnFNUl81THRGWXRweno0eGJXc2NQSXpyVjZwLVE?oc=5": {
+      "title": "Agência aplica mais de R$ 20 mi em multas pelo apagão de 2023 - CanalEnergia",
+      "summary": "A agência reguladora aplicou mais de **R$ 20 milhões** em multas a **62 usinas eólicas**, localizadas majoritariamente no Nordeste, devido ao apagão ocorrido em 15 de agosto de 2023.",
+      "source": "",
+      "added_at": "2026-12-17T15:52:11.177822-03:00"
     }
   }
 }
