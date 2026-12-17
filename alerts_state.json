@@ -4282,6 +4282,10 @@
     "ANEEL · pauta (processos SEI)": {
       "desde": "2026-12-17T22:36:47+00:00",
       "erro": "pauta nos dados abertos da ANEEL: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Read timed out."
+    },
+    "ANP · consultas (biometano)": {
+      "desde": "2026-12-17T22:46:47+00:00",
+      "erro": "ANP ['consulta-audiencia-publica', '2025']: ConnectionError"
     }
   },
   "aneel_objetos": {
@@ -5339,6 +5343,6 @@
       }
     },
     "lido_em": "2026-12-17T09:24:50-03:00",
-    "tentativa_em": "2026-12-17T19:28:09-03:00"
+    "tentativa_em": "2026-12-17T19:44:07-03:00"
   }
 }
