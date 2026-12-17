@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T13:55:59.764287-03:00",
+  "last_updated": "2026-12-17T14:20:50.098284-03:00",
   "items": {
     "https://news.google.com/rss/articles/CBMiywFBVV95cUxOeGdsM0RwNE1GajExMGphM3dFRjZPWW0ySHZuZUxpNGJCUFRHVmxVS2w2Q2ROV3NRcGFCMmZ5WTdmRUl6anlVVUh4Vk5CS0QxNzRucEpxWjJ1U3F0UVVwQmQxSFJMWmh1MjBOU1RaNk1NWHlGZ2V3R1lnMlJROUFOVDJqNy02cG1QWFZTaEI4dzY0RTF6OTdkTUpUeC1WTXduV3RjeFVOOVFWUlc2c2pjbHlqSWxfbElMQUhSdjVneGtTOWV5V0N6NzFkSdIB0AFBVV95cUxNSDBTZm9jVUkzRnh2cUZBWGR1SmV1UndqbWsyQjI3OVZuREw5ZTJvWmNtTU1sOUR1TnhKbUlXdUxqLWQyc21wZ2k2cnFjZlZHbXRzSFNmTnNBTWFYbWw4dHJ1ZWtDYjF4VmtuUU9YcF9jcDFJb3NQQnU0WTc2dFhpdUtsT0FIZ1RhTHMwcUpfZFhMTjVjdHR2SXlNOGhuM0xtbnJDdHFKVWU5bm05RzlGWHRmYXFKSktfNXVrbG1UbjVubUtQcWk1aWZPRjAyV1Fj?oc=5": {
       "title": "Desembargadora foragida vira ré por propina em sentença de trio elétrico - Estadão",
@@ -6431,7 +6431,7 @@
       "source": "",
       "added_at": "2026-12-17T13:55:51.609329-03:00",
       "error": "no_article",
-      "attempts": 1
+      "attempts": 2
     },
     "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONWdvZnAybkVTcGpyeDJBTEFUc1ZQQ0xFM0tkazFvVk42ZThoaE5zd1hrZENTeFVISGRySGZ0S195R0x1amtLVHFwVk4yQVF1TmZJYTBYMzk2SExHbExlemh5QlZQNDF1Qm5fRVJqT296azlIaUE5XzJELVVpTU9NMkhPTjlscjREMjBfUXJraEh2MElCZDRwYUthUlhGclBnTElaaHF3aTc5QVpMT3RmN1ZPLXpNQjFLOHJWZWlyT1I?oc=5": {
       "title": "Domingão Tarifa Zero - Estadão Expresso São Paulo",
@@ -6450,6 +6450,22 @@
       "summary": "A hidrelétrica **Colíder** (300 MW), da **Axia Energia**, voltou ao estágio normal de atenção após mais de um ano em alerta. A barragem, localizada no rio Teles Pires (MT), teve problemas em drenos identificados em agosto de 2023, mas intervenções realizadas pela empresa normalizaram a segurança, conforme comunicado à **Aneel**.",
       "source": "",
       "added_at": "2026-12-17T13:55:59.755476-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOVZEaTNrQ0FSRUQ4TmxxNHVINHpURnd0dVNZZ3VvT3o3TkRoenZJSHlNSWRLZ2l4T0ZUczF6OTBEUmdmS1VlWmUyOXhtWkpPVEhlTFBZRmQ5dTdRME80d3UzTVR5czJ5SzdyRUhNQi10ZG9GbFlzV19aTHF4Y1RhdzZFM1p0ck1ZNHNvQWpGVi1BQ08wdVZYZWI2N2FoRXFqWTRJ?oc=5": {
+      "title": "GT para estudar política de SMRs encerra atividades - CanalEnergia",
+      "summary": null,
+      "source": "",
+      "added_at": "2026-12-17T14:20:46.133409-03:00",
+      "error": "no_article",
+      "attempts": 1
+    },
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRHpxWEFTb2xsTnVSdFV5c2F6QmFzZTFBME03UW5ZVngyaVJBMDhKdmJsc1NfQWstQlFabVltcEF5X09DdjlpbGw4aktBTmRTTUVVdm1jYWh4YzFmOXlSLXVxTWxxZUs4Z1NCUjZjZ2tjdXBtOGJwZ1ZuRW1MdHphUFY4Uk5Fb1lDMWx6OWRsMUh3R19pb19tanduNk5IWkpnRk55bC04cUN2MWJaMHRlYm5tYmNrMXlJY2V3?oc=5": {
+      "title": "Raízen troca comando e credores assumem maioria nos conselhos - MegaWhat",
+      "summary": "A Raízen formalizou na quarta-feira, 16 de dezembro, a mudança no comando da companhia, com a renúncia do diretor-presidente, Nelson Gomes, e de todos os demais membros da diretoria executiva. Lorival Nogueira Luz Jr.",
+      "source": "",
+      "added_at": "2026-12-17T14:20:50.087863-03:00",
+      "summary_source": "extractive",
+      "reresume_attempts": 1
     }
   }
 }
