@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T23:19:04.248150-03:00",
+  "last_updated": "2026-12-16T23:49:21.354279-03:00",
   "items": {
     "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWmFVX3dNWHUydTVHNXVUOVpsSk5YemtrLWd1amxHX2NJWV9wNnNrTnBJT1o3ekJKNHctWTdWdUJuWXI1aFY3aFM3OU5pZXBUSzh4S3U3eWZVRnBCamdpeWxEVElSTW5YN0ZLbmhIWmlHVkxRRUtsRmtUWnZWd2VXemxGNlZXNkJvSkRWYnVhSUNzd1pjbWF5akZfZEtPbTFQOUtDckJrNkUwcmxheG4zV1FRMkkwdlhPS01QNzk2eUVjQVVIX1dxYTVLUmhoQdIBzgFBVV95cUxQWmFVX3dNWHUydTVHNXVUOVpsSk5YemtrLWd1amxHX2NJWV9wNnNrTnBJT1o3ekJKNHctWTdWdUJuWXI1aFY3aFM3OU5pZXBUSzh4S3U3eWZVRnBCamdpeWxEVElSTW5YN0ZLbmhIWmlHVkxRRUtsRmtUWnZWd2VXemxGNlZXNkJvSkRWYnVhSUNzd1pjbWF5akZfZEtPbTFQOUtDckJrNkUwcmxheG4zV1FRMkkwdlhPS01QNzk2eUVjQVVIX1dxYTVLUmhoQQ?oc=5": {
       "title": "Longo e descontado: como foi o primeiro leilão de baterias do Brasil - Pipeline",
@@ -6379,7 +6379,7 @@
       "source": "",
       "added_at": "2026-12-16T18:49:17.372399-03:00",
       "error": "no_article",
-      "attempts": 7
+      "attempts": 8
     },
     "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWVlzTTFJanFyRzI5OXFHVmx2OElMU2RqWFBEQmQtNnpuSmtXNjQzcEk5OWVsbExSbi13cGdNRnZ5RE13WHdtOEtjZXZhOTFrN29UcEp6TkVTS1FDd2FEcUxCYjBYc0gwUXJZNmUyTWpYdzZLb2JneFBaWXZyM2hTVU1kcXpnU1VRSWN2ZnRZMUpGdzY2eG10aFNuMXBGWC1KdUxOaXRR?oc=5": {
       "title": "Absolar amplia acordo com China para incluir baterias - CanalEnergia",
@@ -6496,6 +6496,22 @@
       "summary": "A Câmara dos Deputados aprovou projeto de lei que inclui consumidores no rateio dos custos de sistemas de armazenamento de energia em baterias, antes exclusivos dos geradores. O texto original, de Arnaldo Jardim, prevaleceu sobre o substitutivo de Danilo Forte, que incluía demandas do setor renovável. A matéria segue para o Senado, após leilões que contrataram 93 projetos por **R$ 20 bilhões** em investimentos, com receita total de **R$ 39,1 bilhões**.",
       "source": "",
       "added_at": "2026-12-16T23:19:04.239207-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOWdpSmoyRnBURklrRVRnemVfaHM1aG43WFp5ZEN5NTQ1OW5HOF9EcWRiZTZwSW9xc294ckdJcWtUUnFCWVV1R3hGMW1YYU1raDI3NnREVHctLW5IenFlN2FQc1RxSDlPeHk2RzNBZGc5a3dIVndONldsT3JBU3dmVHN5M0QzV01GV1oyaDN5eFVUazIzLVl3anJFdF85TlJZSW5XcEJvTUFETmlUaHA0NXBRZGhlU012UE9OZ1Y5VkNoUQ?oc=5": {
+      "title": "Câmara aprova reajustes salariais para servidores da Casa e da Defensoria Pública da União - Estadão",
+      "summary": null,
+      "source": "",
+      "added_at": "2026-12-16T23:49:17.150527-03:00",
+      "error": "no_article",
+      "attempts": 1
+    },
+    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNYUhBRWYzZFJfSUZ6elNubEtxb3A2OEtYTzFTcWhUR0M1Vjk1SnhPQ2dUclJvOExrMUFZOEl5SmtjVlh5T3BSZWJyRVg2eEEtdU1TZ3ZVU0VuZHdLaER6LUFrVlY1dTNFSVh2UHc3aEJTcVNWbmptUEdDSVpQeEhidDE0LWQ0RVI5dm43TURlVnU4NHk3UHVibENKM3ZJVXhmTFdzRHRHdFdzemlMdzVyQzFaRnZyOU1jNG56bG1jcXFiRmNJQmRodV9TSTFHbXRBX18zUDd3?oc=5": {
+      "title": "Câmara aprova projeto que faz consumidor pagar por energia de baterias e encarece conta de luz - Estadão",
+      "summary": null,
+      "source": "",
+      "added_at": "2026-12-16T23:49:19.249374-03:00",
+      "error": "no_article",
+      "attempts": 1
     }
   }
 }
