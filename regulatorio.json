@@ -1,19 +1,19 @@
 {
- "gerado_em": "2026-12-17T13:32:07-03:00",
+ "gerado_em": "2026-12-17T13:46:45-03:00",
  "fontes": {
   "ANEEL": {
    "ok": false,
-   "lido_em": "2026-12-17T13:32:07-03:00",
+   "lido_em": "2026-12-17T13:46:45-03:00",
    "listagem_pc": "2026-12-17T13:27:36.884413-03:00",
    "erro": "ANEEL · notícias: lista de notícias vazia (gov.br fora ou layout mudou?)"
   },
   "MME": {
    "ok": true,
-   "lido_em": "2026-12-17T13:32:07-03:00"
+   "lido_em": "2026-12-17T13:46:45-03:00"
   },
   "ARSESP": {
    "ok": true,
-   "lido_em": "2026-12-17T13:32:07-03:00"
+   "lido_em": "2026-12-17T13:46:45-03:00"
   },
   "ANP": {
    "ok": false,
@@ -23,11 +23,11 @@
   },
   "ARSAE": {
    "ok": true,
-   "lido_em": "2026-12-17T13:32:07-03:00"
+   "lido_em": "2026-12-17T13:46:45-03:00"
   },
   "Pauta ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-17T13:32:07-03:00"
+   "lido_em": "2026-12-17T13:46:45-03:00"
   },
   "SEI": {
    "ok": false,
@@ -36,11 +36,11 @@
   },
   "Projetos MME": {
    "ok": true,
-   "lido_em": "2026-12-17T13:32:07-03:00"
+   "lido_em": "2026-12-17T13:46:45-03:00"
   },
   "TCU": {
    "ok": true,
-   "lido_em": "2026-12-16T22:54:48-03:00"
+   "lido_em": "2026-12-17T13:45:55-03:00"
   }
  },
  "consultas": [
@@ -3509,7 +3509,7 @@
     "tipo": "Relatório de acompanhamento",
     "natureza": "CONTROLE EXTERNO"
    },
-   "pauta_lida_em": "2026-12-16T22:54:48-03:00"
+   "pauta_lida_em": "2026-12-17T13:45:55-03:00"
   },
   {
    "id": "programa-universalizasp",
