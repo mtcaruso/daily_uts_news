@@ -1,30 +1,32 @@
 {
- "gerado_em": "2026-12-16T23:55:14-03:00",
+ "gerado_em": "2026-12-17T00:10:01-03:00",
  "fontes": {
   "ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-16T23:55:14-03:00",
+   "lido_em": "2026-12-17T00:10:01-03:00",
    "listagem_pc": "2026-12-16T22:24:24.274601-03:00"
   },
   "MME": {
    "ok": true,
-   "lido_em": "2026-12-16T23:55:14-03:00"
+   "lido_em": "2026-12-17T00:10:01-03:00"
   },
   "ARSESP": {
    "ok": true,
-   "lido_em": "2026-12-16T23:55:14-03:00"
+   "lido_em": "2026-12-17T00:10:01-03:00"
   },
   "ANP": {
    "ok": true,
-   "lido_em": "2026-12-16T23:53:59-03:00"
+   "lido_em": "2026-12-17T00:09:00-03:00"
   },
   "ARSAE": {
    "ok": true,
-   "lido_em": "2026-12-16T23:55:14-03:00"
+   "lido_em": "2026-12-17T00:10:01-03:00"
   },
   "Pauta ANEEL": {
-   "ok": true,
-   "lido_em": "2026-12-16T23:55:14-03:00"
+   "ok": false,
+   "erro": "HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /api/3/action/datastore_search?resource_id=43386a8b-4781-44ec-a082-fa7fdfe33186&limit=400&sort=DatReunia",
+   "lido_em": "2026-12-16T23:55:14-03:00",
+   "desde": "2026-12-17T00:10:01-03:00"
   },
   "SEI": {
    "ok": false,
@@ -33,7 +35,7 @@
   },
   "Projetos MME": {
    "ok": true,
-   "lido_em": "2026-12-16T23:55:14-03:00"
+   "lido_em": "2026-12-17T00:10:01-03:00"
   },
   "TCU": {
    "ok": true,
@@ -41,21 +43,6 @@
   }
  },
  "consultas": [
-  {
-   "id": "aneel-ts-030-2026",
-   "orgao": "ANEEL",
-   "tipo": "Tomada de Subsídios",
-   "sigla": "TS",
-   "numero": "030/2026",
-   "tema": "Aprimoramento da Base de Dados Geográfica da Distribuidora (BDGD) para aderência ao MCPSE e Manual de Dados da SFF v.1.3.",
-   "inicio": "2026-10-01",
-   "fim": "2026-11-16",
-   "situacao": "encerrada",
-   "setor": "energia",
-   "link": "https://antigo.aneel.gov.br/tomadas-de-subsidios",
-   "docs": [],
-   "fonte": "listagem"
-  },
   {
    "id": "mme-cp-240",
    "orgao": "MME",
@@ -5388,30 +5375,6 @@
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?z3-naSmpl6_63qczD0vsEegOjw-LCorm020SWqclP62HKAZ52m_NOA3XovV2mCyVF59RvlCdEV6BmAE9PzKZ4jrRCBX9KJd_Tc-8HyV58im8HRB2Hv-NnlX3gLH-XUWs",
    "ref": "sei:sei_a3c744a071",
    "visto_em": "2026-11-10T17:27:11-03:00"
-  },
-  {
-   "uid": "19e24c456b45",
-   "dia": "2026-09-17",
-   "hora": null,
-   "orgao": "ANEEL",
-   "tipo": "aberta",
-   "titulo": "CP 034/2026 aberta",
-   "detalhe": "Aprimoramento da classificação de modalidades de operação de usinas conectadas ao sistema, com alteração dos Procedimentos de Rede e contemplando diversos submódulos, conforme minuta do ONS. · contribuições até 12/11",
-   "link": "https://antigo.aneel.gov.br/consultas-publicas",
-   "ref": "aneel-cp-034-2026",
-   "visto_em": "2026-11-10T17:20:08-03:00"
-  },
-  {
-   "uid": "db46e07b525d",
-   "dia": "2026-09-17",
-   "hora": null,
-   "orgao": "SEI",
-   "tipo": "documento",
-   "titulo": "Leilão LRCAP 2025 (geração reserva de capacidade): 2 documentos novos",
-   "detalhe": "Memória (GAB - APOIO) · Memória (GAB - APOIO)",
-   "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?wt7h6hFBI_9S3DJjGLl0dpQiiSEQL4RcICP821UP_Zu3te9Mz8pMgdSFPXZPRHsDc8jMQ17erGYJfOcrc-boqx36eC8gk5R8M9ege_5_uteiv5bhHCUJRjHAMcTv0Bn_",
-   "ref": "sei:lrcap-2025",
-   "visto_em": "2026-11-10T17:20:08-03:00"
   }
  ]
 }
