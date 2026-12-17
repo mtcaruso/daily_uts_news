@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T16:53:50.596536-03:00",
+  "last_updated": "2026-12-16T22:24:24.274601-03:00",
   "items": {
     "noticia_2026_aneel-promove-educacao-sobre-consumo-de-energia-para-mais-de-370-criancas-no-distrito-federal": {
       "type": "noticia",
@@ -2465,6 +2465,30 @@
       "fonte": "MME",
       "sei_processo": "48360.000037/2025-31",
       "first_seen": "2026-12-16T16:53:50.095931-03:00"
+    },
+    "noticia_2026_agencia-confirma-multas-no-total-de-r-20-milhoes-a-62-usinas-eolicas-e-solares": {
+      "type": "noticia",
+      "title": "Agência confirma multas no total de R$ 20 milhões a 62 usinas eólicas e solares",
+      "date": "16/12/2026",
+      "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/agencia-confirma-multas-no-total-de-r-20-milhoes-a-62-usinas-eolicas-e-solares",
+      "summary": "A **ANEEL** confirmou multas totais de **R$ 20 milhões** a **62 usinas eólicas e solares** por falta de energia em agosto de 2023. As penalidades foram mantidas após a negação de recursos pelas empresas.",
+      "added_at": "2026-12-16T22:24:13.528433-03:00"
+    },
+    "noticia_2026_aneel-aprova-reducao-de-27-7-na-tarifa-de-repasse-de-itaipu-para-2027": {
+      "type": "noticia",
+      "title": "ANEEL aprova redução de 27,7% na tarifa de repasse de Itaipu para 2027",
+      "date": "16/12/2026",
+      "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-aprova-reducao-de-27-7-na-tarifa-de-repasse-de-itaipu-para-2027",
+      "summary": "A **ANEEL** aprovou provisoriamente a redução de **27,7%** na tarifa de repasse da energia de **Itaipu Binacional** para **US$ 12,76/kW.mês**, a partir de **1º de janeiro de 2027**. A **ENBPar** e as distribuidoras das regiões Sul, Sudeste e Centro-Oeste estão envolvidas, com a exclusão do custo da energia cedida pelo Paraguai impactando o valor.",
+      "added_at": "2026-12-16T22:24:18.695207-03:00"
+    },
+    "noticia_2026_orcamento-da-cde-2027-de-r-56-4-bilhoes-e-aprovado-pela-aneel": {
+      "type": "noticia",
+      "title": "Orçamento da CDE 2027, de R$ 56,4 bilhões, é aprovado pela ANEEL",
+      "date": "16/12/2026",
+      "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/orcamento-da-cde-2027-de-r-56-4-bilhoes-e-aprovado-pela-aneel",
+      "summary": "A **ANEEL** aprovou o orçamento da CDE para **2027** em **R$ 56,4 bilhões**, com **R$ 7,6 bilhões** cobertos pelo Encargo Complementar de Recursos (ECR). O orçamento inclui um limite para repasse aos consumidores, com impacto regional diferenciado nas tarifas.",
+      "added_at": "2026-12-16T22:24:23.774307-03:00"
     }
   }
 }
