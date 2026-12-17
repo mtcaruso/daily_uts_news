@@ -4268,6 +4268,14 @@
     "ANEEL · pauta (processos SEI)": {
       "desde": "2026-12-17T17:33:34+00:00",
       "erro": "pauta nos dados abertos da ANEEL: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /api/3/action/datastore_search?resource_id=43386a8b-4781-44ec-a082-fa7"
+    },
+    "ANP · consultas (biometano)": {
+      "desde": "2026-12-17T17:44:31+00:00",
+      "erro": "ANP ['consulta-audiencia-publica', '2025']: ConnectionError"
+    },
+    "ANEEL · DOU Seção 3": {
+      "desde": "2026-12-17T17:44:37+00:00",
+      "erro": "DOU Seção 3 (INLABS): login no INLABS recusado há menos de 30min, aguardando"
     }
   },
   "aneel_objetos": {
@@ -5325,6 +5333,6 @@
       }
     },
     "lido_em": "2026-12-17T09:24:50-03:00",
-    "tentativa_em": "2026-12-17T14:26:50-03:00"
+    "tentativa_em": "2026-12-17T14:41:51-03:00"
   }
 }
