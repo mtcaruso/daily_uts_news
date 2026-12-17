@@ -1,6 +1,24 @@
 {
-  "last_updated": "2026-12-17T04:58:32.733266-03:00",
+  "last_updated": "2026-12-17T11:49:28.657094-03:00",
   "items": [
+    {
+      "cnpj_short": "00245-3",
+      "empresa_nome": "CIA ENERGETICA DE MINAS GERAIS - CEMIG",
+      "categoria": "Fato Relevante",
+      "tipo": "-",
+      "especie": "Acordo com Parte Relacionada -",
+      "data_referencia": "20261217 17/12/2026",
+      "data_entrega": "20261217 17/12/2026 09:01",
+      "status": "Ativo",
+      "versao": "1",
+      "modalidade": "AP",
+      "assunto": "Acordo com Parte Relacionada",
+      "protocolo": "1601805",
+      "link_pdf": "https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1601805",
+      "empresa_label": "Cemig",
+      "codigo_cvm": "2453",
+      "first_seen": "2026-12-17T14:49:10.411799"
+    },
     {
       "cnpj_short": "00243-7",
       "empresa_nome": "AXIA ENERGIA S.A.",
