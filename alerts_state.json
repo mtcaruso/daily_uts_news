@@ -4270,10 +4270,6 @@
     "ANEEL · notícias": {
       "desde": "2026-12-17T12:31:44+00:00",
       "erro": "lista de notícias vazia (gov.br fora ou layout mudou?)"
-    },
-    "ANP · consultas (biometano)": {
-      "desde": "2026-12-17T20:33:30+00:00",
-      "erro": "ANP ['consulta-audiencia-publica', '2025']: ConnectionError"
     }
   },
   "aneel_objetos": {
