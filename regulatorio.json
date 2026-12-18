@@ -1,31 +1,31 @@
 {
- "gerado_em": "2026-12-18T05:50:18-03:00",
+ "gerado_em": "2026-12-18T06:05:22-03:00",
  "fontes": {
   "ANEEL": {
    "ok": false,
-   "lido_em": "2026-12-18T05:50:18-03:00",
+   "lido_em": "2026-12-18T06:05:22-03:00",
    "listagem_pc": "2026-12-18T05:01:54.778688-03:00",
    "erro": "ANEEL · DOU Seção 3: DOU Seção 3 (INLABS): login no INLABS recusado (HTTP 200): conferir INLABS_EMAIL"
   },
   "MME": {
    "ok": true,
-   "lido_em": "2026-12-18T05:50:18-03:00"
+   "lido_em": "2026-12-18T06:05:22-03:00"
   },
   "ARSESP": {
    "ok": true,
-   "lido_em": "2026-12-18T05:50:18-03:00"
+   "lido_em": "2026-12-18T06:05:22-03:00"
   },
   "ANP": {
    "ok": true,
-   "lido_em": "2026-12-18T05:49:11-03:00"
+   "lido_em": "2026-12-18T06:04:11-03:00"
   },
   "ARSAE": {
    "ok": true,
-   "lido_em": "2026-12-18T05:50:18-03:00"
+   "lido_em": "2026-12-18T06:05:22-03:00"
   },
   "Pauta ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-18T05:50:18-03:00"
+   "lido_em": "2026-12-18T06:05:22-03:00"
   },
   "SEI": {
    "ok": false,
@@ -34,7 +34,7 @@
   },
   "Projetos MME": {
    "ok": true,
-   "lido_em": "2026-12-18T05:50:18-03:00"
+   "lido_em": "2026-12-18T06:05:22-03:00"
   },
   "TCU": {
    "ok": true,
