@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T22:24:09.786806-03:00",
+  "last_updated": "2026-12-18T05:01:54.778688-03:00",
   "items": {
     "noticia_2026_aneel-promove-educacao-sobre-consumo-de-energia-para-mais-de-370-criancas-no-distrito-federal": {
       "type": "noticia",
@@ -2489,6 +2489,22 @@
       "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/orcamento-da-cde-2027-de-r-56-4-bilhoes-e-aprovado-pela-aneel",
       "summary": "A **ANEEL** aprovou o orçamento da CDE para **2027** em **R$ 56,4 bilhões**, com **R$ 7,6 bilhões** cobertos pelo Encargo Complementar de Recursos (ECR). O orçamento inclui um limite para repasse aos consumidores, com impacto regional diferenciado nas tarifas.",
       "added_at": "2026-12-16T22:24:23.774307-03:00"
+    },
+    "noticia_2026_aneel-aprova-estudos-para-ampliacao-de-uhe-no-parana": {
+      "type": "noticia",
+      "title": "ANEEL aprova estudos para ampliação de UHE no Paraná",
+      "date": "17/12/2026",
+      "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-aprova-estudos-para-ampliacao-de-uhe-no-parana",
+      "summary": "A **ANEEL** aprovou estudos da **Copel Geração e Transmissão S.A.** para ampliar a UHE Salto Caxias no Paraná em **75%**, adicionando duas novas unidades geradoras de **465 MW** cada. A decisão permite o avanço para as próximas etapas, mas ainda não autoriza o início das obras.",
+      "added_at": "2026-12-18T05:01:49.342680-03:00"
+    },
+    "noticia_2026_agencia-prorroga-projeto-experimental-do-programa-resposta-da-demanda": {
+      "type": "noticia",
+      "title": "Agência prorroga projeto experimental do Programa Resposta da Demanda",
+      "date": "17/12/2026",
+      "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/agencia-prorroga-projeto-experimental-do-programa-resposta-da-demanda",
+      "summary": "A **ANEEL** prorrogou o projeto experimental do Programa Resposta da Demanda até **31 de dezembro de 2028**. A decisão visa atender à necessidade sistêmica de flexibilidade apontada pelo **CMSE**, especialmente a partir de agosto de 2027.",
+      "added_at": "2026-12-18T05:01:54.278426-03:00"
     }
   }
 }
