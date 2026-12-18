@@ -1,12 +1,6 @@
 {
-  "last_updated": "2026-12-17T23:26:25.294560-03:00",
+  "last_updated": "2026-12-17T23:56:46.003476-03:00",
   "items": {
-    "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOHFVM3ljMWpTdk9uYWkyNW9kdHZtTU5qSEpCYWJmd3FFLTdyTHl3UWVSTDVGamhRc3UtSjkxLWc3UnVudy1UUE01ZWxuNWJJcFdGODE0NFdGQ1NWUUdYTTNTR2ZKUTAwczE1VFRwQ2h1VlJvaXFYdHVPNll1blhIcFB0ZlRUUkduR0p1R1AtdkFDUVFYeHUwclh0NUlJbEEyRXBUS0cycmR1NDlZd2dQUXlELUpsdzA?oc=5": {
-      "title": "Os empreendimentos da Perfin em Jaboticatubas que venceram o leilão de baterias - O Fator",
-      "summary": "A gestora de investimentos **Perfin** venceu o leilão de baterias com três empreendimentos em Jaboticatubas (MG), totalizando **107 MW** e investimentos de **R$ 472,2 milhões**. Outras vencedoras foram **Bessin** e **EDF**.",
-      "source": "",
-      "added_at": "2026-12-03T23:28:42.735187-03:00"
-    },
     "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQZEs4aGd6WUtzTDlmcE0ybjlZVTFnTHV2eTUtZ3p3bE9UaFYzQ1dWd2R4WXUzZHZsOW1oT3o1WmxPNlRKRjRDR3k5UkhmZzAtN1R1S2dMMmtoUHM0RnhreXpWcy1HYVhSOHo5NG9YVWlJbnBtVEhvY1cyc29qclhXbXZZVlp5STNZaWRyZm12T2ppZi0yc016TmNQd0I2NkdQTWgyTklHYXRRUWYwNnBKam80QmpMNHo2UG9NVTU3WWZLeUJKVGlkUFJ1eDFRSURYZ3VXVVFfbWR3S29UYTRlTU4zd2M?oc=5": {
       "title": "Autopropelido: O veículo elétrico que dispensa CNH e custa a partir de R$ 7 mil - Estadão",
       "summary": null,
@@ -6513,7 +6507,7 @@
       "source": "",
       "added_at": "2026-12-17T20:53:33.481624-03:00",
       "error": "no_article",
-      "attempts": 6
+      "attempts": 7
     },
     "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRFNQUFBoSEhydThoQnNGb3c0R3RxVFlsbTlVUTdtX3BOSUtaMzNrbG5hcGlHWUh1dmhuRUVqenNuLW13QWpxcXNwTzNlQVVBdFRTdDBjX3ZCMEdhNmt5d1EzaThWTmVEcUZSY3p4MWttN29Ldk8wcHFiNkpKeS1nTlVIMFVadHpzMjRYN3FPdGg2eVVEeHBXSVYzdjBXN1Q4WWlaMUNIMGs0dU1TbEViQjExVS1GQngwYXhhcTBIYy1KUXMyOHN3YnV2eGFoOEpkY0E?oc=5": {
       "title": "Congresso mantém regra de concessão do Bolsa Família a trabalhadores safristas - Valor Econômico",
@@ -6569,13 +6563,19 @@
       "source": "",
       "added_at": "2026-12-17T23:26:13.945638-03:00",
       "error": "no_article",
-      "attempts": 1
+      "attempts": 2
     },
     "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNUFo1TFJlTUdZblY3LXdaQUtkOVF2b3RSTG1ab3ZUSDBxYmxQSGNMRGczSllBZHl3RlcyU3hwTGNBeEVJX19VNmZ6cjlmTXpKMU1SWTRCaGZ3dXloN3BHUlgwR2ljTERFMXZSUjlNOVRBaDNNWDE5OG1kLS1NTTN2UlRxd2JnbXNFNXN6X2hPbTN4UWI4R3BrUDJvTTdVVF9ueUZOd3Zzb19XVGhzNlhZQTQ0bFdRMV9JaFhINERwUkhHQ3AxSk9PY0RFVDk4c3lSNXFaLWJHZ2JwWHVHMC1CRnhIV1FwbDlMWjg4SUVtQnY?oc=5": {
       "title": "Governo prepara nova política para atrair data centers e visa regiões com excedente de energia renovável - Valor Econômico",
       "summary": "O **Governo Federal** prepara uma nova política para atrair data centers, com foco em regiões com excedente de energia renovável, visando reduzir o 'curtailment' (desperdício de energia). A **Política Nacional de Data Centers** deve ser instituída por decreto no **segundo trimestre de 2027**, complementando o **Redata**. O **Ministério das Comunicações** já identificou mais de 20 localidades no Nordeste e estuda incentivos via **Fust** para descentralizar a infraestrutura.",
       "source": "",
       "added_at": "2026-12-17T23:26:25.288270-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNUFo1TFJlTUdZblY3LXdaQUtkOVF2b3RSTG1ab3ZUSDBxYmxQSGNMRGczSllBZHl3RlcyU3hwTGNBeEVJX19VNmZ6cjlmTXpKMU1SWTRCaGZ3dXloN3BHUlgwR2ljTERFMXZSUjlNOVRBaDNNWDE5OG1kLS1NTTN2UlRxd2JnbXNFNXN6X2hPbTN4UWI4R3BrUDJvTTdVVF9ueUZOd3Zzb19XVGhzNlhZQTQ0bFdRMV9JaFhINERwUkhHQ3AxSk9PY0RFVDk4c3lSNXFaLWJHZ2JwWHVHMC1CRnhIV1FwbDlMWjg4SUVtQnbSAf8BQVVfeXFMT0ZEQWJIYXFvdkhzejBkTFpjMFctZlNsdkxKREh6cldENXRCNDEycnU5c2JaX0ZVbHRuMUxPMmh6ejYxV3UtYVd6TDI0NGo4X09IaUpRT2lZNTVPaE5SbnVBWTlRSGJTc3hpZEhhZWxfZ2hKUDFhUUlNbjhLY0lCME1CdVd6dmplb0VjaTJidzFZU0g2bTc3Um9vNGdhVFRHd0FQcV9EZnFtSU03cXlER01xREx1dURjVUpXRUVLRk9wUzB1ZFZQeWN6NVJIRUh2b00xUXlJSm5jRnBUVTRZWDZFc1RJTUdEb1RZRmhXYk5TNXlOYnlnUklvZlRNaGpv?oc=5": {
+      "title": "Governo prepara nova política para atrair data centers e visa regiões com excedente de energia renovável - Valor Econômico",
+      "summary": "O **Governo Federal** prepara uma nova política para atrair data centers, focando em regiões com excedente de energia renovável para otimizar o uso da eletricidade. A iniciativa, que visa complementar o **Redata**, deve ser instituída por decreto no **segundo trimestre de 2027**, com o **Ministério das Comunicações** já identificando mais de 20 localidades no Nordeste.",
+      "source": "",
+      "added_at": "2026-12-17T23:56:45.997367-03:00"
     }
   }
 }
