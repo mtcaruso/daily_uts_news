@@ -1,31 +1,33 @@
 {
- "gerado_em": "2026-12-18T13:41:24-03:00",
+ "gerado_em": "2026-12-18T13:56:37-03:00",
  "fontes": {
   "ANEEL": {
    "ok": false,
-   "lido_em": "2026-12-18T13:41:24-03:00",
+   "lido_em": "2026-12-18T13:56:37-03:00",
    "listagem_pc": "2026-12-18T13:10:22.296704-03:00",
    "erro": "ANEEL · DOU Seção 3: DOU Seção 3 (INLABS): login no INLABS recusado (HTTP 200): conferir INLABS_EMAIL"
   },
   "MME": {
    "ok": true,
-   "lido_em": "2026-12-18T13:41:24-03:00"
+   "lido_em": "2026-12-18T13:56:37-03:00"
   },
   "ARSESP": {
    "ok": true,
-   "lido_em": "2026-12-18T13:41:24-03:00"
+   "lido_em": "2026-12-18T13:56:37-03:00"
   },
   "ANP": {
    "ok": true,
-   "lido_em": "2026-12-18T13:35:20-03:00"
+   "lido_em": "2026-12-18T13:50:19-03:00"
   },
   "ARSAE": {
    "ok": true,
-   "lido_em": "2026-12-18T13:41:24-03:00"
+   "lido_em": "2026-12-18T13:56:37-03:00"
   },
   "Pauta ANEEL": {
-   "ok": true,
-   "lido_em": "2026-12-18T13:41:24-03:00"
+   "ok": false,
+   "erro": "502 Server Error: Bad Gateway for url: https://dadosabertos.aneel.gov.br/api/3/action/datastore_search?resource_id=43386a8b-4781-44ec-a082-fa7fdfe33186&limit=400&sort=DatReuniao%20desc",
+   "lido_em": "2026-12-18T13:41:24-03:00",
+   "desde": "2026-12-18T13:56:37-03:00"
   },
   "SEI": {
    "ok": false,
@@ -34,7 +36,7 @@
   },
   "Projetos MME": {
    "ok": true,
-   "lido_em": "2026-12-18T13:41:24-03:00"
+   "lido_em": "2026-12-18T13:56:37-03:00"
   },
   "TCU": {
    "ok": true,
