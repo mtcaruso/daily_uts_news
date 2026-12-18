@@ -4287,10 +4287,6 @@
       "desde": "2026-11-13T14:39:19+00:00",
       "erro": "acórdãos do TCU: Expecting value: line 1 column 1 (char 0)",
       "avisado": "2026-12-18"
-    },
-    "ANEEL · DOU Seção 3": {
-      "desde": "2026-12-18T07:54:09+00:00",
-      "erro": "DOU Seção 3 (INLABS): login no INLABS recusado (HTTP 200): conferir INLABS_EMAIL/INLABS_PASSWORD"
     }
   },
   "aneel_objetos": {
@@ -4706,7 +4702,6 @@
     }
   },
   "aneel_dou_dias": {
-    "2026-11-28 DO3": "fim",
     "2026-11-28 DO3E": "fim",
     "2026-11-29 DO3": "fim",
     "2026-11-29 DO3E": "fim",
@@ -4745,7 +4740,8 @@
     "2026-12-16 DO3": "fim",
     "2026-12-16 DO3E": "fim",
     "2026-12-17 DO3": "fim",
-    "2026-12-17 DO3E": "fim"
+    "2026-12-17 DO3E": "fim",
+    "2026-12-18 DO3": "fim"
   },
   "anp_cp": {
     "cps": {
@@ -5351,7 +5347,7 @@
         "visto_em": "2026-12-14"
       }
     },
-    "lido_em": "2026-12-18T14:20:20-03:00",
-    "tentativa_em": "2026-12-18T14:20:20-03:00"
+    "lido_em": "2026-12-18T14:35:21-03:00",
+    "tentativa_em": "2026-12-18T14:35:21-03:00"
   }
 }
