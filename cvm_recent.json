@@ -1,6 +1,24 @@
 {
-  "last_updated": "2026-12-18T04:25:56.105672-03:00",
+  "last_updated": "2026-12-18T11:09:21.607712-03:00",
   "items": [
+    {
+      "cnpj_short": "02474-0",
+      "empresa_nome": "COPEL GERACAO E TRANSMISSAO S.A.",
+      "categoria": "Aviso aos Debenturistas",
+      "tipo": "-",
+      "especie": "Pagamento de juros/remuneração -",
+      "data_referencia": "20261218 18/12/2026",
+      "data_entrega": "20261218 18/12/2026 10:12",
+      "status": "Ativo",
+      "versao": "1",
+      "modalidade": "AP",
+      "assunto": "Pagamento de juros/remuneração",
+      "protocolo": "1602421",
+      "link_pdf": "https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1602421",
+      "empresa_label": "Copel",
+      "codigo_cvm": "24740",
+      "first_seen": "2026-12-18T14:09:10.296488"
+    },
     {
       "cnpj_short": "00243-7",
       "empresa_nome": "AXIA ENERGIA S.A.",
@@ -5616,24 +5634,6 @@
       "empresa_label": "Cemig",
       "codigo_cvm": "2453",
       "first_seen": "2026-11-18T23:33:47.231669"
-    },
-    {
-      "cnpj_short": "00243-7",
-      "empresa_nome": "AXIA ENERGIA S.A.",
-      "categoria": "Dados Econômico-Financeiros",
-      "tipo": "Relatório de Agência de Rating",
-      "especie": "15ª Emissão de Debêntures da AXIA Energia S.A. -",
-      "data_referencia": "20261117 17/11/2026",
-      "data_entrega": "20261117 17/11/2026 23:20",
-      "status": "Ativo",
-      "versao": "1",
-      "modalidade": "AP",
-      "assunto": "15ª Emissão de Debêntures da AXIA Energia S.A.",
-      "protocolo": "1590882",
-      "link_pdf": "https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1590882",
-      "empresa_label": "Eletrobras",
-      "codigo_cvm": "2437",
-      "first_seen": "2026-11-18T08:40:31.391036"
     }
   ]
 }
