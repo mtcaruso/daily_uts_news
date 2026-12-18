@@ -1,33 +1,31 @@
 {
- "gerado_em": "2026-12-18T13:56:37-03:00",
+ "gerado_em": "2026-12-18T14:11:33-03:00",
  "fontes": {
   "ANEEL": {
    "ok": false,
-   "lido_em": "2026-12-18T13:56:37-03:00",
+   "lido_em": "2026-12-18T14:11:33-03:00",
    "listagem_pc": "2026-12-18T13:10:22.296704-03:00",
    "erro": "ANEEL · DOU Seção 3: DOU Seção 3 (INLABS): login no INLABS recusado (HTTP 200): conferir INLABS_EMAIL"
   },
   "MME": {
    "ok": true,
-   "lido_em": "2026-12-18T13:56:37-03:00"
+   "lido_em": "2026-12-18T14:11:33-03:00"
   },
   "ARSESP": {
    "ok": true,
-   "lido_em": "2026-12-18T13:56:37-03:00"
+   "lido_em": "2026-12-18T14:11:33-03:00"
   },
   "ANP": {
    "ok": true,
-   "lido_em": "2026-12-18T13:50:19-03:00"
+   "lido_em": "2026-12-18T14:05:21-03:00"
   },
   "ARSAE": {
    "ok": true,
-   "lido_em": "2026-12-18T13:56:37-03:00"
+   "lido_em": "2026-12-18T14:11:33-03:00"
   },
   "Pauta ANEEL": {
-   "ok": false,
-   "erro": "502 Server Error: Bad Gateway for url: https://dadosabertos.aneel.gov.br/api/3/action/datastore_search?resource_id=43386a8b-4781-44ec-a082-fa7fdfe33186&limit=400&sort=DatReuniao%20desc",
-   "lido_em": "2026-12-18T13:41:24-03:00",
-   "desde": "2026-12-18T13:56:37-03:00"
+   "ok": true,
+   "lido_em": "2026-12-18T14:11:33-03:00"
   },
   "SEI": {
    "ok": false,
@@ -36,7 +34,7 @@
   },
   "Projetos MME": {
    "ok": true,
-   "lido_em": "2026-12-18T13:56:37-03:00"
+   "lido_em": "2026-12-18T14:11:33-03:00"
   },
   "TCU": {
    "ok": true,
@@ -1671,20 +1669,20 @@
     {
      "data": "2026-11-17",
      "reuniao": "23/2026 - RPO",
-     "assunto": "Recurso Administrativo interposto pelos Consórcios ION I, ION II, ION III a, ION III b, ION IV e ION V a contra o Despacho nº 1.945/2026, emitido pela Comissão Permanente de Leilões – CPL, que não habilitou as empresas Consorciadas pelos Recorrentes na fase de lances do Leilão nº 2/2026-ANEEL, denominado “Leilão de Reserva de Capacidade na Forma de Potência – LRCAP de 2026 – UTEs a Gás Natural, C…",
-     "resultado": "Deliberado",
-     "ato": "Aviso de Homologação e Adjudicação do Leilão 2",
-     "relator": "Gentil Nogueira de Sa Junior",
-     "decisao": "A Diretoria, por maioria, acompanhando o voto do Diretor-Relator, Gentil Nogueira de Sá Júnior, e vencidas as Diretoras Ludimila Lima da Silva e Agnes Maria de Aragão da Costa, decidiu: (i) conhecer do Recurso Administrativo interposto pelos Consórcios ION I, ION II, ION III a, ION III b, ION IV e ION V a contra o Despacho nº 1.945/2026, emitido pela Comissão Permanente de Leilões – CPL, e, no mé…"
-    },
-    {
-     "data": "2026-11-17",
-     "reuniao": "23/2026 - RPO",
      "assunto": "Recurso Administrativo interposto pela TermoG SPE Ltda. contra o Despacho nº 1.944/2026, emitido pela Comissão Permanente de Leilões – CPL, que determinou sua inabilitação no Leilão nº 2/2026-ANEEL, denominado “Leilão de Reserva de Capacidade na Forma de Potência – LRCAP de 2026 – UTEs a Gás Natural, Carvão Mineral e UHEs”.",
      "resultado": "Pedido de Vista",
      "ato": "",
      "relator": "Fernando Luiz Mosna Ferreira da Silva",
      "decisao": "O Diretor Willamy Moreira Frota pediu vista deste processo, a qual será considerada coletiva, nos termos do art. 53, § 9º, da Norma de Organização nº 1 (Resolução Normativa nº 1.133/2025). O Diretor Gentil Nogueira de Sá Júnior apresentou voto-vista acompanhando o voto do Diretor-Relator, Fernando Luiz Mosna Ferreira da Silva, proferido na 16ª Reunião Pública Ordinária de 2026, realizada em 11 de…"
+    },
+    {
+     "data": "2026-11-17",
+     "reuniao": "23/2026 - RPO",
+     "assunto": "Recurso Administrativo interposto pelos Consórcios ION I, ION II, ION III a, ION III b, ION IV e ION V a contra o Despacho nº 1.945/2026, emitido pela Comissão Permanente de Leilões – CPL, que não habilitou as empresas Consorciadas pelos Recorrentes na fase de lances do Leilão nº 2/2026-ANEEL, denominado “Leilão de Reserva de Capacidade na Forma de Potência – LRCAP de 2026 – UTEs a Gás Natural, C…",
+     "resultado": "Deliberado",
+     "ato": "Aviso de Homologação e Adjudicação do Leilão 2",
+     "relator": "Gentil Nogueira de Sa Junior",
+     "decisao": "A Diretoria, por maioria, acompanhando o voto do Diretor-Relator, Gentil Nogueira de Sá Júnior, e vencidas as Diretoras Ludimila Lima da Silva e Agnes Maria de Aragão da Costa, decidiu: (i) conhecer do Recurso Administrativo interposto pelos Consórcios ION I, ION II, ION III a, ION III b, ION IV e ION V a contra o Despacho nº 1.945/2026, emitido pela Comissão Permanente de Leilões – CPL, e, no mé…"
     },
     {
      "data": "2026-11-10",
@@ -2749,20 +2747,20 @@
     {
      "data": "2026-10-06",
      "reuniao": "20/2026 - RPO",
-     "assunto": "Ratificação da decisão proferida no 17º Circuito Deliberativo Público Ordinário de 2026, referente ao Pedido de Reconsideração interposto pela Enel Distribuição São Paulo – Enel SP contra o Despacho nº 3.303/2026, que indeferiu o pedido de realização de prova pericial técnica formulado pela Recorrente, declarou encerrada a fase instrutória do procedimento administrativo tendente à caducidade da c…",
-     "resultado": "Deliberado",
-     "ato": "Despacho 3811",
-     "relator": "Gentil Nogueira de Sa Junior",
-     "decisao": "A Diretoria, por unanimidade, decidiu ratificar a decisão proferida no 17º Circuito Deliberativo Público Ordinário de 2026 (item 16), realizado em 29 de setembro de 2026, no sentido de conhecer do Pedido de Reconsideração interposto pela Enel Distribuição São Paulo – Enel SP contra o Despacho nº 3.303/2026, para, no mérito, negar-lhe provimento."
-    },
-    {
-     "data": "2026-10-06",
-     "reuniao": "20/2026 - RPO",
      "assunto": "Procedimento Administrativo de Avaliação de Recomendação de Caducidade do Contrato de Concessão nº 162/2008-ANEEL, firmado com a Enel Distribuição São Paulo – Enel SP (Eletropaulo Metropolitana Eletricidade de São Paulo S.A.).",
      "resultado": "Pedido de Vista",
      "ato": "",
      "relator": "Agnes Maria de Aragao da Costa",
      "decisao": "O Diretor Gentil Nogueira de Sá Júnior pediu vista deste processo. A Diretora-Relator, Agnes Maria de Aragão da Costa, acompanhada pela Diretora Ludimila Lima da Silva, votou no sentido de recomendar ao Ministério de Minas e Energia – MME a caducidade da concessão vinculada ao Contrato de Concessão nº 162/2008-ANEEL, firmado com Eletropaulo Metropolitana Eletricidade de São Paulo S.A. (Enel Distr…"
+    },
+    {
+     "data": "2026-10-06",
+     "reuniao": "20/2026 - RPO",
+     "assunto": "Ratificação da decisão proferida no 17º Circuito Deliberativo Público Ordinário de 2026, referente ao Pedido de Reconsideração interposto pela Enel Distribuição São Paulo – Enel SP contra o Despacho nº 3.303/2026, que indeferiu o pedido de realização de prova pericial técnica formulado pela Recorrente, declarou encerrada a fase instrutória do procedimento administrativo tendente à caducidade da c…",
+     "resultado": "Deliberado",
+     "ato": "Despacho 3811",
+     "relator": "Gentil Nogueira de Sa Junior",
+     "decisao": "A Diretoria, por unanimidade, decidiu ratificar a decisão proferida no 17º Circuito Deliberativo Público Ordinário de 2026 (item 16), realizado em 29 de setembro de 2026, no sentido de conhecer do Pedido de Reconsideração interposto pela Enel Distribuição São Paulo – Enel SP contra o Despacho nº 3.303/2026, para, no mérito, negar-lhe provimento."
     },
     {
      "data": "2026-09-29",
