@@ -1,30 +1,30 @@
 {
- "gerado_em": "2026-12-17T23:24:23-03:00",
+ "gerado_em": "2026-12-18T00:09:31-03:00",
  "fontes": {
   "ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-17T23:24:23-03:00",
+   "lido_em": "2026-12-18T00:09:31-03:00",
    "listagem_pc": "2026-12-17T22:24:09.786806-03:00"
   },
   "MME": {
    "ok": true,
-   "lido_em": "2026-12-17T23:24:23-03:00"
+   "lido_em": "2026-12-18T00:09:31-03:00"
   },
   "ARSESP": {
    "ok": true,
-   "lido_em": "2026-12-17T23:24:23-03:00"
+   "lido_em": "2026-12-18T00:09:31-03:00"
   },
   "ANP": {
    "ok": true,
-   "lido_em": "2026-12-17T23:18:26-03:00"
+   "lido_em": "2026-12-18T00:03:26-03:00"
   },
   "ARSAE": {
    "ok": true,
-   "lido_em": "2026-12-17T23:24:23-03:00"
+   "lido_em": "2026-12-18T00:09:31-03:00"
   },
   "Pauta ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-17T23:24:23-03:00"
+   "lido_em": "2026-12-18T00:09:31-03:00"
   },
   "SEI": {
    "ok": false,
@@ -33,7 +33,7 @@
   },
   "Projetos MME": {
    "ok": true,
-   "lido_em": "2026-12-17T23:24:23-03:00"
+   "lido_em": "2026-12-18T00:09:31-03:00"
   },
   "TCU": {
    "ok": true,
@@ -41,46 +41,6 @@
   }
  },
  "consultas": [
-  {
-   "id": "mme-cp-240",
-   "orgao": "MME",
-   "tipo": "Consulta Pública",
-   "sigla": "CP",
-   "numero": "240",
-   "tema": "Minuta de diretrizes e Informe Técnico EPE com a Proposta de Formulação dos Preços de Referência e do Custo de Combustível (Ccomb) para o Leilão dos Sistemas Isolados de 2027.",
-   "inicio": "2026-10-29",
-   "fim": "2026-11-17",
-   "situacao": "encerrada",
-   "setor": "energia",
-   "area": "SNTEP/DTE",
-   "link": "https://consultas-publicas.mme.gov.br/",
-   "docs": [
-    {
-     "k": "mme16008",
-     "t": "Minuta de Portaria - Diretrizes para o Leilão de Sistemas Isolado 2027"
-    },
-    {
-     "k": "mme16012",
-     "t": "FORMULARIO PARA CONTRIBUICOES Minuta Portaria SISOL 2027 v"
-    },
-    {
-     "k": "mme16013",
-     "t": "Informe Tecnico EPE DEE IT 082 2026 R0"
-    },
-    {
-     "k": "mme16014",
-     "t": "FORMULARIO PARA CONTRIBUICOES Informe Tecnico EPE SISOL 2027 v"
-    },
-    {
-     "k": "mme16015",
-     "t": "PORTARIA SNTEP/MME Nº 3.250, DE 20 DE OUTUBRO DE 2026 - Abertura consulta"
-    },
-    {
-     "k": "mme16026",
-     "t": "Nota Te´cnica 16"
-    }
-   ]
-  },
   {
    "id": "arsesp-ap-07-2026",
    "orgao": "ARSESP",
@@ -1708,20 +1668,20 @@
     {
      "data": "2026-11-17",
      "reuniao": "23/2026 - RPO",
-     "assunto": "Recurso Administrativo interposto pela TermoG SPE Ltda. contra o Despacho nº 1.944/2026, emitido pela Comissão Permanente de Leilões – CPL, que determinou sua inabilitação no Leilão nº 2/2026-ANEEL, denominado “Leilão de Reserva de Capacidade na Forma de Potência – LRCAP de 2026 – UTEs a Gás Natural, Carvão Mineral e UHEs”.",
-     "resultado": "Pedido de Vista",
-     "ato": "",
-     "relator": "Fernando Luiz Mosna Ferreira da Silva",
-     "decisao": "O Diretor Willamy Moreira Frota pediu vista deste processo, a qual será considerada coletiva, nos termos do art. 53, § 9º, da Norma de Organização nº 1 (Resolução Normativa nº 1.133/2025). O Diretor Gentil Nogueira de Sá Júnior apresentou voto-vista acompanhando o voto do Diretor-Relator, Fernando Luiz Mosna Ferreira da Silva, proferido na 16ª Reunião Pública Ordinária de 2026, realizada em 11 de…"
-    },
-    {
-     "data": "2026-11-17",
-     "reuniao": "23/2026 - RPO",
      "assunto": "Recurso Administrativo interposto pelos Consórcios ION I, ION II, ION III a, ION III b, ION IV e ION V a contra o Despacho nº 1.945/2026, emitido pela Comissão Permanente de Leilões – CPL, que não habilitou as empresas Consorciadas pelos Recorrentes na fase de lances do Leilão nº 2/2026-ANEEL, denominado “Leilão de Reserva de Capacidade na Forma de Potência – LRCAP de 2026 – UTEs a Gás Natural, C…",
      "resultado": "Deliberado",
      "ato": "Aviso de Homologação e Adjudicação do Leilão 2",
      "relator": "Gentil Nogueira de Sa Junior",
      "decisao": "A Diretoria, por maioria, acompanhando o voto do Diretor-Relator, Gentil Nogueira de Sá Júnior, e vencidas as Diretoras Ludimila Lima da Silva e Agnes Maria de Aragão da Costa, decidiu: (i) conhecer do Recurso Administrativo interposto pelos Consórcios ION I, ION II, ION III a, ION III b, ION IV e ION V a contra o Despacho nº 1.945/2026, emitido pela Comissão Permanente de Leilões – CPL, e, no mé…"
+    },
+    {
+     "data": "2026-11-17",
+     "reuniao": "23/2026 - RPO",
+     "assunto": "Recurso Administrativo interposto pela TermoG SPE Ltda. contra o Despacho nº 1.944/2026, emitido pela Comissão Permanente de Leilões – CPL, que determinou sua inabilitação no Leilão nº 2/2026-ANEEL, denominado “Leilão de Reserva de Capacidade na Forma de Potência – LRCAP de 2026 – UTEs a Gás Natural, Carvão Mineral e UHEs”.",
+     "resultado": "Pedido de Vista",
+     "ato": "",
+     "relator": "Fernando Luiz Mosna Ferreira da Silva",
+     "decisao": "O Diretor Willamy Moreira Frota pediu vista deste processo, a qual será considerada coletiva, nos termos do art. 53, § 9º, da Norma de Organização nº 1 (Resolução Normativa nº 1.133/2025). O Diretor Gentil Nogueira de Sá Júnior apresentou voto-vista acompanhando o voto do Diretor-Relator, Fernando Luiz Mosna Ferreira da Silva, proferido na 16ª Reunião Pública Ordinária de 2026, realizada em 11 de…"
     },
     {
      "data": "2026-11-10",
@@ -2405,10 +2365,10 @@
      "data": "2026-12-16",
      "reuniao": "1/2026 - RPC",
      "assunto": "Retificação da Resolução Normativa nº 1.071/2023 e do Módulo 5 das Regras dos Serviços de Transmissão de Energia Elétrica.",
-     "resultado": "",
-     "ato": "",
+     "resultado": "Deliberado",
+     "ato": "Resolução Normativa 1194",
      "relator": "Gentil Nogueira de Sa Junior",
-     "decisao": ""
+     "decisao": "A Diretoria, por unanimidade, decidiu: (i) retificar o art. 8º, § 5º, da Resolução Normativa nº 1.071/2023 e os itens 4.5.4 e 4.5.9 da Seção 5.1 da revisão 6 do Módulo 5 – Acesso ao Sistema das Regras dos Serviços de Transmissão de Energia Elétrica, para compatibilizá-los com a decisão de 2 de junho de 2026, formalizada pela Resolução Normativa nº 1.162/2026, e corrigir a remissão do art. 1º da R…"
     },
     {
      "data": "2026-06-02",
@@ -3541,6 +3501,18 @@
  ],
  "pauta_aberturas": [],
  "eventos": [
+  {
+   "uid": "eeaeb306ff5a",
+   "dia": "2026-12-16",
+   "hora": null,
+   "orgao": "SEI",
+   "tipo": "resultado",
+   "titulo": "Armazenamento de Energia (regulação SRG — base das CPs 39/2023 e 2/2025): Deliberado",
+   "detalhe": "1/2026 - RPC de 16/12 · Resolução Normativa 1194 · A Diretoria, por unanimidade, decidiu: (i) retificar o art. 8º, § 5º, da Resolução Normativa nº 1.071/2023 e os itens 4.5.4 e 4.5.9 da Seção 5.1 da revisão 6 do Módulo 5 – Acesso ao Sistema das Regras dos Serviços de Transmissão de Energia Elétrica, para compatibilizá-los com a decisão de 2 de junho de 2026, formalizada pela Resolução Normativa nº 1.162/2026, e corrigir a remissão do art. 1º da R…",
+   "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?z3-naSmpl6_63qczD0vsEegOjw-LCorm020SWqclP62HKAZ52m_NOA3XovV2mCyVF59RvlCdEV6BmAE9PzKZ4qCnRIGB4NqjaOt7Lc-WVtAaTTMdlrs4ML5ibbixneIs",
+   "ref": "sei:armazenamento-904885-2020",
+   "visto_em": "2026-12-18T00:09:31-03:00"
+  },
   {
    "uid": "723ce604b954",
    "dia": "2026-12-16",
@@ -5361,18 +5333,6 @@
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?wt7h6hFBI_9S3DJjGLl0dpQiiSEQL4RcICP821UP_Zu3te9Mz8pMgdSFPXZPRHsDc8jMQ17erGYJfOcrc-boqx36eC8gk5R8M9ege_5_uteiv5bhHCUJRjHAMcTv0Bn_",
    "ref": "sei:lrcap-2025",
    "visto_em": "2026-11-10T17:20:08-03:00"
-  },
-  {
-   "uid": "3ff5c2f5f0b2",
-   "dia": "2026-09-18",
-   "hora": null,
-   "orgao": "SEI",
-   "tipo": "documento",
-   "titulo": "Curtailment - Inclusão de EVT: 2 documentos novos",
-   "detalhe": "Memória (GAB - APOIO) · Memória (GAB - APOIO)",
-   "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?z3-naSmpl6_63qczD0vsEegOjw-LCorm020SWqclP62HKAZ52m_NOA3XovV2mCyVF59RvlCdEV6BmAE9PzKZ4jrRCBX9KJd_Tc-8HyV58im8HRB2Hv-NnlX3gLH-XUWs",
-   "ref": "sei:sei_a3c744a071",
-   "visto_em": "2026-11-10T17:27:11-03:00"
   }
  ]
 }
