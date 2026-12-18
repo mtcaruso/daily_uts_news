@@ -254,8 +254,10 @@
    "pendente": 0
   },
   "2026-12-18 DO1E": {
-   "existe": false,
-   "lida": "2026-12-18T15:01:40-03:00"
+   "existe": true,
+   "lida": "2026-12-18T16:05:35-03:00",
+   "ok": true,
+   "pendente": 0
   }
  },
  "enviados": {
