@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T05:01:54.778688-03:00",
+  "last_updated": "2026-12-18T13:10:22.296704-03:00",
   "items": {
     "noticia_2026_aneel-promove-educacao-sobre-consumo-de-energia-para-mais-de-370-criancas-no-distrito-federal": {
       "type": "noticia",
@@ -2505,6 +2505,14 @@
       "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/agencia-prorroga-projeto-experimental-do-programa-resposta-da-demanda",
       "summary": "A **ANEEL** prorrogou o projeto experimental do Programa Resposta da Demanda até **31 de dezembro de 2028**. A decisão visa atender à necessidade sistêmica de flexibilidade apontada pelo **CMSE**, especialmente a partir de agosto de 2027.",
       "added_at": "2026-12-18T05:01:54.278426-03:00"
+    },
+    "noticia_2026_aneel-lanca-quarta-edicao-do-boletim-infotarifa": {
+      "type": "noticia",
+      "title": "ANEEL lança quarta edição do boletim InfoTarifa",
+      "date": "18/12/2026",
+      "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-lanca-quarta-edicao-do-boletim-infotarifa",
+      "summary": "A **ANEEL** lançou a quarta edição do InfoTarifa, com **efeito médio tarifário de 9,3% em 2026**, impactado pelo aumento da **CDE**. A partir de **2028**, consumidores com consumo acima de **500 kWh** serão enquadrados na Tarifa Hora Certa.",
+      "added_at": "2026-12-18T13:10:21.796519-03:00"
     }
   }
 }
