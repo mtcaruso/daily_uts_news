@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T22:25:31.868642-03:00",
+  "last_updated": "2026-12-17T22:55:55.452045-03:00",
   "items": {
     "https://news.google.com/rss/articles/CBMif0FVX3lxTFBidEtFZWJNblcxWXF1eVBfdGF2NmNLWEgxWmlxNzh6VUJTeG9TTzRDbnE2Y19hUGJGU2RxUnNGcFp5c3BvRkYycWxBMUZQWTA2T0JXWjZhcnE4cUxRR2diS0p5a1I3eldLSHFOWndFUTc5RUl3anZqWi1Zc1VzT0U?oc=5": {
       "title": "Grupos ligados a Rui Costa e Alexandre Silveira disputam comando do Ministério de Minas e Energia - UOL",
@@ -6465,7 +6465,7 @@
       "source": "",
       "added_at": "2026-12-17T19:27:20.251721-03:00",
       "error": "no_article",
-      "attempts": 7
+      "attempts": 8
     },
     "https://news.google.com/rss/articles/CBMisgFBVV95cUxNR3NkdGxTSjNpNDRUZmxoTHVxSmdGNk42TnRId0RORzctd2pDSWl3elo3dEsyaGVveEVnb1VaalJacU90SWRRN3FhRmp5SDJBZllSaUZKYUJJc2hoWXU0elBtek9JNnF0N3lYSG5BbkdQY0JnYkRKaWdKRHdZU3lweFdUZUt2NlBVU211QUhLY25VeXJPdm03X2RrMHZtWmE4YkxxN3pZdVQzbklBdzl5QmR3?oc=5": {
       "title": "007 First Light e mais jogos de Xbox com até 95% OFF; aproveite - Estadão",
@@ -6473,7 +6473,7 @@
       "source": "",
       "added_at": "2026-12-17T19:52:07.182937-03:00",
       "error": "no_article",
-      "attempts": 6
+      "attempts": 7
     },
     "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQWjFPSll5dnFJRU9LNE5IZUNLVDZpYUNHVDd2SzdmQXByemxWc0E5NWR3bDBQcTh4SHU0UDBCYlB2TVNsU1dRNlphYWswdnJvV2pZeTNoQXdENUNMeDBzU2g2TVV0SDk3amRDVTJGaVY3R2lUYmRzOE51X0tjZmFSOWpvanNIVllPV3NBdThnWi1mdkRLTm9qMWVkQ3A2bjBBMWx5X0lLVmRCVzNCWUNocl9mMldyYkdJS1ZyR0JRRjNtLTJBM3RTU251eVJSR2duNlJQSWRzSE1HUEJuOVpVbldHbTREcnVoZVFJ0gH6AUFVX3lxTE5NVUxKb3NrZF9MTjF0cFB5NWVKdFFCeGZXMGdNOG02ZGZVNUhIUm5DTUlncF9NcUhtNnh6YzgxTmEwdUNpTXpSVmFCTTZtQ09IclVhZ3psS0tPOUZkYUZCWFRRbHFHcXVWMGpJVVR0cC13Uzd3ZFd6Ynd3YVlsUTI4QWdZRU9JZEVjRHE2ekxSVldVLURwdkp6MzBwa2RCbjNkUV90VW1wYW9hM2JnRU9HdlN1UEFyWkFDQ0xDMHRqOEhDSmp0cFZxV2dyd3RYeU5MUkRFVkhoRFJyZHB4V0dVSWp4eXVkczZyaUxFVG40Tm13MjJFNTV1ZkE?oc=5": {
       "title": "Leilão Ferrovia: Grupo da Aliseo conquista Minas-Rio e planeja transporte de passageiros até Angra dos Reis - Valor Econômico",
@@ -6519,7 +6519,7 @@
       "source": "",
       "added_at": "2026-12-17T20:53:33.481624-03:00",
       "error": "no_article",
-      "attempts": 4
+      "attempts": 5
     },
     "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRFNQUFBoSEhydThoQnNGb3c0R3RxVFlsbTlVUTdtX3BOSUtaMzNrbG5hcGlHWUh1dmhuRUVqenNuLW13QWpxcXNwTzNlQVVBdFRTdDBjX3ZCMEdhNmt5d1EzaThWTmVEcUZSY3p4MWttN29Ldk8wcHFiNkpKeS1nTlVIMFVadHpzMjRYN3FPdGg2eVVEeHBXSVYzdjBXN1Q4WWlaMUNIMGs0dU1TbEViQjExVS1GQngwYXhhcTBIYy1KUXMyOHN3YnV2eGFoOEpkY0E?oc=5": {
       "title": "Congresso mantém regra de concessão do Bolsa Família a trabalhadores safristas - Valor Econômico",
@@ -6562,6 +6562,12 @@
       "summary": "O Conselho de Administração da **Sanepar** aprovou a criação de uma SPE (Sociedade de Propósito Específico) para implantação e exploração de uma biofazenda. A SPE será formada com as empresas Phytorestore S.A.S. e Eren Biogás.",
       "source": "",
       "added_at": "2026-12-17T22:25:31.860692-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYUFzOW9sSG5IY1QzVHdzSkdvanBvSi1PU3c2RW5jX1RTcHo5ZEo5ajdXZUxBaWtDWjVHdGRNTzZURmhteVEzUEd0TG1idGNVYnFyOTFlVm9wbFJzU2FRTHZ6RmJ4cUdKZWl2dDB4ZUxMNm55akF5bnVsbHNBR0trNUVtM3VwckpPSEIyV29ZUkp6RjRhalFqTnJrSnFmY3RxdXN4ZW9rdEZfbHkxYzB0N1BvV0ZHNFYw?oc=5": {
+      "title": "Mercado livre de energia ainda aguarda regras da nova etapa | Empresas - Valor Econômico",
+      "summary": "A **Lei de Modernização do Setor Elétrico** permitirá a migração de pequenos comércios e indústrias para o **mercado livre de energia** a partir do fim de **2027**. O setor aguarda a publicação das regras para essa nova etapa, que possibilita a escolha do fornecedor de eletricidade e negociação de contratos com valores potencialmente menores.",
+      "source": "",
+      "added_at": "2026-12-17T22:55:55.445843-03:00"
     }
   }
 }
