@@ -1,30 +1,30 @@
 {
- "gerado_em": "2026-12-17T20:54:42-03:00",
+ "gerado_em": "2026-12-17T21:54:50-03:00",
  "fontes": {
   "ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-17T20:54:42-03:00",
+   "lido_em": "2026-12-17T21:54:50-03:00",
    "listagem_pc": "2026-12-17T18:07:36.685847-03:00"
   },
   "MME": {
    "ok": true,
-   "lido_em": "2026-12-17T20:54:42-03:00"
+   "lido_em": "2026-12-17T21:54:50-03:00"
   },
   "ARSESP": {
    "ok": true,
-   "lido_em": "2026-12-17T20:54:42-03:00"
+   "lido_em": "2026-12-17T21:54:50-03:00"
   },
   "ANP": {
    "ok": true,
-   "lido_em": "2026-12-17T20:48:25-03:00"
+   "lido_em": "2026-12-17T21:48:26-03:00"
   },
   "ARSAE": {
    "ok": true,
-   "lido_em": "2026-12-17T20:54:42-03:00"
+   "lido_em": "2026-12-17T21:54:50-03:00"
   },
   "Pauta ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-17T20:54:42-03:00"
+   "lido_em": "2026-12-17T21:54:50-03:00"
   },
   "SEI": {
    "ok": false,
@@ -33,11 +33,11 @@
   },
   "Projetos MME": {
    "ok": true,
-   "lido_em": "2026-12-17T20:54:42-03:00"
+   "lido_em": "2026-12-17T21:54:50-03:00"
   },
   "TCU": {
    "ok": true,
-   "lido_em": "2026-12-17T13:45:55-03:00"
+   "lido_em": "2026-12-17T21:49:15-03:00"
   }
  },
  "consultas": [
@@ -3506,7 +3506,7 @@
     "tipo": "Relatório de acompanhamento",
     "natureza": "CONTROLE EXTERNO"
    },
-   "pauta_lida_em": "2026-12-17T13:45:55-03:00"
+   "pauta_lida_em": "2026-12-17T21:49:15-03:00"
   },
   {
    "id": "programa-universalizasp",
