@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-18T13:10:22.298879-03:00",
+  "last_run": "2026-12-18T18:04:07.766362-03:00",
   "news_count": 30,
   "pautas_count": 0,
   "partic_by_type": {
@@ -7,8 +7,8 @@
     "partic_ap": 0,
     "partic_ts": 0
   },
-  "pending": 1,
-  "done": 1,
+  "pending": 0,
+  "done": 0,
   "failed": 0,
   "pruned": 0
 }
