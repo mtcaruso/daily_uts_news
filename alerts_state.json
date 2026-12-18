@@ -4297,6 +4297,10 @@
       "desde": "2026-11-13T14:39:19+00:00",
       "erro": "acórdãos do TCU: Expecting value: line 1 column 1 (char 0)",
       "avisado": "2026-12-18"
+    },
+    "ANEEL · notícias": {
+      "desde": "2026-12-18T21:25:34+00:00",
+      "erro": "lista de notícias vazia (gov.br fora ou layout mudou?)"
     }
   },
   "aneel_objetos": {
@@ -4707,7 +4711,7 @@
         "universalizasp governo de sp abre consulta publica para programa que m",
         "universalizasp sao caetano do sul pode receber r 119 1 milhoes em inve"
       ],
-      "lido_em": "2026-12-18T20:26:29+00:00",
+      "lido_em": "2026-12-18T21:28:32+00:00",
       "apelido": "UniversalizaSP: novos blocos de saneamento em SP"
     }
   },
