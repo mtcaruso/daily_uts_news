@@ -1,32 +1,30 @@
 {
- "gerado_em": "2026-12-18T23:53:52-03:00",
+ "gerado_em": "2026-12-19T00:09:02-03:00",
  "fontes": {
   "ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-18T23:53:52-03:00",
+   "lido_em": "2026-12-19T00:09:02-03:00",
    "listagem_pc": "2026-12-18T18:04:07.763688-03:00"
   },
   "MME": {
    "ok": true,
-   "lido_em": "2026-12-18T23:53:52-03:00"
+   "lido_em": "2026-12-19T00:09:02-03:00"
   },
   "ARSESP": {
    "ok": true,
-   "lido_em": "2026-12-18T23:53:52-03:00"
+   "lido_em": "2026-12-19T00:09:02-03:00"
   },
   "ANP": {
-   "ok": false,
-   "lido_em": "2026-12-18T18:20:21-03:00",
-   "erro": "consultas da ANP sem leitura recente",
-   "desde": null
+   "ok": true,
+   "lido_em": "2026-12-19T00:02:58-03:00"
   },
   "ARSAE": {
    "ok": true,
-   "lido_em": "2026-12-18T23:53:52-03:00"
+   "lido_em": "2026-12-19T00:09:02-03:00"
   },
   "Pauta ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-18T23:53:52-03:00"
+   "lido_em": "2026-12-19T00:09:02-03:00"
   },
   "SEI": {
    "ok": false,
@@ -35,7 +33,7 @@
   },
   "Projetos MME": {
    "ok": true,
-   "lido_em": "2026-12-18T23:53:52-03:00"
+   "lido_em": "2026-12-19T00:09:02-03:00"
   },
   "TCU": {
    "ok": true,
@@ -507,7 +505,7 @@
    "tema": "Proposta de Metodologias e procedimentos de Cálculo e Revisão da Garantia Física de Energia de Usinas Eólicas e Usinas Solares Fotovoltaicas",
    "inicio": "2026-11-04",
    "fim": "2026-12-18",
-   "situacao": "aberta",
+   "situacao": "encerrada",
    "setor": "energia",
    "area": "SNTEP/DPOG",
    "link": "https://consultas-publicas.mme.gov.br/",
