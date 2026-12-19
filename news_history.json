@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T15:32:31.503680-03:00",
+  "last_updated": "2026-12-19T16:00:23.273322-03:00",
   "items": {
     "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbUhJZWFiYjZfSFMtWnZwTFhwRTdqT1NGLWg1aGxKSVpzcW1Sd3JEOFBlQlRLVjQ4YkxuekxmSFE3SU9iMkR1TmU2MnJTRmlFSXYyZ2otTmhkVkcyeTlVNUhfOEpCWmVLVXNkbjJfQlA4QmhfLURTUXI1QmJzZUZnOER3TzdyWGhHcmRIZmpnSXF6RkVtVUpIa2ZiYnRsRnM1eFBzMWw1UGJ6Smh2akt6Y3hLRzhxWTdINmJ4cUd2bUJGRGY0Nml6OENRbmQ4MDE5?oc=5": {
       "title": "Opinião | Conheça o leilão brasileiro que tem de Fusca 0 km a Ferrari de R$ 3,5 mi - Estadão",
@@ -6537,7 +6537,15 @@
       "source": "",
       "added_at": "2026-12-19T12:30:54.305397-03:00",
       "error": "no_article",
-      "attempts": 7
+      "attempts": 8
+    },
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMmRnYW1rajNob0dQNjlzclc2cllNSlRuNzBBQldSOHZhZHdqMzZqS2lkWUdmYU8wNVFXZ3dZdmRtdWs0LXRHZWJ3OXYyTE1tX2ZOSGo0LW9ERE9UZDRNYjI2NTJ2ZktqZHFQeUdyVjhUUmlQVEhvOXhjMkZwYVE4emt6c2ZQLTNtckltandwSFh1cHdoazRIN21kLTdRNDJEdHk5b1Z6cVU5WlZVTTQ1d3FMaw?oc=5": {
+      "title": "Leitora volta a cobrar a Sabesp por vazamento de água - Estadão",
+      "summary": null,
+      "source": "",
+      "added_at": "2026-12-19T16:00:18.812126-03:00",
+      "error": "no_article",
+      "attempts": 1
     }
   }
 }
