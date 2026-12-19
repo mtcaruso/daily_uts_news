@@ -4302,9 +4302,13 @@
       "desde": "2026-12-18T21:25:34+00:00",
       "erro": "lista de notícias vazia (gov.br fora ou layout mudou?)"
     },
-    "ANEEL · pauta (processos SEI)": {
-      "desde": "2026-12-19T00:19:18+00:00",
-      "erro": "pauta nos dados abertos da ANEEL: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Read timed out."
+    "ANP · consultas (biometano)": {
+      "desde": "2026-12-19T00:32:45+00:00",
+      "erro": "ANP ['consulta-audiencia-publica', '2025']: ConnectionError"
+    },
+    "ARSESP": {
+      "desde": "2026-12-19T00:33:19+00:00",
+      "erro": "API do SharePoint: HTTPSConnectionPool(host='www.arsesp.sp.gov.br', port=443): Read timed out. (read timeout=30)"
     }
   },
   "aneel_objetos": {
@@ -5366,6 +5370,6 @@
       }
     },
     "lido_em": "2026-12-18T18:20:21-03:00",
-    "tentativa_em": "2026-12-18T21:13:46-03:00"
+    "tentativa_em": "2026-12-18T21:30:05-03:00"
   }
 }
