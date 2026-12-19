@@ -1,14 +1,6 @@
 {
-  "last_updated": "2026-12-18T22:30:24.549522-03:00",
+  "last_updated": "2026-12-18T23:00:45.915848-03:00",
   "items": {
-    "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZ3RkdWd2R2o2Rjl2S2hYRDdCZ1ZseFhPc0ZrWHlNanh6Vk9UM0ZiV093QnhkbnVtNVQwQWplWmdBZ1l3YlM2SUpBQnNrNUEzT04zOUxpSk5lTFJVZGhlbm9CdnRzNzVvaEthdmJ6YUV5V2lNSUt3eUhiRjFZbmhBbjNIbEVSYjhRbHpzbzJyVWxtMDA?oc=5": {
-      "title": "Boletim Mensal de Carga – Setembro/2026 - CanalEnergia",
-      "summary": null,
-      "source": "",
-      "added_at": "2026-12-04T23:00:18.537599-03:00",
-      "error": "no_article",
-      "attempts": 8
-    },
     "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZk93Y2sxSC1GSHdCc0h3TWNqOUhQUVBiSkd4QWRwUVRQenFuTkhBVjBiVERSUDZ0cElTN280ZlFiOG9kLWgyTjBCZmFOUDBsZnJGSE5ZNW43LTBMNnZJVTl2dmdQS01GR1lSLThpS2xsdEZGa1NJN0MtTDk5Zkc4N0U5b3E4VDRUaWlvX0Vmbnk3cHlMZzJnUkIwMncwaVpPWkI0NHZtR3JESlNNemFVak1RS0Izdl9mQm5lZjRzV3pRVjQ1X3h4emVIZlVuQ0w0VklkQ2lIUEYtcU4xNE1UVG5NanFkNnZfNHViQjg0ZWNLU3ktLXc?oc=5": {
       "title": "Carro híbrido flex: por que o Brasil pode virar referência mundial superando os carros elétricos - Estadão",
       "summary": null,
@@ -6505,7 +6497,7 @@
       "source": "",
       "added_at": "2026-12-18T19:27:45.246609-03:00",
       "error": "no_article",
-      "attempts": 7
+      "attempts": 8
     },
     "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUlJ2cjQ1WTJ5NENtdkNQWmVYdGpEaVVLTGNCUDNQbm1qbVR4QnRtM29sc09nb3JmY1c5c3A4NG5rN2Z0MG9MZ25jc0JOSkpKMjRpaERGN0JwVzctbFhjdUZ0LVhzcDgycDBRNjdHbkY2bDVNaTJwcDBDX3J4OUFfVDItdUZxNllKU2NqRnNhclpjTEZGWVhyUUtuWkgzSC1CemxrcDJxbFd5ekhxT1ZwazZsaktOQ1XSAbwBQVVfeXFMT244c3RjZnNSR2ZDQk43X0lmYWdDWXN5dDhERTVLNVphWjJna3E1bDhLVXdFODl5VjdOQlBaQnRIcUludkY3YkNqSGlwVkNzdlA1RWRKNjRXd2NURUpUZmh5N3cybGxKYTdTMnVBSkxGdjItZkVBZm15VWdXM1g5ak56VGQ0N0x0akw0aV9hWU5fVDhiV2ZsbU81ZjdqUzFobDY1RFRsTWQ4VmpKS2tzajJBRVBneE8xTjNMcFc?oc=5": {
       "title": "CCBB BH renova concessão por 20 anos e terá novos andares abertos - Estado de Minas",
@@ -6549,7 +6541,13 @@
       "source": "",
       "added_at": "2026-12-18T22:30:20.039786-03:00",
       "error": "no_article",
-      "attempts": 1
+      "attempts": 2
+    },
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUmhiMGxORkJJLUs3N1p6bnptOUppVmRSRFkwMkRkbU5PMW1iSWh2aE1zbGYtblp2MEtJMFd0RmxFVDYxQllFaDU2RXU5ajl3RXhqVmRxMm5KUDhIajVHZUQ3eU5Qa296Y1pkWG1UTXo1Y2Y1TFJyUkplNE5YMG1LaGpNaDc0aWpZdkh4SGVEWUlyLWxxUUlQNEZWcE1ZSGRVbXRlNzRTeE0?oc=5": {
+      "title": "ViaRio amplia concessão da Transolímpica após acordo com prefeitura do Rio - Agência iNFRA",
+      "summary": "A **ViaRio**, controlada pela **Motiva**, assinou um termo aditivo com a **Prefeitura do Rio de Janeiro** para estender a concessão da Ligação Transolímpica por 15 anos. O acordo visa resolver controvérsias e prevê um reequilíbrio econômico-financeiro de **R$ 205,8 milhões**, além de definir um novo pedágio de **R$ 9,95** para carros a partir de 2026 e implementar o Desconto de Usuário Frequente (DUF) com efeito retroativo a maio de 2026.",
+      "source": "",
+      "added_at": "2026-12-18T23:00:45.905818-03:00"
     }
   }
 }
