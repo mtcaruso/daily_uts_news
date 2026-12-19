@@ -1,12 +1,6 @@
 {
-  "last_updated": "2026-12-18T22:00:04.418880-03:00",
+  "last_updated": "2026-12-18T22:30:24.549522-03:00",
   "items": {
-    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVS1wc2NUWmMyaE02YUtwRWRGLVRBTW5ER2VKOV9fWnZ0WGFwdmhNWnZTTV80WVJZdWFBLWhfT0xqdVZ0RzZaeUI5UG11bGlJZHJ4MVdzY09rZlVnbk50SlZDaERybWVnOEp4blpEa3BFN3lvdy02UXUyQVgxYkF5Z2o2MG9OV1VGUExvc0lUOURoam50cHh0VnNRRVQ4SVUtb3Zva3VCM1pmeTB0eENaNGhRNUllcGd2UEI0ZGZGRmt5MWRfWnYwLW5xREoya2Nm0gHWAUFVX3lxTE1lMVNfTGc4TWVMUkoxRkdjQTFJM0RpdE5EU3VVN2lwMTg0VmZ6LUZhM1l2OXowbG5QR2dVMGdRMDI4NGpuVHFYMjN5ZzQ2elhuMTl0eWtDcmhFSXB5UF9XQjJBN1MtOVdnOXgzRFo4emxTMllrUnoxamhHbFZUMndqSTdieDFQOU9nQ3BBdTltb2UtZk9TV0RjTUVnWXRSRU5rQUY0M1czZ1RSTXZxRGFPOWtmLXliYWFUWUlFS2dKUTRKMmdsa2ZVZjVPblZUNnY4aUJYRmc?oc=5": {
-      "title": "Brasil estreia no mercado de baterias com R$ 20,4 bi em investimentos e promessa de baratear energia - Estadão",
-      "summary": "O Brasil entrou no mercado de baterias com dois leilões de energia elétrica, contratando 93 projetos de quase 4 GW e com investimentos de **R$ 20,4 bilhões**. Os leilões, realizados em dezembro, visam reduzir custos e desperdícios no setor elétrico, com potencial de economia anual de **R$ 4,6 bilhões**. Empresas como **CPFL Energia**, **EDF** e **Neoenergia** foram vencedoras.",
-      "source": "",
-      "added_at": "2026-12-04T22:03:05.638684-03:00"
-    },
     "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZ3RkdWd2R2o2Rjl2S2hYRDdCZ1ZseFhPc0ZrWHlNanh6Vk9UM0ZiV093QnhkbnVtNVQwQWplWmdBZ1l3YlM2SUpBQnNrNUEzT04zOUxpSk5lTFJVZGhlbm9CdnRzNzVvaEthdmJ6YUV5V2lNSUt3eUhiRjFZbmhBbjNIbEVSYjhRbHpzbzJyVWxtMDA?oc=5": {
       "title": "Boletim Mensal de Carga – Setembro/2026 - CanalEnergia",
       "summary": null,
@@ -6511,7 +6505,7 @@
       "source": "",
       "added_at": "2026-12-18T19:27:45.246609-03:00",
       "error": "no_article",
-      "attempts": 6
+      "attempts": 7
     },
     "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUlJ2cjQ1WTJ5NENtdkNQWmVYdGpEaVVLTGNCUDNQbm1qbVR4QnRtM29sc09nb3JmY1c5c3A4NG5rN2Z0MG9MZ25jc0JOSkpKMjRpaERGN0JwVzctbFhjdUZ0LVhzcDgycDBRNjdHbkY2bDVNaTJwcDBDX3J4OUFfVDItdUZxNllKU2NqRnNhclpjTEZGWVhyUUtuWkgzSC1CemxrcDJxbFd5ekhxT1ZwazZsaktOQ1XSAbwBQVVfeXFMT244c3RjZnNSR2ZDQk43X0lmYWdDWXN5dDhERTVLNVphWjJna3E1bDhLVXdFODl5VjdOQlBaQnRIcUludkY3YkNqSGlwVkNzdlA1RWRKNjRXd2NURUpUZmh5N3cybGxKYTdTMnVBSkxGdjItZkVBZm15VWdXM1g5ak56VGQ0N0x0akw0aV9hWU5fVDhiV2ZsbU81ZjdqUzFobDY1RFRsTWQ4VmpKS2tzajJBRVBneE8xTjNMcFc?oc=5": {
       "title": "CCBB BH renova concessão por 20 anos e terá novos andares abertos - Estado de Minas",
@@ -6548,6 +6542,14 @@
       "summary": "A **IO Interactive** e a **Amazon MGM Studios** confirmaram que uma sequência de 007 First Light está em desenvolvimento, após o jogo vender mais de 5 milhões de cópias. O primeiro trailer do filme live-action de The Legend of Zelda será divulgado na próxima terça-feira (22).",
       "source": "",
       "added_at": "2026-12-18T21:29:45.540931-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTFlpWFZQMEUxMElZS1FQV0ptcUkxMXRoOVZzMXpKUW5uaXlfbEtPRUp0RHVPalFVSXU0Ynl2SG1tZmg0TllkRFFEWWJHY1RialcwdTN4QkdLRUw4Q3djcmZFWGdOcHRkNm9WZHZLcmQyaDJid2dHVGYxRFV5enFGY0RZczBiZFFEWFhIVlBGV09BRGs1M3EyMDZFTjFkb2tzcVVXeHYxNFVzY25CSGVVZzNrYzlpeXlEZVQ2amZPd2hsbm05aHZURV9aY1lZeUNQY3dXMkhTSkFpVjl4M1hBQnRWZW1jTlNO?oc=5": {
+      "title": "99 faz parceria para financiar carros elétricos a motoristas de aplicativo em SP - Estadão",
+      "summary": null,
+      "source": "",
+      "added_at": "2026-12-18T22:30:20.039786-03:00",
+      "error": "no_article",
+      "attempts": 1
     }
   }
 }
