@@ -4302,9 +4302,9 @@
       "desde": "2026-12-18T21:25:34+00:00",
       "erro": "lista de notícias vazia (gov.br fora ou layout mudou?)"
     },
-    "ANP · consultas (biometano)": {
-      "desde": "2026-12-19T01:03:19+00:00",
-      "erro": "ANP ['consulta-audiencia-publica', '2025']: ConnectionError"
+    "ARSESP": {
+      "desde": "2026-12-19T01:27:23+00:00",
+      "erro": "API do SharePoint: HTTPSConnectionPool(host='www.arsesp.sp.gov.br', port=443): Read timed out. (read timeout=30)"
     }
   },
   "aneel_objetos": {
