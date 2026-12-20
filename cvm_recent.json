@@ -1,6 +1,42 @@
 {
-  "last_updated": "2026-12-20T15:13:58.475776-03:00",
+  "last_updated": "2026-12-20T17:50:55.472847-03:00",
   "items": [
+    {
+      "cnpj_short": "00243-7",
+      "empresa_nome": "AXIA ENERGIA S.A.",
+      "categoria": "Documentos de Oferta de Distribuição Pública",
+      "tipo": "Anúncio de Início de Distribuição Pública",
+      "especie": "Anúncio de Início da 16ª Emissão da AXIA Energia S.A. -",
+      "data_referencia": "20261218 18/12/2026",
+      "data_entrega": "20261218 18/12/2026 19:39",
+      "status": "Ativo",
+      "versao": "1",
+      "modalidade": "AP",
+      "assunto": "Anúncio de Início da 16ª Emissão da AXIA Energia S.A.",
+      "protocolo": "1602793",
+      "link_pdf": "https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1602793",
+      "empresa_label": "Eletrobras",
+      "codigo_cvm": "2437",
+      "first_seen": "2026-12-20T20:50:37.573826"
+    },
+    {
+      "cnpj_short": "00243-7",
+      "empresa_nome": "AXIA ENERGIA S.A.",
+      "categoria": "Escrituras e aditamentos de debêntures",
+      "tipo": "-",
+      "especie": "Emissão de Valores Mobiliários -",
+      "data_referencia": "20261218 18/12/2026",
+      "data_entrega": "20261218 18/12/2026 19:39",
+      "status": "Ativo",
+      "versao": "1",
+      "modalidade": "AP",
+      "assunto": "Emissão de Valores Mobiliários",
+      "protocolo": "1602794",
+      "link_pdf": "https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1602794",
+      "empresa_label": "Eletrobras",
+      "codigo_cvm": "2437",
+      "first_seen": "2026-12-20T20:50:37.573839"
+    },
     {
       "cnpj_short": "02474-0",
       "empresa_nome": "COPEL GERACAO E TRANSMISSAO S.A.",
