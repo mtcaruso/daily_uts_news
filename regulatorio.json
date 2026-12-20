@@ -1,30 +1,30 @@
 {
- "gerado_em": "2026-12-19T23:37:53-03:00",
+ "gerado_em": "2026-12-20T00:07:31-03:00",
  "fontes": {
   "ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-19T23:37:53-03:00",
+   "lido_em": "2026-12-20T00:07:31-03:00",
    "listagem_pc": "2026-12-18T18:04:07.763688-03:00"
   },
   "MME": {
    "ok": true,
-   "lido_em": "2026-12-19T23:37:53-03:00"
+   "lido_em": "2026-12-20T00:07:31-03:00"
   },
   "ARSESP": {
    "ok": true,
-   "lido_em": "2026-12-19T23:37:53-03:00"
+   "lido_em": "2026-12-20T00:07:31-03:00"
   },
   "ANP": {
    "ok": true,
-   "lido_em": "2026-12-19T23:36:44-03:00"
+   "lido_em": "2026-12-20T00:06:40-03:00"
   },
   "ARSAE": {
    "ok": true,
-   "lido_em": "2026-12-19T23:37:53-03:00"
+   "lido_em": "2026-12-20T00:07:31-03:00"
   },
   "Pauta ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-19T23:37:53-03:00"
+   "lido_em": "2026-12-20T00:07:31-03:00"
   },
   "SEI": {
    "ok": false,
@@ -33,7 +33,7 @@
   },
   "Projetos MME": {
    "ok": true,
-   "lido_em": "2026-12-19T23:37:53-03:00"
+   "lido_em": "2026-12-20T00:07:31-03:00"
   },
   "TCU": {
    "ok": true,
@@ -41,150 +41,6 @@
   }
  },
  "consultas": [
-  {
-   "id": "arsesp-ap-07-2026",
-   "orgao": "ARSESP",
-   "tipo": "Audiência Pública",
-   "sigla": "AP",
-   "numero": "07/2026",
-   "tema": "Proposta de metodologia de cálculo do compartilhamento de ganhos de eficiência (Fator X) para as empresas reguladas de Saneamento Básico (Ação Regulatória FSR-03).",
-   "inicio": null,
-   "fim": "2026-11-19",
-   "situacao": "encerrada",
-   "setor": "saneamento",
-   "audiencia": "19/11 10h00",
-   "publicado": "2026-10-23",
-   "link": "https://www.arsesp.sp.gov.br/SitePages/DetalhesACPublicas.aspx?idItemA=67",
-   "docs": [
-    {
-     "k": "arsesp1182",
-     "t": "Aviso de AP 07/2026",
-     "data": "2026-10-23"
-    },
-    {
-     "k": "arsesp1183",
-     "t": "Regulamento AP 07/2026",
-     "data": "2026-10-23"
-    },
-    {
-     "k": "arsesp1185",
-     "t": "Aviso de Alteração de data da Audiência Pública 07/2026",
-     "data": "2026-11-06"
-    },
-    {
-     "k": "arsesp1187",
-     "t": "Regulamento Atualizado da Audiência Pública 07/2026",
-     "data": "2026-11-06"
-    },
-    {
-     "k": "arsesp1193",
-     "t": "Link para a Audiência Pública Nº 07/2026",
-     "data": "2026-11-19"
-    },
-    {
-     "k": "arsesp1194",
-     "t": "Apresentação Arsesp",
-     "data": "2026-11-24"
-    }
-   ]
-  },
-  {
-   "id": "arsesp-cp-14-2026",
-   "orgao": "ARSESP",
-   "tipo": "Consulta Pública",
-   "sigla": "CP",
-   "numero": "14/2026",
-   "tema": "Regulamenta, no âmbito dos serviços públicos de abastecimento de água regulados pela ARSESP, a Norma de Referência ANA nº 15/2025, aprovada pela Resolução ANA nº 275, de 18 de dezembro de 2025.",
-   "inicio": "2026-10-13",
-   "fim": "2026-11-19",
-   "situacao": "encerrada",
-   "setor": "saneamento",
-   "audiencia": null,
-   "publicado": "2026-10-13",
-   "link": "https://www.arsesp.sp.gov.br/SitePages/DetalhesACPublicas.aspx?idItemC=194",
-   "docs": [
-    {
-     "k": "arsesp8352",
-     "t": "Aviso de CP 14/2026",
-     "data": "2026-10-13"
-    },
-    {
-     "k": "arsesp8353",
-     "t": "Regulamento CP 14/2026",
-     "data": "2026-10-13"
-    },
-    {
-     "k": "arsesp8354",
-     "t": "Formulário para envio de contribuições à CP 14/2026",
-     "data": "2026-10-13"
-    },
-    {
-     "k": "arsesp8355",
-     "t": "Nota Técnica",
-     "data": "2026-10-13"
-    },
-    {
-     "k": "arsesp8356",
-     "t": "Minuta de Deliberação",
-     "data": "2026-10-13"
-    },
-    {
-     "k": "arsesp8357",
-     "t": "Formulário BHP",
-     "data": "2026-10-13"
-    },
-    {
-     "k": "arsesp8358",
-     "t": "Formulário DPA",
-     "data": "2026-10-13"
-    },
-    {
-     "k": "arsesp8359",
-     "t": "Formulário PGRCPA",
-     "data": "2026-10-13"
-    },
-    {
-     "k": "arsesp8360",
-     "t": "Relatório e Voto",
-     "data": "2026-10-13"
-    },
-    {
-     "k": "arsesp8403",
-     "t": "Contribuição Nortech",
-     "data": "2026-11-13"
-    },
-    {
-     "k": "arsesp8404",
-     "t": "Contribuição FIESP",
-     "data": "2026-11-13"
-    },
-    {
-     "k": "arsesp8405",
-     "t": "Contribuição Tauil e Chequer Sociedade de Advogado",
-     "data": "2026-11-13"
-    },
-    {
-     "k": "arsesp8406",
-     "t": "Contribuição Sabesp - Anexo I",
-     "data": "2026-11-13"
-    },
-    {
-     "k": "arsesp8407",
-     "t": "Contribuição Sabesp - Anexo II",
-     "data": "2026-11-13"
-    },
-    {
-     "k": "arsesp8408",
-     "t": "Contribuição Sabesp - Anexo III",
-     "data": "2026-11-13"
-    },
-    {
-     "k": "arsesp8409",
-     "t": "Aviso de Reabertura e Ampliação do Período de Contribuição da Consulta Pública Nº 14/2026",
-     "data": "2026-11-16"
-    }
-   ]
-  },
   {
    "id": "aneel-ts-041-2026",
    "orgao": "ANEEL",
