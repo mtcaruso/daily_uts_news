@@ -1,28 +1,6 @@
 {
-  "last_updated": "2026-12-19T23:33:20.239934-03:00",
+  "last_updated": "2026-12-20T07:01:06.728551-03:00",
   "items": {
-    "https://news.google.com/rss/articles/CBMihwFBVV95cUxQenpjX09la0cwVm1FVUJjSE41UTV3WXd5ZWRjRjBIazBlTnRBdW1ONVhHVy12eFJTWkdIZEZfTjJCTURVMmlYNjRFYXhRR01EbkdtWm9aaENiaDM0WGtQRWJPQjVzd19wSlY2dXVjUHNoTm4zRVEwbngwRmpVVnNSV2dOb3FMLXc?oc=5": {
-      "title": "LEILÃO 09/12 ÀS 20:18HS - Classificados Folha",
-      "summary": null,
-      "source": "",
-      "added_at": "2026-12-06T07:00:44.666582-03:00",
-      "error": "no_article",
-      "attempts": 8
-    },
-    "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBuWnpmNnBCbjUtUGVuYkRUNkZUYTNZdEtWNTl0NEY3LXVzb0ZBNm4wbWhwU3RMVHJ3NVhNVnFLdW10RUM1cERHQVBYQmlMdDg?oc=5": {
-      "title": "- MegaWhat",
-      "summary": null,
-      "source": "",
-      "added_at": "2026-12-06T07:00:52.957112-03:00",
-      "error": "no_article",
-      "attempts": 8
-    },
-    "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQkNtVE5vMTltLWhSNVUtVHlhbTNFMG9fcGFwY0kzYTl5NG1BQWRDMGxEaEVPeFpZc1ktNnRvQU5UdzdlZ2lWcnBJLXYxYTFZTGh5ODRhOWtjY2FrRmhyRmU0TkoxTTM0cnJ5cWdPQUtCOHVycG9OUmJ5YWNzZWh4NjhrNXpySWcwXzVVV9IBkgFBVV95cUxNa08tYkJ4MUEwS043S0twVGFCck5Ib3hPZXNNZTVKLWZweDV0d1AzQTFBY0docUYzMVZ2R0xVZ0t1dVpxdTZZUDgza3NBbDgxZERQSjcxbkR1LTJBZEoxRTFfcHBDcGRjX2JuaEtaQm1CdGRmeE5YVHV1Q2pHbk01a0tWanlobmtRM0E2cWVqNzRpZw?oc=5": {
-      "title": "Ajuste fiscal, reformas, transição energética: o que Trabuco defendeu em 6 anos de coluna no Estadão - Estadão",
-      "summary": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, teve suas 168 colunas publicadas no Estadão entre 2020 e 2026 analisadas. O levantamento foca em suas visões sobre ajuste fiscal, reformas e transição energética durante dois governos.",
-      "source": "",
-      "added_at": "2026-12-06T07:00:53.979904-03:00"
-    },
     "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNRjNPc3htRWFmdlBBSFdvTmtLajI1SWxNTnNaSE82dm51MUo4MmNMbFV6OHVUWkxfRTB1TXg5S1gwNnlmVUtwQnpmZFVOSE9XZExBZEF4MWgwV080UGkxX01SWFpGZkY2bjZpODNwVE1XX1RhaGFFc2xCSUM5Y2tUWW1tcnRJYk5DbzNuUkJLamtxeDVBSnRveVhDUEc4eldQWXJieUJvY3FYQXNFa0ptd2ZYeGJ5UnZPZkVCa3Z6UXBqb1NZeHhmc21EOG81cjQ0VDBCc0pOSHVQU0xLSHV6TnZuWl9CMF9sZkNPM3l0SkQ?oc=5": {
       "title": "Empresa de energia faz 3 JCP no mesmo dia e Rede D’Or paga quase R$ 1 por ação; confira o calendário - Estadão",
       "summary": null,
@@ -6528,6 +6506,14 @@
       "added_at": "2026-12-19T20:02:11.141892-03:00",
       "error": "no_article",
       "attempts": 6
+    },
+    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOd08tLXVCckFuUlota282elRpY2FrRy10anBzVW5lTTFZZjdSMzRDc1FrblVKU1FBeGZ0blpKZTdIbENtd21ZMVJlTWw3T3VKbTRZZFJsNjlHcDJPUmphcUZidER4VGExOWJRS0VyUFByVkxhYWR2Zi00dXFqZHh0anVnUjVpenNlMFNDNzl6WXZ5LUdud2ZyZ0ZNYjlUOFVnWGYzTVl6TFdUWDNxYWprV1BXNndBVUc1QWkzXzM4aDhJNjV1WE50YjBkbTloeUhEU1dsYmt3?oc=5": {
+      "title": "Fifa oficializa a venda da transmissão das Copas de 2030 e 2034 para a Netflix nos EUA - Estadão",
+      "summary": null,
+      "source": "",
+      "added_at": "2026-12-20T07:01:06.428037-03:00",
+      "error": "no_article",
+      "attempts": 1
     }
   }
 }
