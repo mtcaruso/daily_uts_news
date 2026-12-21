@@ -1,32 +1,6 @@
 {
-  "last_updated": "2026-12-21T10:03:43.983431-03:00",
+  "last_updated": "2026-12-21T10:34:14.116694-03:00",
   "items": {
-    "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNYlNJRFhOdGppcHR0cGZiaVVsS3AtNWZzZkFncndjclVjbmJYOEpRTi1EN2wwMjBwR2dZcmlWV0lxcmdPOGRQRV9jOC1NM2toZDJkLU9ZSGpDU0FSNVhMWnByVVFyQlFjQjNWMWUyVFRjT01rZ1hRc1Z4UDVWNXRNdkltQnpubHFxUUNhakpjQUVDR0VVcmh5X3lNYlMwSmw4ZUk2eDZxQ3YyOHFxWmFQWVBhRi1VelVNSF9PNFdZcE4teW9HU1FEM21VWWNJOUtZSmRZeUwzV1FScEFyd1ZzM1M1UFlmVk92c0laTHZmX0lFZ0Vj?oc=5": {
-      "title": "Cúpula do Mercosul expõe estratégias opostas de Lula e Milei contra pressão tarifária de Trump - Estadão",
-      "summary": null,
-      "source": "",
-      "added_at": "2026-12-07T10:03:52.812542-03:00",
-      "error": "no_article",
-      "attempts": 8
-    },
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxOT254aXc1ZGVCWDdyUFZWbGNoUl9PMWY5WTJjSjRtN3phSHBVUXI1MEdFRlNXNU51d0FHOTVnZlhfdUpDSFUtR1ZqU1JyYmRvNVVEWjV5X0VFYjZES0N0VnN6dHJkN1ZPandISlBObURGY2duWnYwa3pnMzQxUjhKUVdIUXBVdWpBWmlVTHlCbU1XenVuQWxxb0U3X182ZXZSSklWNw?oc=5": {
-      "title": "Rota Agro Central: interessados no leilão acompanham movimento no Senado - Agência iNFRA",
-      "summary": "Empresas interessadas na concessão da Rota Agro Central, com investimentos previstos de **R$ 6,13 bilhões**, acompanham debate no Senado sobre o leilão agendado para **17 de dezembro**. O trecho de 887,6 km entre MT e RO tem contrato de 30 anos e estimativa de receita de **R$ 23,4 bilhões**. O Ministro dos Transportes, George Santoro, e senadores debatem tarifas e duplicações.",
-      "source": "",
-      "added_at": "2026-12-07T10:04:07.994290-03:00"
-    },
-    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUzF4M0VyMXVkYkptUXRwd3hfZWNaMzNBa2hod2Z6UnNjUHE4czE2cHVqdEhyakVSeW1OSTJjWjhLZlRTVHp4MG9KeFBOcXdEZjdFbXhPR2lDbEVZZmVVMnhQMWYtZnpEdjFOajZzRENvQzhwOE5QTEhhMWw0bzBZcEI1ODJVUWFvbHczOGs3NDVBalJQRjcweHVoNlZ0Q1laQk5ocDBtQnoyQmtaNVR2MmFPdG93b2UtbVk3eUpqYUo1dw?oc=5": {
-      "title": "Curtailment e geração renovável: quem assume os riscos dos cortes de geração? - CanalEnergia",
-      "summary": "O artigo discute quem assume os riscos de prejuízos com cortes de geração (curtailment) no setor elétrico, especialmente para usinas renováveis, apesar das novas regras que buscam trazer previsibilidade. A questão central é a alocação dos prejuízos pelas restrições impostas.",
-      "source": "",
-      "added_at": "2026-12-07T10:04:07.994333-03:00"
-    },
-    "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQmhlRjgzNkRIaFZrcHFVQ1VTMnpYTE1ZQjFubHFjYjcwamJuMWZ1endiYmx1Vm9uc1k0d2FPcEhKdnE1QTU1TEQtMU0ta19vaW9uM1oxc0Y3RkdxaDZEcFZEMWI5NnhuSTdGVlNoRkJMSlhXQ042bndWbUhGUUxGckhwUTU3MDZkb2h4d283SkZqM3NwX2V0bTlkNmtKcEJQNVlUbzI4RmtDTlZWRWtGak1GZm0wZw?oc=5": {
-      "title": "Nova linha de transmissão no Ceará ajuda a aliviar gargalos das renováveis - MegaWhat",
-      "summary": "Uma nova linha de transmissão de 230 kV no Ceará, Crato II–Abaiara, foi ativada em **3 de dezembro**, visando aliviar gargalos para o escoamento de energia renovável no Nordeste. O empreendimento, parte do lote 5 do leilão de transmissão de **março de 2024** arrematado pela **Eletronorte** com RAP de **R$ 302 milhões**, integra obras em seis estados.",
-      "source": "",
-      "added_at": "2026-12-07T10:04:07.994345-03:00"
-    },
     "https://news.google.com/rss/articles/CBMiowFBVV95cUxOY29oYXg1VHZsMWVHWWpfNkxNd0pscE5ZZ1kwQThWVFVxWkdzb0JibW5PQmJOWm5HLWsxQ3g3di1vTUVmWjY0RXlOcF80U3BlMzJrR2hiWG4wNGZKcWRHS0xaSjVtUlZ1bDVHS3UwYXRHTl9ycnNyZ0FaMjZ5NkNaVHpYUkxUa3gtMFRNSlV2YjJ5UkZNTlZsQ3lwWkVvdmg3X093?oc=5": {
       "title": "Alupar antecipa obras e amplia RAP em R$ 44,2 milhões - CanalEnergia",
       "summary": null,
@@ -6337,7 +6311,7 @@
       "source": "",
       "added_at": "2026-12-21T07:01:09.712223-03:00",
       "error": "no_article",
-      "attempts": 7
+      "attempts": 8
     },
     "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNempBQ1FjRzJWSmdlOWtxdWlFeC1SM0lodmNxSDRBemJrcVJxcmw0UnEyaXk2aVpxeEVjVS10a2o2YnNIVUs4MXU0NjFlYzVEMGRiOVBpa0VMaGJkREtHWURQdEJCaGFVaUFpY3dNS2NNbDd2Q1NVajRLWUxVMWFKZGZBbnVsdUdPcFYtcVhjUkpnX0xsdG5Qa3lxekdQNzU3UHVzcl9ORVVDdHJZRU9vbUZ3WGpLek93Z1JpUXhjeXlESHVjMHVic1ZNa3pkQlNXWjJ2em5LcUZ1WGRJejVhNFpDVEZoWTBhY1JXUlJR0gHzAUFVX3lxTE9CeGR1NnhzTEh0Ui0zMWVwQU1yVFBtSElDRDU4d1JNM3l4dVVST2N5T05udVBLVEZjRGRUd3h1MTdUZ3Q0N0dDSE1PZEo0R09zYzlaeDU1OVJPVW5hSnM1ak96X1M4c1Rfd3RzZVdlamg0c0g0ZkRqRkg0ZWx5OUZmN0ZOWXpUR3YyR21RQVpBMUcwU180NFNYWjliamVhbFFmb05CRjVNZmtOYlJuSU5XZUxyQnNLWEdBdzUyUnkyQmJzYmJuWmpfczhVNjBCampYaHdnYkhjQ0RkSnhQQWYwVUJTemtDZHBTU1BIN1EyZHpENA?oc=5": {
       "title": "Descemos a serra com um elétrico e ganhamos 35 km: saiba como foi rodar 600 km com o BYD Sealion 7 - Estadão",
@@ -6375,7 +6349,7 @@
       "source": "",
       "added_at": "2026-12-21T09:32:58.849896-03:00",
       "error": "no_article",
-      "attempts": 2
+      "attempts": 3
     },
     "https://news.google.com/rss/articles/CBMixgFBVV95cUxOelBHVUJyRlRhZ2pVQWtJOFFKSEY3ZWgxRjJwOGFKTHdLTUk4eFQxWEM0S1VVMDlqU2U2YVA2c2dVRFh5NVl5RUUtdms4aWRjX0h1dklMRkxsMFRCMWVaRlZPVUhtVmJVdjFKOUVOQ1hIQkhuVW1neE5UQXIyQ2thcV9BNmV2MUQyOVVVWmZsQ19JaW9HTEprakEybjQ5NUNDdVJvZXh6NkVwSEdXTW5hLUlkZi1BeDhKN3o5djdCT2VrbUtnVnc?oc=5": {
       "title": "Vibra Energia aprova distribuição de dividendos e de juros sobre capital próprio - Estadão",
@@ -6383,7 +6357,7 @@
       "source": "",
       "added_at": "2026-12-21T09:33:03.122614-03:00",
       "error": "no_article",
-      "attempts": 2
+      "attempts": 3
     },
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaUE5X0dlMExHRWhYSEV5Skx0YU9fMUdqQ2twSGJUV0dmYzE4d2QtRVcyVC1ydFB6eERUbTBSWlctdGtIbUVQa2xMVmdjNlkwdnp2Zmk2a2x0ZE9CZjREd3Y5eUNGU2JOTl9zU3lNbmVPckNUWm12WXBhS3FNNk5EWG5nTDZ1elRLd1N4Q1RrZmVBUQ?oc=5": {
       "title": "Axia amplia prevenção contra queimadas - CanalEnergia",
@@ -6391,7 +6365,7 @@
       "source": "",
       "added_at": "2026-12-21T09:33:08.691381-03:00",
       "error": "no_article",
-      "attempts": 2
+      "attempts": 3
     },
     "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMzRITXZVa3pBQzlSYnJfV19aenlwMEVfandsX0JlSnNtbkh6MUdkS0tmYTV4VndvUUNYX0hfdDI2M215dGh5SW96N3gtMDZRRURoNGdiTVgwWmFYMllGeC1ia2ZQS0J4OFQyOFN3YzVlN25CT2ZQV3lkMWNjYWYtbjhiZ1hVOXQwRGNtS2ZFeWFhNTlQaGpneEk0c0pQOUNhRmMxdHFMaXJ4ck1zczZObXpIY3llQ3BocVBxdF9ZY3A?oc=5": {
       "title": "Conta de luz sobe 9,3% em 2026, quase o dobro da inflação, aponta Aneel – Edição do dia - MegaWhat",
@@ -6410,6 +6384,20 @@
       "summary": "O **Cade** aprovou a entrada do grupo espanhol **Vidrala** (via Vidroporto e Indústria Vidreira do Nordeste) na eólica Serra das Vacas IX da **Engeform**. O objetivo é a autoprodução de energia para consumo próprio das empresas eletrointensivas.",
       "source": "",
       "added_at": "2026-12-21T09:33:17.803689-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaGV0blNQdjhTcGFSczhLM0NZRUJyNnpSS2k1TXF2QkJmc1NIYTVDajNtY0tzbzZOSHJuLXNwT2tLaE1KNkY5NENKcE9uOFhGSHJYV25nOFZzYlJVMXhnNTc0MFF0LXBycllvS1VJdFc4Vk1NYVBOdTdFRmRUemtVSnlLaVRFUFlVV1ZGTDJwam5XcjJRSVQ4LUVHUnFRUkE?oc=5": {
+      "title": "EPE prorroga prazo da chamada de UHE reversíveis - CanalEnergia",
+      "summary": null,
+      "source": "",
+      "added_at": "2026-12-21T10:34:07.166493-03:00",
+      "error": "no_article",
+      "attempts": 1
+    },
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeDhFYzF0QmNsRHg4cGZ6NXF2eVFObGthQWx1c3dQMnB5WXNSdl9wMHViM2RDbjlNYzVMSlYwcVNTejdiUXNfaXMxaDNWRGFHYjJmOHlRb3pQVTlfMmlpZjdUWS1laGR6X3BJX0p3MXk5ZTk0Q3RoSVdiWU5MQnhRMXhMSk1FX0JzdEctTHFPcFMydnVOc28zVU5jMGw5SzIyaERoTlJESi1NQ0Uxd1VraU1XRlg?oc=5": {
+      "title": "Transição energética: o desafio agora é fazer a política funcionar - CanalEnergia",
+      "summary": "O **CNPE** busca dar coerência à agenda de transição energética, com o desafio de transformar planejamento em regulação, investimento e projetos. A notícia, publicada em 21 de dezembro de 2026, destaca a necessidade de colocar as políticas em prática.",
+      "source": "",
+      "added_at": "2026-12-21T10:34:14.106034-03:00"
     }
   }
 }
