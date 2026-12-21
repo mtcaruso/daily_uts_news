@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T17:12:23.037808-03:00",
+  "last_updated": "2026-12-21T17:39:32.527862-03:00",
   "items": {
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRExaUS1YRXUtc1Zyby1uOEROUk80YkVDRmlNTDdmVGhmSHlFaUNMb3JqX0FIb0tiMDhFWVRzZmdUZk9HbV9pU3Nyb0xwdnR5eElFVldwaExMOXBuZWxmZUdWVm93d181a3JXSFhkNXFza0twQVphOFBDcHFZNExIa2ZWU2JHc2VBNUdWOEtma1hyUlVGM0xjelh6UlRlbzdm?oc=5": {
       "title": "Preços futuros de energia recuam até 22% na semana - CanalEnergia",
@@ -6241,7 +6241,7 @@
       "source": "",
       "added_at": "2026-12-21T16:11:44.325086-03:00",
       "error": "no_article",
-      "attempts": 3
+      "attempts": 4
     },
     "https://news.google.com/rss/articles/CBMingFBVV95cUxNejh0bnF3MEFHMi1TVzk2MVBURFNuaHU3eThndF81SDlFdXBwdlZjV2pianhMeEVHVlVWQTlxNEhYYW5MV1dPRy05M2hHSHlWeV9PbWJZcWRRZFJfN1JHVGd1ZDdCNkNnOVdXZkZ4MExUNFVXenE2OFMwS29lOXJJVkQ2WVE4SFRzMDJoaC1FU1dxMGs1VmM5c25KVHI4dw?oc=5": {
       "title": "ANTAQ autoriza projeto de geração de energia com resíduos em Suape - Agência iNFRA",
@@ -6278,6 +6278,30 @@
       "summary": "A demanda de energia elétrica no Brasil atingiu recordes em dezembro, impulsionada por altas temperaturas, com o Sistema Interligado Nacional (SIN) registrando um pico de **112.186 MW** em 14 de dezembro. Na ocasião, a geração solar atendeu **45,1%** da demanda, segundo o **ONS**.",
       "source": "",
       "added_at": "2026-12-21T16:42:11.289327-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPMWhzbXRDMUJpSzVvT254ZTlDQXpiR0JpYmtMcC1BWWZKVk9hTy1ndW1tX3ZyWlUzYW9WVkZmeDlHUmdTZU9yMkdSOHVEMmx0LUcwWFkzdmZIOHdNQnVfV0FlNXNqcVZuS1dSRXRTc0Q2Tk51N095cnBBMkJtbW9CVDdsMEhJVTZvQVR0X2EzVnNEa3NNaVg3ZzFsQ0NIRXpUNy1LUVphdDRPX0RvT2xBNzlCUzBGQi1PdjFBMUdwNmxPcm5JYXU2VkYwWXowczRqa25yVkxWVm55Yk1IcFpYQVlfRUFLVWh4Ymc?oc=5": {
+      "title": "Elétricos e híbridos são 30% dos carros novos financiados no Brasil, aponta levantamento - c-level.folha.uol.com.br",
+      "summary": "Financiamentos de carros elétricos e híbridos no Brasil atingiram **30,3%** do total de leves novos em novembro, com **46.283** unidades, um aumento de **107,9%** em relação ao ano anterior, segundo levantamento da **B3**.",
+      "source": "",
+      "added_at": "2026-12-21T17:39:32.518958-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxOc3FyYVV5S2VDOElweGNLbEhGc2V6WVdIcWZEUXdmNkZWdXNteUJ0UUkyRGl3ektUWGlrYVJGaVR0RkxTREJJb1E5T1BSM2Q1MDVUbkh6V0gtNUZxbVQ0cVNPMlZ2dTljUVUxYVNmRTltanpFRXhZZGViajBTdmVGNkl1WEtGSG5EUWR3UUpETXNsT3BFY2VBNWNaSlRnWWdOaWxVT1RB?oc=5": {
+      "title": "Energisa cria vice-presidência de Clientes e Inovação - CanalEnergia",
+      "summary": "A **Energisa** criou uma nova vice-presidência de Clientes e Inovação, liderada por Letícia Dantas, para focar em relacionamento com consumidores e transformação digital.",
+      "source": "",
+      "added_at": "2026-12-21T17:39:32.518995-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMkxRMDdfeWRabV9jNjg4bUV4eGhfRUtMakhEVW1uUUQzQkkwX1NORTVla1QwUDJYaFBRRFVsbnd0TEY2aURMODBiS3NrX2NlakcyekhlUzRNT2VnVXcwd2gzYzl4OUgwY0FxWjJOeEJ2Z0ZIWUo5Z291Tkc5MVdKbTNPOGRmMm96SWUtQlQ5WGZaNVVzM2h2S0tob2NZYTJNRVRxTHcySXpJYXhqVXNxd0pRUExfOVd5Wk1V?oc=5": {
+      "title": "Gás de Vaca Muerta pesa e ANP recua em revisão tarifária de transporte - MegaWhat",
+      "summary": "A **ANP** adiou a revisão tarifária de transporte de gás natural, mantendo valores vigentes até **31 de março de 2027**, para analisar o impacto do gás de Vaca Muerta e outras propostas, com possível aumento de até **39%** na tarifa da **TBG**.",
+      "source": "",
+      "added_at": "2026-12-21T17:39:32.519002-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdkJjV2FFbUdZSEFRZkRnTUc2eWhzM0hULS1ycDQ5dkJwZlpxLUhUZ0lKZXlmUWZkSldTYVdabXhZUE9vUmpsdVNFMlp6WHFTb2ZNb1pndXNPVFNQa2FJbnJFallRekl0elAzYjhDR3J5THNIWTFPWTZ6TVdaMVczcWhBZHFZRlhody1xdUlmMUhYYlYxMG9hUXhaN2V0V2t4enowMUZ6eUxTbVpDQUVoeUh4anpmbzhtR0hqS25rZVRaVmxSeDMzQTJPLWE2Zw?oc=5": {
+      "title": "MME encaminha decreto para viabilizar primeiras ofertas de áreas de eólicas offshore - MegaWhat",
+      "summary": "O **MME** enviou à Casa Civil proposta de decreto para regulamentar eólicas offshore, visando simplificar processos de outorga e dar previsibilidade a investidores, com a **Aneel** recebendo competência para outorgar o uso de bens da União.",
+      "source": "",
+      "added_at": "2026-12-21T17:39:32.519006-03:00"
     }
   }
 }
