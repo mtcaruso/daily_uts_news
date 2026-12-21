@@ -1,22 +1,6 @@
 {
-  "last_updated": "2026-12-21T02:16:27.565341-03:00",
+  "last_updated": "2026-12-21T16:47:48.737810-03:00",
   "items": {
-    "noticia_2026_aneel-publica-edital-para-recrutamento-e-chamamento-de-candidatos-para-contratacao-por-tempo-determinado": {
-      "type": "noticia",
-      "title": "ANEEL publica edital para recrutamento e chamamento de candidatos para contratação por tempo determinado",
-      "date": "24/06/2026",
-      "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-publica-edital-para-recrutamento-e-chamamento-de-candidatos-para-contratacao-por-tempo-determinado",
-      "summary": "A **ANEEL** publicou o Edital nº 1/2026 para contratar **45 profissionais** de nível superior por tempo determinado, com contratos iniciais de 1 ano. As contratações visam atender a necessidades temporárias e excepcionais da Agência.",
-      "added_at": "2026-06-24T13:50:45.733194"
-    },
-    "noticia_2026_aneel-conclui-calculo-das-tarifas-de-transmissao-para-o-ciclo-2026-2027-com-maior-estabilidade-e-sinal-economico-mais-eficiente": {
-      "type": "noticia",
-      "title": "ANEEL conclui cálculo das tarifas de transmissão para o ciclo 2026/2027 com maior estabilidade e sinal econômico mais eficiente",
-      "date": "24/06/2026",
-      "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-conclui-calculo-das-tarifas-de-transmissao-para-o-ciclo-2026-2027-com-maior-estabilidade-e-sinal-economico-mais-eficiente",
-      "summary": "A **ANEEL** concluiu o cálculo das tarifas de transmissão para o ciclo **2026/2027**, com receitas totais de **R$ 54,95 bilhões** para 258 empresas. O novo cálculo, com vigência de 1º de julho de 2026 a 30 de junho de 2027, busca maior estabilidade e um sinal econômico mais eficiente, com impacto médio de **1,1%** para os consumidores.",
-      "added_at": "2026-06-24T13:50:36.610272"
-    },
     "partic_ap_007_2026": {
       "type": "partic_ap",
       "title": "Audiência Pública nº 007/2026",
@@ -2465,6 +2449,20 @@
       "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-lanca-quarta-edicao-do-boletim-infotarifa",
       "summary": "A **ANEEL** lançou a quarta edição do InfoTarifa, com **efeito médio tarifário de 9,3% em 2026**, impactado pelo aumento da **CDE**. A partir de **2028**, consumidores com consumo acima de **500 kWh** serão enquadrados na Tarifa Hora Certa.",
       "added_at": "2026-12-18T13:10:21.796519-03:00"
+    },
+    "partic_mme_cp_10244": {
+      "type": "partic_mme_cp",
+      "title": "Consulta Pública MME nº 10244",
+      "date": null,
+      "link": "https://consultas-publicas.mme.gov.br/home/consulta/10244",
+      "summary": "Regulamenta a avaliação e classificação da eficiência energética de edificações residenciais, comerciais, de serviços e públicas. Estabelece as regulamentações técnicas e de avaliação da conformidade para este fim.",
+      "added_at": "2026-12-21T16:47:48.237499-03:00",
+      "objeto": "Aprova as Regulamentações Técnicas e de Avaliação da Conformidade para Avaliação e Classificação da Eficiência Energética de Edificações Residenciais, Comerciais, de Serviços e Públicas",
+      "deadline": "04/02/2027",
+      "start_date": "21/12/2026",
+      "fonte": "MME",
+      "sei_processo": "48360.000426/2026-48",
+      "first_seen": "2026-12-21T16:47:48.237518-03:00"
     }
   }
 }
