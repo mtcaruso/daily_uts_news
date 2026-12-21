@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T23:55:07.255257-03:00",
+  "last_updated": "2026-12-21T07:03:52.825162-03:00",
   "items": {
     "portarias_portaria-mme-n-1-2026": {
       "category": "portarias",
@@ -6204,6 +6204,34 @@
       "added_at": "2026-12-17T08:01:26.838182-03:00",
       "summarized_at": "2026-12-17T08:01:43.294413-03:00",
       "notified_at": "2026-12-17T08:01:51.896949-03:00"
+    },
+    "portarias_portaria-mme-n-190-2026": {
+      "category": "portarias",
+      "label": "Portaria MME",
+      "slug": "portaria-mme-n-190-2026",
+      "title": "Portaria MME nº 190/2026",
+      "url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-mme-n-190-2026.pdf/view",
+      "pdf_url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-mme-n-190-2026.pdf",
+      "date_modified": "21/12/2026",
+      "ementa": "Designa JULIANA OLIVEIRA DO NASCIMENTO, matrícula SIAPE nº 4233151, para exercer o encargo de substituta do Coordenador-Geral de Expansão da Infraestrutura para Eletromobilidade do Departamento de Eletromobilidade, da Secretaria Nacional de Transição Energética e Planejamento, código CCE 1.13, nos afastamentos, impedimentos legais ou regulamentares do titular e na vacância do cargo.",
+      "summary": "Designa **JULIANA OLIVEIRA DO NASCIMENTO** para substituir o Coordenador-Geral de Expansão da Infraestrutura para Eletromobilidade.",
+      "added_at": "2026-12-21T07:03:28.601339-03:00",
+      "summarized_at": "2026-12-21T07:03:40.042851-03:00",
+      "notify_skipped": "pessoal"
+    },
+    "portarias_portaria-mme-n-951-2026": {
+      "category": "portarias",
+      "label": "Portaria MME",
+      "slug": "portaria-mme-n-951-2026",
+      "title": "Portaria MME nº 951/2026",
+      "url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-mme-n-951-2026.pdf/view",
+      "pdf_url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-mme-n-951-2026.pdf",
+      "date_modified": "21/12/2026",
+      "ementa": "Altera a Portaria MME nº 888, de 23 de dezembro de 2025, que institui a Política de Acessibilidade e Inclusão do Ministério de Minas e Energia e cria a Comissão Permanente de Acessibilidade e Inclusão.",
+      "summary": "Altera a **Portaria MME nº 888/2025**, que institui a Política de Acessibilidade e Inclusão do MME e cria a Comissão Permanente de Acessibilidade e Inclusão.",
+      "added_at": "2026-12-21T07:03:28.601339-03:00",
+      "summarized_at": "2026-12-21T07:03:44.876380-03:00",
+      "notified_at": "2026-12-21T07:03:52.824878-03:00"
     }
   },
   "first_run_done": true
