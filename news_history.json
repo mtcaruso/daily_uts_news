@@ -1,32 +1,6 @@
 {
-  "last_updated": "2026-12-21T11:04:39.972199-03:00",
+  "last_updated": "2026-12-21T11:35:12.121252-03:00",
   "items": {
-    "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTU52ZlBlT0ktUjBkSklaRWpYa2l2ZW90eUp6cWdVLU14ci05UFNBV2hHSlJDNEVGMndiSDlwVEJtZ2ducnBIa09KbklYYXhPeEVYWGdieUl5U28tOFNjR01TZG81dDdaaXkyNUpqY1gxWGtuS0wzaklKZTVmZ29kck5qWGVPb0VPWU9falRVaHJxaVhZd0lEenJR?oc=5": {
-      "title": "PL 3.716 pode retirar R$ 37,8 bilhões destinados à redução das contas de luz e ampliar custos para os consumidores, alerta ABRACE Energia - Agência iNFRA",
-      "summary": null,
-      "source": "",
-      "added_at": "2026-12-07T11:05:05.274540-03:00",
-      "error": "no_article",
-      "attempts": 8
-    },
-    "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPeTA5QUp5bENaMldIZG9vQk5BeWpJemU1bVNHUGpnSlB2TGdnQTYwbzdCb3JfbWpobzBtMDdRU2IyTnJHcWFKMFVncWNxU3IwazVYZklWN0xXRGtHV1d5eUp2amZJYUhyZG9mdEtwNVpuN0JrcHo0Rmd2WUJxMDU4Mll3YURiT2dlSE1Vb3Q3OWExRkFwZDZscUZESlVsREl1eHlOZU4xT2drSHVkNFhrMXNGbzIxVDVLdTI0b0pCRXZGTUVlTldraU11M01YQ00zUFowQXdLM1FGdERoOHc?oc=5": {
-      "title": "Fusão entre SpaceX e Tesla é cancelada; notícia é péssima para a fabricante de veículos elétricos - Valor Econômico",
-      "summary": "A notícia sobre o cancelamento da fusão entre **SpaceX** e **Tesla** foi divulgada, impactando negativamente a fabricante de veículos elétricos. O texto também menciona o crescimento de empresas chinesas de defesa, um fundo de capital de risco para mineração no Brasil, projeções de inaugurações de empresas, e incidentes de ciberataques.",
-      "source": "",
-      "added_at": "2026-12-07T11:05:14.016321-03:00"
-    },
-    "https://news.google.com/rss/articles/CBMiywFBVV95cUxPc3V4VVlHaDJrOVlfSzB6eHNEYzl0RG5PNjF0R2x3SFUxT2xLeE1mQm1HQW9vYzlTYlRBVXEzMVFOOXgxeUhJdWktdEtqNWljVTJJNlhSMXhzbk93QjNzTzYtTTJ6MXViek9vWmRpMkJvU2pPWnJXdlAzaWVfVEFyMkxNcDl4M3FTdFhWblEyUHBOeU1Uazk5QWxWN2hvRWhxYzVLQlZ5WDR4QkxELU1uMGF4TkJFXzlPVHNQMXcxSmd1MElIeExvNEU1TQ?oc=5": {
-      "title": "Governo sanciona sem vetos novas regras para compartilhamento de postes de energia - MegaWhat",
-      "summary": "O governo federal sancionou novas regras para o compartilhamento de postes de energia elétrica com empresas de telecomunicações, estabelecendo a Lei nº 15.570 em **4 de dezembro de 2026**. As novas regras, que entram em vigor em 180 dias, definem preços máximos e restrições à exploração comercial por empresas do mesmo grupo econômico, com a **Aneel** e **Anatel** tendo até 30 meses para definir a metodologia de cálculo do preço.",
-      "source": "",
-      "added_at": "2026-12-07T11:05:14.016364-03:00"
-    },
-    "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUy0xaW92V09yR18xalAtRUM4eDZrOWx2RGJGcjFxeE9IZ28xTGo3LUUxbXhEUlpfdGh0aEs4WHEzc202SGNkdUZfUTJVVVU4ZnQxZmxFYmYtMW9pQnEzaC1RNHd4el9ITEt5ZzE0Q0lPTC1IS0dDV1FoQ3dtMEVIUDZuanpHSy0tdXpjSGF4RlpBbTlSLXlUODR5Tm9mWHJPUzVzREU5UmpWcUNiTmo2UkFR?oc=5": {
-      "title": "Axia Energia vende projeto de data center para Ascenty - MegaWhat",
-      "summary": "A **Axia Energia** vendeu seu projeto de data center, Caminas Infraestrutura Digital, para a **Ascenty** por um valor inicial de **R$ 50 milhões**, com potencial adicional de até **R$ 504 milhões** condicionado a marcos de implantação. A **Ascenty** ficará responsável pela viabilização e implantação do projeto.",
-      "source": "",
-      "added_at": "2026-12-07T11:05:14.016375-03:00"
-    },
     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSTcweE5tUHIyQnU0X1ZPUS1zQ0luOVJfaXBWd01TWkoyVUprdjN0YWhMS3B4LTcyNHZiSnFZM1NFYTZxQlpxZXpFVVUzSFYxSGY5ckZzRjVyc2IycXhoQ210aTFIS2VEaERKUkMwLW10MWVkNXpZbnBNNTI3d0o1OXNuZTNXaHFsYkJKUi0xd2FuaFhFMy1KQmRXU1pLZ2JhekNsa0VuSDd4Y1lzVnpIYjAtOUVaWXg50gHHAUFVX3lxTFBOcm8wcko1T0pBdXEwRVJOdjhxMGJTdzF3Yl9JWHVXY3ZzWDZNWjk3dVU3R2RLd2ZLSlpOX1NCUTdCMXpKS04yN0ZsMkZSLU1mMnRfRU50RDk5dUFJQ0FKTjROWGY3QlpwQWF5VVdWbnVyME1OVWFQYWJEbHpUUFU4b0EydWZBT05EYWtmYVpTQTVkdmNhN3dPSHV6WERYbFJja01ZcHg3azZqUTRnWnhqdmVLZDRGREtwcFlrSXIxOGdzRU56b0U?oc=5": {
       "title": "Governo sanciona novas regras para compartilhamento de postes - Valor Econômico",
       "summary": "O governo sancionou uma nova lei que estabelece regras para o compartilhamento de postes entre distribuidoras de energia e empresas de telecomunicações, publicada no DOU em 07/12. A lei, que entra em vigor em 180 dias, torna a contratação de empresa especializada facultativa, mas permite a cessão obrigatória em casos de desempenho inadequado, com proposta da **Anatel** e escolha via chamada pública. A **Aneel** e a **Anatel** definirão a metodologia de preço em 30 dias, com o valor máximo a ser fixado pela **Aneel**.",
@@ -6317,7 +6291,7 @@
       "source": "",
       "added_at": "2026-12-21T09:32:58.849896-03:00",
       "error": "no_article",
-      "attempts": 4
+      "attempts": 5
     },
     "https://news.google.com/rss/articles/CBMixgFBVV95cUxOelBHVUJyRlRhZ2pVQWtJOFFKSEY3ZWgxRjJwOGFKTHdLTUk4eFQxWEM0S1VVMDlqU2U2YVA2c2dVRFh5NVl5RUUtdms4aWRjX0h1dklMRkxsMFRCMWVaRlZPVUhtVmJVdjFKOUVOQ1hIQkhuVW1neE5UQXIyQ2thcV9BNmV2MUQyOVVVWmZsQ19JaW9HTEprakEybjQ5NUNDdVJvZXh6NkVwSEdXTW5hLUlkZi1BeDhKN3o5djdCT2VrbUtnVnc?oc=5": {
       "title": "Vibra Energia aprova distribuição de dividendos e de juros sobre capital próprio - Estadão",
@@ -6325,7 +6299,7 @@
       "source": "",
       "added_at": "2026-12-21T09:33:03.122614-03:00",
       "error": "no_article",
-      "attempts": 4
+      "attempts": 5
     },
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaUE5X0dlMExHRWhYSEV5Skx0YU9fMUdqQ2twSGJUV0dmYzE4d2QtRVcyVC1ydFB6eERUbTBSWlctdGtIbUVQa2xMVmdjNlkwdnp2Zmk2a2x0ZE9CZjREd3Y5eUNGU2JOTl9zU3lNbmVPckNUWm12WXBhS3FNNk5EWG5nTDZ1elRLd1N4Q1RrZmVBUQ?oc=5": {
       "title": "Axia amplia prevenção contra queimadas - CanalEnergia",
@@ -6333,7 +6307,7 @@
       "source": "",
       "added_at": "2026-12-21T09:33:08.691381-03:00",
       "error": "no_article",
-      "attempts": 4
+      "attempts": 5
     },
     "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMzRITXZVa3pBQzlSYnJfV19aenlwMEVfandsX0JlSnNtbkh6MUdkS0tmYTV4VndvUUNYX0hfdDI2M215dGh5SW96N3gtMDZRRURoNGdiTVgwWmFYMllGeC1ia2ZQS0J4OFQyOFN3YzVlN25CT2ZQV3lkMWNjYWYtbjhiZ1hVOXQwRGNtS2ZFeWFhNTlQaGpneEk0c0pQOUNhRmMxdHFMaXJ4ck1zczZObXpIY3llQ3BocVBxdF9ZY3A?oc=5": {
       "title": "Conta de luz sobe 9,3% em 2026, quase o dobro da inflação, aponta Aneel – Edição do dia - MegaWhat",
@@ -6359,7 +6333,7 @@
       "source": "",
       "added_at": "2026-12-21T10:34:07.166493-03:00",
       "error": "no_article",
-      "attempts": 2
+      "attempts": 3
     },
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeDhFYzF0QmNsRHg4cGZ6NXF2eVFObGthQWx1c3dQMnB5WXNSdl9wMHViM2RDbjlNYzVMSlYwcVNTejdiUXNfaXMxaDNWRGFHYjJmOHlRb3pQVTlfMmlpZjdUWS1laGR6X3BJX0p3MXk5ZTk0Q3RoSVdiWU5MQnhRMXhMSk1FX0JzdEctTHFPcFMydnVOc28zVU5jMGw5SzIyaERoTlJESi1NQ0Uxd1VraU1XRlg?oc=5": {
       "title": "Transição energética: o desafio agora é fazer a política funcionar - CanalEnergia",
@@ -6369,11 +6343,23 @@
     },
     "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNZHBFdjltbThNSjZrT2tURlZFZ2ptYl9GblFkQzU0dUV6bkFQSjFVOF84ZTFXQWRQUHZkT2lYVlBvUC02azlnMVA2WlZUWWN1ZFlMQVlDOHdUYVpHaWljdlh0Y2RBWkJmNGpaN2RfcW9CWWFqVDZJc1FKX2xGbTRKOVRGY2l0TUwxLUxOTUhGRkVuT09qVU1HZk1aSmRubEp4M0pzOEVZeHp3Tll1UjF4d0JuTDZBaFU5cU9DeWNNQi05RkpIN1M2Sk5EME15NHRDRWJwUng3NndBLXFJSVVRQVFDaUZQX21sanM2NVNJT0c?oc=5": {
       "title": "Painel S.A.: Nova tarifa de gasodutos pode frear chegada do gás argentino de Vaca Muerta, dizem empresas - Folha de S.Paulo",
-      "summary": "Empresas disseram ao Painel S.A. que, se o aumento de 39% da TGB (Transportadora Brasileira Gasoduto Bolívia Brasil) —que é dona do gasoduto Gasbol, uma das rotas de passagem de gás natural de Vaca Muerta ao país via Bolívia—, de fato se concretizar, importações de grandes volumes das reservas argentinas para o Brasil podem não sair do papel.",
+      "summary": "Um aumento de **39%** na tarifa da **TBG** (Transportadora Brasileira Gasoduto Bolívia Brasil) pode inviabilizar a importação de gás natural da Argentina (Vaca Muerta) para o Brasil. Cerca de **15 empresas** importadoras e mais de **10 comercializadoras** podem ser afetadas, impactando o fornecimento de energia mais barata para a indústria nacional. A discussão envolve a **ANP** e a possibilidade de uma tarifa integrada com **NTS** e **TAG**.",
       "source": "",
-      "added_at": "2026-12-21T11:04:39.962187-03:00",
-      "summary_source": "extractive",
-      "reresume_attempts": 1
+      "added_at": "2026-12-21T11:04:39.962187-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQYWY2Q1RkcmhkSEdWWlk0STNjVWQ3ZFktcms3OEdRcUw0WjFfN0hwaksyVnJMTkdNM3VXRnVTZjdDUjBnWEVoaVZKZUZXUy1hNUN5NjAxX1p4N0VnYU0wS0d0aWlaaHI0cG9zY2dQbTYzUzJrTTU4WkFXcmlaNFU1Sk1fOWxLYWRvby16czg5YzRGeWs4YXY0MWtUdDd3Z2xMdXFwN2dCNlJ4OHlxNWhzSjl0U1p4OHZNN1lxcU1YVjNIWkN4X3UzQ0Z6bHAtWVNLQUE?oc=5": {
+      "title": "Chevrolet compra fábrica no Ceará para ampliar montagem de carros elétricos chineses - Estadão",
+      "summary": null,
+      "source": "",
+      "added_at": "2026-12-21T11:34:53.882932-03:00",
+      "error": "no_article",
+      "attempts": 1
+    },
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNl95eDNZMVdjSWNKZ29wb1dHdFhubmRnWDY5UjY1X1VVbWh5M3pVNzktTy1UX0ZGRXQ5eE56Q00tR2t4SzVmdnctOXoyRm9pQUlpbF9uUko0amk5SDlkWUZPUnVBUUlfQXlNanB5SHZmZHNMdEstNDdidEZxZWUxbWNkY0lZdGtVUERTNElkX2FsQmVYeTB6cDlBcHBSNnhMSGxCTTJKOA?oc=5": {
+      "title": "Cortes de geração solar podem chegar a 29% no Nordeste, estima Aurora - MegaWhat",
+      "summary": "A consultoria **Aurora Energy Research** estima que os cortes na geração solar no Nordeste podem variar entre **14% e 29%** em 2029, e na eólica entre **6% e 13%**. Essas projeções, mesmo com novas regras da **Aneel** (REN nº 1.170), geram incerteza para o financiamento de novos projetos renováveis. O Brasil necessita de **R$ 307 bilhões** em investimentos até 2040 para expandir a capacidade instalada.",
+      "source": "",
+      "added_at": "2026-12-21T11:35:12.111482-03:00"
     }
   }
 }
