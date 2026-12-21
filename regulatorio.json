@@ -1,30 +1,30 @@
 {
- "gerado_em": "2026-12-21T09:42:30-03:00",
+ "gerado_em": "2026-12-21T09:57:13-03:00",
  "fontes": {
   "ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-21T09:42:30-03:00",
+   "lido_em": "2026-12-21T09:57:13-03:00",
    "listagem_pc": "2026-12-21T02:16:27.565341-03:00"
   },
   "MME": {
    "ok": true,
-   "lido_em": "2026-12-21T09:42:30-03:00"
+   "lido_em": "2026-12-21T09:57:13-03:00"
   },
   "ARSESP": {
    "ok": true,
-   "lido_em": "2026-12-21T09:42:30-03:00"
+   "lido_em": "2026-12-21T09:57:13-03:00"
   },
   "ANP": {
    "ok": true,
-   "lido_em": "2026-12-21T09:41:22-03:00"
+   "lido_em": "2026-12-21T09:56:22-03:00"
   },
   "ARSAE": {
    "ok": true,
-   "lido_em": "2026-12-21T09:42:30-03:00"
+   "lido_em": "2026-12-21T09:57:13-03:00"
   },
   "Pauta ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-21T09:42:30-03:00"
+   "lido_em": "2026-12-21T09:57:13-03:00"
   },
   "SEI": {
    "ok": false,
@@ -33,7 +33,7 @@
   },
   "Projetos MME": {
    "ok": true,
-   "lido_em": "2026-12-21T09:42:30-03:00"
+   "lido_em": "2026-12-21T09:57:13-03:00"
   },
   "TCU": {
    "ok": true,
@@ -689,7 +689,7 @@
    "numero": "10244",
    "tema": "Resoluções Normativas CGIEE - classificação da eficiencia energética potencial de edificações",
    "inicio": "2026-12-21",
-   "fim": "2027-02-03",
+   "fim": "2027-02-04",
    "situacao": "aberta",
    "setor": "energia",
    "area": "SNTEP/DIEE",
