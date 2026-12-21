@@ -1,26 +1,6 @@
 {
-  "last_updated": "2026-12-21T15:41:24.143664-03:00",
+  "last_updated": "2026-12-21T16:11:51.373933-03:00",
   "items": {
-    "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYnFZRHhZd2RJMDB0Y2lGQjJqOTUtWnNqd0ZSanpaTHp5cVA1SVQ3UFl6UmV1NGNDTEoycWs4VTdpU1dsNW1ieV9iVUpaRFFJZGtPWklYYWFkS1dtWG52TTBHc0ZkU0kycGp4TVFjLXF6ckNpVDJJX3NVcC1wbnREa3NYVHJ5dHk4QTdOU3h5cEtDQWw2R21WZWNrdFlLckpha1RuejVhYU0zdFBEUGRDUFg1WQ?oc=5": {
-      "title": "Brookfield vende três ativos de transmissão para a Verene Energia - Estadão",
-      "summary": null,
-      "source": "",
-      "added_at": "2026-12-07T15:43:02.390150-03:00",
-      "error": "no_article",
-      "attempts": 8
-    },
-    "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTTF2cFZwZEgzNWNnNzlVdldWeVpyODU2SERnbk9maHh1SUNSYVdzeEYyeV81V3JTcFFSS19OZ3k3cDBiSjJDZG5kVlR2M2VuVHE3a0dZLXNhS2Q5dmp0bkNrOFZ4eV8zZ05lOFlwc21ROEdKLU0xcEVNTVFYYTJ2XzBrY3ZZZU9FZ3AxNW1tZ0NkQTgteTRIVnZqY0thOFBoQzV3?oc=5": {
-      "title": "Axia vende participação em data center por R$ 504 mi - CanalEnergia",
-      "summary": "A **Axia** vendeu 100% de sua participação na Campinas Infraestrutura Digital por **R$ 504 milhões**. A empresa vê oportunidade de vender energia para o ativo quando estiver pronto.",
-      "source": "",
-      "added_at": "2026-12-07T15:43:10.957910-03:00"
-    },
-    "https://news.google.com/rss/articles/CBMirgFBVV95cUxPd1JQbDRzODJrYXJPVk1ZNVlhQUw1bFdWLXFXWHJOOGlvSzRtaWY2RmlmU25DNnRUWDVoRlZnREd5c0hEZXBqMlpKdE4xSEpqeTJjQ0xMUXNZVXIwbWUwbjllaTNONFlVX0xPRDlzYU9Dd2F0VlhzN21NVHAxREZKWnVobHFIX2tRaFZzcHB0QkFnWXpVR2tZTVBaYkJ4ejdBWHhwa0E0X0dSZHRqWmc?oc=5": {
-      "title": "Safira rescinde contratos e cooperativas pedem leilões emergenciais - MegaWhat",
-      "summary": "A **Infracoop** pediu à **Aneel** leilões emergenciais para quatro cooperativas de distribuição, após a **Safira** rescindir unilateralmente contratos em outubro. As cooperativas buscam repor volumes de energia e alegam créditos de **R$ 34,7 milhões** referentes a multas.",
-      "source": "",
-      "added_at": "2026-12-07T15:43:10.957962-03:00"
-    },
     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUjhYXzdybGtLcEdrOS1RS05ibnRhZHFOLUxPeGdLQlpCdjA3QTRIRDZDa3hER05nZVpsaHlHQk5VUDQwZGN3cUs3U1lNZkxXQWlzR09sUDUtWi1DdWJ0Y1ZlV3hXLXRRMU5fWEltbzN6NGFCT0s2SXFvaG4tWThWQ0VOb0NqT3d1VW9KZkNrYU1NN2xROHNGTE1rS1pyejhOVVBnZnlhYTVLMU5zb3ZESGRLTkJxZVpV0gG-AUFVX3lxTE5nRzBCbkNOcDdqMXRkRVhIcUpYYVMtS1RJaVUwZFlOQVkyNmtxMEM0aUFvR3F6NEtZZWZYeDYwVDg4SFVXRzg3a0VXMC1xMUpJR3lVNy1VVW9Yd01xQUhQZDlWQWlqRm9hQk53cTFhRUpSUmhhYkpYSC12Y00yaXI5NEd1M3A3NnhDTmZYSjBwcWp0NkFpSXJNRmRwTXlWWURzMjQ4TDFPUkptcVdtM2RXakdQQjdoUFR2cktna0E?oc=5": {
       "title": "Incêndio em gasoduto de hidrogênio interdita parte do maior porto da Europa - Estadão",
       "summary": "Um incêndio em um gasoduto de hidrogênio da **Gasunie** em Roterdã, Holanda, causou a interdição de parte do porto e área industrial em **7 de novembro**. A **Shell** auxiliou na queima controlada do gás remanescente para controlar as chamas.",
@@ -6271,11 +6251,9 @@
     },
     "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONWY0V0lKSlJmSDZzWEhLU2NjQ3VJTHlQcHIzSzBZSDdzLUt4VUNROVlndkN5aW9TSFI3UlFTeGRKTTZDcTljdDVRNW9lN1FrMGtlRkpPUllFNlNRVjBrSHp4a05QWDFEaGRwN3Fvb25mMEwwNV9fNGRrcWJhR3NzSHpHcDVzSDVNYjFiMENaMnJQdTBobDQ4UjJxQUlhdXdSSXk0MXh1Y0NzNGFSYWxWRUJ2d21hWDJ2VEpQc0lhUHJMRjdZWGpmVkhsNGpqZ0d4aVh0eTRmblcwVkl3Zk1GN3psRDIwZw?oc=5": {
       "title": "Prio, PetroChina, TotalEnergies e ExxonMobil vencem cargas de petróleo da União em leilão da PPSA - c-level.folha.uol.com.br",
-      "summary": null,
+      "summary": "A **Prio**, **PetroChina**, **TotalEnergies** e **ExxonMobil** venceram leilão da **PPSA** para comercializar cerca de **5 milhões de barris** de petróleo dos campos de Búzios e Bacalhau. As cargas têm embarque previsto para janeiro e fevereiro de **2027**.",
       "source": "",
-      "added_at": "2026-12-21T15:41:15.542598-03:00",
-      "error": "no_article",
-      "attempts": 1
+      "added_at": "2026-12-21T15:41:15.542598-03:00"
     },
     "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVkstUzlienozTmQteW5vU2JEWTJFX1RsT0szVjZXQnNGTGVwUFk5LW02aXNCN3FHRDF2SkVzZUFsdDBDYkZOSllBczlqcVFjOUt6Qk92MWhYZVlCLUo3QWtRcXFhNjhRUDMwOU1UcEp1QmVDWFdGSmVvV09lcHZFd3MyN1lhRVBjU0pKV0FCMDJuZXNYQUJhR19PSmpldVZlcGNwRE5wVWI0QXF4em03RVJqcFltRG54ZzRvejJ2OExrZmN6N0Iya1l2eEpHS2ltSTliZml2RHRKUmJYVjNSZTBNdVIzYll1?oc=5": {
       "title": "Energia solar supera eólica em investimentos em geração no Brasil nos últimos 15 anos - c-level.folha.uol.com.br",
@@ -6300,6 +6278,38 @@
       "summary": "A **J&F** incorporou a **MGas Comercializadora de Gás Natural** após cancelamento de autorização pela **ANP**. A empresa também tem autorização para importar gás da Argentina e Bolívia e firmou contrato com a **UEG Araucária**.",
       "source": "",
       "added_at": "2026-12-21T15:41:24.134801-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUjZxM2NTSG1VLXFsbG9RTEtFdDZlYk1YVDVLY3U3eU1TQlNWZmExWEZhWUdJbEpWNV95eGg0SmZsdHZPUlpnMkZOS24tMnhEelV6RWtpbFBLN1ZKYXdNN1htNW9BUWdvNU81aVJpbTlxNzhkY2RKcEowemFZcVZPNkNraHNEXzI5aHhiTkV3cUJNd2t5?oc=5": {
+      "title": "Região Norte opera com 43,2% da capacidade - CanalEnergia",
+      "summary": null,
+      "source": "",
+      "added_at": "2026-12-21T16:11:44.325086-03:00",
+      "error": "no_article",
+      "attempts": 1
+    },
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxNejh0bnF3MEFHMi1TVzk2MVBURFNuaHU3eThndF81SDlFdXBwdlZjV2pianhMeEVHVlVWQTlxNEhYYW5MV1dPRy05M2hHSHlWeV9PbWJZcWRRZFJfN1JHVGd1ZDdCNkNnOVdXZkZ4MExUNFVXenE2OFMwS29lOXJJVkQ2WVE4SFRzMDJoaC1FU1dxMGs1VmM5c25KVHI4dw?oc=5": {
+      "title": "ANTAQ autoriza projeto de geração de energia com resíduos em Suape - Agência iNFRA",
+      "summary": "A **ANTAQ** autorizou a **Hardrada Energy Tech Hero Participações** a desenvolver um projeto de geração de energia a partir de resíduos no Porto de Suape (PE), dentro do sandbox regulatório “Outorga Verde”. A autorização temporária tem prazo de **48 meses**.",
+      "source": "",
+      "added_at": "2026-12-21T16:11:51.363449-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMivwJBVV95cUxOS2Q2LVRqYzZJSndfRUZJdXktWW83TTdibFJndzFaejNkVkpPRG5kNFluTlN1RDNCRENrQy1ENklSeFQ5R2RZV2JFbkNYVThFSGFxUUp6YkpHSFZRSDZtUXAzc3ducUtPb2NoN25aeVYzRVlfbGxMdk9MNS1JNm9remMxWnRXdk1xR25wRThKTmtCX1k1eXFDWmhPbkZpV1g0dFNsUS1RamJKcnY0emRETVpOYUtndnExMk8xZE5HSzBKRWxSVGJNYXZLN2VTZVl0clMwVFBvcmg0dU1hbGNkVFMzcElCN0Rxdk9sYmtRRkZ2TnExZGYtdGZobndYYXcxbEJyRHJ1SnZQNWFucGdvR0JHTWQyNmhXQy1vTkRTTzNrYnJMcHp1OTBON1JVdGxydnpxdDRVYndqcDYzMXRB?oc=5": {
+      "title": "A Taktile aprimora a experiência de concessão de crédito a empresas por meio de parceria com o Community Bank, N.A., um dos principais bancos dos Estados Unidos - Estado de Minas",
+      "summary": "A **Taktile** anunciou parceria com o **Community Bank, N.A.**, um dos 100 maiores bancos dos EUA, para aprimorar a concessão de crédito empresarial com uso de IA. A plataforma da Taktile será integrada às operações de crédito do banco.",
+      "source": "",
+      "added_at": "2026-12-21T16:11:51.363471-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeEh2b2V6bHVNMVN4NVBsTDA5b3BtMWtHLTFkS190akR3TVV1dnAwLVFkRGN4ajJOUW5kUnBUVWp0TmJOQ3ZYYlRZaDh6TnZwUkJhRDM3allHTTBGS2lrS0l6a09URGN1ai1CUnQydnhtNUZCOVljQ0g1Y2JzTEFBR2E2UEFkYzVQeHViYnA0VzdkSzhDbkdtZ2taYW9MZmc?oc=5": {
+      "title": "Comercializadora argentina tem aval para importar 10 milhões de m³ de gás por dia - MegaWhat",
+      "summary": "A comercializadora argentina **Cinergia** recebeu autorização da **ANP** para importar até **10 milhões de m³** de gás natural por dia da Argentina e Bolívia para o Brasil. A autorização tem validade de **dois anos**.",
+      "source": "",
+      "added_at": "2026-12-21T16:11:51.363477-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZEVmUXN6WVBXb29RVG1Jcmh5bnlhdXhVenFkYWxkUDFON2ZLQVNlRWloSHZEUVNrSVRRMXI1US1sQkt0VG5TSkNsNE5KUC0tLTZIMm1UaGNXOW1vZFpVTy0tRU5aamU1RG5oRTVjTnJEMFItWFAwMG9MbVppdXJGckV0ZUI2T2ZmUDMzZENRcWYxRG9sS0FzZlM2ZllJaFFRVGdGMlBGOVNQUTQ?oc=5": {
+      "title": "Térmicas Tacaimbó e Orizon têm aval para carregamento de gás natural - MegaWhat",
+      "summary": "A **ANP** autorizou as térmicas **UTE Tacaimbó I Geração de Energia** e **UTE Orizon Paraíba** a exercerem a atividade de carregamento de gás natural. A **CRI Geo Biogas** foi autorizada a comercializar biometano e a **Cox Bioenergia Agroindústria** teve sua autorização de produção de biocombustíveis atualizada.",
+      "source": "",
+      "added_at": "2026-12-21T16:11:51.363484-03:00"
     }
   }
 }
