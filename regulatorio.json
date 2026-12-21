@@ -1,30 +1,32 @@
 {
- "gerado_em": "2026-12-21T08:27:12-03:00",
+ "gerado_em": "2026-12-21T09:27:16-03:00",
  "fontes": {
   "ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-21T08:27:12-03:00",
+   "lido_em": "2026-12-21T09:27:16-03:00",
    "listagem_pc": "2026-12-21T02:16:27.565341-03:00"
   },
   "MME": {
    "ok": true,
-   "lido_em": "2026-12-21T08:27:12-03:00"
+   "lido_em": "2026-12-21T09:27:16-03:00"
   },
   "ARSESP": {
    "ok": true,
-   "lido_em": "2026-12-21T08:27:12-03:00"
+   "lido_em": "2026-12-21T09:27:16-03:00"
   },
   "ANP": {
    "ok": true,
-   "lido_em": "2026-12-21T08:26:22-03:00"
+   "lido_em": "2026-12-21T09:26:22-03:00"
   },
   "ARSAE": {
    "ok": true,
-   "lido_em": "2026-12-21T08:27:12-03:00"
+   "lido_em": "2026-12-21T09:27:16-03:00"
   },
   "Pauta ANEEL": {
-   "ok": true,
-   "lido_em": "2026-12-21T08:27:12-03:00"
+   "ok": false,
+   "erro": "HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /api/3/action/datastore_search?resource_id=43386a8b-4781-44ec-a082-fa7fdfe33186&limit=400&sort=DatReunia",
+   "lido_em": "2026-12-21T08:27:12-03:00",
+   "desde": "2026-12-21T09:27:16-03:00"
   },
   "SEI": {
    "ok": false,
@@ -33,7 +35,7 @@
   },
   "Projetos MME": {
    "ok": true,
-   "lido_em": "2026-12-21T08:27:12-03:00"
+   "lido_em": "2026-12-21T09:27:16-03:00"
   },
   "TCU": {
    "ok": true,
@@ -680,6 +682,42 @@
    "link": "https://antigo.aneel.gov.br/consultas-publicas",
    "docs": [],
    "fonte": "listagem"
+  },
+  {
+   "id": "mme-cp-10244",
+   "orgao": "MME",
+   "tipo": "Consulta Pública",
+   "sigla": "CP",
+   "numero": "10244",
+   "tema": "Resoluções Normativas CGIEE - classificação da eficiencia energética potencial de edificações",
+   "inicio": "2026-12-21",
+   "fim": "2027-02-03",
+   "situacao": "aberta",
+   "setor": "energia",
+   "area": "SNTEP/DIEE",
+   "link": "https://consultas-publicas.mme.gov.br/",
+   "docs": [
+    {
+     "k": "mme46038",
+     "t": "RESOLUÇÃO CGIEE Nº 3, DE 18 DE DEZEMBRO DE 2026"
+    },
+    {
+     "k": "mme46039",
+     "t": "RT R CGIEE 2027 merged"
+    },
+    {
+     "k": "mme46040",
+     "t": "RT C CGIEE 2027 merged"
+    },
+    {
+     "k": "mme46041",
+     "t": "SEI 1357851 RAC"
+    },
+    {
+     "k": "mme46042",
+     "t": "SEI 1365804 Nota Tecnica 18"
+    }
+   ]
   },
   {
    "id": "aneel-cp-051-2026",
@@ -3342,6 +3380,18 @@
  ],
  "pauta_aberturas": [],
  "eventos": [
+  {
+   "uid": "35fb4ce180c9",
+   "dia": "2026-12-21",
+   "hora": null,
+   "orgao": "MME",
+   "tipo": "aberta",
+   "titulo": "CP 10244 aberta",
+   "detalhe": "Resoluções Normativas CGIEE - classificação da eficiencia energética potencial de edificações · contribuições até 03/02",
+   "link": "https://consultas-publicas.mme.gov.br/",
+   "ref": "mme-cp-10244",
+   "visto_em": "2026-12-21T09:27:16-03:00"
+  },
   {
    "uid": "eeaeb306ff5a",
    "dia": "2026-12-16",
