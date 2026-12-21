@@ -1,6 +1,60 @@
 {
-  "last_updated": "2026-12-21T08:29:59.127401-03:00",
+  "last_updated": "2026-12-21T17:22:46.896838-03:00",
   "items": [
+    {
+      "cnpj_short": "01431-1",
+      "empresa_nome": "CIA PARANAENSE DE ENERGIA - COPEL",
+      "categoria": "Política de Transações entre Partes Relacionadas",
+      "tipo": "-",
+      "especie": "-",
+      "data_referencia": "20261209 09/12/2026 08:00",
+      "data_entrega": "20261221 21/12/2026 16:47",
+      "status": "Ativo",
+      "versao": "1",
+      "modalidade": "AP",
+      "assunto": "",
+      "protocolo": "1603217",
+      "link_pdf": "https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1603217",
+      "empresa_label": "Copel",
+      "codigo_cvm": "14311",
+      "first_seen": "2026-12-21T20:22:34.274810"
+    },
+    {
+      "cnpj_short": "01431-1",
+      "empresa_nome": "CIA PARANAENSE DE ENERGIA - COPEL",
+      "categoria": "Política de indicação",
+      "tipo": "-",
+      "especie": "-",
+      "data_referencia": "20261209 09/12/2026 08:00",
+      "data_entrega": "20261221 21/12/2026 16:46",
+      "status": "Ativo",
+      "versao": "1",
+      "modalidade": "AP",
+      "assunto": "",
+      "protocolo": "1603216",
+      "link_pdf": "https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1603216",
+      "empresa_label": "Copel",
+      "codigo_cvm": "14311",
+      "first_seen": "2026-12-21T20:22:34.274808"
+    },
+    {
+      "cnpj_short": "01431-1",
+      "empresa_nome": "CIA PARANAENSE DE ENERGIA - COPEL",
+      "categoria": "Reunião da Administração",
+      "tipo": "Conselho de Administração",
+      "especie": "ALTERAÇÃO DE POLÍTICAS CORPORATIVAS: ATUALIZAÇÃO, FUSÃO E EXTINÇÃO; CONSTITUIÇÃO DE GARANTIAS - LEILÃO DE ENERGIA EXISTENTE; METAS PARA REDUÇÃO DAS EMISSÕES DE GASES EFEITO ESTUFA DA COPELAta",
+      "data_referencia": "20261209 09/12/2026 08:30",
+      "data_entrega": "20261221 21/12/2026 09:56",
+      "status": "Ativo",
+      "versao": "2",
+      "modalidade": "RE",
+      "assunto": "ALTERAÇÃO DE POLÍTICAS CORPORATIVAS: ATUALIZAÇÃO, FUSÃO E EXTINÇÃO; CONSTITUIÇÃO DE GARANTIAS - LEILÃO DE ENERGIA EXISTENTE; METAS PARA REDUÇÃO DAS EMISSÕES DE GASES EFEITO ESTUFA DA COPEL",
+      "protocolo": "1602929",
+      "link_pdf": "https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1602929",
+      "empresa_label": "Copel",
+      "codigo_cvm": "14311",
+      "first_seen": "2026-12-21T20:22:34.274795"
+    },
     {
       "cnpj_short": "00243-7",
       "empresa_nome": "AXIA ENERGIA S.A.",
@@ -5436,24 +5490,6 @@
       "empresa_label": "Taesa",
       "codigo_cvm": "20257",
       "first_seen": "2026-11-22T15:39:44.025171"
-    },
-    {
-      "cnpj_short": "02001-0",
-      "empresa_nome": "EQUATORIAL S.A.",
-      "categoria": "Comunicado ao Mercado",
-      "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
-      "especie": "Aquisição de Participação Relevante -",
-      "data_referencia": "20261121 21/11/2026",
-      "data_entrega": "20261121 21/11/2026 12:02",
-      "status": "Ativo",
-      "versao": "1",
-      "modalidade": "AP",
-      "assunto": "Aquisição de Participação Relevante",
-      "protocolo": "1592283",
-      "link_pdf": "https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1592283",
-      "empresa_label": "Equatorial",
-      "codigo_cvm": "20010",
-      "first_seen": "2026-11-21T15:17:59.016162"
     }
   ]
 }
