@@ -1,12 +1,6 @@
 {
-  "last_updated": "2026-12-22T09:02:08.289218-03:00",
+  "last_updated": "2026-12-22T09:32:32.877018-03:00",
   "items": {
-    "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUkN2Q3JKVUgwZkdJcEFsTVRoajNsd2J5T2hOeEVacGYySFdXanVlSkFMTm5DSnlMUlZLb2dfdHRUTjJYS05lREhrYkwyTFFPOXYwLS05VktUaXh3Tk1YY2tPYnlUOTk1VlRsX1RhYUdLc195OGRjWUdXMHlHSlk3MndLLXNJTFh6bmxGdExvdFRuYzhtWmRuMUJjTmllOGprMWY4M1lxT1V5SmJJNERURA?oc=5": {
-      "title": "Mais de 56 mil imóveis continuam sem energia na Grande SP - 08/12/2026 - Cotidiano - Folha de S.Paulo",
-      "summary": "A **Enel** informou que mais de **56 mil imóveis** continuam sem energia na Grande São Paulo em 08/12/2026, após um temporal que afetou **900 mil endereços** na véspera. A empresa restabeleceu o fornecimento para **97%** dos clientes impactados, mas quedas de árvores e dificuldades de acesso dificultam a normalização total.",
-      "source": "",
-      "added_at": "2026-12-08T09:02:19.895076-03:00"
-    },
     "https://news.google.com/rss/articles/CBMipAFBVV95cUxPLUxyWm9oV25BSHNoV1g1OXo0Z2pBUmJZMjdvNmlVenZ5QWZ5N19NOGZwVF9ETXowYUotTmpLMlVGZ0pXYXdRUmdpVTB6ekZqVmRpWU5yQ0ZfdUdJell6MU9BWW1JVWdoTDBLS2RBajhTT0RQcVBlbkdqbGZSdU81TDJHd1BKeHNMRHZjYkNhN0dVNUE2alRiaHdVQU5oRDBUOGxTRQ?oc=5": {
       "title": "Tractebel anuncia primeira mulher como CEO no Brasil - CanalEnergia",
       "summary": null,
@@ -6095,7 +6089,7 @@
       "source": "",
       "added_at": "2026-12-22T07:00:41.099291-03:00",
       "error": "no_article",
-      "attempts": 5
+      "attempts": 6
     },
     "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNF80b0xUTWMzT1JIakdMNXNSVHpfdjRTc0VIek9jeHd2bGR2SkpEaHBkNEZ5alNLbmlGeGtvajVneUhEQTRhQmVFMVNiUlFtejdUYjgwTGlETDlyOUctc1NvRUFCNGZfSlItV2VzTGN5b3hyRVpWbF9FV3Q1NVhSVVl0ODhXQnRjcEJoOHhySWpzbV8xUGVab0UxRF9aN2ttM2ZaOE1iU1lHUGVDb0Q0SjJlWXRQU2NpZlpiWjJTSGhDakpDeUozYUdR0gHYAUFVX3lxTE8yaWhJelUwc2JDZmFnYnZORTJHSHU4aEF2S2pueFNzYkp1MnFITkY4YUlkdlcxbFJIWWRqcFVkZlVxSlFMTno5SkhRaE1oa0lmeWJTNldQY3dNYzJWdHV1aVZsdUhLb094YWhlLTJ2Q1NzR2U1QndQOXZseXN0R3FmWTFmTERsWU9sT1hteU51b29DdGd2UmVYQjN6ZmEtVU50aU80YlEwOE81RE42c3ROeXdQbFotWFk3d0dnbmEtZjM4UnFWXzZ6NE4zN3VaVmp2amNiM1FaNw?oc=5": {
       "title": "Energia verde abre frentes de negócios - Valor Econômico",
@@ -6138,6 +6132,32 @@
       "summary": "O **ONS** alerta que a expansão de data centers em São Paulo pode limitar a transferência de energia para o Sul do Brasil, segundo o Plano da Operação Elétrica de Médio Prazo (PAR/PEL 2026). O operador lançou um mapa indicativo da capacidade remanescente do SIN para novos consumidores, com solicitações de **20 GW** já recebidas.",
       "source": "",
       "added_at": "2026-12-22T09:02:08.281284-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNENPVGRxb3YtN1RCUFJ1YUNpMzJZWm5tQmVMNHU4MXZNekhjSmxyc1lCRWhBamJDbjRETEtNMnRTVzJQVm9KQm0yY1dueDR4OFB6MzNqVy1PWUd6dG5icHh1dTZEVG02SkwwNzdkTDVwbTlmNFN6alJ3aG55aXdUZzF1LUx5a3NDREVwUDloYTNtbzRySGpPVk1UcnY1WUhROE9pRUVRanpoeGZVWE9wTVMzXzFaM1JVaE5UOFRn0gHMAUFVX3lxTFBjTHpkMmd6WDV5ZWNVd0pNM2hwV3NTZEQ0dm1LUDBzQzlBbVdfdjNNeG4xWldKNklJX2RKZTN2SWo5cWdGenB6ZTJXd3lJenowSDVWLXMzcEhYVFU0Zi1GYzdaVTRPeUppeWV6cUtPWm1LYkV2dkg5azlMeTlUbFhqU1QtTzVSQlhlanhmUVRjVGlGVlZpVElkUW9taVBIUm9xR3J5QkloZFVaeDN0X1JIS3lDdzV6dDd6NGRYTG5LbC1ZV3IzV0x6UGlGZA?oc=5": {
+      "title": "Quem gera a própria energia pode estar pagando a mais - Valor Econômico",
+      "summary": null,
+      "source": "",
+      "added_at": "2026-12-22T09:32:20.459256-03:00",
+      "error": "no_article",
+      "attempts": 1
+    },
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQU3ZGamVwTlRXV3h3cmkwSjZ0TThkbEhNc1dqbWRlVGpQZGNmcFk5VXY4TlNmeEdWaW9OVmVuRW9ka0tTV3R3UTYxNFFtMWF2a3FwMVV0TDFmSk1JTHBhSmloZnpDWWoxTWpPclVBWUt2bDlCVkJDY203Vl9iR1NVMzRpRmZxNFloV3RjUWl6T0tHQXkyMmFUazFfTlc5aS12Zk1kMGpGTXBTdXppamt2WTJKX3VqVWpmSThKSjFsNXgwOXc?oc=5": {
+      "title": "Trump impõe tarifa de 100% sobre importações de carvão antracito pelos EUA - Folha de S.Paulo",
+      "summary": "O presidente dos EUA, Donald Trump, impôs uma tarifa de **100%** sobre a importação de carvão antracito, alegando ameaça à segurança nacional. A medida afeta países como Peru, Reino Unido, China e Canadá, com exceções tarifárias para economias avançadas. Os EUA importaram cerca de **US$ 42,6 milhões** em 2025.",
+      "source": "",
+      "added_at": "2026-12-22T09:32:32.867489-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxPR3ZiQ3VaRi0wQmI0bWVZZnA4cm9UWG1wTTVEaDF6M29qRi02d1k0R2wxUzAwaURxaUpZMlVkSHNMMm1BY3hhbldwYWFkd2VlblQyc2M5N1NaWUdMZk1SSXJEWmdoWnpYR1RhR0toT2I0SkpBNmc3dzFkREVRV0VKTHpNMWlpSVZsdThJMlhlUl84WXVIRFlERWgyZGNhRVZiQU9rX1FyZG1PQ3pDRGlxSWoycnR6MFR5UnVLTE1kN1hPQnhtTW93RW95TkY?oc=5": {
+      "title": "Cemig diz que concessões de duas hidrelétricas foram prorrogadas por 30 anos - c-level.folha.uol.com.br",
+      "summary": "A **Cemig** teve as concessões de duas usinas hidrelétricas em Minas Gerais, Emborcação (**1,19 GW**) e Nova Ponte (**510 MW**), prorrogadas por **30 anos** pelo Ministério de Minas e Energia.",
+      "source": "",
+      "added_at": "2026-12-22T09:32:32.867532-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOWDBMTDc4V2RFY25qTXloMkgxc2lFaEFSQllPU0xpYzkyLUFmM2gzUE85NHJzWDFSVmR1aUhSUHByR3lvTDFCSzR3b2V2Smt5Wk5VSDRlOGtMOWlSNGljU2kxTWo1emdIV01sZVNSQVhkZFJKWXR4UWtYZk5vdWNjMzVyd0tIODBpNW5MQkI3aEJSR2tlZXc3Q09OeFVPcHZzempKdlpEaWMxdDU5NHp0cW5IVkNMbEZvT1JTX0d3M0hGMjVBQ293XzVOU29oUkh0S0dpZ2diQWtmUjY0Q1B1WDZUSVZFcWlYU3BYYkFVZWE1Zw?oc=5": {
+      "title": "Investimentos no setor elétrico somam R$ 1,6 trilhão em 16 anos e migram de grandes usinas para redes e GD – Edição do dia - MegaWhat",
+      "summary": "O setor elétrico brasileiro recebeu **R$ 1,6 trilhão** em investimentos entre 2010 e 2025, segundo a **EPE**. O fluxo de capital migrou de grandes usinas para redes de distribuição e geração distribuída (GD).",
+      "source": "",
+      "added_at": "2026-12-22T09:32:32.867540-03:00"
     }
   }
 }
