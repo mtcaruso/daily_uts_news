@@ -1,32 +1,30 @@
 {
- "gerado_em": "2026-12-22T15:48:15-03:00",
+ "gerado_em": "2026-12-22T16:02:56-03:00",
  "fontes": {
   "ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-22T15:48:15-03:00",
+   "lido_em": "2026-12-22T16:02:56-03:00",
    "listagem_pc": "2026-12-22T14:59:29.116305-03:00"
   },
   "MME": {
    "ok": true,
-   "lido_em": "2026-12-22T15:48:15-03:00"
+   "lido_em": "2026-12-22T16:02:56-03:00"
   },
   "ARSESP": {
    "ok": true,
-   "lido_em": "2026-12-22T15:48:15-03:00"
+   "lido_em": "2026-12-22T16:02:56-03:00"
   },
   "ANP": {
    "ok": true,
-   "lido_em": "2026-12-22T15:47:11-03:00"
+   "lido_em": "2026-12-22T16:02:11-03:00"
   },
   "ARSAE": {
    "ok": true,
-   "lido_em": "2026-12-22T15:48:15-03:00"
+   "lido_em": "2026-12-22T16:02:56-03:00"
   },
   "Pauta ANEEL": {
-   "ok": false,
-   "erro": "HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Read timed out.",
-   "lido_em": "2026-12-22T15:33:11-03:00",
-   "desde": "2026-12-22T15:48:15-03:00"
+   "ok": true,
+   "lido_em": "2026-12-22T16:02:56-03:00"
   },
   "SEI": {
    "ok": true,
@@ -34,7 +32,7 @@
   },
   "Projetos MME": {
    "ok": true,
-   "lido_em": "2026-12-22T15:48:15-03:00"
+   "lido_em": "2026-12-22T16:02:56-03:00"
   },
   "TCU": {
    "ok": true,
