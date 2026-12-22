@@ -1,38 +1,38 @@
 {
- "gerado_em": "2026-12-22T14:48:11-03:00",
+ "gerado_em": "2026-12-22T15:03:06-03:00",
  "fontes": {
   "ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-22T14:48:11-03:00",
-   "listagem_pc": "2026-12-22T14:28:53.834883-03:00"
+   "lido_em": "2026-12-22T15:03:06-03:00",
+   "listagem_pc": "2026-12-22T14:59:29.116305-03:00"
   },
   "MME": {
    "ok": true,
-   "lido_em": "2026-12-22T14:48:11-03:00"
+   "lido_em": "2026-12-22T15:03:06-03:00"
   },
   "ARSESP": {
    "ok": true,
-   "lido_em": "2026-12-22T14:48:11-03:00"
+   "lido_em": "2026-12-22T15:03:06-03:00"
   },
   "ANP": {
    "ok": true,
-   "lido_em": "2026-12-22T14:46:14-03:00"
+   "lido_em": "2026-12-22T15:02:12-03:00"
   },
   "ARSAE": {
    "ok": true,
-   "lido_em": "2026-12-22T14:48:11-03:00"
+   "lido_em": "2026-12-22T15:03:06-03:00"
   },
   "Pauta ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-22T14:48:11-03:00"
+   "lido_em": "2026-12-22T15:03:06-03:00"
   },
   "SEI": {
    "ok": true,
-   "lido_em": "2026-12-22T14:29:19.238783-03:00"
+   "lido_em": "2026-12-22T14:59:56.662410-03:00"
   },
   "Projetos MME": {
    "ok": true,
-   "lido_em": "2026-12-22T14:48:11-03:00"
+   "lido_em": "2026-12-22T15:03:06-03:00"
   },
   "TCU": {
    "ok": true,
@@ -1395,7 +1395,7 @@
    "numero": "48500.032821/2025-67",
    "tipo": "Leilão de Geração: Reserva de Capacidade",
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?wt7h6hFBI_9S3DJjGLl0dpQiiSEQL4RcICP821UP_Zu3te9Mz8pMgdSFPXZPRHsDc8jMQ17erGYJfOcrc-boqx36eC8gk5R8M9ege_5_uteiv5bhHCUJRjHAMcTv0Bn_",
-   "lido_em": "2026-12-22T14:28:58.136312-03:00",
+   "lido_em": "2026-12-22T14:59:33.027895-03:00",
    "documentos": [
     {
      "data": "2026-12-18",
@@ -1583,20 +1583,20 @@
     {
      "data": "2026-11-17",
      "reuniao": "23/2026 - RPO",
-     "assunto": "Recurso Administrativo interposto pela TermoG SPE Ltda. contra o Despacho nº 1.944/2026, emitido pela Comissão Permanente de Leilões – CPL, que determinou sua inabilitação no Leilão nº 2/2026-ANEEL, denominado “Leilão de Reserva de Capacidade na Forma de Potência – LRCAP de 2026 – UTEs a Gás Natural, Carvão Mineral e UHEs”.",
-     "resultado": "Pedido de Vista",
-     "ato": "",
-     "relator": "Fernando Luiz Mosna Ferreira da Silva",
-     "decisao": "O Diretor Willamy Moreira Frota pediu vista deste processo, a qual será considerada coletiva, nos termos do art. 53, § 9º, da Norma de Organização nº 1 (Resolução Normativa nº 1.133/2025). O Diretor Gentil Nogueira de Sá Júnior apresentou voto-vista acompanhando o voto do Diretor-Relator, Fernando Luiz Mosna Ferreira da Silva, proferido na 16ª Reunião Pública Ordinária de 2026, realizada em 11 de…"
-    },
-    {
-     "data": "2026-11-17",
-     "reuniao": "23/2026 - RPO",
      "assunto": "Recurso Administrativo interposto pelos Consórcios ION I, ION II, ION III a, ION III b, ION IV e ION V a contra o Despacho nº 1.945/2026, emitido pela Comissão Permanente de Leilões – CPL, que não habilitou as empresas Consorciadas pelos Recorrentes na fase de lances do Leilão nº 2/2026-ANEEL, denominado “Leilão de Reserva de Capacidade na Forma de Potência – LRCAP de 2026 – UTEs a Gás Natural, C…",
      "resultado": "Deliberado",
      "ato": "Aviso de Homologação e Adjudicação do Leilão 2",
      "relator": "Gentil Nogueira de Sa Junior",
      "decisao": "A Diretoria, por maioria, acompanhando o voto do Diretor-Relator, Gentil Nogueira de Sá Júnior, e vencidas as Diretoras Ludimila Lima da Silva e Agnes Maria de Aragão da Costa, decidiu: (i) conhecer do Recurso Administrativo interposto pelos Consórcios ION I, ION II, ION III a, ION III b, ION IV e ION V a contra o Despacho nº 1.945/2026, emitido pela Comissão Permanente de Leilões – CPL, e, no mé…"
+    },
+    {
+     "data": "2026-11-17",
+     "reuniao": "23/2026 - RPO",
+     "assunto": "Recurso Administrativo interposto pela TermoG SPE Ltda. contra o Despacho nº 1.944/2026, emitido pela Comissão Permanente de Leilões – CPL, que determinou sua inabilitação no Leilão nº 2/2026-ANEEL, denominado “Leilão de Reserva de Capacidade na Forma de Potência – LRCAP de 2026 – UTEs a Gás Natural, Carvão Mineral e UHEs”.",
+     "resultado": "Pedido de Vista",
+     "ato": "",
+     "relator": "Fernando Luiz Mosna Ferreira da Silva",
+     "decisao": "O Diretor Willamy Moreira Frota pediu vista deste processo, a qual será considerada coletiva, nos termos do art. 53, § 9º, da Norma de Organização nº 1 (Resolução Normativa nº 1.133/2025). O Diretor Gentil Nogueira de Sá Júnior apresentou voto-vista acompanhando o voto do Diretor-Relator, Fernando Luiz Mosna Ferreira da Silva, proferido na 16ª Reunião Pública Ordinária de 2026, realizada em 11 de…"
     },
     {
      "data": "2026-11-10",
@@ -1672,7 +1672,7 @@
    "numero": "48500.906080/2022-16",
    "tipo": "Regulação da Geração: Normatização",
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?0TxMIY7suxqYeS0_-bnQRzBgPmJAHdOAenqaRd0Bw6N_JHI13VRarriyPP9VduBLW_dPwMCTHY8Ir2IGWKTLaMN8JVK-1-UHcPawEitVkiuoC9E-UYoeXKJRnr7olPMl",
-   "lido_em": "2026-12-22T14:29:00.594932-03:00",
+   "lido_em": "2026-12-22T14:59:35.482428-03:00",
    "documentos": [
     {
      "data": "2025-04-17",
@@ -1895,7 +1895,7 @@
    "numero": "48500.902708/2024-76",
    "tipo": "Regulação da Geração: Tratativas sobre Programas e Contas Setoriais",
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?z3-naSmpl6_63qczD0vsEegOjw-LCorm020SWqclP62HKAZ52m_NOA3XovV2mCyVF59RvlCdEV6BmAE9PzKZ4gs20sfR2gPdfywmn7_Dcd203eFbMe5fksCoDMrWWXQs",
-   "lido_em": "2026-12-22T14:29:03.176511-03:00",
+   "lido_em": "2026-12-22T14:59:37.919103-03:00",
    "documentos": [
     {
      "data": "2025-12-09",
@@ -2100,7 +2100,7 @@
    "numero": "48500.904885/2020-63",
    "tipo": "Regulação da Geração: Normatização",
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?z3-naSmpl6_63qczD0vsEegOjw-LCorm020SWqclP62HKAZ52m_NOA3XovV2mCyVF59RvlCdEV6BmAE9PzKZ4qCnRIGB4NqjaOt7Lc-WVtAaTTMdlrs4ML5ibbixneIs",
-   "lido_em": "2026-12-22T14:29:06.812183-03:00",
+   "lido_em": "2026-12-22T14:59:44.433511-03:00",
    "documentos": [
     {
      "data": "2026-12-18",
@@ -2377,7 +2377,7 @@
    "numero": "48500.900375/2019-83",
    "tipo": "Participação Pública: Consulta Pública",
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?z3-naSmpl6_63qczD0vsEegOjw-LCorm020SWqclP62HKAZ52m_NOA3XovV2mCyVF59RvlCdEV6BmAE9PzKZ4jrRCBX9KJd_Tc-8HyV58im8HRB2Hv-NnlX3gLH-XUWs",
-   "lido_em": "2026-12-22T14:29:10.996317-03:00",
+   "lido_em": "2026-12-22T14:59:48.483796-03:00",
    "documentos": [
     {
      "data": "2026-12-15",
@@ -2661,20 +2661,20 @@
     {
      "data": "2026-10-06",
      "reuniao": "20/2026 - RPO",
-     "assunto": "Ratificação da decisão proferida no 17º Circuito Deliberativo Público Ordinário de 2026, referente ao Pedido de Reconsideração interposto pela Enel Distribuição São Paulo – Enel SP contra o Despacho nº 3.303/2026, que indeferiu o pedido de realização de prova pericial técnica formulado pela Recorrente, declarou encerrada a fase instrutória do procedimento administrativo tendente à caducidade da c…",
-     "resultado": "Deliberado",
-     "ato": "Despacho 3811",
-     "relator": "Gentil Nogueira de Sa Junior",
-     "decisao": "A Diretoria, por unanimidade, decidiu ratificar a decisão proferida no 17º Circuito Deliberativo Público Ordinário de 2026 (item 16), realizado em 29 de setembro de 2026, no sentido de conhecer do Pedido de Reconsideração interposto pela Enel Distribuição São Paulo – Enel SP contra o Despacho nº 3.303/2026, para, no mérito, negar-lhe provimento."
-    },
-    {
-     "data": "2026-10-06",
-     "reuniao": "20/2026 - RPO",
      "assunto": "Procedimento Administrativo de Avaliação de Recomendação de Caducidade do Contrato de Concessão nº 162/2008-ANEEL, firmado com a Enel Distribuição São Paulo – Enel SP (Eletropaulo Metropolitana Eletricidade de São Paulo S.A.).",
      "resultado": "Pedido de Vista",
      "ato": "",
      "relator": "Agnes Maria de Aragao da Costa",
      "decisao": "O Diretor Gentil Nogueira de Sá Júnior pediu vista deste processo. A Diretora-Relator, Agnes Maria de Aragão da Costa, acompanhada pela Diretora Ludimila Lima da Silva, votou no sentido de recomendar ao Ministério de Minas e Energia – MME a caducidade da concessão vinculada ao Contrato de Concessão nº 162/2008-ANEEL, firmado com Eletropaulo Metropolitana Eletricidade de São Paulo S.A. (Enel Distr…"
+    },
+    {
+     "data": "2026-10-06",
+     "reuniao": "20/2026 - RPO",
+     "assunto": "Ratificação da decisão proferida no 17º Circuito Deliberativo Público Ordinário de 2026, referente ao Pedido de Reconsideração interposto pela Enel Distribuição São Paulo – Enel SP contra o Despacho nº 3.303/2026, que indeferiu o pedido de realização de prova pericial técnica formulado pela Recorrente, declarou encerrada a fase instrutória do procedimento administrativo tendente à caducidade da c…",
+     "resultado": "Deliberado",
+     "ato": "Despacho 3811",
+     "relator": "Gentil Nogueira de Sa Junior",
+     "decisao": "A Diretoria, por unanimidade, decidiu ratificar a decisão proferida no 17º Circuito Deliberativo Público Ordinário de 2026 (item 16), realizado em 29 de setembro de 2026, no sentido de conhecer do Pedido de Reconsideração interposto pela Enel Distribuição São Paulo – Enel SP contra o Despacho nº 3.303/2026, para, no mérito, negar-lhe provimento."
     },
     {
      "data": "2026-09-29",
@@ -2825,7 +2825,7 @@
    "numero": "48500.906028/2021-89",
    "tipo": "Regulação da Distribuição: Normatização",
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?0TxMIY7suxqYeS0_-bnQRzBgPmJAHdOAenqaRd0Bw6N_JHI13VRarriyPP9VduBLW_dPwMCTHY8Ir2IGWKTLaN6NHXuybNjmzn1mz8xjJSyHR82t8tMUza3olNQUCsE9",
-   "lido_em": "2026-12-22T14:29:16.451718-03:00",
+   "lido_em": "2026-12-22T14:59:53.991574-03:00",
    "documentos": [
     {
      "data": "2026-12-21",
@@ -3021,7 +3021,7 @@
    "numero": "48500.900599/2019-95",
    "tipo": "Gestão Tarifária: Distribuição - Revisão Tarifária Extraordinária - RTE",
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?0TxMIY7suxqYeS0_-bnQRzBgPmJAHdOAenqaRd0Bw6N_JHI13VRarriyPP9VduBLW_dPwMCTHY8Ir2IGWKTLaPCpQ_Wr8Tb55r3U3cZ2Bj0SN_mEwLi9QuIM2TEhkL08",
-   "lido_em": "2026-12-22T14:29:19.238783-03:00",
+   "lido_em": "2026-12-22T14:59:56.662410-03:00",
    "documentos": [
     {
      "data": "2026-12-04",
