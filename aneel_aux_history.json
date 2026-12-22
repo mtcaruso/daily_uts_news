@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T09:32:48.867315-03:00",
+  "last_updated": "2026-12-22T13:25:22.385138-03:00",
   "items": {
     "partic_ap_007_2026": {
       "type": "partic_ap",
@@ -2463,6 +2463,48 @@
       "fonte": "MME",
       "sei_processo": "48360.000426/2026-48",
       "first_seen": "2026-12-21T16:47:48.237518-03:00"
+    },
+    "partic_cp_054_2026": {
+      "type": "partic_cp",
+      "title": "Consulta Pública nº 054/2026",
+      "date": null,
+      "link": "https://antigo.aneel.gov.br/web/guest/consultas-publicas?p_auth=VSDMZQFJ&p_p_id=participacaopublica_WAR_participacaopublicaportlet&p_p_lifecycle=1&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_pos=1&p_p_col_count=2&_participacaopublica_WAR_participacaopublicaportlet_ideParticipacaoPublica=4095&_participacaopublica_WAR_participacaopublicaportlet_javax.portlet.action=visualizarParticipacaoPublica",
+      "summary": "Alteração da **RN nº 1.125/2025** focada na minuta de resolução e **Nota Técnica nº 180/2026**.",
+      "added_at": "2026-12-22T13:25:11.490505-03:00",
+      "objeto": "obter subsídios para a alteração da Resolução Normativa nº 1.125/2025, com escopo restrito à proposta constante da minuta de resolução normativa anexa e da Nota Técnica nº 180/2026-STD/ANEEL.",
+      "deadline": "12/01/2027",
+      "deadline_source": "detalhe",
+      "start_date": "14/12/2026",
+      "fonte": "ANEEL",
+      "first_seen": "2026-12-22T13:25:11.490525-03:00"
+    },
+    "partic_ap_010_2026": {
+      "type": "partic_ap",
+      "title": "Audiência Pública nº 010/2026",
+      "date": null,
+      "link": "https://antigo.aneel.gov.br/web/guest/audiencias-publicas?p_auth=6kBTpElF&p_p_id=participacaopublica_WAR_participacaopublicaportlet&p_p_lifecycle=1&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_pos=1&p_p_col_count=2&_participacaopublica_WAR_participacaopublicaportlet_ideParticipacaoPublica=4096&_participacaopublica_WAR_participacaopublicaportlet_javax.portlet.action=visualizarParticipacaoPublica",
+      "summary": "Revisão Tarifária Periódica da **Light Serviços de Eletricidade S.A.** — proposta para vigor a partir de **22 de março de 2027**. Obtenção de subsídios para aprimoramento.",
+      "added_at": "2026-12-22T13:25:16.792421-03:00",
+      "objeto": "obter subsídios para aprimorar a proposta referente à Revisão Tarifária Periódica da Light Serviços de Eletricidade S.A., a vigorar a partir de 22 de março de 2027.",
+      "deadline": "22/01/2027",
+      "deadline_source": "detalhe",
+      "start_date": "22/01/2027",
+      "fonte": "ANEEL",
+      "first_seen": "2026-12-22T13:25:16.792442-03:00"
+    },
+    "partic_mme_cp_10245": {
+      "type": "partic_mme_cp",
+      "title": "Consulta Pública MME nº 10245",
+      "date": null,
+      "link": "https://consultas-publicas.mme.gov.br/home/consulta/10245",
+      "summary": "Diretrizes para exportação interruptível de excedentes eólicos/solares a países vizinhos, preservando o SIN e custos restritos aos envolvidos, e análise de pool de exportação.",
+      "added_at": "2026-12-22T13:25:21.875557-03:00",
+      "objeto": "Tomada de Subsídios sobre diretrizes para exportação interruptível, sem devolução, de excedentes eólicos e solares a países vizinhos, preservando a segurança do SIN e custos restritos aos envolvidos, e sobre eventual pool de exportação.",
+      "deadline": "04/02/2027",
+      "start_date": "21/12/2026",
+      "fonte": "MME",
+      "sei_processo": "48370.000165/2020-51",
+      "first_seen": "2026-12-22T13:25:21.875575-03:00"
     }
   }
 }

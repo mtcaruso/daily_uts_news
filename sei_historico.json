@@ -4,6 +4,16 @@
   "tipo": "Leilão de Geração: Reserva de Capacidade",
   "documentos": [
    {
+    "protocolo": "0528027",
+    "tipo": "Extrato da Decisão da Diretoria",
+    "data": "18/12/2026",
+    "data_inclusao": "18/12/2026",
+    "unidade": "SGE - PUBLICAÇÃO",
+    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzPBFaOMYCQ67hxThqFlkQtEWdh1A1Ur8UoBlI2LcpaAJoPlVdSv6wNk7O64Tzqn-ms7fZzkGnpiDK8Foltwkwle",
+    "unidade_nome": "(Somente encaminhamento de processos para publicação de atos oficiais)",
+    "restrito": false
+   },
+   {
     "protocolo": "0525160",
     "tipo": "Requerimento de Inclusão em Pauta",
     "data": "09/12/2026",
@@ -5006,6 +5016,30 @@
   ],
   "andamentos": [
    {
+    "datahora": "22/12/2026 10:31",
+    "unidade": "GAB V - WMF",
+    "descricao": "Processo recebido na unidade",
+    "hash": "18f4898a6045"
+   },
+   {
+    "datahora": "20/12/2026 19:33",
+    "unidade": "GAB V - WMF",
+    "descricao": "Processo remetido pela unidade SGE - PUBLICAÇÃO",
+    "hash": "4475bf9a2a01"
+   },
+   {
+    "datahora": "15/12/2026 17:16",
+    "unidade": "GAB - APOIO",
+    "descricao": "Conclusão do processo na unidade",
+    "hash": "4e1ba99f0e9b"
+   },
+   {
+    "datahora": "14/12/2026 17:12",
+    "unidade": "GAB - APOIO",
+    "descricao": "Reabertura do processo na unidade",
+    "hash": "feb0831824a8"
+   },
+   {
     "datahora": "10/12/2026 12:27",
     "unidade": "SGE - PUBLICAÇÃO",
     "descricao": "Reabertura do processo na unidade",
@@ -9640,6 +9674,66 @@
   "tipo": "Regulação da Geração: Normatização",
   "documentos": [
    {
+    "protocolo": "0532823",
+    "tipo": "Resolução Normativa 1194",
+    "data": "18/12/2026",
+    "data_inclusao": "18/12/2026",
+    "unidade": "GAB IV - GNSJ",
+    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzNX-14qhX1DN7D7OfAYBjX8aD8DC1upHLaulCzv2-eAyWUOiHHQLiqH-hoWMZ1hQTX3emz7_0Tw4d-ShM655WWD",
+    "unidade_nome": "Gabinete de Assessoramento ao Diretor Gentil Nogueira de Sá Junior",
+    "restrito": false
+   },
+   {
+    "protocolo": "0532466",
+    "tipo": "Requerimento de Inclusão em Pauta",
+    "data": "17/12/2026",
+    "data_inclusao": "17/12/2026",
+    "unidade": "GAB IV - GNSJ",
+    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzP1q2zlZ4N3Xau7kjx2k14EXIsdoLEnW2HlNYhUH7xPENfVGucI4jLkjWgcovU1ZLAy-bPi8UgyPvv7WIHJPSdk",
+    "unidade_nome": "Gabinete de Assessoramento ao Diretor Gentil Nogueira de Sá Junior",
+    "restrito": false
+   },
+   {
+    "protocolo": "0532767",
+    "tipo": "Voto",
+    "data": "17/12/2026",
+    "data_inclusao": "17/12/2026",
+    "unidade": "GAB IV - GNSJ",
+    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzOsB5LQsQV5X9SJASWevkYevzRYitA0nFU3vkPXWJWuzeQZJOF5dbSrtHT7S7ztbEMcBBrmh7n9zYywW5-OlXyl",
+    "unidade_nome": "Gabinete de Assessoramento ao Diretor Gentil Nogueira de Sá Junior",
+    "restrito": false
+   },
+   {
+    "protocolo": "0533533",
+    "tipo": "Anexo",
+    "data": "16/12/2026",
+    "data_inclusao": "17/12/2026",
+    "unidade": "GAB IV - GNSJ",
+    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzNNRNu-HCgRwHmhwdKbSmnVH5J0VFKv7sTdFA0RZpe4nTGty-6hHGreDbD2yFcmuGyYTJIybzv-IiXBdRunnl_K",
+    "unidade_nome": "Gabinete de Assessoramento ao Diretor Gentil Nogueira de Sá Junior",
+    "restrito": false
+   },
+   {
+    "protocolo": "0533194",
+    "tipo": "Ofício",
+    "data": "17/12/2026",
+    "data_inclusao": "17/12/2026",
+    "unidade": "SCE",
+    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzMaHbsvMgTfWabcUgX0shOx33kz7Cj5Z4qpJ4-0UO6QRizqwGjuX8xHi-kA5e_kNTG7yBXQBOqW_zmCVymrSTmI",
+    "unidade_nome": "Superintendência de Concessões, Permissões e Autorizações dos Serviços de Energia Elétrica",
+    "restrito": false
+   },
+   {
+    "protocolo": "0533199",
+    "tipo": "Recibo",
+    "data": "17/12/2026",
+    "data_inclusao": "17/12/2026",
+    "unidade": "SCE",
+    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzPI-SuLwG2RKcKh6NYlBNRQRb0CkGV1yRTQykwaMRRfog2g6gznIfHzOX6OPETCTwuIjr8cYkcvsxqPGHS4JZ19",
+    "unidade_nome": "Superintendência de Concessões, Permissões e Autorizações dos Serviços de Energia Elétrica",
+    "restrito": false
+   },
+   {
     "protocolo": "0524705",
     "tipo": "Nota Técnica Conjunta 12",
     "data": "07/12/2026",
@@ -11141,6 +11235,30 @@
    }
   ],
   "andamentos": [
+   {
+    "datahora": "22/12/2026 11:16",
+    "unidade": "GAB IV - GNSJ",
+    "descricao": "Conclusão do processo na unidade",
+    "hash": "cb7f3b50a61d"
+   },
+   {
+    "datahora": "22/12/2026 11:16",
+    "unidade": "GAB IV - GNSJ",
+    "descricao": "PROCESSO DELIBERADO COM A PAUTA DO 1° CIRCUITO DELIBERATIVO PÚBLICO ORDINÁRIO DA DIRETORIA REALIZADO EM 16/12/2026. SEGUE PARA CONCLUSÃO DOS PROCEDIMENTOS.",
+    "hash": "ae89fad637f8"
+   },
+   {
+    "datahora": "16/12/2026 15:25",
+    "unidade": "SGE - PUBLICAÇÃO",
+    "descricao": "Processo recebido na unidade",
+    "hash": "c489ddf994b5"
+   },
+   {
+    "datahora": "16/12/2026 14:14",
+    "unidade": "SGE - PUBLICAÇÃO",
+    "descricao": "Processo remetido pela unidade GAB IV - GNSJ",
+    "hash": "ef88a0924b85"
+   },
    {
     "datahora": "08/12/2026 08:03",
     "unidade": "GAB IV - GNSJ",
@@ -12851,6 +12969,16 @@
   "processo": "48500.900375/2019-83",
   "tipo": "Participação Pública: Consulta Pública",
   "documentos": [
+   {
+    "protocolo": "48500.036520/2026-93",
+    "tipo": "Participação Pública: Consulta Pública",
+    "data": "15/12/2026",
+    "data_inclusao": "15/12/2026",
+    "unidade": "PROTOCOLO-GERAL",
+    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?YB1bj4pxvZbgOeWl6NygJPf13NFWqpQzuLhByQFTEHpLMx-zyVbuE5ki4wfhUSjf_aO4_WcZrzNzbjJuGkM4lw,,",
+    "unidade_nome": "Protocolo-Geral",
+    "restrito": false
+   },
    {
     "protocolo": "48500.031340/2026-15",
     "tipo": "Participação Pública: Consulta Pública",
@@ -15234,6 +15362,18 @@
   ],
   "andamentos": [
    {
+    "datahora": "16/12/2026 15:09",
+    "unidade": "GAB II - AMAC",
+    "descricao": "Processo 48500.036520/2026-93 anexado",
+    "hash": "c5873d85f212"
+   },
+   {
+    "datahora": "15/12/2026 17:38",
+    "unidade": "GAB II - AMAC",
+    "descricao": "Reabertura do processo na unidade",
+    "hash": "37ae44ae0b2f"
+   },
+   {
     "datahora": "11/12/2026 10:56",
     "unidade": "GAB - APOIO",
     "descricao": "Conclusão do processo na unidade",
@@ -17124,6 +17264,16 @@
   "tipo": "Regulação da Distribuição: Normatização",
   "documentos": [
    {
+    "protocolo": "0532373",
+    "tipo": "Extrato da Decisão da Diretoria",
+    "data": "21/12/2026",
+    "data_inclusao": "21/12/2026",
+    "unidade": "SGE - PUBLICAÇÃO",
+    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzMwIdsXV0EKhDLIriEkzEyu95ueklS8HF8DPY6lVj2SEpSy8KAi9LgoStVKq7_MnZal30sXfGYl9vYkUnTMnv2M",
+    "unidade_nome": "(Somente encaminhamento de processos para publicação de atos oficiais)",
+    "restrito": false
+   },
+   {
     "protocolo": "0524183",
     "tipo": "Requerimento de Inclusão em Pauta",
     "data": "09/12/2026",
@@ -17255,6 +17405,30 @@
    }
   ],
   "andamentos": [
+   {
+    "datahora": "21/12/2026 17:15",
+    "unidade": "SMA",
+    "descricao": "Processo recebido na unidade",
+    "hash": "0e01ea4067ab"
+   },
+   {
+    "datahora": "21/12/2026 17:06",
+    "unidade": "STD",
+    "descricao": "Processo recebido na unidade",
+    "hash": "c0b627580fb6"
+   },
+   {
+    "datahora": "21/12/2026 16:15",
+    "unidade": "SMA",
+    "descricao": "Processo remetido pela unidade SGE - PUBLICAÇÃO",
+    "hash": "48311d215302"
+   },
+   {
+    "datahora": "21/12/2026 16:15",
+    "unidade": "STD",
+    "descricao": "Processo remetido pela unidade SGE - PUBLICAÇÃO",
+    "hash": "3f7c2df046b5"
+   },
    {
     "datahora": "11/12/2026 11:15",
     "unidade": "SGE - PUBLICAÇÃO",
