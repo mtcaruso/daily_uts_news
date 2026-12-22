@@ -1,12 +1,6 @@
 {
-  "last_updated": "2026-12-22T11:13:41.320146-03:00",
+  "last_updated": "2026-12-22T11:44:03.214692-03:00",
   "items": {
-    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMWE1bUVxZ1JnQ0I5cjNYaGd4ZWhyMmYzUjFVblZ2UGViU3pyRDI2UDA1SWpOcW5fMlZaNGR2LU0tNHByMHRoaTI0UFU4UkMyd0h0d0xfY0VFclE2OGZ2S295Vk5QdGJ2M0pFWENlMTlubWNCTHctWF9XalcyTmJRWFQxZTdMSkNtNXNWdDhqNTJOMWtXNFNQQ055czF0Rk8zOE1kelZpTkpxU2NqajZ2T0hXdnhJdVp2WTM1VHhTNFhlRUk?oc=5": {
-      "title": "Por que o programa eco da lava-louças demora tanto e, mesmo assim, gasta menos energia? - Estado de Minas",
-      "summary": "O programa Eco de lava-louças economiza energia ao usar água menos quente por mais tempo, compensando com maior duração para a limpeza. Um ciclo Eco gasta entre **0,5 e 0,8 kWh**, contra **1 a 1,2 kWh** de programas convencionais, representando uma economia de mais de um terço. A eficiência depende de carga completa, raspagem de restos de comida e filtro limpo.",
-      "source": "",
-      "added_at": "2026-12-08T11:14:52.445196-03:00"
-    },
     "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQY0FGWFRfTkN1TEtMUGhCVXJ3bmtmSkoyM2xNUFdiSWt2OEo5T0xHNERERGtjU1R2SEJBZy1tOTRHUm44UEpiaDVsWlZDWEwwaThwdTZZVEhaNDhxSWoxZFoxNDUtNUx5MU1YSi1laXFuQy03R19qRVRfQWxPWFBxRDgtdFQtWXZGa0h1ZGF4QlBHcnRidExxOWUyNXFaYXZ1SXRuX3FHUEVNQzBUWGY3Q3JIcmIxdG45QU1CRlNuU0RacTFJMFVTNQ?oc=5": {
       "title": "Ferrari errou ao apresentar carro elétrico Luce em tom azul-claro, diz CEO - c-level.folha.uol.com.br",
       "summary": "O CEO da **Ferrari**, Benedetto Vigna, admitiu que a escolha da cor azul-claro para o primeiro carro elétrico da marca, o Luce (avaliado em **550 mil euros**), foi um erro. Ele defendeu o modelo, apesar das críticas ao design, e afirmou que a produção para **2027** já está vendida.",
@@ -6156,6 +6150,26 @@
       "summary": "A **CCEE** automatizou o processo de liberação de usinas em parceria com o **ONS**, visando agilizar operações. A notícia, datada de 22 de dezembro de 2026, também menciona a **Engie** utilizando uma nova solução para manutenção de aerogeradores.",
       "source": "",
       "added_at": "2026-12-22T11:13:41.309875-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxQU1hLTFRQTVNzcEFHUVpTejJ5QzAyWHpnMGF5M1daY0YxNk5uOXRhRU8yQ2dlOHVqWmxGS1hOdmg3Wkc1cE1QTndMT3lSNjdzcUpvVVVWcjRScHR5dEQxVDRUdE1TQ2VZaU5IZWV1ZXkwVE9zRXRwbWdXQnVsdEdLc0FieVpabkdlSUdPSkVFakxqME5nMDdYSjA2YXc?oc=5": {
+      "title": "Cemig renova concessão de dua UHEs por 30 anos - CanalEnergia",
+      "summary": null,
+      "source": "",
+      "added_at": "2026-12-22T11:43:56.015465-03:00",
+      "error": "no_article",
+      "attempts": 1
+    },
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbjZ0TXd2MVZncmVUdXV4QVpveVA0ajFyT3JBa0xUc0FSUTJTZ0U4SWZkaVVRNnhSWDNfckVPaHQ5Qm9fSFpqejV2TUhTbjd4cFJ6S3ZpaGYxUEd0SkxyVUE1YjB5MFJMRk5JWTZZLUFkVWFiWUJ0YXRtU3NaWjZWWGFUYUtxdURoSmtSN3VLRjJ0SWhPQ1U1U19TTlMwUlRoUmFWeGpkOUwteXVO?oc=5": {
+      "title": "Boletim Trimestral de Consumo de Eletricidade – Nº 25/2026 - CanalEnergia",
+      "summary": "A **Engie** utilizou uma nova solução para a manutenção de seus aerogeradores. Em paralelo, a **CCEE**, em parceria com o **ONS**, automatizou o processo de liberação de usinas.",
+      "source": "",
+      "added_at": "2026-12-22T11:44:03.204146-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWUk5aDN0eXgyd0tYd2tLaEVJcmtwN2JVN09UYlh6MEFkbXY5VHo1eWZDR01KbllsQnBHM1RVYUNEUFdxOGxibVp5SjVZdDJKRWtYVnBqcldSdDR0VEptV0dGbzBYTzhSUi1MMjQzTDQxT3UwMEkwS0tpbmIydGRnM0dKajhnS2hTNEtENzJkRFBRRlFMQWpSWnc3WkppcWE5WWFsNkxaaXdVaFdxRDRGcDB2bGN0SEJK?oc=5": {
+      "title": "Data center e hidrogênio verde integram projetos de R$ 202 bi em ZPEs - MegaWhat",
+      "summary": "O **MDIC** autorizou projetos de data center e hidrogênio verde em ZPEs no Maranhão e Ceará, totalizando **R$ 202,2 bilhões** em investimentos. Destaque para o projeto da **Voltalia** em Pecém com **R$ 181,7 bilhões** e o da **H2X** no Maranhão com **R$ 2 bilhões**.",
+      "source": "",
+      "added_at": "2026-12-22T11:44:03.204192-03:00"
     }
   }
 }
