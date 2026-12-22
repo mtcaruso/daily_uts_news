@@ -1,30 +1,30 @@
 {
- "gerado_em": "2026-12-21T23:45:46-03:00",
+ "gerado_em": "2026-12-22T00:01:15-03:00",
  "fontes": {
   "ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-21T23:45:46-03:00",
+   "lido_em": "2026-12-22T00:01:15-03:00",
    "listagem_pc": "2026-12-21T23:04:23.810331-03:00"
   },
   "MME": {
    "ok": true,
-   "lido_em": "2026-12-21T23:45:46-03:00"
+   "lido_em": "2026-12-22T00:01:15-03:00"
   },
   "ARSESP": {
    "ok": true,
-   "lido_em": "2026-12-21T23:45:46-03:00"
+   "lido_em": "2026-12-22T00:01:15-03:00"
   },
   "ANP": {
    "ok": true,
-   "lido_em": "2026-12-21T23:44:54-03:00"
+   "lido_em": "2026-12-21T23:59:54-03:00"
   },
   "ARSAE": {
    "ok": true,
-   "lido_em": "2026-12-21T23:45:46-03:00"
+   "lido_em": "2026-12-22T00:01:15-03:00"
   },
   "Pauta ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-21T23:45:46-03:00"
+   "lido_em": "2026-12-22T00:01:15-03:00"
   },
   "SEI": {
    "ok": false,
@@ -33,7 +33,7 @@
   },
   "Projetos MME": {
    "ok": true,
-   "lido_em": "2026-12-21T23:45:46-03:00"
+   "lido_em": "2026-12-22T00:01:15-03:00"
   },
   "TCU": {
    "ok": true,
@@ -390,7 +390,7 @@
    "tema": "Aprimoramento da proposta de Norma de Organização sobre Capacitação e Gestão do Conhecimento dos Conselhos de Consumidores.",
    "inicio": "2026-11-19",
    "fim": "2026-12-21",
-   "situacao": "aberta",
+   "situacao": "encerrada",
    "setor": "energia",
    "link": "https://antigo.aneel.gov.br/tomadas-de-subsidios",
    "docs": [],
