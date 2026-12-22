@@ -1,18 +1,6 @@
 {
-  "last_updated": "2026-12-22T15:16:18.402437-03:00",
+  "last_updated": "2026-12-22T15:44:21.175845-03:00",
   "items": {
-    "https://news.google.com/rss/articles/CBMinwFBVV95cUxQS2p1MTlPaEZMNTNaUEdYSXVpanJRUllyekRITVBsNVlFQlZSUHZuVlI2OTlrZlZ1ZUFSMFhyU0hVRW96SFVVYi0wbng2d09nZzBIWVVQVmxrYzZBSkFUTUp5WkU1VUR0bGZFTHhlUTdzc1ZDZDVORHlXSzhIR0hFME5aMVJyRFFfbjZLMFB0MHBYWWs4TUtDN2YwcXFqT2s?oc=5": {
-      "title": "‘Gato solar’: ANEEL aprova regra de transição para regularizar passivo - Agência iNFRA",
-      "summary": "A **ANEEL** aprovou novas regras para combater o \"gato solar\", permitindo a regularização de empreendimentos de Geração Distribuída (GD) solar irregular até **30 de junho de 2027**. A norma prevê a desconexão e punição para novas conexões, mas oferece um prazo para que o estoque de empreendimentos irregulares se ajuste e mantenha benefícios tarifários.",
-      "source": "",
-      "added_at": "2026-12-08T15:44:09.526161-03:00"
-    },
-    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRkEwU3RrclF0MGFleVR5Y2FhWlBLMW5ZRTNfX042cWZGX0NGN0E3NHJGY2hzRW1HZWNzSmJSUGROVEx6bUtqQVh0dldkZ1Zqb08waW9BVmtPMF85MnphTGprVHk4RXg2dzVNamhjUUFPZ09nV1F4UXQ2aTROUGRfZEFjdmUyd3d0UWhEQk5idFBPQjUwdlF3LWQtcExJN3lzeEFROVA4OThrc3B6eXdxY1RRUnZ2Vzhp0gG-AUFVX3lxTFBZQVF6Q1BpaG1qd0M1NUFVNHE1WTlLaDNRaUwyV1NqeTZPc3hxRFZFcFJIZXh6aDdHdUJlUDN0VWVaVTMtZnRsMTBveTJjcFlGckRaTWtjVm9RR0VPZzdEbjB4NUVfMEVBVkdvUi04YmZkSjVONG9wN0tfc0tUQ05rSTRNTHR1WHFpcENGbG1jWENJZXpJQTdlYnM2ZXEwVHV1NE5TbmFVNGdZMlk4VTFvWjZwQ2c4WkNsYWVpT2c?oc=5": {
-      "title": "Bambuí deve regularizar sistema de esgoto após condenação pelo TJMG - Estado de Minas",
-      "summary": "O **TJMG** manteve a condenação do Município de **Bambuí** pela omissão na regularização do sistema de esgoto. O município deverá obter licenciamento ambiental na **Feam**, pagar **R$ 10 mil** por danos ambientais e **R$ 20 mil** de multa, após ação do Ministério Público de Minas Gerais.",
-      "source": "",
-      "added_at": "2026-12-08T15:44:09.526202-03:00"
-    },
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOEtVVjdjUFV2c0RiQWE0bFNiRUUwNDlya3lmcldJeHcySkFxSUgwVzhVYmhjVkdkMnFiN1lseEZnZzRyNGFvV0xwc3RTRnF2eWZzaTI4TzdfVWZVYmNqeFZFWHNSTjBjdWdEcjdNZlQ3ZDYxenQxV2I2ZlhLa0VjVEx2VjNvR2N3eFU5cDFpcTVaaVRoTEFYN0VtZHQ0aDZY?oc=5": {
       "title": "Reservatórios do Sul contam com 85,6% da capacidade - CanalEnergia",
       "summary": null,
@@ -6045,13 +6033,47 @@
       "source": "",
       "added_at": "2026-12-22T15:16:09.922073-03:00",
       "error": "no_article",
-      "attempts": 1
+      "attempts": 2
     },
     "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOGdvUjRtakFxTDhKV1VyRlB4SG8xNkhZV3BrV3U1S1NmSzFFT3NoSWxvcDgxYTR4dmZSQllJakdzOEZLakdFNUtVWUNMWG9XMk9TX24yM3VTZkhRaTBrQ2o2Z2VFNXA1NVp6XzBNUHp2NkZTd3NtOVY3RE5HaW41NEYyYU5hcGRlTGZRYVBhbmtRYWdaTWtuazdDbUlUM3NFTVBZc244ODRZNktLZEY3Z25JYTFHWG9UMTNqbzRqOVJyeEdGVUUwd0ExYw?oc=5": {
       "title": "Térmica de Uruguaiana terá que pagar custos de transmissão mesmo sem gerar energia - MegaWhat",
       "summary": "A **Aneel** negou o pedido da **J&F** para suspender a cobrança de **R$ 3,5 milhões** mensais de custos de transmissão (Must) da termelétrica Uruguaiana. A agência argumentou que a empresa assumiu o risco da antecipação do contrato e que a transferência dos custos para outros usuários não é prevista em regulamentação. A decisão se refere ao período até outubro de 2028, quando a usina deve iniciar a operação contratada.",
       "source": "",
       "added_at": "2026-12-22T15:16:18.393320-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMVFTWW82TzVLc0FVZ0ZWekttbklkdjNGbWpCYTREMGYyaHZEbFVfMDN5OEFaY0d4ZEtFVzVrZ3VlWVI3WEg1V1hZTzVZSGdwZV8xMHUzVnVhZ1UyaHg1UndjY0gyZVBkekNPeHpVcUpvSld3SWV3dVkzY0o3T1hBTlFKemtVOElyZTFyMXlOUlRFeXAyZE1zSmlLVG1RZGVH?oc=5": {
+      "title": "Reservatórios do Sul contam com 86,5% da capacidade - CanalEnergia",
+      "summary": null,
+      "source": "",
+      "added_at": "2026-12-22T15:44:14.569451-03:00",
+      "error": "no_article",
+      "attempts": 1
+    },
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE9FeEdlNEVaOWxjdDFkU1EwT3N4RXVfNWZXU0lDMnd0ejl0R3N2RTdsNE5BSC1QOUtfLW9La1prX3Q1c2pWRExhemxYdmNfZWx0LUozVVdpUmFiLUotaklvR0tvUzBEd3ZPazVPSkZqdFE1Z3Z2aUlpQ2FRc1dyNDg?oc=5": {
+      "title": "Natália Bezutti, Autor em MegaWhat - MegaWhat",
+      "summary": null,
+      "source": "",
+      "added_at": "2026-12-22T15:44:19.882891-03:00",
+      "error": "no_article",
+      "attempts": 1
+    },
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxQb19vRHdsZk1EeWZpMW9IX1hwbDBEbk5Hc3h6STVWMmNIVVFnbk9iamRnUHVuUHZoUWFoMG1MVFlDa0dXVjhXSlNxX3dHc1J2UWNQY0k0MVFpRVpjNkdFWDZjU1FKOFZER1NUZFlZb1JiOFVGWl9jZEl5ZlQ1eF9wYXNuaGUtNE5qMVl4SmlId2lDazRLcW5DN0ZrNXlTdHlDX2tlcnJneEJFekhYXzd3eVUtcklQZ9IBxAFBVV95cUxQeDlRVmtqb1hqYWtDTW1KYlFPUmhxOVVJbDFScXh5YmdPakR3aFlNZkhDSUdMd1pDZ00zbUk2Y0R5ZVhSWlZxR1FjTnRXWXNXd2JqTmJQYTBINXVWS3gxMHdILURDT29YMDNDdEh1MVhGSzd4WVlsX0VVVUZHOTJOVlJJcWo0VXlFVjhuallzRTdseFk1R1pFRWVtNENnSU84dWVNWk56Q0Z0MnNBelBmTXMwNU5Uc2g0V0tiZVk4XzBoaU1D?oc=5": {
+      "title": "Sungrow avança na energia residencial do Brasil - Valor Econômico",
+      "summary": "A **Sungrow** expande sua atuação no mercado residencial brasileiro com novas baterias MBL e inversores híbridos MGRL, focando em armazenamento e backup de energia. Desde 2017, a empresa já comercializou **16,5 GW** em inversores no Brasil.",
+      "source": "",
+      "added_at": "2026-12-22T15:44:21.169244-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVmprTmhXeWFpemVjYmNxM0d2QzE4Qmo2T3dzNzd0M040c2piRmtPdmRGV3NEVl9rYTlUUVFSd3hnMU04YWJHdzRKcTNzNU1rbFBMSlpVMVJUcEtDR3lfVmkweG1XZW9DeWJHOUdCQ1ZUdjgtUmVpN1hKaEpBdFdFcWgzWVhBMV9PMS1UUHpR?oc=5": {
+      "title": "Arquivos Concessionária do Sistema Rodoviário Rio-São Paulo - Agência iNFRA",
+      "summary": "O **Ibama** agendou para janeiro de **2027** novas audiências públicas sobre o licenciamento ambiental da duplicação de um trecho da BR-101/RJ, entre os quilômetros 416 e 496,1, em Angra dos Reis e Mangaratiba (RJ).",
+      "source": "",
+      "added_at": "2026-12-22T15:44:21.169291-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxQd0dIcUMxNEhkUzNQR1RvT2E1eGJjNWczM0tkYm5hdWJGT0I1ZzVXeURJM0VXOGs4VHh0YVBoZXhPcll4c1RJRWZnOUJzSFkzSDl5N2REZTlpMXphMmtybDJqeEkyYl81ZzhSZFc4SDZEM2wtNVM5djFPVHRnNjFWdTA0UWxWVFFqakZxMTdyeVNidk5VclozTlJLWlpKZkdhYk5Yckd3VGc0MVJEclhYSTZ3X3BuamR1TUFZTHNn?oc=5": {
+      "title": "El Niño amplia contrastes regionais e ONS prevê excedentes de energia no fim do ano - MegaWhat",
+      "summary": "O **ONS** prevê excedentes de energia e baixa necessidade de despacho térmico para o fim de **2027**, apesar da intensificação do El Niño. A Energia Natural Afluente (ENA) no SIN deve fechar dezembro em **118%** da Média de Longo Termo (MLT), com o Sul registrando **224%**.",
+      "source": "",
+      "added_at": "2026-12-22T15:44:21.169301-03:00"
     }
   }
 }
