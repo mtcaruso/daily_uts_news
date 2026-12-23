@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T09:02:29.428565-03:00",
+  "last_updated": "2026-12-23T10:02:04.092543-03:00",
   "items": {
     "portarias_portaria-mme-n-1-2026": {
       "category": "portarias",
@@ -6274,6 +6274,32 @@
       "added_at": "2026-12-22T08:01:30.944590-03:00",
       "summarized_at": "2026-12-22T08:01:52.046182-03:00",
       "notified_at": "2026-12-22T08:02:15.200251-03:00"
+    },
+    "portarias-interministeriais_portaria-interministerial-mme-mf-n-2-2026": {
+      "category": "portarias-interministeriais",
+      "label": "Portaria Interministerial",
+      "slug": "portaria-interministerial-mme-mf-n-2-2026",
+      "title": "Portaria Interministerial MME/MF nº 2/2026",
+      "url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias-interministeriais/portaria-interministerial-mme-mf-n-2-2026.pdf/view",
+      "pdf_url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias-interministeriais/portaria-interministerial-mme-mf-n-2-2026.pdf",
+      "date_modified": "23/12/2026",
+      "ementa": "Altera a Portaria Interministerial MME/MF nº 2, de 17 de outubro de 2025.",
+      "summary": "Altera a Portaria Interministerial MME/MF nº 2, de **17 de outubro de 2025**.",
+      "added_at": "2026-12-23T10:01:44.745034-03:00",
+      "summarized_at": "2026-12-23T10:01:58.635476-03:00"
+    },
+    "portarias-interministeriais_portaria-interministerial-mme-mf-n-7-2026": {
+      "category": "portarias-interministeriais",
+      "label": "Portaria Interministerial",
+      "slug": "portaria-interministerial-mme-mf-n-7-2026",
+      "title": "Portaria Interministerial MME/MF nº 7/2026",
+      "url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias-interministeriais/portaria-interministerial-mme-mf-n-7-2026.pdf/view",
+      "pdf_url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias-interministeriais/portaria-interministerial-mme-mf-n-7-2026.pdf",
+      "date_modified": "23/12/2026",
+      "ementa": "Altera a Portaria Interministerial MME/MF nº 2, de 17 de outubro de 2025.",
+      "summary": "Altera a Portaria Interministerial MME/MF nº **2/2025**, de **17 de outubro de 2025**.",
+      "added_at": "2026-12-23T10:01:44.745034-03:00",
+      "summarized_at": "2026-12-23T10:02:03.589381-03:00"
     }
   },
   "first_run_done": true
