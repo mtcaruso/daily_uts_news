@@ -1,15 +1,15 @@
 {
- "gerado_em": "2026-12-22T23:34:41-03:00",
+ "gerado_em": "2026-12-22T23:49:41-03:00",
  "fontes": {
   "ANEEL": {
    "ok": false,
-   "lido_em": "2026-12-22T23:34:41-03:00",
+   "lido_em": "2026-12-22T23:49:41-03:00",
    "listagem_pc": "2026-12-22T19:57:54.311978-03:00",
    "erro": "ANEEL · notícias: lista de notícias vazia (gov.br fora ou layout mudou?)"
   },
   "MME": {
    "ok": true,
-   "lido_em": "2026-12-22T23:34:41-03:00"
+   "lido_em": "2026-12-22T23:49:41-03:00"
   },
   "ARSESP": {
    "ok": false,
@@ -25,7 +25,7 @@
   },
   "ARSAE": {
    "ok": true,
-   "lido_em": "2026-12-22T23:34:41-03:00"
+   "lido_em": "2026-12-22T23:49:41-03:00"
   },
   "Pauta ANEEL": {
    "ok": false,
@@ -39,7 +39,7 @@
   },
   "Projetos MME": {
    "ok": true,
-   "lido_em": "2026-12-22T23:34:41-03:00"
+   "lido_em": "2026-12-22T23:49:41-03:00"
   },
   "TCU": {
    "ok": true,
