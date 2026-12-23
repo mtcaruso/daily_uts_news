@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T13:19:54.255635-03:00",
+  "last_updated": "2026-12-23T13:46:37.555785-03:00",
   "items": {
     "https://news.google.com/rss/articles/CBMid0FVX3lxTE5JVXl2MWhJdXlqYlZhNzBEZ2tXOEtJSndDMmxFZ0hMNkRSX0dNcEo0bkNFTU9vLXZoOW44UjRROVVZeWx5UlFKdnJsM29fMnMzZlQxREhGTEUzYlZycVdqeW50a3BZT2ZyTlFXSW42ZXdiTTlmeEV3?oc=5": {
       "title": "Tudo sobre rede-elÉtrica-atingida - - Estado de Minas",
@@ -5739,7 +5739,7 @@
       "source": "",
       "added_at": "2026-12-23T10:17:12.908965-03:00",
       "error": "no_article",
-      "attempts": 7
+      "attempts": 8
     },
     "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeEFTZkYzQ0U1ci1QR0kwOUdKeGZQQzdYYnJoRldJSHJXRkNUZ3ROOEp3amJ0bk9nVHZMd1Iyby1BdU1EZUExUmlnbUlOd1FGOWkzTTVNMUl1b1RRVjIteWFzNGJxQ0Q2OVVLVzY4NllXLVg0UGYzVEZFcHVFUXZaNHdxdjBMYjlwNWVQN0FzR3Q1TkpqZXUtUnZQbXRWZmZ0VUR3ZDVKOEdhYk5rMmc?oc=5": {
       "title": "IPDO – Informativo Preliminar Diário da Operação 22/12/2026 - CanalEnergia",
@@ -5894,6 +5894,12 @@
       "summary": "A queda de uma pipa na subestação da **ISA Energia Brasil** em São Paulo causou a interrupção do fornecimento de energia para cerca de **600 mil clientes** da **Enel Distribuição São Paulo**. O fornecimento foi normalizado em cerca de duas horas, segundo o **ONS**.",
       "source": "",
       "added_at": "2026-12-23T13:19:54.248004-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTE84YkdpQm9pTlVfZnlzNjg5SWE2VXc4a3RMTms5TWRjR05SY2NWTEctaHF4S3lKN3phMG02UW9FZC1rbTlGd3FkSzUyVlMwZnhmUWd6TUlMUDlfMThzVXVqb01qc1lFd1k2Z1pXLUln?oc=5": {
+      "title": "Arquivos campo onshore na venezuela - Agência iNFRA",
+      "summary": "A **Eneva** assinou um MOU com o governo da Venezuela para avaliar, com exclusividade, um campo onshore de óleo e gás. A companhia terá 120 dias, renováveis por igual período, para a análise.",
+      "source": "",
+      "added_at": "2026-12-23T13:46:37.549394-03:00"
     }
   }
 }
