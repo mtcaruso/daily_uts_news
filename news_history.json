@@ -1,20 +1,6 @@
 {
-  "last_updated": "2026-12-23T08:15:56.376415-03:00",
+  "last_updated": "2026-12-23T08:46:19.448223-03:00",
   "items": {
-    "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNktqeUo2eVBaNVpiSEllaG4xTUtDZE5zbkFpbXlrUnFGTjRwNWpwUEtRTThiV2hmbXoxdGp2OUZ2VmFYS2VSNTJQSUFvNUJFUzJiUnZpVllHdUcwNkdVMjVlM3JCaDhYOWkwakdTZGJiV0h4LWdnNDF4c3dMR0FZT1pjelBmUk91MTBHTG9MUmZGNExOaVZvRVdGdW16OGlBRXk1WEtMOHZQaEt4bWwzNEI0WVI4Zw?oc=5": {
-      "title": "Brasil eleva tarifa de importação de mais três produtos em meio a protecionismo global - Estadão",
-      "summary": null,
-      "source": "",
-      "added_at": "2026-12-09T08:17:44.967749-03:00",
-      "error": "no_article",
-      "attempts": 8
-    },
-    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaTYtSi05NHJuZnhIaWx3RmpyRE1RZl9taFJLOFZ6NE01MjNYY1l3MmJJZjA2REtya294VGZwVGxIUEctRDV5UGV1Sy1kUHR4MDFzWTdJUl9CamZaX1Vzb0p3UWhYcUFZbWhGRVFVRmE2aVZQM0pmVjZiSGJfeXc3T09WS3pScTUySjJYZGpmVkhHcFZwZ2VmRW5LcEFjMVlvWkxLSUZweEFuRDVLWUhwc2ZxTXoxNEpq?oc=5": {
-      "title": "Geração distribuída deve ganhar 22 GW até 2031, apesar de restrições na rede - MegaWhat",
-      "summary": "A **geração distribuída** no Brasil deve crescer **22 GW** até 2031, atingindo **78,4 GW** de capacidade instalada, segundo projeções do **ONS**, **EPE** e **CCEE**. Apesar de restrições e discussões regulatórias, incentivos como o Reidi e a possibilidade de sistemas 'grid zero' impulsionam o crescimento, que deve incorporar **22,2 GW** nos próximos cinco anos.",
-      "source": "",
-      "added_at": "2026-12-09T08:17:51.227945-03:00"
-    },
     "https://news.google.com/rss/articles/CBMixgFBVV95cUxOd1dkZ0wyMGQ4RmR3VFBZc0R5MzU1eGF0blF3UDRZWmFzRTZsU3lYdVlxOW5lYW9fRTJRdElmaDcyb1E4Szh5NFFkWHd5RHl6dHREUG0xNGhaMnRPUnpyMkFmdWQxZ0xHcnNNWmViUmJqanRncUF2d3hPNjJkWUU4ZE53VVZlZkd4b0FLd0o5MTlVaVJzaWR0TUxaT3NlYzZDSkVVdEhQWFZJZ3FfazF6Yk1hS0hKRXBGYkhzbzYtbGV2V3d5cnc?oc=5": {
       "title": "Weg adquire 51% da distribuidora canadense V.J. Pamensky por R$ 481 milhões - Estadão",
       "summary": null,
@@ -5945,7 +5931,7 @@
       "source": "",
       "added_at": "2026-12-23T07:00:23.151179-03:00",
       "error": "no_article",
-      "attempts": 3
+      "attempts": 4
     },
     "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMEVFR3R3RFR0ZTVNbHpncGhmRWlEdnV4N0VYaHpERUJCeXZxUnNtejI5MDJ2WWp4MlE0RWxxSXpObWg3V01HWnczTjNDZVdGU1Q0b3BicU9rUTNjWTQ1N2hObU94SE5Zay1CNlVHZ2liOU5FTGt5b2JhY2NiVy1Oc0ZKbWJoTWdXclc2NlNxd3VlRHYtc0xKQ21kZ3lCdS1zMGtpeFB5cWJKV2tNbl9rS9IBvwFBVV95cUxNb2R3WG5NSFZDVm9RQm52M1FOSzVnZi1kekNQVVJHYUlhWVpvODVZNkZycmFlblFMamNXOFZsUl82T2k5UzNzSWIyX2xOd1VROHVIQTVPWnNTRXBGbkFISmZlNlpCb3pDTlFIaENLZFBsYTBFa3QwbFFpOTRscE8temNLaWl6YUJubjdGUDFuSzBCNGVKU3JwWG9ySC0yMFhKTDdhb0NIb0x5SWpMWHNTd3NIRGhzVXIzeXMyb3dvdw?oc=5": {
       "title": "Ministério discute exportação de energia solar e eólica - Valor Econômico",
@@ -5979,11 +5965,21 @@
     },
     "https://news.google.com/rss/articles/CBMiugFBVV95cUxOX1Z3bk1DdDNPQ3FRTHVNcE4wV1BnN1ZYY2g4NDRpMlRHMDNhMXNLQjF2b0VybF9mdjRVdGJfZWRDOGRGRTBVb2RicnZweWdmZkdvSmxsZHBVbnBtWUVhaVVWc011cnhmVHRvMDRYNThMbjhOOVFnSWtxdmRKNHBMalVCZ3RKdFlIdGd0TlBjclUtdE1CNTVhNi1HUUk2RldPbktBMFdjaEVyNTN2cHpnMFU0TVVPYnFHY1HSAboBQVVfeXFMTl9Wd25NQ3QzT0NxUUx1TXBOMFdQZzdWWGNoODQ0aTJURzAzYTFzS0Ixdm9FcmxfZnY0VXRiX2VkQzhkRkUwVW9kYnJ2cHlnZmZHb0psbGRwVW5wbVlFYWlVVnNNdXJ4ZlR0bzA0WDU4TG44TjlRZ0lrcXZkSjRwTGpVQmd0SnRZSHRndE5QY3JVLXRNQjU1YTYtR1FJNkZXT25LQTBXY2hFcjUzdnB6ZzBVNE1VT2JxR2NR?oc=5": {
       "title": "Quem gera a própria energia pode estar pagando a mais - Estado de Minas",
-      "summary": "A geração distribuída de energia, em que consumidores produzem a própria eletricidade, em geral com painéis solares, já beneficia mais de 7,1 milhões de unidades consumidoras no Brasil. Segundo dados da Agência Nacional de Energia Elétrica (Aneel) divulgados em fevereiro de 2026, o país superou 4 milhões de sistemas instalados, que somam 44,6 gigawatts de potência.",
+      "summary": "A geração distribuída de energia no Brasil, com mais de 7,1 milhões de unidades consumidoras e 44,6 GW de potência, tem gerado complexidade nas contas de luz. A **Aneel** fiscaliza possíveis erros no faturamento, como créditos de energia não registrados ou cobranças indevidas do uso da rede (Fio B), que podem levar à devolução em dobro dos valores cobrados a maior. A **Aston Engenharia** já identificou mais de **R$ 25 milhões** em cobranças indevidas.",
       "source": "",
-      "added_at": "2026-12-23T08:15:56.368299-03:00",
-      "summary_source": "extractive",
-      "reresume_attempts": 1
+      "added_at": "2026-12-23T08:15:56.368299-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUmY2U1gwamdwcGZralE2NlRqS05EckF2ZUJmVF9pTk1oczRiTFJJRmdWNFZGaVMtN0JOc0xueC03dDBzYl9BdDhseHhXNlhZODBVR2FVcUd2MXo3S1lQbHNvQ0g4ejhtNTZiQjhRYXBGTm1GTkQxaDFWMVMxZHl6bVNNOVJfaUJ1?oc=5": {
+      "title": "Acordo da Eneva na Venezuela é apenas “um primeiro passo” - Brazil Journal",
+      "summary": "A **Eneva** assinou um contrato de participação produtiva com a estatal venezuelana **PDVSA**, dando exclusividade de 120 dias para avaliar oportunidades de óleo, gás e energia no país. O CFO da Eneva, Marcelo Habibe, considera o acordo um \"primeiro passo\" com potencial significativo, mas não vinculante, com possíveis investimentos maiores a partir de 2029. Analistas do Bradesco BBI estimam um investimento inicial entre **US$ 200 milhões** e **US$ 300 milhões**.",
+      "source": "",
+      "added_at": "2026-12-23T08:46:19.439286-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYjdoSEJydHFZaXpIWFR4WndVTENrV0Q3Y25tWURvZzdkWHlDRWpYMmVRakVySEUwRDZ5UDcyNUtXLUJoQnlRZVA2SkFLeFFHLUNuMGFxR3N3emUzTzd2ZTJ6N1NmQ05Dck9oX2FKM2J1WUtoRHpRV1U2OUV2bXFocjk2Ty1xVmY0cXd5UFg3WHZzbFl4c3J6d1VaWG1xbXNo?oc=5": {
+      "title": "Light perde na Justiça e reajuste da conta de luz cai para 8,6% - MegaWhat",
+      "summary": "A **Light Serviços de Eletricidade** perdeu uma ação judicial na 4ª Vara Federal Cível do DF, que questionava o repasse de créditos tributários aos consumidores. Com a decisão, o reajuste da conta de luz volta para **8,59%**, revertendo o aumento de **16,69%** aplicado pela distribuidora. A disputa envolvia cerca de **R$ 1,04 bilhão** e a Justiça acatou o entendimento da **Aneel** de que tributos recolhidos sobre créditos são recuperáveis pela concessionária.",
+      "source": "",
+      "added_at": "2026-12-23T08:46:19.439366-03:00"
     }
   }
 }
