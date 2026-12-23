@@ -4415,6 +4415,10 @@
     "ANEEL · pauta (processos SEI)": {
       "desde": "2026-12-23T23:20:02+00:00",
       "erro": "pauta nos dados abertos da ANEEL: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /api/3/action/datastore_search?resource_id=43386a8b-4781-44ec-a082-fa7"
+    },
+    "ANP · consultas (biometano)": {
+      "desde": "2026-12-23T23:31:03+00:00",
+      "erro": "ANP ['consulta-audiencia-publica', '2025']: ConnectionError"
     }
   },
   "aneel_objetos": {
@@ -5488,6 +5492,6 @@
       }
     },
     "lido_em": "2026-12-23T17:56:45-03:00",
-    "tentativa_em": "2026-12-23T20:13:23-03:00"
+    "tentativa_em": "2026-12-23T20:28:23-03:00"
   }
 }
