@@ -1,15 +1,15 @@
 {
- "gerado_em": "2026-12-22T23:49:41-03:00",
+ "gerado_em": "2026-12-23T00:05:00-03:00",
  "fontes": {
   "ANEEL": {
    "ok": false,
-   "lido_em": "2026-12-22T23:49:41-03:00",
+   "lido_em": "2026-12-23T00:05:00-03:00",
    "listagem_pc": "2026-12-22T19:57:54.311978-03:00",
    "erro": "ANEEL · notícias: lista de notícias vazia (gov.br fora ou layout mudou?)"
   },
   "MME": {
    "ok": true,
-   "lido_em": "2026-12-22T23:49:41-03:00"
+   "lido_em": "2026-12-23T00:05:00-03:00"
   },
   "ARSESP": {
    "ok": false,
@@ -25,7 +25,7 @@
   },
   "ARSAE": {
    "ok": true,
-   "lido_em": "2026-12-22T23:49:41-03:00"
+   "lido_em": "2026-12-23T00:05:00-03:00"
   },
   "Pauta ANEEL": {
    "ok": false,
@@ -39,7 +39,7 @@
   },
   "Projetos MME": {
    "ok": true,
-   "lido_em": "2026-12-22T23:49:41-03:00"
+   "lido_em": "2026-12-23T00:05:00-03:00"
   },
   "TCU": {
    "ok": true,
@@ -5328,18 +5328,6 @@
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?z3-naSmpl6_63qczD0vsEegOjw-LCorm020SWqclP62HKAZ52m_NOA3XovV2mCyVF59RvlCdEV6BmAE9PzKZ4jrRCBX9KJd_Tc-8HyV58im8HRB2Hv-NnlX3gLH-XUWs",
    "ref": "sei:sei_a3c744a071",
    "visto_em": "2026-11-10T17:27:11-03:00"
-  },
-  {
-   "uid": "5f56cd270dab",
-   "dia": "2026-09-23",
-   "hora": null,
-   "orgao": "MME",
-   "tipo": "aberta",
-   "titulo": "CP 233 aberta",
-   "detalhe": "Proposta de diretrizes para o tratamento das outorgas de geração de energia hidrelétrica de que trata a Lei nº 12.783, de 11 de janeiro de 2013. · contribuições até 30/10",
-   "link": "https://consultas-publicas.mme.gov.br/",
-   "ref": "mme-cp-233",
-   "visto_em": "2026-11-10T17:20:08-03:00"
   }
  ]
 }
