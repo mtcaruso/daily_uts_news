@@ -1,14 +1,6 @@
 {
-  "last_updated": "2026-12-23T19:47:24.558972-03:00",
+  "last_updated": "2026-12-23T20:17:37.789991-03:00",
   "items": {
-    "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVU9oanE4NEZVcmNrbjF5bDhnbV9oT0tKMFVJX09BUkZwTVVPQUpJSGtwTE11SmRrdThHeW9OY1puY2hoLXhJOGZlNGRfMG9XM2VvNDlBVTR5b1RicUlSYW1vYkxlaHZRT19YQ1hRWGNEWGFFT2FNeFV3Q0VIczc2WXRONTd4dlpjYlgzSG13UkxleHcydy1YbnBNcXBrTElLcWFwWGxfZ1VocE5f?oc=5": {
-      "title": "GAC inicia produção no Brasil com hatch elétrico Aion UT - Estadão",
-      "summary": null,
-      "source": "",
-      "added_at": "2026-12-09T19:49:46.588901-03:00",
-      "error": "no_article",
-      "attempts": 8
-    },
     "https://news.google.com/rss/articles/CBMifEFVX3lxTE1mQV94bWhFMXRmZ0JwVUdTY0ZydkxCUVU5dGhYVVdYelAxclF5ZDlTUVF4VjRxd05CWndJdXdvTmU3aXBYbmpVcVRDN2dIdjBTelFCcWowVFNaWXZvWlJ5YS0wUXU2aDh4Yl9OM0h2NFlUNVU4TkRkSmwtN3U?oc=5": {
       "title": "LEILÃO DE JÓIAS - Classificados Folha",
       "summary": "Um leilão de joias ocorrerá em **14/12** às **20h**, com participação online e presencial na Rua Oscar Freire 232 casa 7. O leiloeiro responsável é **José Roberto Bortoletto Junior**.",
@@ -5876,6 +5868,12 @@
       "summary": "A **Petrobras** e a **EDF** fecharam parceria para construir uma usina eólica de 167,4 MW na Bahia, com investimento de **R$ 1,2 bilhão**. O acordo, anunciado em 23 de dezembro, prevê início de operação em 2029 e terá controle compartilhado (50% cada). A **Petrobras** pagará **R$ 82 milhões** à **EDF** pelo desenvolvimento do projeto.",
       "source": "",
       "added_at": "2026-12-23T19:17:14.324328-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWm05NnBBOXh6eTN3ZEI1YUd1b3hVeEhTazhOWnc4U1B4RE9PNTc0MGs1c3VzM3dQZno5X21pZFNuQnJjTXJadVk0TGlLbmFOYU1ZdHZuaFpYVGlqMU1Qck0zaHJKR1J3VVZsRUtMT2FxTE1naHQ4TTdoazBDZlMxUFc3S3F1NmdEVHNKZ2oyOGRXLVlNYjR3TnJvV3RtXzNxLU1R?oc=5": {
+      "title": "Petrobras amplia investimentos em renováveis com usina eólica na Bahia - Agência iNFRA",
+      "summary": "A **Petrobras** firmou acordo com a **EDF power solutions** para construir uma usina eólica de **167,4 MW** na Bahia, com início de operação previsto para **2029**. A **Petrobras** pagará **R$ 82 milhões** à **EDF** e o investimento total na construção é estimado em **R$ 1,2 bilhão**, com aportes divididos igualmente entre as empresas.",
+      "source": "",
+      "added_at": "2026-12-23T20:17:37.781349-03:00"
     }
   }
 }
