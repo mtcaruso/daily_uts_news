@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T04:51:56.170452-03:00",
+  "last_updated": "2026-12-23T12:17:57.713437-03:00",
   "items": [
     {
       "cnpj_short": "01944-5",
@@ -6012,24 +6012,6 @@
       "empresa_label": "Equatorial",
       "codigo_cvm": "20010",
       "first_seen": "2026-11-23T21:46:26.532675"
-    },
-    {
-      "cnpj_short": "01837-6",
-      "empresa_nome": "ISA ENERGIA BRASIL S.A",
-      "categoria": "Comunicado ao Mercado",
-      "tipo": "Apresentações a analistas/agentes do mercado",
-      "especie": "Conferência NY -",
-      "data_referencia": "20261119 19/11/2026",
-      "data_entrega": "20261123 23/11/2026 09:01",
-      "status": "Ativo",
-      "versao": "1",
-      "modalidade": "AP",
-      "assunto": "Conferência NY",
-      "protocolo": "1592304",
-      "link_pdf": "https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1592304",
-      "empresa_label": "CTEEP / ISA",
-      "codigo_cvm": "18376",
-      "first_seen": "2026-11-23T10:17:24.224175"
     }
   ]
 }
