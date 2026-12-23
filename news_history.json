@@ -1,12 +1,6 @@
 {
-  "last_updated": "2026-12-23T14:47:25.764921-03:00",
+  "last_updated": "2026-12-23T15:17:48.743192-03:00",
   "items": {
-    "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMVc3emR2MlpkTWF0RlNCWFNpdkpJekdmTnAzYlkxWTJDeWx0VzNHOG9LRFhHRVJkbk9vOTNIVzBHOHoyQzhJUkJiWl9LandmSnJHXzF2SUV5R05uN1FXUk9CWkVDU2hqWkx6Y2E5UkYzXzVwR0tEMG8zOGc0dWFkNzNlZUM0OGFVQ2JhOEF1OG5nU1NjZXlVQnJYbFNkamdTT0t0SVpuYmJlYlRHWTZJcWxUelRNX03SAbwBQVVfeXFMUGFwNXdEU0ROaWlic0t3ODlaakdTVWU1dGxKV015d1BpV2lMR2puV0taTUhJRHgxajNFdUNYdllGOUdfT1BPWWRVV0FFNEFxc0tBTzBCdHNzRk0wVm9kaTM0Y2pvTFJJMFM0d2l0T2c4R1pVcE9ReWZKNHkweGtYUTRYeTNhajJYVTBEaFhNVjFIN0VVUmx4ZkdqRWx3TDQxUlZ1bVBFTVdEQ0RZWk5qY09yZWFNSk90N0hRd3M?oc=5": {
-      "title": "MG: queda de torre de transmissão de energia deixa mortos e feridos - Estado de Minas",
-      "summary": "Uma torre de transmissão de energia em construção caiu na rodovia MGC-135, em Engenheiro Navarro (MG), resultando em mortes e feridos; a **Cemig** informou que a torre não pertence à companhia.",
-      "source": "",
-      "added_at": "2026-12-09T14:49:32.910225-03:00"
-    },
     "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNV1Vyd2NYVVphNmFtTDRreGJLS2t0aW50V2tyTFR3RGh2cWNnUnhFOVJraG80M3h6RlYxbWh5Q2QzcjJ3dWxKNmh5R1lUalI2TFg3OGwtcmdFMGVLM0dIS3pjaG1jZ3VzVUx2ZHpMRGF5NWk0NmZzZWNEYUxVOFBlNThjTWFwUlU3RXNxTk9vSmdsRy1Zb1FjWDZMLUNxVXA0aEh4YnhjSUE0QnVMOUtNUzZ6OTd1VzU2T2U4M3l0ejdNQ0tkVXhNcHpndGJqcDdxM0ZXRHBpUWFWVlJ4Q0ppUUp3TjBVdlVnNklNWlA3LU41RnFr?oc=5": {
       "title": "Carro elétrico pode rodar até 17% menos no calor - Estadão",
       "summary": null,
@@ -5917,13 +5911,41 @@
       "source": "",
       "added_at": "2026-12-23T14:47:21.586424-03:00",
       "error": "no_article",
-      "attempts": 1
+      "attempts": 2
     },
     "https://news.google.com/rss/articles/CBMivAFBVV95cUxQY1k5aGhOLUtJbUZfYlUzUjctb2tGS0h1NEhDVXFfR0pPbHVEc1RrRkRWdU9YUVZ2YWp0VTFuYWdIOG4tLVA4ZXcxam14eGY1R29nSVhlN3pJeDJnVVN4eXRralR6b0d5b24xVzl5NUpNbkoxSWJFdXpoZEtkNVRSRHV4OUh0X3RJSk5HWDNvS0RJd0xMSGtEV2o2M3Y4OVNPOExZVDYwcE1HV0FLM0o3Z19RaUZ6SnFTQXZ0UA?oc=5": {
       "title": "Eneva fecha acordo com PDVSA para explorar petróleo na Venezuela - c-level.folha.uol.com.br",
       "summary": "A **Eneva** fechou acordo com a estatal venezuelana **PDVSA** para explorar dois campos de petróleo e gás na Venezuela, com a presença da presidente interina Delcy Rodríguez. O acordo, que marca a entrada da empresa brasileira no setor petrolífero venezuelano sob sanções dos EUA, é um contrato de participação produtiva e representa um primeiro passo para uma estratégia de longo prazo no país.",
       "source": "",
       "added_at": "2026-12-23T14:47:25.759364-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYWRpNEFnei1EOFBORllVV01Fd0hlMXo4eGdrb3JNSGJhUDN2UlBxZDRlU2l3Ung4SGZXRUNzRVpjUUVRTHVJdkRoR3gwRll4YTdsMkdGdWlTNlJBSkwtM3N5cmY3U2J2SGk1M0t6b0tZQ2o2WDVhdFAtSWk5X3VBak1YTDNPemxaVE5yNlBvTDVsYzlQ?oc=5": {
+      "title": "Região SE/CO opera com 61,6% da capacidade - CanalEnergia",
+      "summary": null,
+      "source": "",
+      "added_at": "2026-12-23T15:17:37.625678-03:00",
+      "error": "no_article",
+      "attempts": 1
+    },
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNmE5YmhSVUFmZEkzNF9hNUpKMlVLV2NCd0ZJTndRQVpDRHdZM3MzQmFiSDdRekdWM3dxSHZfaG1tb3ZEcW5UVzVmeGRSblMtUGlEakJLMTg0WnRRUlRoTlphSVNEMWdibTdqZjBvUlA0blZCYnNpS19DbUpqMkJhZzFrdWljU05JYk5CeWNrVXJ6Q0JHdHZ4SnQyb1FQZGhlWjNSMDIzNi12VU1YcEJWSFJYUzdxaUdRLW1MRmlMaw?oc=5": {
+      "title": "Apresentação do 2º Webinar SAAT Nexus – Novas Entregas e Funcionalidades - CanalEnergia",
+      "summary": null,
+      "source": "",
+      "added_at": "2026-12-23T15:17:42.689321-03:00",
+      "error": "no_article",
+      "attempts": 1
+    },
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTzRSdnF1aC04cGVwMEVwSlIzTnVJY1Q1eEtkOU1tRk9DMkZHQTNkSDJIdnhlWVBqOXhVV1dKSTVvLU05Mkt3Nmg5Z3hPQUdCMjVwZHhCWDV5SXhfazFmQjh3eUk5cjBqUUxZNkNnOXR4Q3paaENjc01EYUhBNDhBVEFnck5jaTF1Q1hpYWdBUWVqbkVncThTdjJhOW9IYmwyR0xXVUk2X3lRSVJCb3c?oc=5": {
+      "title": "Lula anuncia Rui Costa para o Ministério de Minas e Energia - CanalEnergia",
+      "summary": "O presidente Lula anunciou **Rui Costa** como o novo Ministro de Minas e Energia, substituindo Alexandre Silveira. A nomeação ocorreu após reunião entre Lula e Costa em **dezembro de 2026**.",
+      "source": "",
+      "added_at": "2026-12-23T15:17:48.737412-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWEV2eVNaY2djZWE1eVpVRU5jVjNybG9CU1U3UThfdEdJRGRQa2J2ZDVxOC14YXJBN3p0d3hOMzNlWkFYaC1jUjVadWxhQnFiTE9pd3JnTGw4V0Z6ZFotYm5UdG5RaWpScnI0ejZmRlRZblFXVFRfbjBvZFFaREJvQnNjQU1TNjBkazVYMXV0TEhsTG9nS1p3eHM4b2ppRDNScFdKZnh0THBiRU5pS1U5bDVENGFKaTYxVWhUcQ?oc=5": {
+      "title": "Data centers: o que é problema lá fora pode ser oportunidade no Brasil - MegaWhat",
+      "summary": "O Brasil apresenta oportunidades únicas para **data centers** devido à abundância de energia renovável (**90% da matriz**), ao Sistema Interligado Nacional (SIN) e à gestão de água. O desafio é integrar essa nova demanda sem regras claras, evitando sobrecarregar o sistema e garantindo que paguem pelos custos gerados, diferentemente de outros países que dependem de fontes fósseis.",
+      "source": "",
+      "added_at": "2026-12-23T15:17:48.737448-03:00"
     }
   }
 }
