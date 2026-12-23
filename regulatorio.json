@@ -1,15 +1,15 @@
 {
- "gerado_em": "2026-12-22T22:16:21-03:00",
+ "gerado_em": "2026-12-22T22:31:24-03:00",
  "fontes": {
   "ANEEL": {
    "ok": false,
-   "lido_em": "2026-12-22T22:16:21-03:00",
+   "lido_em": "2026-12-22T22:31:24-03:00",
    "listagem_pc": "2026-12-22T19:57:54.311978-03:00",
    "erro": "ANEEL · notícias: lista de notícias vazia (gov.br fora ou layout mudou?)"
   },
   "MME": {
    "ok": true,
-   "lido_em": "2026-12-22T22:16:21-03:00"
+   "lido_em": "2026-12-22T22:31:24-03:00"
   },
   "ARSESP": {
    "ok": false,
@@ -25,13 +25,11 @@
   },
   "ARSAE": {
    "ok": true,
-   "lido_em": "2026-12-22T22:16:21-03:00"
+   "lido_em": "2026-12-22T22:31:24-03:00"
   },
   "Pauta ANEEL": {
-   "ok": false,
-   "erro": "HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /api/3/action/datastore_search?resource_id=43386a8b-4781-44ec-a082-fa7fdfe33186&limit=400&sort=DatReunia",
-   "lido_em": "2026-12-22T21:38:18-03:00",
-   "desde": "2026-12-22T21:53:27-03:00"
+   "ok": true,
+   "lido_em": "2026-12-22T22:31:24-03:00"
   },
   "SEI": {
    "ok": true,
@@ -39,11 +37,11 @@
   },
   "Projetos MME": {
    "ok": true,
-   "lido_em": "2026-12-22T22:16:21-03:00"
+   "lido_em": "2026-12-22T22:31:24-03:00"
   },
   "TCU": {
    "ok": true,
-   "lido_em": "2026-12-22T14:41:59-03:00"
+   "lido_em": "2026-12-22T22:29:17-03:00"
   }
  },
  "consultas": [
@@ -3388,7 +3386,7 @@
     "tipo": "Relatório de acompanhamento",
     "natureza": "CONTROLE EXTERNO"
    },
-   "pauta_lida_em": "2026-12-22T14:41:59-03:00"
+   "pauta_lida_em": "2026-12-22T22:29:17-03:00"
   },
   {
    "id": "programa-universalizasp",
