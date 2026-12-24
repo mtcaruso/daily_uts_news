@@ -1,15 +1,14 @@
 {
- "gerado_em": "2026-12-24T10:24:09-03:00",
+ "gerado_em": "2026-12-24T10:32:10-03:00",
  "fontes": {
   "ANEEL": {
-   "ok": false,
-   "lido_em": "2026-12-24T10:24:09-03:00",
-   "listagem_pc": "2026-12-24T02:52:58.973181-03:00",
-   "erro": "ANEEL · notícias: lista de notícias vazia (gov.br fora ou layout mudou?)"
+   "ok": true,
+   "lido_em": "2026-12-24T10:32:10-03:00",
+   "listagem_pc": "2026-12-24T02:52:58.973181-03:00"
   },
   "MME": {
    "ok": true,
-   "lido_em": "2026-12-24T10:24:09-03:00"
+   "lido_em": "2026-12-24T10:32:10-03:00"
   },
   "ARSESP": {
    "ok": false,
@@ -20,16 +19,16 @@
   "ANP": {
    "ok": false,
    "lido_em": "2026-12-24T04:57:51-03:00",
-   "erro": "ANP ['consulta-audiencia-publica', '2025']: ConnectionError",
-   "desde": "2026-12-24T13:03:22+00:00"
+   "erro": "consultas da ANP sem leitura recente",
+   "desde": null
   },
   "ARSAE": {
    "ok": true,
-   "lido_em": "2026-12-24T10:24:09-03:00"
+   "lido_em": "2026-12-24T10:32:10-03:00"
   },
   "Pauta ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-24T10:24:09-03:00"
+   "lido_em": "2026-12-24T10:32:10-03:00"
   },
   "SEI": {
    "ok": false,
@@ -38,7 +37,7 @@
   },
   "Projetos MME": {
    "ok": true,
-   "lido_em": "2026-12-24T10:24:09-03:00"
+   "lido_em": "2026-12-24T10:32:10-03:00"
   },
   "TCU": {
    "ok": true,
