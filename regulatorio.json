@@ -1,14 +1,15 @@
 {
- "gerado_em": "2026-12-24T04:53:41-03:00",
+ "gerado_em": "2026-12-24T05:07:36-03:00",
  "fontes": {
   "ANEEL": {
-   "ok": true,
-   "lido_em": "2026-12-24T04:53:41-03:00",
-   "listagem_pc": "2026-12-24T02:52:58.973181-03:00"
+   "ok": false,
+   "lido_em": "2026-12-24T05:07:36-03:00",
+   "listagem_pc": "2026-12-24T02:52:58.973181-03:00",
+   "erro": "ANEEL · notícias: lista de notícias vazia (gov.br fora ou layout mudou?)"
   },
   "MME": {
    "ok": true,
-   "lido_em": "2026-12-24T04:53:41-03:00"
+   "lido_em": "2026-12-24T05:07:36-03:00"
   },
   "ARSESP": {
    "ok": false,
@@ -18,15 +19,15 @@
   },
   "ANP": {
    "ok": true,
-   "lido_em": "2026-12-24T04:42:51-03:00"
+   "lido_em": "2026-12-24T04:57:51-03:00"
   },
   "ARSAE": {
    "ok": true,
-   "lido_em": "2026-12-24T04:53:41-03:00"
+   "lido_em": "2026-12-24T05:07:36-03:00"
   },
   "Pauta ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-24T04:53:41-03:00"
+   "lido_em": "2026-12-24T05:07:36-03:00"
   },
   "SEI": {
    "ok": false,
@@ -35,7 +36,7 @@
   },
   "Projetos MME": {
    "ok": true,
-   "lido_em": "2026-12-24T04:53:41-03:00"
+   "lido_em": "2026-12-24T05:07:36-03:00"
   },
   "TCU": {
    "ok": true,
