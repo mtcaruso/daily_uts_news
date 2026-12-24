@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T19:49:27.158414-03:00",
+  "last_updated": "2026-12-24T02:52:58.973181-03:00",
   "items": {
     "partic_ap_007_2026": {
       "type": "partic_ap",
@@ -2513,6 +2513,14 @@
       "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-informa-indisponibilidade-do-sistema-de-protocolo-digital-spd-na-segunda-feira-28",
       "summary": "A **ANEEL** anunciou a indisponibilidade do Sistema de Protocolo Digital (SPD) em **28 de dezembro de 2026**, das **12h às 18h**, para manutenção. Durante o período, o envio de documentos digitais à Agência estará suspenso.",
       "added_at": "2026-12-23T02:49:41.375918-03:00"
+    },
+    "noticia_2026_ano-novo-comeca-com-bandeira-tarifaria-verde-em-janeiro": {
+      "type": "noticia",
+      "title": "Ano novo começa com bandeira tarifária verde em janeiro",
+      "date": "23/12/2026",
+      "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/ano-novo-comeca-com-bandeira-tarifaria-verde-em-janeiro",
+      "summary": "A **ANEEL** anunciou que a bandeira tarifária em janeiro de **2027** será **verde**, sem custo adicional para os consumidores. Isso se deve às condições favoráveis de geração de energia e aos níveis dos reservatórios.",
+      "added_at": "2026-12-24T02:52:58.472868-03:00"
     }
   }
 }
