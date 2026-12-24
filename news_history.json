@@ -1,12 +1,6 @@
 {
-  "last_updated": "2026-12-24T08:01:49.120978-03:00",
+  "last_updated": "2026-12-24T08:32:16.117399-03:00",
   "items": {
-    "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdDRiQmpJaFdVcVMxSDE3TmQtSTkzQjlSbExYa2JjMmFLbXFmaVVUbU9SaE9yTE1NVXJTVFYwRFZrbHNIc0lpazVVdEYtcjlEYmVHeWRTWGJ6cmxwU3dFeHU1NnFuUElNN0V0Yk9EWEw3YkNZWW5MOGo5UEhYN0VkcHVwdEJlai1YZXRWSGo1amx2QTd3ZElz?oc=5": {
-      "title": "CMSE antecipa 1,8 GW em térmicas e reduz níveis da CRef - MegaWhat",
-      "summary": "O **CMSE** antecipou o início do suprimento de **12 termelétricas** a gás natural, totalizando **1,8 GW**, a partir de agosto de 2027, para garantir a segurança energética diante do El Niño. Foram aprovadas novas Curvas Referenciais de Armazenamento (**CRef**) para os reservatórios das hidrelétricas, com níveis reduzidos em vários meses de 2027, o que pode alterar a necessidade de acionamento de termelétricas.",
-      "source": "",
-      "added_at": "2026-12-10T08:02:49.699604-03:00"
-    },
     "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTUlWMUZDd3A3dnZrZWQyeW1Pc0dRMk01VEJxTldDNjUtb01TNWhKdzZVd0lmUzB2dlk1cDgyYlY5aVhJenpid204bHhjd1YwUF95TTFLMFpZd3lKekxJc1l4all5RXpKVFZlWUpmdjFUd3M4dkJTQmVEWEM2dkxvRGdRWDJPWDhvUktSZ2thdlFBR1pRNkdUR2loZE9JNDA3MkdSN1V6Vm1yWXAyWmlqdE5lLWx5ZlVrMm9MYmk2RjJxOUN4RnFONzhrT0E0eWNn0gHfAUFVX3lxTE9ia0NnR0FNY0VaYTRVVUdKM1RzS1kzZ3lYb3JfeDJqamJjbmN0NzhmNGNzZVNMbGZxNWJwNkc3NTh4OFJKU1Qwd0cxUHg5aHFTdXdvaDgtWng2MXFjc1JoX0U1VHUwQkxGQmU0RlhxYTZDbVhxT2tIWWl6ZFVKNWZ5UEhHbDE3ZVhvekw5RnA1M0xuQm5lR0I4d0VaSHpUZENkaWZtY0pTWGRiS3FoN29vUmhPWEQ0em9ESDl6dWRJRUo5b1JWRzY0VlJ6WEhlb0s4d2F6cndxcGh1cUtTLVU?oc=5": {
       "title": "Mesmo com baterias, térmicas serão importantes para segurança elétrica, diz Abraget - Valor Econômico",
       "summary": "A **Abraget** defende que usinas termelétricas são essenciais para a segurança elétrica do Brasil, mesmo com a expansão de baterias. A entidade argumenta que as baterias, com autonomia limitada a **4 horas**, não supririam o pico de consumo de **8 a 9 horas**, necessitando do acionamento das térmicas para garantir a estabilidade da rede 24 horas por dia.",
@@ -5753,7 +5747,7 @@
       "source": "",
       "added_at": "2026-12-23T21:48:31.556478-03:00",
       "error": "no_article",
-      "attempts": 7
+      "attempts": 8
     },
     "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbG1kWWVib29EMU50bFVIUGlYbG1EUHhFNEZXUjVYUXgxem5oc2dEY2ZqV1FqbjlraDJWb0xVd0djV1RNMXh6a1FpOWpPU0NjZktIdUoyTDBldUpldTRid1QzWXBpakVTVTgtMTJ1WWdQV3pVLU8weVFhWVpDZGdEWExJUVI2aGFnejZiYm5Eb2J3RTRkQTZtUEF0R01MbmFnV3lv?oc=5": {
       "title": "Janeiro terá bandeira tarifária verde, sem custo extra na conta de luz - Estadão",
@@ -5793,7 +5787,7 @@
       "source": "",
       "added_at": "2026-12-24T07:00:54.978527-03:00",
       "error": "no_article",
-      "attempts": 2
+      "attempts": 3
     },
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8tc2xKby1Ta3dLYmRHMW1uamJpMS1mNmZHRkkzc3FRV3BDbXQydnJ5dFlqN0pmSFdZY2g4UnZZTkppazhGVWtkSWRpMl91TGZZUVNVLWdaVVRHZjRZbFB1NXd4RXpfOU0?oc=5": {
       "title": "Tudo sobre MINAS-E-ENERGIA - - Estado de Minas",
@@ -5801,13 +5795,19 @@
       "source": "",
       "added_at": "2026-12-24T07:01:14.865077-03:00",
       "error": "no_article",
-      "attempts": 3
+      "attempts": 4
     },
     "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNmVEXzVUekp6b0xXbWlPb2hHa3luTFZSSEdPVmZKU2tleTFFNXNRTG5lVTMyR2NzTnRWcXNiV1VRX0E1SEU1ZFdHcHVkUlNwX192TnIwdDNtY0VtNXNrTm96MWVycDFBT1B2M1k1ZkpIZTZWWTdvMmJ2U2t4cmtNZnltNExUVTlsSzNXYUZ5ekI5ZUFFWHktLUVOMXBlLUNiNXR6UNIBqgFBVV95cUxPRV9HRjA3NHpSdFJ4cE1Va0NGMWNCOFhrLUNINUttSU1yQ1Z1b2VnNEZDWGZmak9fbmVRYUNfVlVvZVdJeThTVWxFRVpXWndUYmNMMkdCRVRZdXBBSi1HNDRneUxJMlpmYW9EbHg2Z0ZTOTk5OXdvbUtWbC1PUFRDcmVwLWo2ZEdZaWRtVVBQQ0tfMnpTbzJEaVhQUV8zLU9qUExwR0d4Wi1ZQQ?oc=5": {
       "title": "EUA e China prorrogam trégua tarifária até julho de 2027 - Estadão",
       "summary": "Os **Estados Unidos** e a **China** prorrogaram a trégua tarifária até 10 de julho de 2027, anunciaram **Donald Trump** e o secretário do Tesouro, **Scott Bessent**. O acordo visa evitar perturbações econômicas e reequilibrar as relações comerciais entre as duas maiores economias do mundo.",
       "source": "",
       "added_at": "2026-12-24T07:01:19.692791-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTExCaDVYNDQyRHd4UThJZjVsaldvcm5ldUc3QWpnYTRoNG5HdURvY2syQlUwWGtWS3BRNjA5bVFaVjRsLUxrLXhFZnY5c1JpOXVDWGpldDlpUHdlcmlPTXg4N08tM2JkdmRYamRBVGt4SDBiS0t5YUlzWkI0b1phdjBZZFhWb2NnUVY2dXJWb0RfM21xTFh3V1cyX3FYTTVOcXZOai1NVWN4WUkwajI5XzBoaE9HUTFzZ25HOdIBwgFBVV95cUxQUkFWNnBkemdySHJtbkIwSjlPaE83RTZTeXFBcDctdGo3YTdGWWlRR05QcHRWeGRLdTI4aXY1REp1ZzZMVktKQTkzQnBnSzlxYWhBY0Y2YXJIVEVEYS03c09PWHBjbzFNeWVaZkF1dE5rdV9ZTnNQa1Q3b2V6NnlOWXR5VFp2QTJoUDg2bmdqZ3FFWVNVVWQyUHBSQU92WE5zX2k5aWl2aVc0ZmVXek1jSlh1Y0pma2o4dTNydzJ1MG5Rdw?oc=5": {
+      "title": "Com bandeira tarifária verde, energia não terá custo extra em janeiro - Estado de Minas",
+      "summary": "A **Aneel** manteve a bandeira tarifária verde para janeiro, o quarto mês consecutivo sem custo extra na conta de luz. A decisão se baseia nas condições favoráveis de geração de energia, com chuvas e níveis de reservatórios permitindo evitar o uso de termelétricas mais caras.",
+      "source": "",
+      "added_at": "2026-12-24T08:32:16.111361-03:00"
     }
   }
 }
