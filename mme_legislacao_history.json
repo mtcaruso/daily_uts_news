@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T23:39:52.633138-03:00",
+  "last_updated": "2026-12-24T10:33:36.179575-03:00",
   "items": {
     "portarias_portaria-mme-n-1-2026": {
       "category": "portarias",
@@ -6300,6 +6300,20 @@
       "summary": "Altera a Portaria Interministerial MME/MF nº **2/2025**, de **17 de outubro de 2025**.",
       "added_at": "2026-12-23T10:01:44.745034-03:00",
       "summarized_at": "2026-12-23T10:02:03.589381-03:00"
+    },
+    "portarias_portaria-mme-n-954-2026": {
+      "category": "portarias",
+      "label": "Portaria MME",
+      "slug": "portaria-mme-n-954-2026",
+      "title": "Portaria MME nº 954/2026",
+      "url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-mme-n-954-2026.pdf/view",
+      "pdf_url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-mme-n-954-2026.pdf",
+      "date_modified": "24/12/2026",
+      "ementa": "Prorroga, pelo prazo de 30 (trinta) anos, a concessão de uso de bem público para exploração do potencial de energia hidráulica no Rio Apucaraninha, Município de Tamarana, Estado do Paraná, relativa à Pequena Central Hidrelétrica denominada PCH Apucaraninha, outorgada à Apucaraninha S.A., convertendo-a em autorização para produção independente de energia elétrica; estabelece condições de uso, recolhimento de encargos e compensações, e dá outras providências.",
+      "summary": "Prorroga por **30 anos** a concessão da PCH Apucaraninha, convertendo-a em autorização para produção independente de energia elétrica. Estabelece condições de uso, encargos e compensações para a **Apucaraninha S.A.** no Rio Apucaraninha, **Paraná**.",
+      "added_at": "2026-12-24T10:33:16.799078-03:00",
+      "summarized_at": "2026-12-24T10:33:28.313304-03:00",
+      "notified_at": "2026-12-24T10:33:36.179371-03:00"
     }
   },
   "first_run_done": true

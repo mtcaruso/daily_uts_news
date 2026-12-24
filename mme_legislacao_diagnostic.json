@@ -1,15 +1,15 @@
 {
-  "last_run": "2026-12-23T23:39:52.637962-03:00",
-  "total_collected": 454,
+  "last_run": "2026-12-24T10:33:36.185623-03:00",
+  "total_collected": 455,
   "by_category": {
-    "portarias": 404,
+    "portarias": 405,
     "decretos": 29,
     "portarias-interministeriais": 13,
     "leis": 8
   },
-  "new_items": 0,
-  "pending": 22,
-  "done": 0,
+  "new_items": 1,
+  "pending": 23,
+  "done": 1,
   "failed": 0,
   "pruned": 0,
   "page_cap_hit": []
