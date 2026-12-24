@@ -1,12 +1,6 @@
 {
-  "last_updated": "2026-12-24T19:52:30.814233-03:00",
+  "last_updated": "2026-12-24T20:22:46.223324-03:00",
   "items": {
-    "https://news.google.com/rss/articles/CBMizgFBVV95cUxONHFMX3l5Zm4yOWlySVpISUFYc25ucTlNeXpBY3FIOFZYQzNraWNBVVZGMmR5ZkF1dERKc2g3RUhJdjR0WE8yZ3d1bC1EOWFJUXp6MFZNTnFZTDRqdEdFU0JDSnIyUkJJdGRiZmlIMmVHRVNDQmhUTjN4UG1CZGhucUYwNXZVTXBMcWlidXVNQmxTMFdOYjVUS2lKVmdxTEc3aHlRRXg3c3pCRE5UbktnZ01YVWh3ZXhTaWtsa0ZJZlY0cDREb3RfZ3h5TkJYd9IB3AFBVV95cUxPVGY4ZmNtLUxPSkRNNE5qVHplbzBad2RHcGVhREMzSVlla3lqRDhPNTlZLWptTm43S3NaOUs5bzhMRThQMDBpbzhHelFDMk5GdFJtSU1Pb0RSOXo5dlBYaUhIQ29HMGhVTnVjV0RmNFRMbU1DN01SQTROcDNhbEJ3UUdLcmRPbkJvUmxDeWk1YzZGQThkR18wSE92dVN2ZFRZbHdzRHliaHVSaU1hUUd3eFl1RkZjVmJrZ1FFdTF0bV83T0t3ZTIxYTZUckhWMnphdkw1ZG0yWUZQeXFL?oc=5": {
-      "title": "Instituto é lançado para promover estudos e debates sobre energia e mineração - Valor Econômico",
-      "summary": "O **Instituto Brasileiro de Energia e Mineração (Ibem)** foi lançado para promover estudos e debates sobre os setores de energia e mineração. A entidade será presidida pelo deputado federal **Arnaldo Jardim**, com **Bento Albuquerque** como vice-presidente. O Ibem visa fortalecer a competitividade, segurança jurídica e regulatória, inovação e sustentabilidade, atuando como subsídio técnico para políticas públicas.",
-      "source": "",
-      "added_at": "2026-12-10T19:54:51.029298-03:00"
-    },
     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNkVCeTB3OFRVNjlvdmVNWlZmU2tvWTlQeDhvOVpEQktBV2QweWd2Qm91eW9GNi0tMG91OTNEd0duOWxnem1XR3Z5cEEyeWpUZFJ0M2hCeG1DZ2xMUFQxeGhQVDI4YU5WeVdidWJBRDVkdnNhRTREc1hVbzE2TWY3TXg3emRFMEF1MVlFTnpBQU5qWjV1bW1zRGhjWnFMZmR5aHZMMjN4S05OVGFLQW05dUZNYUlnTUx3?oc=5": {
       "title": "Estudo identifica 291 data centers ativos que estavam fora do mapa - CanalEnergia",
       "summary": null,
@@ -5349,7 +5343,7 @@
       "source": "",
       "added_at": "2026-12-24T17:21:02.000584-03:00",
       "error": "no_article",
-      "attempts": 5
+      "attempts": 6
     },
     "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOa3pBNEc1ODk5SFIyYWNQc2Vya0NDMW1YdnZqSXZKM3AzTExxRkFFZ041VE9EZkcta1l6WVdybGxxaGtZcS1tUnJEclE2bkphZzRCY0NyaGhpUURwMWR1YWtqUXFlanFTWjRpd0xJNVBZNFQ5NGl1QVJFUURycjQ0SnhWZTRnRlVOek9vaWVuYjFaek1hcktkcEtzZzNHSFVYNnNWd3pxVDBQbG92dVUtaGRVdzhpSnlNcm1lcFBvSFdLSkNEUzhlM1paVzdvRElqV3RzQWMzekJDUW14TXFB0gHuAUFVX3lxTFBBZzdJaC1YanotdTd2Z0tyVFc0VG1mUXhJWl95a1ZGcHRNMFJDTUF6QnF0ZWxQLVR2aUpnX3RLT1FHRG9oaFZmZHNKclZzTVpiLUVuV1pET1dHMmRBd2pNODFkdDNwYlNtd19ZcWhHYVNfc09nZENTTjE1OWkwSFlGYnZtcjU0SEk1WWIwVFBqS0tmaUw1TmFKQkgxYmlzTTdwM0NFWE9SejllRzlxZmlKU0c0UDlNREVHRUNLVXR3elJsaUJtU29NQlJSbGtwZGhxNXVLVGJudXJaMnFkSkpSaVQ0VzRLVGFVaFNnSUE?oc=5": {
       "title": "Conselho da Equatorial aprova investimento de R$ 3,2 bi do Itaú em subsidiária de distribuição - Valor Econômico",
@@ -5371,7 +5365,7 @@
       "source": "",
       "added_at": "2026-12-24T19:52:30.805431-03:00",
       "summary_source": "extractive",
-      "reresume_attempts": 1
+      "reresume_attempts": 2
     }
   }
 }
