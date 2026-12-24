@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T23:19:16.380054-03:00",
+  "last_updated": "2026-12-23T23:49:37.263978-03:00",
   "items": {
     "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdHEyMjJEeTVDRlhwUlZlSWNDUDBoVDgwT094VTlkTm5pRGY3V3VwY0ZUTnl3Q0t4UHBXWEo5VFVRbTR1OVdab3EzT0V3WEpzNnNSemtRS1FkNi1YSVU4Tkw0bmtjOUtvVk05cWVaMXltd2pyWk1Nc3VENDIybU5kWDJWVWtPYnU0ZWRKUlJiRUlyaTFvWk1LbFc5TGhURG5XcjVnbDJVT1plTnl3UU5YQ1hpS3BYaXNYOWZqUk9teUNhcmds0gHTAUFVX3lxTE5XeXRwN29zSDZ5R2lqZkRKbGZ6LWxZY25GWTBxejF3LWF5cVhHYjdmdW9BTDhNX1JKalBXRDFVZUJGa2ZzVTNCcGtldFFPQ1NyUXRPZGRUejduN3V5WGF3aHBVaHc1bDRnNkhjbnBmSjI2MkdObVktdmxBSWNxVHZtMTlGM3N1R3V1MHJKUTZxQTFkS0k2d1o3R0pIV0ZIV1FrOWFZN2ctVWF5V2ZJdmx6djVNbmZtQ3JOWmFHSmdTREJhZFR5ajlGc3NjVU10WF84N1U?oc=5": {
       "title": "WEG compra 51% de distribuidora no Canadá, na 11ª aquisição desde 2023 - Valor Econômico",
@@ -5863,7 +5863,7 @@
       "source": "",
       "added_at": "2026-12-23T21:48:31.556478-03:00",
       "error": "no_article",
-      "attempts": 4
+      "attempts": 5
     },
     "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbG1kWWVib29EMU50bFVIUGlYbG1EUHhFNEZXUjVYUXgxem5oc2dEY2ZqV1FqbjlraDJWb0xVd0djV1RNMXh6a1FpOWpPU0NjZktIdUoyTDBldUpldTRid1QzWXBpakVTVTgtMTJ1WWdQV3pVLU8weVFhWVpDZGdEWExJUVI2aGFnejZiYm5Eb2J3RTRkQTZtUEF0R01MbmFnV3lv?oc=5": {
       "title": "Janeiro terá bandeira tarifária verde, sem custo extra na conta de luz - Estadão",
@@ -5878,6 +5878,24 @@
       "added_at": "2026-12-23T23:19:16.372360-03:00",
       "summary_source": "extractive",
       "reresume_attempts": 1
+    },
+    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRWY0QzBYLVIwd0x6bG9adWVCSUxJWl9DYVpQOENfWGJDSzNQSlM3cnN1c1BPNm0tNnVxbmhUcmlUcll1eVREWm1lbmZ3MU5DcDlFVU83R0xMT05BVDV4T3NTMHQ4T1NYekNBbnhWeXNBLVVkVHcwN3pZYlFURUc3Y2tzSlktclNjNU9DV3ZRVWlpV1dfX2FmZ2I3RTZpX2dEdmFmY0d1ZkZTZDE3RlpHRVBza25MTmZZaFloY215Z3FjY1pacVkyWGdjOHZ6ZnZUX1HSAeABQVVfeXFMTjZqYkNncGN4YWdNRExRLUgzVE5pSEk5RU1JTVRrcXFWcUFtVTBuMVdJQ0xWU2tLck15a2tTRERTa2VIZlBUT1oxclRpbndYN2Y5RXRjZFJPTlV4NWg2M2I5RWhrUHN3SmVJZ1dlLVhKOUl6MWZYLXBIUWlxRGdoV0o4R3NnZlA5ZWMyYkpvSjJ3bzlWT1dtNzZDRndQQ09KdFNpMC14bjRmblgxZDZHVzNWcXRoTzVzdHhONS1qMjloUDhYSkxvWW05Wi00TmZhcWVPWkRQYzdwaUE5dWVDa3A?oc=5": {
+      "title": "Aneel mantém bandeira verde e conta de luz segue sem cobrança adicional em janeiro - Valor Econômico",
+      "summary": "A **Aneel** manteve a bandeira tarifária verde para janeiro de 2027, o que significa que não haverá cobrança adicional nas contas de luz. As boas condições de geração de energia, impulsionadas pelo volume de chuvas e níveis dos reservatórios, justificam a decisão.",
+      "source": "",
+      "added_at": "2026-12-23T23:49:37.255451-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbG1kWWVib29EMU50bFVIUGlYbG1EUHhFNEZXUjVYUXgxem5oc2dEY2ZqV1FqbjlraDJWb0xVd0djV1RNMXh6a1FpOWpPU0NjZktIdUoyTDBldUpldTRid1QzWXBpakVTVTgtMTJ1WWdQV3pVLU8weVFhWVpDZGdEWExJUVI2aGFnejZiYm5Eb2J3RTRkQTZtUEF0R01MbmFnV3lv0gGoAUFVX3lxTE1kcUJLOUpPbzEwekJrSE5sZTEta2dxM2R6LVRLTFZaNThuN3RobjlBQ1hDRnVHWndORXdQS3RLNGZqYnlMaG42TktFeW1QYjRibW9waUtuelZOZnpKa0dYQ3hJczNneTFJWFNkS1pHUVFaUnFwQU53eHlmd3BFLTh1VHQtcnFrdnFEcWZqYjY4a3BGYXJSdllwMF90bnVaUENZMUtMOVowQg?oc=5": {
+      "title": "Janeiro terá bandeira tarifária verde, sem custo extra na conta de luz - Estadão",
+      "summary": "A **Aneel** confirmou a manutenção da bandeira tarifária verde para janeiro de 2027, sem custos extras nas contas de energia. A bandeira verde está em vigor desde outubro, após cinco meses de bandeira amarela com custo de **R$ 1,885** por 100 kWh.",
+      "source": "",
+      "added_at": "2026-12-23T23:49:37.255493-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeG12OXkwWTJwRGh6RkR0NWdkSGVJbmpvLUhYTGZWRmdENHJZSFdJOTVJX3VsWUItUHVVT0EzaTY0N1hUS2NQbGsyQVoyVmdJbkVsMXBJNTZVUHN5SXBXU3RoZUo5U2ZGMFpjZERDak11NGtIQVNxdEdLZzcwWV9GaQ?oc=5": {
+      "title": "AXIA ENERGIA S.A. – 1604549 - Estadão RI",
+      "summary": "A **AXIA ENERGIA S.A.** teve uma nota publicada no Estadão RI em 23/12/2026, com atualização no mesmo dia. O conteúdo da nota não é especificado, mas o registro indica uma comunicação corporativa.",
+      "source": "",
+      "added_at": "2026-12-23T23:49:37.255524-03:00"
     }
   }
 }
