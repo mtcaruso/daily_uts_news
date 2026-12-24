@@ -1,12 +1,6 @@
 {
-  "last_updated": "2026-12-23T22:18:45.246486-03:00",
+  "last_updated": "2026-12-23T22:49:00.804950-03:00",
   "items": {
-    "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLWhaaU9MenNfYnhNb2lqZXQ3VXRkZEdhdS1wSGl3VGhNazF5MksydkFZMXJLZEtxa0ZUcTh0TnFObm9vcmtYZEFRRENoUWRhaGM4N1lUYUc0cmZBMGI5cDg4UThsQTRkSUpwSlpfdEVoeDVMZG4tdkh1cHNvcXBidDAwTW9ENmYySmRONk5XbHgtdzNpa0Z5bXhoanl0WVVVeHpwaUdZTnN2bkkxdnFWdjd5OEk?oc=5": {
-      "title": "Revisão da Light reacende discussão sobre perdas e inadimplência - CanalEnergia",
-      "summary": "A **Aneel** abriu consulta pública para a revisão da **Light**, que inclui proposta da empresa para discutir perdas e inadimplência. O resultado preliminar da agência prevê uma redução média nas tarifas de **3,79%**.",
-      "source": "",
-      "added_at": "2026-12-09T22:22:22.911052-03:00"
-    },
     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOREJXR3MxN1NPUG04dU1iYTlwb3BrYTV5TFl3M1lRNVhhWkFFVHFvT3FDNktFSkJoekdOY2RWemRxOE1GdlJHM3JQWFFaTDN3c1Fha0ZRNVJsMnlDNlhubXpHaGROZ3BkYmt3b0VGT2pXdkJNaXBSbXZxckFTc200SXlzdVVCVkxTM1hxYUJZTzlyRUlWcUdtNko0Sk1nSFJLeXZqeDByVjk1RlFERkZuZnp4YUNLU2RWaUNF?oc=5": {
       "title": "Justiça cobra que agência federal decida sobre votação do caso Enel em SP - Estadão",
       "summary": null,
@@ -5883,7 +5877,13 @@
       "source": "",
       "added_at": "2026-12-23T21:48:31.556478-03:00",
       "error": "no_article",
-      "attempts": 2
+      "attempts": 3
+    },
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbG1kWWVib29EMU50bFVIUGlYbG1EUHhFNEZXUjVYUXgxem5oc2dEY2ZqV1FqbjlraDJWb0xVd0djV1RNMXh6a1FpOWpPU0NjZktIdUoyTDBldUpldTRid1QzWXBpakVTVTgtMTJ1WWdQV3pVLU8weVFhWVpDZGdEWExJUVI2aGFnejZiYm5Eb2J3RTRkQTZtUEF0R01MbmFnV3lv?oc=5": {
+      "title": "Janeiro terá bandeira tarifária verde, sem custo extra na conta de luz - Estadão",
+      "summary": "A **Aneel** manteve a bandeira tarifária verde para janeiro de 2027, o que significa que não haverá custo extra na conta de luz. A bandeira verde está em vigor desde outubro, após cinco meses de bandeira amarela com custo adicional de **R$ 1,885** por 100 kWh. Condições favoráveis de geração, com aumento de chuvas, justificam a decisão.",
+      "source": "",
+      "added_at": "2026-12-23T22:49:00.796472-03:00"
     }
   }
 }
