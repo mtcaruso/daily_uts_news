@@ -1,14 +1,14 @@
 {
- "gerado_em": "2026-12-23T23:53:39-03:00",
+ "gerado_em": "2026-12-24T00:08:55-03:00",
  "fontes": {
   "ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-23T23:53:39-03:00",
+   "lido_em": "2026-12-24T00:08:55-03:00",
    "listagem_pc": "2026-12-23T19:49:27.158414-03:00"
   },
   "MME": {
    "ok": true,
-   "lido_em": "2026-12-23T23:53:39-03:00"
+   "lido_em": "2026-12-24T00:08:55-03:00"
   },
   "ARSESP": {
    "ok": false,
@@ -18,15 +18,15 @@
   },
   "ANP": {
    "ok": true,
-   "lido_em": "2026-12-23T23:42:50-03:00"
+   "lido_em": "2026-12-23T23:57:50-03:00"
   },
   "ARSAE": {
    "ok": true,
-   "lido_em": "2026-12-23T23:53:39-03:00"
+   "lido_em": "2026-12-24T00:08:55-03:00"
   },
   "Pauta ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-23T23:53:39-03:00"
+   "lido_em": "2026-12-24T00:08:55-03:00"
   },
   "SEI": {
    "ok": false,
@@ -35,7 +35,7 @@
   },
   "Projetos MME": {
    "ok": true,
-   "lido_em": "2026-12-23T23:53:39-03:00"
+   "lido_em": "2026-12-24T00:08:55-03:00"
   },
   "TCU": {
    "ok": true,
@@ -43,88 +43,6 @@
   }
  },
  "consultas": [
-  {
-   "id": "aneel-cp-036-2026",
-   "orgao": "ANEEL",
-   "tipo": "Consulta Pública",
-   "sigla": "CP",
-   "numero": "036/2026",
-   "tema": "Revisão dos Módulos 1 e 5 das Regras de Transmissão (REN nº 905/2020) busca subsídios para minutas de Resolução Normativa. Ação baseada na Nota Técnica nº 97/2026-STD/ANEEL.",
-   "inicio": "2026-10-08",
-   "fim": "2026-11-23",
-   "situacao": "encerrada",
-   "setor": "energia",
-   "link": "https://antigo.aneel.gov.br/consultas-publicas",
-   "docs": [],
-   "fonte": "listagem"
-  },
-  {
-   "id": "arsesp-cp-17-2026",
-   "orgao": "ARSESP",
-   "tipo": "Consulta Pública",
-   "sigla": "CP",
-   "numero": "17/2026",
-   "tema": "Proposta de metodologia de cálculo do compartilhamento de ganhos de eficiência (Fator X) para as empresas reguladas de Saneamento Básico (Ação Regulatória FSR-03).",
-   "inicio": "2026-10-23",
-   "fim": "2026-11-23",
-   "situacao": "encerrada",
-   "setor": "saneamento",
-   "audiencia": null,
-   "publicado": "2026-10-23",
-   "link": "https://www.arsesp.sp.gov.br/SitePages/DetalhesACPublicas.aspx?idItemC=197",
-   "docs": [
-    {
-     "k": "arsesp8380",
-     "t": "Aviso de CP 17/2026",
-     "data": "2026-10-23"
-    },
-    {
-     "k": "arsesp8381",
-     "t": "Regulamento CP 17/2026",
-     "data": "2026-10-23"
-    },
-    {
-     "k": "arsesp8382",
-     "t": "Formulário para envio de contribuições à CP 17/2026",
-     "data": "2026-10-23"
-    },
-    {
-     "k": "arsesp8383",
-     "t": "Nota Técnica Preliminar",
-     "data": "2026-10-23"
-    },
-    {
-     "k": "arsesp8384",
-     "t": "Procalt Fator X (Saneamento Básico)",
-     "data": "2026-10-23"
-    },
-    {
-     "k": "arsesp8387",
-     "t": "Aviso de Prorrogação da CP 17/2026",
-     "data": "2026-11-06"
-    },
-    {
-     "k": "arsesp8389",
-     "t": "Regulamento - Prorrogação do prazo para envio de Contribuições da CP 17/2026",
-     "data": "2026-11-06"
-    },
-    {
-     "k": "arsesp8415",
-     "t": "Contribuição FIESP",
-     "data": "2026-11-24"
-    },
-    {
-     "k": "arsesp8416",
-     "t": "Contribuição ABIQUIM",
-     "data": "2026-11-24"
-    },
-    {
-     "k": "arsesp8417",
-     "t": "Contribuição Marcus Vinicius Cardoso Barbosa Sociedade de Advogados",
-     "data": "2026-11-24"
-    }
-   ]
-  },
   {
    "id": "aneel-ap-008-2026",
    "orgao": "ANEEL",
