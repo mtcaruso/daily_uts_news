@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T23:53:19.358439-03:00",
+  "last_updated": "2026-12-25T07:00:37.720140-03:00",
   "items": {
     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUHBWcE16X0lUQ0lZQ1gwTlk3YUlldVdDR3dydklFQzVSSU5ONGd3QldpYndoRVNRR254c3pyQmFfek0tZWNIWS00S2dPcmJ6YUt4Q2R1TWptUWN3MkF2SVI0YXlBcDJmeVJLX0pidmE4a2tHVFFaNmgtSlJEUDZIT3M4Sm5BaW1GdERvcGw2VU1QQW5MZzZHUjVsRHNCVVNVRFhsUkxWMW1JZEY3OFlBbGlxd3c1V0xJ0gHHAUFVX3lxTFBrT0t6TDUyZHBYOUtPbXJkb0lsblNzbmgxNUt3RGtWWnpyb0xFcnFqd050WTkyeXJFZVVDUzBkdGVodnotMkVJdWZnWU9yUWpnakdDX2FHcGNEZ3o0Mi1oMFByY2lmRzJZMk5VTGdmNUZNZTFYb0JwMVpBNlY0MzhvRzhZb2hMaWNnZDRURDZNb3lFcjN3RWlqNk5mRE1FOS1sZUc5bFJWcFptb2E2WTFDT0FQeFk5R2RaWlZlWW5SRVpOWXRiU3M?oc=5": {
       "title": "Economia do Reino Unido estagna em outubro, com alta de energia - Valor Econômico",
@@ -5309,13 +5309,49 @@
       "source": "",
       "added_at": "2026-12-24T22:23:45.795245-03:00",
       "error": "no_article",
-      "attempts": 4
+      "attempts": 5
     },
     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbHRlRHJKaDVpSzVHd2pxeXQtSU1BckNsXzU0bFJEd3dpVzh1X3hfQ2pUdlQ2d1h5YXdpdGFFS19hNHN0TnpvU2xuWG1EcTRLZnBBdmxEaTBGZFVlTkdBMjB6a3RxdG9GTTZFRGl2a3U4ZU5VSTFuZUtxRHcwWTR2TDRDTDhXaUhCTEd0eFVwNElObk9yNnQ5RGVpdWJsd19DTmxOSklDbVNKR1djUVpjMXM4Ymg0VzRGWUJ5dVhkeTBrUQ?oc=5": {
       "title": "Tarcísio reserva R$ 1 bi a mais para PPPs do que a obras do governo em 2027 - Folha de S.Paulo",
       "summary": "O Governador de São Paulo, **Tarcísio de Freitas**, propôs um aumento de **R$ 9,3 bilhões** para Parcerias Público-Privadas (PPPs) em 2027, superando em cerca de **R$ 1 bilhão** o investimento em obras diretas do Estado. O projeto de lei, aprovado pela Alesp, prioriza PPPs como a Linha 6-Laranja do metrô (**R$ 2,4 bilhões**) e o trem de **São Paulo a Campinas** (**R$ 1,6 bilhão**), apesar de falhas recentes em outras concessões.",
       "source": "",
       "added_at": "2026-12-24T23:22:59.996491-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxQS0MxLWFKVmlBTHlPUXJ5VjBzd09GYWZLSHkzRHZ0aEs3N25GV19xV09QTXZwd3lua3BUamcxUXdpWHl2OUR6RjlHY3BHTTFEWGR3VHZ5RGhlQjFQV3RBamd2Wl9XTVo2VmY4ekpVdTR2M0pkd1k2NnV1dUkwcEJ6QS1oN1NMRFhnZ3MzdEFmdGx6TXhaaVJ0UGdGbGp6UGVDQVpsTVhHVGRqd3I4eFZkNExWcHRXRk5rdkJFYg?oc=5": {
+      "title": "Eneva avança em internacionalização com acordo de exploração na Venezuela - Estadão",
+      "summary": null,
+      "source": "",
+      "added_at": "2026-12-25T07:00:21.338494-03:00",
+      "error": "no_article",
+      "attempts": 1
+    },
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSGJTMEgzQ1RHbzVkX1g2dlFZNlp1U2hTaVpDRHVnNk53X0ROM1VYQjEyUlUxTkdiajJoaHZPaEtmTVdiNzRPOUlZZEFPVFlGa0NDR3FMYl9EUjF3VkVXOXV3d2lEeDNBYUpKckgxc2VqbGNldWpVc21BWFZUekhzU19pTmx1T183d2JCMjhDUnBVTjE1NW1TdXpmU293Mlo3NGxrbk1oVFhFX0ZVRlE?oc=5": {
+      "title": "Janeiro terá bandeira tarifária verde, sem custo extra na conta de luz - Estadão",
+      "summary": null,
+      "source": "",
+      "added_at": "2026-12-25T07:00:34.099810-03:00",
+      "error": "no_article",
+      "attempts": 1
+    },
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1kOTZsWmM5V3lQdktwTlJOQ2tXcVJTZmdySnNlUTJuUVFqTC1pLVExR2R2ZkFUdDhpVUptVlJKbFdObEItZmhaTVVwQ2loSE5aWEow?oc=5": {
+      "title": "A enguia elétrica tem um nome que engana, e a descarga dela vem de um arranjo curioso do corpo - Estado de Minas",
+      "summary": null,
+      "source": "",
+      "added_at": "2026-12-25T07:00:36.233313-03:00",
+      "error": "no_article",
+      "attempts": 1
+    },
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmdtZnMxVXhBTHI5eTdkQjRxVGwwZ2hYUmpmNm51TTFfRUczbTh2eEdKSTZyTkVta0dpaFJNU0l5RTh0SXBVd1NCUzRob2RDbW02YUhabGxkNjJnQlozZEV0UUNlZ1JlY3ltdmRyeXh3cDBrS203eVZpM1c5Q1hDQW80d1ZfS0o2TzY1VzlDYmM5di1qNDBoTFF0aUlkOWdxVm96dGgyakxuZ1JtblNqWTJ3b1ZZNU83X3JhUUNB0gHDAUFVX3lxTE1FU2xuT2VVSFN3ak5tNk01N1ZmTTRtT0Qwa2U1NURDSmxTN3pIU0NObEJHLXExYnJGejdnVlJEcDh4akdGMUhSX3gxTzNNVnpnd2FVZHgtSG93TUpsYk1DOUpaRzgxNjJNVXdsUF9fS01NakxpRkN6eHFIaER2c0xzUkdsdzBYRmVfRS0zQ2pFUVNxWmpwcjhCQVVCLVRLekZoNVMySnJDN195UE1MU3VhMnZSR29jQ0podVJRTXZDQzRlUQ?oc=5": {
+      "title": "Falta de energia no inverno ameaça jogar o Irã no caos em meio à guerra; entenda - Estadão",
+      "summary": "O **Irã** enfrenta uma grave escassez de energia devido ao inverno rigoroso, sanções americanas e ataques israelenses aos campos de gás **South Pars** e **Asaluyeh**, que interromperam a produção em cerca de **230 milhões de metros cúbicos/dia**. Especialistas preveem um déficit de **40-50%** na demanda, levando o governo a pedir redução de consumo e a fechar estabelecimentos comerciais mais cedo.",
+      "source": "",
+      "added_at": "2026-12-25T07:00:37.713434-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRW1aN2RSekN0UFJiTmpNbDRoM1lZSWs1QnBkWlcxUE1PZzdtSDc0b2Y4ZDRjN1hHaGJLcUZLSHhUMFRLSFdJeUZMamQ5b3BrRjNoWVNSalNuajhDTVFjcTlVNm5fVm9JQ2dNRUpMWXo0RmdMbmxsNEVCODBtem5xeHFXRFlRemgwLUFaT2VkeFpfZTREcmdtcmhMVXNRVWEtdDlJQTFodTBhcDFQZ0tDSWhZY3lSZWphcUtqcUVZal84Z0JxeXU5WW1QUUlGQdIB0wFBVV95cUxQSm9zb3hQVV9Pd2ExcjZkaFhWRzUtbDBxNVFoLUJyMXRvMVhXeFBzOWplTzR3SUFDeXdzU3hCM3BvWEZrdklKS09UN0Z3c2VYdGdVQkRZMTBVYTVpRlRaUkVlSk5TVW1ibFA0dGpoa3hWWVBiVFlHSHVqcGp6RFBMUHNKbVd6aW8zWlNUZnI1YzROYmZBV3VZTDR4XzlWTGVqeHFDdWFvRkt0NFFlQ1E5Z1VOM2E0RTZwcmJNQkRFaFdwYlZXRVFSTmZYeVZLSEhNVlRr?oc=5": {
+      "title": "Brasil recomenda que empresa francesa de eólicas repare danos ao meio ambiente - Estadão",
+      "summary": "O governo brasileiro recomendou que a empresa francesa de eólicas **Voltalia** reforce medidas de reparação de danos ambientais e à saúde em **Serra do Mel (RN)**. O caso tramitou no Ponto de Contato Nacional (PCN) da **OCDE** no Brasil, onde associações sociais acusam a **Voltalia** de violações socioambientais, incluindo falta de estudo de impacto ambiental e contratos abusivos.",
+      "source": "",
+      "added_at": "2026-12-25T07:00:37.713491-03:00"
     }
   }
 }
