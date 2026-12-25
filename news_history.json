@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T14:56:35.060707-03:00",
+  "last_updated": "2026-12-25T15:25:21.015174-03:00",
   "items": {
     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSkxMNEY1MXByYTBBSzF2Y2NHT3dYWU1KYWYzalFmbkxWS2Z4VkpYOUNLaEY1QlN0a1lCZDRXdEQtdkw4VEdxa3g5ZnBkWWN5NW5BV181M2R5YU1iRzRaZHJVVERDUHZoRmRDdGE0N2RrSUFwbnRWS2xaSFRoRjNxQUIzUW5XMVN0dU1xd3JZdWNrblRGVWhiN3BlQlp6cFhOVHdIY21CaG9kcTd3aHN4dXNneGMzNG5G?oc=5": {
       "title": "Raízen recebe aval para vender negócio à Petrobras por R$ 310 milhões - MegaWhat",
@@ -4863,7 +4863,7 @@
       "source": "",
       "added_at": "2026-12-24T11:34:23.481950-03:00",
       "error": "no_article",
-      "attempts": 3
+      "attempts": 4
     },
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaHBCcWN5cGd0MlRVRl9JbzFoc2hJWkhpSVNIMlpNSkw5VVVIZHg5djlfVjdfVEVuYU5wYjM0MHZ4VEdpZm1IdVB6WHRsWElFaHAyZHJCMUJtSGVwVEcxdDdxdVBVaDFydmliRERQLU1RR1ZfUmR3Vm0wWDFIZ2JyRW1lM3dEeWtkS3llMUZpcGN0MHgtR1ZncUFodVV1YUF5?oc=5": {
       "title": "Weg faz aposta alta no novo negócio de fabricação de baterias para armazenar energia - Estadão",
@@ -5006,6 +5006,14 @@
       "summary": "Em meio a recordes de calor em São Paulo, com temperaturas chegando a **36,9 graus**, a **Sabesp** pede economia de água e mobiliza caminhões-pipa para abastecer áreas com desabastecimento pontual. O aumento expressivo no consumo, mesmo com represas cheias (**Sistema Cantareira** com **75,9%**), pressiona a infraestrutura da companhia.",
       "source": "",
       "added_at": "2026-12-25T13:56:09.397793-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxNU0U2MGlMLW9Zc2c3QWwzYlFELUJTck02UlJYVTNjak95Zm1YNUc0elJ3a1BFVWE1MzRNMlFkbGd4bDQ0RG5LajJRa3gwTXRaWU5IUnZnVDNZWWtMMjVRX1ZLYzlVZVRKMDVkMWh5b01wN3dYTVZyVF9CMGo2OEYyVmdPX2N5djk0RHFqck5NRjF5dW5NV1NlMmVUcmJ0SktLVXg5ZnlhTzBkZERmZkpNc3YxQVV1UdIBuwFBVV95cUxPUmRTYmhYQWcybVNYUFZJU05jbVVSN3g5M2xjMnMyZkE5OG94ZkNpMjg0bjA0Sm9PYVBnYzdqcXVJYUxxcU5Hd281Q2lrSTFLVDNlZ1lvVXJMbGdzekJ0OUF4bXpOYzY2TExHdmdKUERQc1hqRVN3Rzhoa3NpMHdnRDJTQ0VkVWc5YzBwZHZ4d3JtRkYxUGVsRTJIM3F1UWI3YXp2OE5VdUw5bkp4ZWtqeTNna1VnOG9iTkQ0?oc=5": {
+      "title": "Cerca de 40 mil imóveis seguem sem energia em SP após apagão na véspera de Natal - Estadão",
+      "summary": "Gerando resumo Cerca de 40 mil imóveis ainda estavam sem energia elétrica na capital paulista e na Grande São Paulo na manhã desta sexta-feira (25) após as interrupções provocadas pelas chuvas e pelos ventos que atingiram a região na véspera de Natal. Na noite de quinta-feira (24), aproximadamente 157 mil clientes chegaram a ficar sem fornecimento, segundo dados divulgados pela Enel Distribuição…",
+      "source": "",
+      "added_at": "2026-12-25T15:25:20.925897-03:00",
+      "summary_source": "extractive",
+      "reresume_attempts": 1
     }
   }
 }
