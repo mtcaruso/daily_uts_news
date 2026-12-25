@@ -1,15 +1,15 @@
 {
- "gerado_em": "2026-12-25T02:51:38-03:00",
+ "gerado_em": "2026-12-25T03:08:29-03:00",
  "fontes": {
   "ANEEL": {
    "ok": false,
-   "lido_em": "2026-12-25T02:51:38-03:00",
+   "lido_em": "2026-12-25T03:08:29-03:00",
    "listagem_pc": "2026-12-25T02:43:56.615042-03:00",
    "erro": "ANEEL · DOU Seção 3: DOU Seção 3 (INLABS): login no INLABS recusado (HTTP 403): conferir INLABS_EMAIL"
   },
   "MME": {
    "ok": true,
-   "lido_em": "2026-12-25T02:51:38-03:00"
+   "lido_em": "2026-12-25T03:08:29-03:00"
   },
   "ARSESP": {
    "ok": false,
@@ -19,11 +19,11 @@
   },
   "ANP": {
    "ok": true,
-   "lido_em": "2026-12-25T02:39:15-03:00"
+   "lido_em": "2026-12-25T02:54:47-03:00"
   },
   "ARSAE": {
    "ok": false,
-   "erro": "403 Client Error: Forbidden for url: https://www.arsae.mg.gov.br/consultas-publicas-2026/",
+   "erro": "HTTPSConnectionPool(host='www.arsae.mg.gov.br', port=443): Max retries exceeded with url: /consultas-publicas-2026/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.arsae.mg.gov.br', port=443",
    "lido_em": "2026-12-25T02:10:20-03:00",
    "desde": "2026-12-25T02:51:38-03:00"
   },
@@ -40,7 +40,7 @@
   },
   "Projetos MME": {
    "ok": true,
-   "lido_em": "2026-12-25T02:51:38-03:00"
+   "lido_em": "2026-12-25T03:08:29-03:00"
   },
   "TCU": {
    "ok": true,
