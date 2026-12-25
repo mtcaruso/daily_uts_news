@@ -1,24 +1,6 @@
 {
-  "last_updated": "2026-12-25T15:55:40.072112-03:00",
+  "last_updated": "2026-12-25T16:25:54.801474-03:00",
   "items": {
-    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZko0Yl9wUmZtb0x4OThnWTBxanJTYWM4M2lIQXFMd19qMWxDV2gxTHVvWHM5MlR3dDB6bVA2MHJraXRRSlZ5NzRUUk41RDlQWllERVV0TWpYNDJrODZHQXlOSXhyaEZoUVYzZmpRbFFzdV81NHZ1OWoxekw2dEI2S2tHT0wyWE9FSURlenVVSHR5bVU2SUdFdlhyd2pOYjdsYUU1Y0FqLTZFRERQbXNDNw?oc=5": {
-      "title": "CPFL prevê dobrar investimentos em resiliência na transmissão - CanalEnergia",
-      "summary": "A **CPFL** planeja dobrar seus investimentos em resiliência na transmissão de energia, com foco em adaptação climática. A empresa já investiu **R$ 500 milhões** e busca mudanças regulatórias para reforçar a rede elétrica.",
-      "source": "",
-      "added_at": "2026-12-11T15:55:55.312735-03:00"
-    },
-    "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOVBWTFp1OUwwcUN0bEU1Q0ZWb3paNGR3cERUWlZuVlp0ZzhmY2pFZk8wNWg1U1VxNVVRdTFCa1g4SmVYQzNTMVdlOGk1YXlPSFJjcFhqZXdFdGlXRE1VVTYtX1dKRTNiX2laX1ZwN0s4c05LY2QtQmw2dGlRc2dqTFlTZFdnQm9EUHVCUk9iWlctVmYwSE0yb0ZBSWVrU3Y3QThrV0ZSVEtoV0YxNlJsRmpWOWNCaXk4djZwcnRaOA?oc=5": {
-      "title": "Rio Alto e Renobrax desistem de quase 3 GW em projetos de energia solar no Nordeste - MegaWhat",
-      "summary": "A **Rio Alto Energia** e a **Renobrax** desistiram de projetos solares com capacidade total de **2,98 GW** no Nordeste, com a **Aneel** acolhendo os pedidos de revogação. As empresas citaram inviabilidade devido a mudanças regulatórias e cortes de geração pelo **ONS**.",
-      "source": "",
-      "added_at": "2026-12-11T15:55:55.312775-03:00"
-    },
-    "https://news.google.com/rss/articles/CBMiswFBVV95cUxOanZVSDNKcVpxSVFNUXVNbkZ1ejM2N0NLa21WSWFLY0xQOU5EMmllUDJZb3BfNXJIbkNPYk9xSFpHYU1LczJpcTI0aEVWbEpUSFJpQ2ZONkVKYm9UME5KNmM3aVQ0UjNnZ0syVHlOSkZZbUpRYWZhUXA5b0E0aTRYb1F2QVZsUlRTN1l0Tm1pY1B6ZE5ydXg2YVcyNFk2cDZESFJBR09rZEVQVzBzV3laUkpQYw?oc=5": {
-      "title": "Térmica perde outorga em SP após cinco anos sem início das obras - MegaWhat",
-      "summary": "A **Aneel** revogou a autorização da usina termelétrica **Paulínia Energia** (**25,7 MW**) em SP após quase cinco anos sem início das obras, com a empresa **Estre** informando que o ativo foi vendido. A concessão da hidrelétrica **Amador Aguiar II** foi estendida até **2042**.",
-      "source": "",
-      "added_at": "2026-12-11T15:55:55.312786-03:00"
-    },
     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMHpPYzhqYnRlbjlweDJOY18zakctcU5GVTNfS09PdVlYVHc1RG5DVjJNOWxyQ1pUZzZ1MDRDUWFYenJXRTlPRzkzby1zUHQtWGRTWXZHUDNQV2JLN21QQzJENzA2ZG1SeFRkNTBHSGJ6cHctWkZCOGY5SlJxMWdkcVU4TGtBdHBlSzk1Ykk5SkN0S0xZYkNkdE0xSUhBUWVacDVFYmMzMnRLbkE?oc=5": {
       "title": "ONS prevê crescimento de 4,6% na carga do SIN para dezembro - CanalEnergia",
       "summary": null,
@@ -4857,7 +4839,7 @@
       "source": "",
       "added_at": "2026-12-24T11:34:23.481950-03:00",
       "error": "no_article",
-      "attempts": 5
+      "attempts": 6
     },
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaHBCcWN5cGd0MlRVRl9JbzFoc2hJWkhpSVNIMlpNSkw5VVVIZHg5djlfVjdfVEVuYU5wYjM0MHZ4VEdpZm1IdVB6WHRsWElFaHAyZHJCMUJtSGVwVEcxdDdxdVBVaDFydmliRERQLU1RR1ZfUmR3Vm0wWDFIZ2JyRW1lM3dEeWtkS3llMUZpcGN0MHgtR1ZncUFodVV1YUF5?oc=5": {
       "title": "Weg faz aposta alta no novo negócio de fabricação de baterias para armazenar energia - Estadão",
@@ -5013,7 +4995,7 @@
       "source": "",
       "added_at": "2026-12-25T15:55:34.220623-03:00",
       "error": "no_article",
-      "attempts": 1
+      "attempts": 2
     }
   }
 }
