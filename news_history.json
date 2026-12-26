@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T22:56:46.734985-03:00",
+  "last_updated": "2026-12-25T23:26:59.494509-03:00",
   "items": {
     "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTlE4SWxkeXNaVnNMWlJKajc2UzRZVWZTTnJOVnNzT2FnZFBiOUFNX243VXFhdjdZOFdiZW9rZU51NnVVS3hIemM5anRPcE50R29SeVhBOEREVV9EYnU2OHBTR25sX3dxVVVxODVxbUxKOWlPaWluTV9MWlY0QldadTg2UmZETjQ?oc=5": {
       "title": "SEI/ANEEL - 0527831 - Nota Técnica - Agência iNFRA",
@@ -4783,7 +4783,13 @@
       "source": "",
       "added_at": "2026-12-25T22:56:46.434668-03:00",
       "error": "no_article",
-      "attempts": 1
+      "attempts": 2
+    },
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxQck10SjVBOTNUMUo1UGlYNUJjaXlMaVFPZHZQN0RRU2VkNk52dDFvOUNGVl9kNjkxTVFfekJYX21PUUhjM0ZteG90aW5rTndiam5nNFZudk5iZHJJdUdfUlVLN1RtMU5pY3ZiYTN2VmppTlZkN2U0TlltQ0JSREdIdDNxbjBiRXRoUnh1SXJ6TExMS3FOZjVoRzlYYWlMMDlaSXZwSkozSVVDMUI4NFIxNGpPX0hMOG5lbm50cUhQdk9iWUpRRkx3?oc=5": {
+      "title": "Ceron defende regra que prioriza concessionárias em pagamento de precatórios - Folha de S.Paulo",
+      "summary": "O secretário-executivo do Ministério da Fazenda, Rogério Ceron, defende uma nova regra que prioriza o pagamento de precatórios a concessionárias de serviços públicos e PPPs, fora da ordem cronológica geral. A medida visa destravar investimentos privados e pode dobrar o número de projetos de PPPs, segundo Ceron, que também defende um mecanismo para combater fraudes em pagamentos.",
+      "source": "",
+      "added_at": "2026-12-25T23:26:59.489153-03:00"
     }
   }
 }
