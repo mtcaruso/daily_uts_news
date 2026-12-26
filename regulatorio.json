@@ -1,14 +1,14 @@
 {
- "gerado_em": "2026-12-25T23:30:00-03:00",
+ "gerado_em": "2026-12-26T00:00:05-03:00",
  "fontes": {
   "ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-25T23:30:00-03:00",
+   "lido_em": "2026-12-26T00:00:05-03:00",
    "listagem_pc": "2026-12-25T19:45:09.560281-03:00"
   },
   "MME": {
    "ok": true,
-   "lido_em": "2026-12-25T23:30:00-03:00"
+   "lido_em": "2026-12-26T00:00:05-03:00"
   },
   "ARSESP": {
    "ok": false,
@@ -18,15 +18,15 @@
   },
   "ANP": {
    "ok": true,
-   "lido_em": "2026-12-25T23:24:04-03:00"
+   "lido_em": "2026-12-25T23:54:03-03:00"
   },
   "ARSAE": {
    "ok": true,
-   "lido_em": "2026-12-25T23:30:00-03:00"
+   "lido_em": "2026-12-26T00:00:05-03:00"
   },
   "Pauta ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-25T23:30:00-03:00"
+   "lido_em": "2026-12-26T00:00:05-03:00"
   },
   "SEI": {
    "ok": false,
@@ -35,7 +35,7 @@
   },
   "Projetos MME": {
    "ok": true,
-   "lido_em": "2026-12-25T23:30:00-03:00"
+   "lido_em": "2026-12-26T00:00:05-03:00"
   },
   "TCU": {
    "ok": true,
@@ -43,21 +43,6 @@
   }
  },
  "consultas": [
-  {
-   "id": "aneel-ap-008-2026",
-   "orgao": "ANEEL",
-   "tipo": "Audiência Pública",
-   "sigla": "AP",
-   "numero": "008/2026",
-   "tema": "Avaliar o Plano de Ação apresentado pela Âmbar Energia Amazonas S.A., relativo aos itens I a III da Subcláusula Segunda da Cláusula Quarta do Terceiro Termo Aditivo ao Contrato de Concessão nº 001/2019-ANEEL.",
-   "inicio": "2026-11-25",
-   "fim": "2026-11-25",
-   "situacao": "encerrada",
-   "setor": "energia",
-   "link": "https://antigo.aneel.gov.br/audiencias-publicas",
-   "docs": [],
-   "fonte": "listagem"
-  },
   {
    "id": "aneel-ap-009-2026",
    "orgao": "ANEEL",
