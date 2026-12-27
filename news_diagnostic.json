@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-27T17:19:54.765447-03:00",
+  "last_run": "2026-12-27T17:50:15.237256-03:00",
   "source_counts": {
     "Valor": 2,
     "Pipeline": 0,
@@ -8,13 +8,13 @@
     "Estadão": 16,
     "Agência Infra": 0,
     "O Fator": 0,
-    "Estado de Minas": 2,
+    "Estado de Minas": 1,
     "Canal Energia": 0,
     "Megawhat": 0
   },
-  "all_items_total": 22,
+  "all_items_total": 21,
   "pending_count": 0,
   "done": 0,
-  "pruned": 1,
+  "pruned": 2,
   "fetch_fail_reasons": {}
 }
