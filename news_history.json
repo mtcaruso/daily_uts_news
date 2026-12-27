@@ -1,12 +1,6 @@
 {
-  "last_updated": "2026-12-27T19:49:29.718434-03:00",
+  "last_updated": "2026-12-27T20:19:43.011669-03:00",
   "items": {
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTE05cHI1UUxPSkJXVHJxYThfNlFzRnl0Wkh1ODFtaHNZX2ZNZEFqMVZnRFZINlVydzZCNGJqZ3ItRnZ1anJnLUFWUF9xcjNsYkdnODhQWVlUcVJxMG1ZcjZqd3JocXcwS1lyNlE?oc=5": {
-      "title": "HMAS Onslow - Estadão",
-      "summary": "A notícia sobre o HMAS Onslow, um submarino em exposição na Austrália, menciona o uso de um torpedo em seus modelos. O texto, publicado pelo Estadão em 13/12/2026, foca em detalhes do submarino e comparações com outros veículos, sem envolver diretamente empresas de utilities brasileiras.",
-      "source": "",
-      "added_at": "2026-12-13T20:05:44.232409-03:00"
-    },
     "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQU1ld2ZhSG9GWjI1eV9VM3RGTlNIazNsV25lM3o5YlZnbXNyRWpMM05YVFEwWEw3TjktOGgwTzg0b2lPWmhpbi1HazFsb1VUYmFqeGl2ZUJ5aHdhS2t3U3pkS1R1WFlvU2oyZWgtWjZFdEVTbFZxVTZYX2FDdUs0bm4wczRMdE50eXhheTRXVnYwbG96MUJWZmdBQnVuVzhKbW9hMWREd2dHbmJ0UGdvZ2gwWHVNS1R0dFhvd25pNA?oc=5": {
       "title": "Torpedo usado em modelos do submarino HMAS Onslow em exposição na Austrália - Estadão",
       "summary": "Um torpedo usado em um modelo do submarino HMAS Onslow está em exposição na Austrália. A notícia, publicada pelo Estadão em 13/12/2026, não detalha valores ou empresas envolvidas diretamente na exposição do artefato.",
@@ -4739,7 +4733,7 @@
       "source": "",
       "added_at": "2026-12-27T19:20:48.362496-03:00",
       "error": "no_article",
-      "attempts": 2
+      "attempts": 3
     }
   }
 }
