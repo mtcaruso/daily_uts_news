@@ -1,14 +1,6 @@
 {
-  "last_updated": "2026-12-27T18:50:35.282836-03:00",
+  "last_updated": "2026-12-27T19:20:48.662931-03:00",
   "items": {
-    "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRFFQdG9sN1ZBdkMtQUtXREFBX3BwcldWaV90Z3ozakg3TkdSeUVCMVRjdjVhR2NrVVJfVzFYcjk1RWNRbkEzNDFOOFhfNGNDYzRraTJsajZ5djhnWGV2SkdiVGZPcENoeGxVUFdqd0JFQWdqU3BnZy1kM1RDWV94ckFtS09DaVExZUZWQ3pOaV9mNklhbjhPSlZERXV4TDFWVC1USFVHbDlHbTAxbGJJSExDQkR6UVJiNDBMMGtxbVJaaXRrQzZtTl9ZSWFGQQ?oc=5": {
-      "title": "OpenAI revela quantidade de água e energia que o ChatGPT consome - Estadão",
-      "summary": null,
-      "source": "",
-      "added_at": "2026-12-13T19:04:48.183808-03:00",
-      "error": "no_article",
-      "attempts": 8
-    },
     "https://news.google.com/rss/articles/CBMiakFVX3lxTE05cHI1UUxPSkJXVHJxYThfNlFzRnl0Wkh1ODFtaHNZX2ZNZEFqMVZnRFZINlVydzZCNGJqZ3ItRnZ1anJnLUFWUF9xcjNsYkdnODhQWVlUcVJxMG1ZcjZqd3JocXcwS1lyNlE?oc=5": {
       "title": "HMAS Onslow - Estadão",
       "summary": "A notícia sobre o HMAS Onslow, um submarino em exposição na Austrália, menciona o uso de um torpedo em seus modelos. O texto, publicado pelo Estadão em 13/12/2026, foca em detalhes do submarino e comparações com outros veículos, sem envolver diretamente empresas de utilities brasileiras.",
@@ -4740,6 +4732,14 @@
       "summary": "Um acidente com afogamento na represa de Cubatão levou a **Sabesp** a interromper o bombeamento de água, afetando o abastecimento em Santos, São Vicente, Cubatão e Guarujá. O fornecimento deve demorar pelo menos **48 horas** para normalizar, e a empresa mobilizou **100 caminhões-pipa** para abastecimento emergencial. Um gabinete de crise foi formado pelo Governo de São Paulo para acompanhar a situação.",
       "source": "",
       "added_at": "2026-12-27T12:33:05.322280-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBuWnpmNnBCbjUtUGVuYkRUNkZUYTNZdEtWNTl0NEY3LXVzb0ZBNm4wbWhwU3RMVHJ3NVhNVnFLdW10RUM1cERHQVBYQmlMdDg?oc=5": {
+      "title": "- MegaWhat",
+      "summary": null,
+      "source": "",
+      "added_at": "2026-12-27T19:20:48.362496-03:00",
+      "error": "no_article",
+      "attempts": 1
     }
   }
 }
