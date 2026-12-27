@@ -1,28 +1,6 @@
 {
-  "last_updated": "2026-12-27T07:00:24.341680-03:00",
+  "last_updated": "2026-12-27T07:30:48.676020-03:00",
   "items": {
-    "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPalZaaDlPY3M4c3pwY2tIWEMwcnhCeXFkWFBSV0xncWRuNW9RaWdXZ0txenU2RXRQVDJ3WVlCZVU1UllTT19NdDIxZk9tTzRWWnhwaXBZSkVYTHkwN0I0V2xlYWhfSW42X0Qtd2NFNTM3YmlEWHVxNDRUMmkwNm0yOUt3WW43MWJUQ05NaHFYRkx6YlVTSldQeHJJTkN6TEJmZnhuTGtzSmU3WDNXSEI2Tnh3ZTVVRXVhLUs4SXJVdlBGSEk2bnc0UW5Pd01tZmk1Tk1QT21Xdi0tcXBQVFNrRw?oc=5": {
-      "title": "Operadora de energia do Texas bloqueia acesso de 18 projetos de data centers à rede do estado - Estadão",
-      "summary": null,
-      "source": "",
-      "added_at": "2026-12-13T07:00:45.118724-03:00",
-      "error": "no_article",
-      "attempts": 8
-    },
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oMnh3dW45bUZ6Y3ZIY0FQdGl6d29tVnNIQlZxV3pZdnRRTk1oUFBwWGJYZnpraVZHejlEbXVaZVF2TlpfeEZneW9IbVBrWi15VzYzeUJzVnhQSTA?oc=5": {
-      "title": "Tudo sobre PEC-DA-COPASA - - Estado de Minas",
-      "summary": null,
-      "source": "",
-      "added_at": "2026-12-13T07:00:48.650137-03:00",
-      "error": "no_article",
-      "attempts": 8
-    },
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxONDJVOHhOMktudTBnandJbVJJZDQtZ3kweHlKUnF5c01Hdlh3QlVXbG9JT3plOHpaYUNQYUtsYVV3bE9qRi1lVkwyU1ZyREVwTjlvb2k2azZaQVV0MGxCZ3EycTRvYU12eU9FYk1fX0RjRDF5bHdXYjFEOUxyVkNieXkya3I?oc=5": {
-      "title": "Copasa: Fundos Perfin atingem participação de 19,82% - Estadão RI",
-      "summary": "Os **Fundos Perfin** (Perfin Infra e Perfin Equities) atingiram uma participação de **19,82%** no capital social da **Copasa**, após a privatização da companhia em junho. A participação inclui ações detidas diretamente e outras emprestadas em operações de derivativos. O objetivo declarado é de investimento, sem intenção de alterar o controle da empresa.",
-      "source": "",
-      "added_at": "2026-12-13T07:00:49.652592-03:00"
-    },
     "https://news.google.com/rss/articles/CBMi5wFBVV95cUxObkRKMXlHZGdwSm9STlZtYUtZcllKdFFOSVlGNzBSWnZmUEI5VlRlc2VYLUNTeklqcDZtWlE0dlpuamFqZTMxNVpHMUIzOFV4dWQ1SmZRa1N2S29waEJ0aE1BNmtHYXZLdHFQLVVxbjA4dHNRdXJiaTlwS1h2YW9XZXp6TS11X29pS2FaR1dvM3dDSld5NGJXUV9QVXRRc3VMNjhNUm5sRDJ4YklUR0ZFMVRpNmxfU1gtMEI1OExfR2gyN2lqNlNkOHg0NkhUeXhiWFJCQUNwTF9ZR1k0elNyNkhYWUtoa1U?oc=5": {
       "title": "Decoração de Natal da gestão Nunes enfrenta falha elétrica, afastamento de fiscais e troca de peças - Folha de S.Paulo",
       "summary": "A decoração de Natal da Prefeitura de São Paulo, sob a gestão de Ricardo Nunes, enfrenta polêmicas envolvendo falhas elétricas e questionamentos sobre contratos que somam **R$ 19,7 milhões**. A **Ilumina SP**, concessionária de iluminação, substituiu painéis criticados, enquanto o Ministério Público e o Tribunal de Contas investigam possíveis superfaturamentos e irregularidades nos convênios com os institutos **Agon** e **Girassol**.",
@@ -4761,7 +4739,7 @@
       "source": "",
       "added_at": "2026-12-27T07:00:17.367020-03:00",
       "error": "no_article",
-      "attempts": 1
+      "attempts": 2
     },
     "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWkdNVF9mMWRlemxJdHNzdVd5cF9TdzVFVTRscmxuNmZIelpObWg1a1lZLWpIX3V6RGZPaVMxUDNYaWo1UVgtQnl2WHQzNnlZTUZpRjNGenJGLWg4Sm5GUGx6TmJLa0tZTTNWR28yYlgzbF9pUElvWWF2cVgwLTdQemxqTGFJZDhyalVad25LaGR4cVNQNXA0ckZ6Z3QtV1lxSWtkdlUwaGZKM0N3TXVoRTRvcFJHUC1OYUNpNkJRSWtCeDlLdnlsYQ?oc=5": {
       "title": "Falta de energia no inverno ameaça jogar o Irã no caos em meio à guerra; entenda - Estadão",
@@ -4769,15 +4747,19 @@
       "source": "",
       "added_at": "2026-12-27T07:00:20.478550-03:00",
       "error": "no_article",
-      "attempts": 1
+      "attempts": 2
     },
     "https://news.google.com/rss/articles/CBMifkFVX3lxTFB1aHd6SkxaeVlpUVJVOEEtYkdySTBIRHFPT2xFRUhGOWJKQ3dwRTh5OFZXMjVkQWtEdTFnWERmTVNQblhVb0tQUmlRMDJPaVFDbi10WEpjTkF4cHZSNjVwT2FSYkdEaHFOeU5QUW5oYnJSclF5czFFNy0xY29zZw?oc=5": {
       "title": "Bolo de Reis com fios de ovos - Estadão",
-      "summary": "Ingredientes - (maceração das frutas) - 400 g de ameixas pretas sem caroço - 160 g de uvas-passas escuras - 100 g de uvas-passas brancas - 200 g de frutas cristalizadas - 360 ml de vinho tinto suave - 60 ml de cachaça - 20 g de raspas de laranja - (massa do bolo) - 400 g de manteiga sem sal - 360 g de açúcar mascavo - 100 g de açúcar refinado - 400 g de ovos - 560 g de farinha - 14 g de cacau em…",
+      "summary": "Este item é uma receita de Bolo de Reis com fios de ovos, detalhando ingredientes e o modo de preparo em etapas, incluindo maceração de frutas por **24 horas**, cozimento a **155-160 °C** por **60-80 minutos**, e temperatura interna de **96-98 °C**.",
       "source": "",
-      "added_at": "2026-12-27T07:00:24.333383-03:00",
-      "summary_source": "extractive",
-      "reresume_attempts": 1
+      "added_at": "2026-12-27T07:00:24.333383-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZVFyX05va3A5R0t2Ukx4bUZpOVY0eURDRzQ4U3FWMi1jS21sektJejBBOEpkcmE5dXBLS2FLSnVmYXRFMmlNNzZQWmRhRVFacnV6aU9lYWx1bk9yTzRiLVVmMThDeHQ3LTNfdzd6VE9ObXdfYlFIbHAxV29ENmg2T0hBNk8xQTc4MFZpY0RpT2NaZHFlMks2WHRDMnFZNDRjNG11RGhVc1lLNTQyajlkZ2UxMTBMX1NMbklNaWwwUVJxQQ?oc=5": {
+      "title": "Com venda de projeto em Campinas, Axia quer ser `facilitadora' de data centers no Brasil - Estadão",
+      "summary": "A **Axia Energia** vendeu um projeto de data center em Campinas para a **Ascenty** por até **R$ 504 milhões**. A Axia busca se posicionar como facilitadora de projetos de data centers no Brasil, oferecendo soluções de energia, terreno e licenciamento, com a venda inicial marcada para **R$ 50 milhões** no fechamento.",
+      "source": "",
+      "added_at": "2026-12-27T07:30:48.668076-03:00"
     }
   }
 }
