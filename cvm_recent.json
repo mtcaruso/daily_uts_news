@@ -1,6 +1,42 @@
 {
-  "last_updated": "2026-12-28T04:03:46.509700-03:00",
+  "last_updated": "2026-12-28T14:41:36.346930-03:00",
   "items": [
+    {
+      "cnpj_short": "01866-0",
+      "empresa_nome": "CPFL ENERGIA S.A.",
+      "categoria": "Reunião da Administração",
+      "tipo": "Conselho de Administração",
+      "especie": "Aprovação de proposta de orçamento de subsidiárias; Celebração de instrumentos particulares, cessão da outorga e alteração de contratos sociais de subsidiáriasAta",
+      "data_referencia": "20261218 18/12/2026 14:00",
+      "data_entrega": "20261228 28/12/2026 14:27",
+      "status": "Ativo",
+      "versao": "1",
+      "modalidade": "AP",
+      "assunto": "Aprovação de proposta de orçamento de subsidiárias; Celebração de instrumentos particulares, cessão da outorga e alteração de contratos sociais de subsidiárias",
+      "protocolo": "1604786",
+      "link_pdf": "https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1604786",
+      "empresa_label": "CPFL Energia",
+      "codigo_cvm": "18660",
+      "first_seen": "2026-12-28T17:41:32.436077"
+    },
+    {
+      "cnpj_short": "01944-5",
+      "empresa_nome": "CIA SANEAMENTO DE MINAS GERAIS-COPASA MG",
+      "categoria": "Reunião da Administração",
+      "tipo": "Conselho de Administração",
+      "especie": "Renúncia do Diretor Estatutário sem designação específica; Contratações para viabilização de captações financeiras; Dividendos e Juros sobre o Capital Próprio - JCP 4T26; Programa de Desligamento Voluntário Incentivado; Contratação de Auditor Independente para o exercício 2027; Formalização de termo aditivo; Plano Anual da Auditoria Interna para o exercício de 2027; Autorização para os diretores praticarem todos os atos necessários à realização, formalização e aperfeiçoamento do que foi aprovado na presente reuniãoAta",
+      "data_referencia": "20261217 17/12/2026 09:00",
+      "data_entrega": "20261228 28/12/2026 09:50",
+      "status": "Ativo",
+      "versao": "1",
+      "modalidade": "AP",
+      "assunto": "Renúncia do Diretor Estatutário sem designação específica; Contratações para viabilização de captações financeiras; Dividendos e Juros sobre o Capital Próprio - JCP 4T26; Programa de Desligamento Voluntário Incentivado; Contratação de Auditor Independente para o exercício 2027; Formalização de termo aditivo; Plano Anual da Auditoria Interna para o exercício de 2027; Autorização para os diretores praticarem todos os atos necessários à realização, formalização e aperfeiçoamento do que foi aprovado na presente reunião",
+      "protocolo": "1604706",
+      "link_pdf": "https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1604706",
+      "empresa_label": "Copasa",
+      "codigo_cvm": "19445",
+      "first_seen": "2026-12-28T17:41:34.858915"
+    },
     {
       "cnpj_short": "02001-0",
       "empresa_nome": "EQUATORIAL S.A.",
