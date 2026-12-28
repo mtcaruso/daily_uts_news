@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T21:20:11.557706-03:00",
+  "last_updated": "2026-12-27T21:50:26.853526-03:00",
   "items": {
     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPR01rSkJHcE0xLTdKV3JTMnJfeGR0NWxhM2lscGxPb1BxTElUS0UyZ20wQmVtUFRnUmVGajFXZ1FPZVdSa3FCRFZLZnVLZ3pWX216dHV5Y3kzMkZjV3hiUklfSnNnR21pV0M2YXlKbFZtYlJrRjBrZWJNcHg1WmV1RGF3bEJrdFdQX0FxZFVpb1dHS2ZUVXZENl9KOEkzWW1FdHdJeExkTldrcVNLS21WMlNLZnZvcDgtXzktVU1QOHlrQQ?oc=5": {
       "title": "Opinião | Insegurança energética: um grande trunfo pode mudar o cenário mundial - Estadão",
@@ -4727,7 +4727,15 @@
       "source": "",
       "added_at": "2026-12-27T19:20:48.362496-03:00",
       "error": "no_article",
-      "attempts": 5
+      "attempts": 6
+    },
+    "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdlp0UTA3WldWbkxNc21ZYjdVNnJ3YXM3RXBDQzczZ2xYU3JkRnA5SXFKU1MyS2V6c3djU0NSZzJ6SkRWYkhmY3dQYzMwdUNGcVZINE9saXFVMlZ2dVhLR3VuWTJXcXdTWmFIVFdnei14dUNzcXYxU1BEYVMxRnJPQ05yNUc2MDhJVzNQQ2Z2ZlZmOEc1ejJoT1lWcEl1eVBRN25qWmdkc3BSS25zMEdoWG5maGZ4dGxteF9xd1Y5aldaTHJHVDVaeC11VDlQUmVkLTA1dzgtOW8?oc=5": {
+      "title": "Brasil recomenda que empresa francesa de eólicas repare danos ao meio ambiente - Estadão",
+      "summary": null,
+      "source": "",
+      "added_at": "2026-12-27T21:50:23.033373-03:00",
+      "error": "no_article",
+      "attempts": 1
     }
   }
 }
