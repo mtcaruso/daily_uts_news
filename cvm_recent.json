@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T21:21:45.901825-03:00",
+  "last_updated": "2026-12-28T04:03:46.509700-03:00",
   "items": [
     {
       "cnpj_short": "02001-0",
@@ -5364,78 +5364,6 @@
       "empresa_label": "Engie",
       "codigo_cvm": "17329",
       "first_seen": "2026-11-28T18:40:25.919800"
-    },
-    {
-      "cnpj_short": "00243-7",
-      "empresa_nome": "AXIA ENERGIA S.A.",
-      "categoria": "Comunicado ao Mercado",
-      "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
-      "especie": "Alienação de participação minoritária na ISA Energia Brasil -",
-      "data_referencia": "20261127 27/11/2026",
-      "data_entrega": "20261127 27/11/2026 18:48",
-      "status": "Ativo",
-      "versao": "1",
-      "modalidade": "AP",
-      "assunto": "Alienação de participação minoritária na ISA Energia Brasil",
-      "protocolo": "1594553",
-      "link_pdf": "https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1594553",
-      "empresa_label": "Eletrobras",
-      "codigo_cvm": "2437",
-      "first_seen": "2026-11-28T02:49:02.728062"
-    },
-    {
-      "cnpj_short": "02662-0",
-      "empresa_nome": "AUREN ENERGIA S.A.",
-      "categoria": "Comunicado ao Mercado",
-      "tipo": "Apresentações a analistas/agentes do mercado",
-      "especie": "Auren Day 2026 -",
-      "data_referencia": "20261126 26/11/2026",
-      "data_entrega": "20261127 27/11/2026 18:34",
-      "status": "Ativo",
-      "versao": "1",
-      "modalidade": "AP",
-      "assunto": "Auren Day 2026",
-      "protocolo": "1594551",
-      "link_pdf": "https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1594551",
-      "empresa_label": "Auren",
-      "codigo_cvm": "26620",
-      "first_seen": "2026-11-28T02:49:14.485430"
-    },
-    {
-      "cnpj_short": "01525-3",
-      "empresa_nome": "ENERGISA S.A.",
-      "categoria": "Comunicado ao Mercado",
-      "tipo": "Aquisição/Alienação de Participação Acionária Relevante",
-      "especie": "Declaração de Alienação de Participação Acionária Relevante",
-      "data_referencia": "20261127 27/11/2026",
-      "data_entrega": "20261127 27/11/2026 18:23",
-      "status": "Ativo",
-      "versao": "1",
-      "modalidade": "AP",
-      "assunto": "",
-      "protocolo": "1594546",
-      "link_pdf": "https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1594546",
-      "empresa_label": "Energisa",
-      "codigo_cvm": "15253",
-      "first_seen": "2026-11-28T02:49:12.801123"
-    },
-    {
-      "cnpj_short": "02025-7",
-      "empresa_nome": "TRANSMISSORA ALIANÇA DE ENERGIA ELÉTRICA S.A.",
-      "categoria": "Reunião da Administração",
-      "tipo": "Conselho de Administração",
-      "especie": "Eleição do Presidente do Conselho de Administração, nos termos do Acordo de Acionistas da Companhia.Ata",
-      "data_referencia": "20261126 26/11/2026 00:00",
-      "data_entrega": "20261127 27/11/2026 18:05",
-      "status": "Ativo",
-      "versao": "2",
-      "modalidade": "RE",
-      "assunto": "Eleição do Presidente do Conselho de Administração, nos termos do Acordo de Acionistas da Companhia.",
-      "protocolo": "1594513",
-      "link_pdf": "https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1594513",
-      "empresa_label": "Taesa",
-      "codigo_cvm": "20257",
-      "first_seen": "2026-11-28T02:49:12.233322"
     }
   ]
 }
