@@ -1,14 +1,14 @@
 {
- "gerado_em": "2026-12-29T15:23:15-03:00",
+ "gerado_em": "2026-12-29T15:34:13-03:00",
  "fontes": {
   "ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-29T15:23:15-03:00",
-   "listagem_pc": "2026-12-29T14:53:31.620813-03:00"
+   "lido_em": "2026-12-29T15:34:13-03:00",
+   "listagem_pc": "2026-12-29T15:28:51.588409-03:00"
   },
   "MME": {
    "ok": true,
-   "lido_em": "2026-12-29T15:23:15-03:00"
+   "lido_em": "2026-12-29T15:34:13-03:00"
   },
   "ARSESP": {
    "ok": false,
@@ -18,24 +18,23 @@
   },
   "ANP": {
    "ok": true,
-   "lido_em": "2026-12-29T15:17:05-03:00"
+   "lido_em": "2026-12-29T15:32:05-03:00"
   },
   "ARSAE": {
    "ok": true,
-   "lido_em": "2026-12-29T15:23:15-03:00"
+   "lido_em": "2026-12-29T15:34:13-03:00"
   },
   "Pauta ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-29T15:23:15-03:00"
+   "lido_em": "2026-12-29T15:34:13-03:00"
   },
   "SEI": {
-   "ok": false,
-   "lido_em": "2026-12-22T14:59:56.662410-03:00",
-   "erro": "o SEI bloqueia o GitHub; os processos só são lidos com o PC ligado"
+   "ok": true,
+   "lido_em": "2026-12-29T15:30:15.179110-03:00"
   },
   "Projetos MME": {
    "ok": true,
-   "lido_em": "2026-12-29T15:23:15-03:00"
+   "lido_em": "2026-12-29T15:34:13-03:00"
   },
   "TCU": {
    "ok": true,
@@ -1303,8 +1302,17 @@
    "numero": "48500.032821/2025-67",
    "tipo": "Leilão de Geração: Reserva de Capacidade",
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?wt7h6hFBI_9S3DJjGLl0dpQiiSEQL4RcICP821UP_Zu3te9Mz8pMgdSFPXZPRHsDc8jMQ17erGYJfOcrc-boqx36eC8gk5R8M9ege_5_uteiv5bhHCUJRjHAMcTv0Bn_",
-   "lido_em": "2026-12-22T14:59:33.027895-03:00",
+   "lido_em": "2026-12-29T15:28:55.929766-03:00",
    "documentos": [
+    {
+     "data": "2026-12-24",
+     "tipo": "Registro de Reunião 51",
+     "unidade": "SEL",
+     "unidade_nome": "Secretaria de Leilões",
+     "protocolo": "0540479",
+     "link": null,
+     "anexado": false
+    },
     {
      "data": "2026-12-18",
      "tipo": "Extrato da Decisão da Diretoria",
@@ -1385,18 +1393,25 @@
      "protocolo": "0514643",
      "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzMstuPfiqrP0o08PMI2YtnY1xT5MQfFpg7NJPg6zBB4S5Fc9h1CX88TC0E2q3pI93Xikni1AY8kd5RslKZicmoe",
      "anexado": false
-    },
-    {
-     "data": "2026-11-26",
-     "tipo": "Extrato da Decisão da Diretoria",
-     "unidade": "SGE - PUBLICAÇÃO",
-     "unidade_nome": "(Somente encaminhamento de processos para publicação de atos oficiais)",
-     "protocolo": "0514921",
-     "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzMIrY1CH-p9G0PR3nHw2whU4T1ZMM_hORMor7sf0ZgbxaYH6GPFR4HXSMaXXtcpGEVy24KfuHF-XR3niuHFYpit",
-     "anexado": false
     }
    ],
    "andamentos": [
+    {
+     "data": "2026-12-28",
+     "hora": "11:36",
+     "unidade": "CPL",
+     "descricao": "Processo recebido na unidade",
+     "hash": "586f765bfb23",
+     "rotina": true
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "11:02",
+     "unidade": "CPL",
+     "descricao": "Processo remetido pela unidade SEL",
+     "hash": "3d6581d1107b",
+     "rotina": true
+    },
     {
      "data": "2026-12-22",
      "hora": "10:31",
@@ -1459,22 +1474,6 @@
      "unidade": "GAB V - WMF",
      "descricao": "Reabertura do processo na unidade",
      "hash": "0cc080b7149b",
-     "rotina": true
-    },
-    {
-     "data": "2026-12-07",
-     "hora": "16:48",
-     "unidade": "GAB - APOIO",
-     "descricao": "Reabertura do processo na unidade",
-     "hash": "4e82eabce32e",
-     "rotina": true
-    },
-    {
-     "data": "2026-12-02",
-     "hora": "09:06",
-     "unidade": "GAB IV - GNSJ",
-     "descricao": "Processo 48500.034088/2026-04 anexado",
-     "hash": "3ead58fc877d",
      "rotina": true
     }
    ],
@@ -1570,8 +1569,8 @@
      "decisao": "A Diretoria, por unanimidade, decidiu ratificar a decisão proferida no 9º Circuito Deliberativo Público Ordinário de 2026 (item 1), realizado em 9 de junho de 2026, no sentido de: (i) homologar o resultado e adjudicar o objeto do Leilão nº 2/2026-ANEEL, denominado Leilão de Reserva de Capacidade na forma de Potência de 2026 – LRCAP de 2026 – UTEs a Gás Natural, Carvão Mineral e UHEs, às proponent…"
     }
    ],
-   "n_documentos": 501,
-   "n_andamentos": 628,
+   "n_documentos": 502,
+   "n_andamentos": 630,
    "grupo": "Geração e transmissão"
   },
   {
@@ -1580,7 +1579,7 @@
    "numero": "48500.906080/2022-16",
    "tipo": "Regulação da Geração: Normatização",
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?0TxMIY7suxqYeS0_-bnQRzBgPmJAHdOAenqaRd0Bw6N_JHI13VRarriyPP9VduBLW_dPwMCTHY8Ir2IGWKTLaMN8JVK-1-UHcPawEitVkiuoC9E-UYoeXKJRnr7olPMl",
-   "lido_em": "2026-12-22T14:59:35.482428-03:00",
+   "lido_em": "2026-12-29T15:28:58.302055-03:00",
    "documentos": [
     {
      "data": "2025-04-17",
@@ -1803,7 +1802,7 @@
    "numero": "48500.902708/2024-76",
    "tipo": "Regulação da Geração: Tratativas sobre Programas e Contas Setoriais",
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?z3-naSmpl6_63qczD0vsEegOjw-LCorm020SWqclP62HKAZ52m_NOA3XovV2mCyVF59RvlCdEV6BmAE9PzKZ4gs20sfR2gPdfywmn7_Dcd203eFbMe5fksCoDMrWWXQs",
-   "lido_em": "2026-12-22T14:59:37.919103-03:00",
+   "lido_em": "2026-12-29T15:29:15.919108-03:00",
    "documentos": [
     {
      "data": "2025-12-09",
@@ -2008,8 +2007,17 @@
    "numero": "48500.904885/2020-63",
    "tipo": "Regulação da Geração: Normatização",
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?z3-naSmpl6_63qczD0vsEegOjw-LCorm020SWqclP62HKAZ52m_NOA3XovV2mCyVF59RvlCdEV6BmAE9PzKZ4qCnRIGB4NqjaOt7Lc-WVtAaTTMdlrs4ML5ibbixneIs",
-   "lido_em": "2026-12-22T14:59:44.433511-03:00",
+   "lido_em": "2026-12-29T15:29:19.583604-03:00",
    "documentos": [
+    {
+     "data": "2026-12-22",
+     "tipo": "Extrato da Decisão da Diretoria",
+     "unidade": "SGE - PUBLICAÇÃO",
+     "unidade_nome": "(Somente encaminhamento de processos para publicação de atos oficiais)",
+     "protocolo": "0537693",
+     "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzND7ecIj4GyBzL6LcWMuASeQGOPsHLapk4HdoCrJoy0Q6rsB3v41qCleeen6HF1K1FloU3XEWcSRwQFTfC7uF95",
+     "anexado": false
+    },
     {
      "data": "2026-12-18",
      "tipo": "Resolução Normativa 1194",
@@ -2090,18 +2098,25 @@
      "protocolo": "0524733",
      "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzMTaRcdtXFIbEFjP-93TMgrzHnoVe2RgTKmJjIrsitksbD5d0fI1c61Blr72aE5LCCakumQntRWfI7tzoltQhmP",
      "anexado": false
-    },
-    {
-     "data": "2026-12-01",
-     "tipo": "Memorando 417",
-     "unidade": "SCE",
-     "unidade_nome": "Superintendência de Concessões, Permissões e Autorizações dos Serviços de Energia Elétrica",
-     "protocolo": "0520006",
-     "link": null,
-     "anexado": false
     }
    ],
    "andamentos": [
+    {
+     "data": "2026-12-23",
+     "hora": "11:23",
+     "unidade": "STD",
+     "descricao": "Processo recebido na unidade",
+     "hash": "7b29d139c941",
+     "rotina": true
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "08:45",
+     "unidade": "STD",
+     "descricao": "Processo remetido pela unidade SGE - PUBLICAÇÃO",
+     "hash": "afcead24eee5",
+     "rotina": true
+    },
     {
      "data": "2026-12-22",
      "hora": "11:16",
@@ -2164,22 +2179,6 @@
      "unidade": "GAB - APOIO",
      "descricao": "Conclusão do processo na unidade",
      "hash": "82f3c6772bf0",
-     "rotina": true
-    },
-    {
-     "data": "2026-11-19",
-     "hora": "09:15",
-     "unidade": "GAB - APOIO",
-     "descricao": "Reabertura do processo na unidade",
-     "hash": "f957fa2fe27f",
-     "rotina": true
-    },
-    {
-     "data": "2026-11-16",
-     "hora": "12:18",
-     "unidade": "GAB - APOIO",
-     "descricao": "Conclusão do processo na unidade",
-     "hash": "c3f0cd6e4679",
      "rotina": true
     }
    ],
@@ -2275,8 +2274,8 @@
      "decisao": "O Diretor Fernando Luiz Mosna Ferreira da Silva pediu vista deste processo. O Diretor-Relator, Daniel Cardoso Danna, acompanhado pelo Diretor Ivo Sechi Nazareno, votou no sentido de aprovar a regulamentação para o Armazenamento de Energia Elétrica, nos termos do voto do Diretor-Relator. O Diretor-Geral, Sandoval de Araújo Feitosa Neto, consignou seu voto antecipadamente, no sentido de também acom…"
     }
    ],
-   "n_documentos": 156,
-   "n_andamentos": 288,
+   "n_documentos": 157,
+   "n_andamentos": 290,
    "grupo": "Geração e transmissão"
   },
   {
@@ -2285,7 +2284,7 @@
    "numero": "48500.900375/2019-83",
    "tipo": "Participação Pública: Consulta Pública",
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?z3-naSmpl6_63qczD0vsEegOjw-LCorm020SWqclP62HKAZ52m_NOA3XovV2mCyVF59RvlCdEV6BmAE9PzKZ4jrRCBX9KJd_Tc-8HyV58im8HRB2Hv-NnlX3gLH-XUWs",
-   "lido_em": "2026-12-22T14:59:48.483796-03:00",
+   "lido_em": "2026-12-29T15:21:41.951410-03:00",
    "documentos": [
     {
      "data": "2026-12-15",
@@ -2544,7 +2543,7 @@
     }
    ],
    "n_documentos": 239,
-   "n_andamentos": 316,
+   "n_andamentos": 313,
    "grupo": "Geração e transmissão"
   },
   {
@@ -2733,7 +2732,7 @@
    "numero": "48500.906028/2021-89",
    "tipo": "Regulação da Distribuição: Normatização",
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?0TxMIY7suxqYeS0_-bnQRzBgPmJAHdOAenqaRd0Bw6N_JHI13VRarriyPP9VduBLW_dPwMCTHY8Ir2IGWKTLaN6NHXuybNjmzn1mz8xjJSyHR82t8tMUza3olNQUCsE9",
-   "lido_em": "2026-12-22T14:59:53.991574-03:00",
+   "lido_em": "2026-12-29T15:29:57.321588-03:00",
    "documentos": [
     {
      "data": "2026-12-21",
@@ -2929,7 +2928,7 @@
    "numero": "48500.900599/2019-95",
    "tipo": "Gestão Tarifária: Distribuição - Revisão Tarifária Extraordinária - RTE",
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?0TxMIY7suxqYeS0_-bnQRzBgPmJAHdOAenqaRd0Bw6N_JHI13VRarriyPP9VduBLW_dPwMCTHY8Ir2IGWKTLaPCpQ_Wr8Tb55r3U3cZ2Bj0SN_mEwLi9QuIM2TEhkL08",
-   "lido_em": "2026-12-22T14:59:56.662410-03:00",
+   "lido_em": "2026-12-29T15:30:15.179110-03:00",
    "documentos": [
     {
      "data": "2026-12-04",
@@ -3376,6 +3375,18 @@
    "visto_em": "2026-12-24T08:26:09-03:00"
   },
   {
+   "uid": "9b0a261710c0",
+   "dia": "2026-12-24",
+   "hora": null,
+   "orgao": "SEI",
+   "tipo": "documento",
+   "titulo": "Leilão LRCAP 2025 (geração reserva de capacidade): Registro de Reunião 51",
+   "detalhe": "SEL · 48500.032821/2025-67",
+   "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?wt7h6hFBI_9S3DJjGLl0dpQiiSEQL4RcICP821UP_Zu3te9Mz8pMgdSFPXZPRHsDc8jMQ17erGYJfOcrc-boqx36eC8gk5R8M9ege_5_uteiv5bhHCUJRjHAMcTv0Bn_",
+   "ref": "sei:lrcap-2025",
+   "visto_em": "2026-12-29T15:34:13-03:00"
+  },
+  {
    "uid": "62a65fc00f3a",
    "dia": "2026-12-22",
    "hora": "13:37",
@@ -3399,6 +3410,18 @@
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?z3-naSmpl6_63qczD0vsEegOjw-LCorm020SWqclP62HKAZ52m_NOA3XovV2mCyVF59RvlCdEV6BmAE9PzKZ4qCnRIGB4NqjaOt7Lc-WVtAaTTMdlrs4ML5ibbixneIs",
    "ref": "sei:armazenamento-904885-2020",
    "visto_em": "2026-12-22T13:37:48-03:00"
+  },
+  {
+   "uid": "dcdcfc38ca5f",
+   "dia": "2026-12-22",
+   "hora": null,
+   "orgao": "SEI",
+   "tipo": "documento",
+   "titulo": "Armazenamento de Energia (regulação SRG — base das CPs 39/2023 e 2/2025): Extrato da Decisão da Diretoria",
+   "detalhe": "SGE - PUBLICAÇÃO · 48500.904885/2020-63",
+   "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzND7ecIj4GyBzL6LcWMuASeQGOPsHLapk4HdoCrJoy0Q6rsB3v41qCleeen6HF1K1FloU3XEWcSRwQFTfC7uF95",
+   "ref": "sei:armazenamento-904885-2020",
+   "visto_em": "2026-12-29T15:34:13-03:00"
   },
   {
    "uid": "a94674b2eb4b",
