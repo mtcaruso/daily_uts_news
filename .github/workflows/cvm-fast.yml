@@ -10,18 +10,25 @@ name: CVM Fast (FR near-real-time)
 # as empresas) por ciclo — não os 40 endpoints da CVM RAD. Carga irrisória, dá
 # pra pollar de 1min tranquilo. O cvm-realtime (15min, CVM RAD direto) segue de
 # fallback se a B3 mudar/cair.
+#
+# Corrente, igual ao alerts-loop: ao terminar (~5h30), o job dispara o próximo elo.
+# O cron de 2h só ressuscita a corrente se ela quebrar. Até 29/12/2026 o cron de 4h
+# era o único gatilho e o GitHub o descartava: buracos de até 17h sem leitura.
 on:
   schedule:
-    # reinicia a cada 4h (o job loopa ~5.5h → sobrepõe e cobre um cron dropado)
-    - cron: "3 */4 * * *"
+    - cron: "3 */2 * * *"
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/cvm-fast.yml]  # mudou o arquivo → já começa
 
 permissions:
   contents: write
+  actions: write  # disparar o próximo elo
 
 concurrency:
   group: cvm-fast
-  cancel-in-progress: true  # novo run cancela o antigo (nunca 2 loops pollando juntos)
+  cancel-in-progress: false  # o cron espera na fila: nunca 2 loops juntos nem corte no meio
 
 jobs:
   fast:
@@ -54,3 +61,8 @@ jobs:
             python cvm_fast.py || true
             sleep 60
           done
+      - name: Dispara o próximo elo
+        if: ${{ !cancelled() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run cvm-fast.yml --ref main --repo "$GITHUB_REPOSITORY"

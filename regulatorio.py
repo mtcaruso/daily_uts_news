@@ -67,14 +67,6 @@ def _dmy(s):
         return None
 
 
-def _utc(s):
-    """'2026-10-23T13:42:16Z' (SharePoint, UTC) → datetime BRT."""
-    try:
-        return datetime.strptime(s, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc).astimezone(BRT)
-    except (TypeError, ValueError):
-        return None
-
-
 def _dmy_hm(s):
     """'09/11/2026 15:57' → ('2026-11-09', '15:57')."""
     try:
@@ -244,56 +236,28 @@ def consultas_anp(st_alertas: dict, hoje: str) -> list:
     return out
 
 
-_ARSESP_TODAS = {}  # id → consulta (todas da janela, mesmo encerradas): base dos projetos ARSESP
+_ARSESP_TODAS = {}  # id → consulta (ano atual e anterior, mesmo encerradas): base dos projetos ARSESP
 
 
-def consultas_arsesp(hoje: str) -> list:
-    """SharePoint da ARSESP (anônimo). Só saneamento e sem outras concessionárias
-    (mesmo filtro do alerta). Documentos com data de criação."""
-    itens = alerts._arsesp_get(
-        "/Lists/ConsultasPublicas",
-        "ID,TipoItem,Setor,Numero,DataDeAbertura,DataDeEncerramento,Descricao,Status,Created,"
-        "IdConsultasPublicas,IdAudiencia,Assunto/Title,RevisaoTarifaria/Title",
-        60, expand="Assunto,RevisaoTarifaria")
-    docs = [(d["ID"], d.get("ConsultasPublicasId"), d.get("Title"), d.get("Created"))
-            for d in alerts._arsesp_get("/Lists/ConsultasPublicasDocumentos",
-                                        "ID,Title,ConsultasPublicasId,Created", 300)]
-    docs += [(d["ID"], d.get("idAudienciasId"), d.get("Titulo"), d.get("Created"))
-             for d in alerts._arsesp_get("/Lists/bdAudienciasPublicasDocumentos",
-                                         "ID,Titulo,idAudienciasId,Created", 200)]
-    por_pai = {}
-    for doc_id, pai, titulo, criado in sorted(docs, key=lambda d: d[0]):
-        quando = _utc(criado)
-        por_pai.setdefault(pai, []).append({
-            "k": f"arsesp{doc_id}", "t": _limpa(titulo, 160) or "(documento)",
-            "data": quando.strftime("%Y-%m-%d") if quando else None})
-
+def consultas_arsesp(st_alertas: dict, hoje: str) -> list:
+    """CP/AP de saneamento da ARSESP: quem lê o site é o alerts.alert_arsesp (a cada
+    ciclo), que guarda tudo em alerts_state['arsesp']['itens']. Documento
+    "silencioso" já existia na 1ª leitura do site novo: fora da linha do tempo."""
+    st = st_alertas.get("arsesp") or {}
+    falha = (st_alertas.get("saude") or {}).get("ARSESP")
+    if falha or not st.get("itens") or alerts._horas_desde(st.get("lido_em")) > 2:
+        raise RuntimeError((falha or {}).get("erro") or "consultas da ARSESP sem leitura recente")
     out = []
-    for it in itens:
-        if not alerts._arsesp_no_escopo(it):
-            continue
-        audiencia = "Audi" in (it.get("TipoItem") or "")
-        abre, fecha = _utc(it.get("DataDeAbertura")), _utc(it.get("DataDeEncerramento"))
-        fim = (abre if audiencia else fecha)
-        fim = fim.strftime("%Y-%m-%d") if fim else None
-        if it.get("IdConsultasPublicas"):
-            link = alerts.ARSESP_DETALHE.format(param="idItemC", id=int(it["IdConsultasPublicas"]))
-        elif it.get("IdAudiencia"):
-            link = alerts.ARSESP_DETALHE.format(param="idItemA", id=int(it["IdAudiencia"]))
-        else:
-            link = alerts.ARSESP_SITE
-        criado = _utc(it.get("Created"))
-        numero = str(it.get("Numero") or it["ID"])
+    for it in st["itens"].values():
+        ap, fim = it["sigla"] == "AP", it.get("fim")
         c = {
-            "id": f"arsesp-{'ap' if audiencia else 'cp'}-{numero.replace('/', '-')}",
-            "orgao": "ARSESP", "tipo": "Audiência Pública" if audiencia else "Consulta Pública",
-            "sigla": "AP" if audiencia else "CP", "numero": numero,
-            "tema": _tema(it.get("Descricao") or (it.get("Assunto") or {}).get("Title")),
-            "inicio": abre.strftime("%Y-%m-%d") if abre and not audiencia else None,
-            "fim": fim, "situacao": _situacao(fim, hoje), "setor": "saneamento",
-            "audiencia": abre.strftime("%d/%m %Hh%M") if audiencia and abre else None,
-            "publicado": criado.strftime("%Y-%m-%d") if criado else None,
-            "link": link, "docs": por_pai.get(it["ID"], []),
+            "id": it["id"], "orgao": "ARSESP", "tipo": "Audiência Pública" if ap else "Consulta Pública",
+            "sigla": it["sigla"], "numero": it["numero"], "tema": _tema(it.get("assunto")),
+            "inicio": it.get("inicio"), "fim": fim, "situacao": _situacao(fim, hoje), "setor": "saneamento",
+            "audiencia": f"{fim[8:10]}/{fim[5:7]} {it.get('hora') or ''}".strip() if ap and fim else None,
+            "publicado": it.get("publicado"), "link": it["link"],
+            "docs": [{"k": f"arsesp{d['k'][:8]}", "t": _limpa(d["t"], 160), "u": d["u"], "data": (d.get("data") or "")[:10] or None,
+                      **({"silencioso": True} if d.get("silencioso") else {})} for d in it.get("docs") or []],
         }
         _ARSESP_TODAS[c["id"]] = c
         if _no_painel(c, hoje):
@@ -951,7 +915,7 @@ def main():
     if falhas_aneel:
         fontes["ANEEL"]["erro"] = "; ".join(f"{n}: {s.get('erro', '')[:80]}" for n, s in falhas_aneel.items())
 
-    for nome, fn in (("MME", lambda: consultas_mme(hoje)), ("ARSESP", lambda: consultas_arsesp(hoje))):
+    for nome, fn in (("MME", lambda: consultas_mme(hoje)), ("ARSESP", lambda: consultas_arsesp(st_alertas, hoje))):
         res = ler(nome, fn)
         if res is None:
             res = [c for c in prev.get("consultas", []) if c.get("orgao") == nome]

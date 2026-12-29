@@ -472,11 +472,7 @@ def alert_anp_cp(state: dict, dry: bool) -> int:
 
 
 # ============== ARSESP (saneamento / Sabesp) ==============
-# API REST do SharePoint do site (anônima). /Lists/ConsultasPublicas tem CPs E
-# APs; documentos ficam em listas separadas, ligadas pelo ID do item.
-ARSESP_API = "https://www.arsesp.sp.gov.br/_api/web/GetList('{lista}')/items"
-ARSESP_SITE = "https://www.arsesp.sp.gov.br/SitePages/Consultas-Audiencias-Publicas.aspx"
-ARSESP_DETALHE = "https://www.arsesp.sp.gov.br/SitePages/DetalhesACPublicas.aspx?{param}={id}"
+# Site novo desde 22/12/2026 (sem API): a leitura das páginas fica no arsesp.py.
 # Só saneamento, sem item de outra concessionária nem de resíduos sólidos (a
 # pedido, 07/10/2026), a não ser que também cite a Sabesp. Denylist de propósito:
 # concessionária nova alerta em vez de sumir calada.
@@ -485,119 +481,151 @@ _ARSESP_OUTRAS = re.compile(
     r"|res[ií]duos\s+s[oó]lidos|smrsu|limpeza\s+urbana",
     re.IGNORECASE,
 )
-
-
-def _arsesp_get(lista: str, select: str, top: int, expand: str = None) -> list:
-    # Sem $select a lista de documentos dá HTTP 500 (campo URL "Documento" quebra).
-    params = {"$top": top, "$orderby": "ID desc", "$select": select}
-    if expand:
-        params["$expand"] = expand
-    r = requests.get(ARSESP_API.format(lista=lista), params=params, timeout=30,
-                     headers={"Accept": "application/json;odata=nometadata"})
-    r.raise_for_status()
-    return r.json()["value"]
+ARSESP_RECENTE_DIAS = 60   # encerrada há até N dias: guarda os documentos (o painel mostra 30)
+ARSESP_PAGS_RECENTE_H = 1  # tabela com mais de 10 documentos: relê as páginas seguintes…
+ARSESP_PAGS_ANTIGA_H = 24  # …de hora em hora; na consulta antiga, 1x por dia (relatório final)
+ARSESP_PAGS_POR_RUN = 2    # cada página dessas leva de 1 a 15s
 
 
 def _arsesp_no_escopo(it: dict) -> bool:
-    # Setor vem sujo: "Saneamento", "Saneamento Básico", "SANEAMENTO BÁSICO", "Sanemaneto Básico".
-    if not re.match(r"\s*san", it.get("Setor") or "", re.IGNORECASE):
+    # A área vem suja: a AP 07/2026 (Fator X do saneamento) está como "Gás Canalizado".
+    area, assunto = it.get("area") or "", it.get("assunto") or ""
+    if not re.match(r"\s*san", area, re.IGNORECASE) and "saneamento basico" not in _sem_acento(assunto):
         return False
-    texto = " ".join([it.get("Descricao") or "",
-                      (it.get("Assunto") or {}).get("Title") or "",
-                      (it.get("RevisaoTarifaria") or {}).get("Title") or ""])
-    return "sabesp" in texto.lower() or not _ARSESP_OUTRAS.search(texto)
+    return "sabesp" in assunto.lower() or not _ARSESP_OUTRAS.search(assunto)
 
 
-def _brt(iso: str, hora: bool = False) -> str:
-    """'2026-09-28T21:00:00Z' (UTC) → '28/09/2026' (BRT)."""
+def _arsesp_fixadas() -> set:
+    """Ids das CP/AP fixadas no projetos_watch.txt ('ARSESP | CP 17/2026; AP 07/2026 | …')."""
     try:
-        d = datetime.strptime(iso, "%Y-%m-%dT%H:%M:%SZ") - timedelta(hours=3)
-    except (TypeError, ValueError):
-        return "?"
-    return d.strftime("%d/%m/%Y %Hh%M" if hora else "%d/%m/%Y")
+        linhas = Path("projetos_watch.txt").read_text(encoding="utf-8").splitlines()
+    except OSError:
+        return set()
+    return {f"arsesp-{t.lower()}-{int(n):02d}-{ano}" for l in linhas if re.match(r"\s*ARSESP\s*\|", l, re.IGNORECASE)
+            for t, n, ano in re.findall(r"\b(CP|AP)\s*(\d+)\s*/\s*(\d{4})", l.split("|")[1], re.IGNORECASE)}
 
 
 def alert_arsesp(state: dict, dry: bool) -> int:
     """CP/AP nova de saneamento e documentos novos (deliberação, nota técnica,
     contribuições…) agrupados por CP/AP. Sem alerta de prazo (escolha do user).
 
-    State['arsesp'] = marcas d'água por ID (as 3 listas têm ID crescente) +
-    IDs já alertados. Item é reavaliado enquanto está na janela: um que nasce
-    sem setor e é editado pra Saneamento depois ainda alerta. Sem state → só
-    semeia, em silêncio."""
+    State['arsesp'] = {"lido_em", "ant_em" (página do ano anterior), "itens": {id:
+    consulta de saneamento (ou fixada) + "docs" (só as recentes e as fixadas; o
+    regulatorio.py lê daqui)}, "vistos": {id: [início do código de cada documento]},
+    "pags": {id: {"em", "n"}} (última leitura das páginas seguintes da tabela;
+    "pend" = já existiam na semente e faltam ler)}.
+
+    Sem "itens" (1ª leitura do site novo) semeia em silêncio, menos o que entrou no
+    site depois que a leitura antiga parou (state['saude'])."""
+    import arsesp
+
+    agora = datetime.now(timezone.utc) - timedelta(hours=3)
+    iso, hoje = datetime.now(timezone.utc).isoformat(timespec="seconds"), agora.strftime("%Y-%m-%d")
+    st = state.get("arsesp") or {}
+    seed = not st.get("itens")
+    st = {"itens": {}, "vistos": {}, "pags": {}} if seed else json.loads(json.dumps(st))  # cópia
+    corte = "9999"  # na semente, documento até aqui já era conhecido
+    if seed and (state.get("arsesp") or {}).get("item_seed"):
+        desde = ((state.get("saude") or {}).get("ARSESP") or {}).get("desde")
+        if desde:
+            corte = (agora - timedelta(hours=_horas_desde(desde))).strftime("%Y-%m-%dT%H:%M")
+    recente = (agora - timedelta(days=ARSESP_RECENTE_DIAS)).strftime("%Y-%m-%d")
+    fixadas = _arsesp_fixadas()
+    s = requests.Session()
+
+    # Ano corrente a cada ciclo; o anterior, de hora em hora ou enquanto tiver algo aberto.
+    ano, lidos = agora.year, []
+    anterior = _horas_desde(st.get("ant_em")) >= 1 or any(
+        i["numero"].endswith(str(ano - 1)) and (i.get("fim") or "") >= hoje for i in st["itens"].values())
     try:
-        itens = _arsesp_get(
-            "/Lists/ConsultasPublicas",
-            "ID,TipoItem,Setor,Numero,DataDeAbertura,DataDeEncerramento,Descricao,"
-            "IdConsultasPublicas,IdAudiencia,Assunto/Title,RevisaoTarifaria/Title",
-            60, expand="Assunto,RevisaoTarifaria")
-        docs = [(d["ID"], d.get("ConsultasPublicasId"), d.get("Title"), "doc_cp")
-                for d in _arsesp_get("/Lists/ConsultasPublicasDocumentos", "ID,Title,ConsultasPublicasId", 100)]
-        docs += [(d["ID"], d.get("idAudienciasId"), d.get("Titulo"), "doc_ap")
-                 for d in _arsesp_get("/Lists/bdAudienciasPublicasDocumentos", "ID,Titulo,idAudienciasId", 100)]
-    except Exception as e:
-        raise FonteFora(f"API do SharePoint: {e}") from e
+        for a in [ano] + ([ano - 1] if anterior else []):
+            for sigla in arsesp.LISTAS:
+                achados = arsesp.listar(sigla, a, s)
+                if not achados and (a < ano or any(i["sigla"] == sigla and i["numero"].endswith(str(a))
+                                                   for i in st["itens"].values())):
+                    raise arsesp.Fora(f"página de {sigla} {a} sem nenhuma consulta (layout mudou?)")
+                lidos += achados
+    except arsesp.Fora as e:
+        raise FonteFora(str(e)) from e
+    if anterior:
+        st["ant_em"] = iso
+    itens = [i for i in lidos if _arsesp_no_escopo(i) or i["id"] in fixadas]
 
-    topo = {"item": max((it["ID"] for it in itens), default=0)}
-    for lista in ("doc_cp", "doc_ap"):
-        topo[lista] = max((i for i, _, _, l in docs if l == lista), default=0)
-    st = state.get("arsesp")
-    if not isinstance(st, dict) or not st:
-        state["arsesp"] = {"item_seed": topo["item"], "alertados": [], "doc_cp": topo["doc_cp"], "doc_ap": topo["doc_ap"]}
-        print(f"[arsesp] {len(itens)} itens lidos — seed silencioso")
-        return 0
-
-    por_id = {it["ID"]: it for it in itens}
-    alertados = set(st.get("alertados", []))
-
-    def _rotulo(it):
-        return f"{it.get('TipoItem') or 'Consulta Pública'} nº {it.get('Numero')}"
-
-    def _link(it):
-        if it.get("IdConsultasPublicas"):
-            return ARSESP_DETALHE.format(param="idItemC", id=int(it["IdConsultasPublicas"]))
-        if it.get("IdAudiencia"):
-            return ARSESP_DETALHE.format(param="idItemA", id=int(it["IdAudiencia"]))
-        return ARSESP_SITE
-
-    def _assunto(it, limit):
-        s = " ".join((it.get("Descricao") or (it.get("Assunto") or {}).get("Title") or "").split())
-        return s if len(s) <= limit else s[:limit - 1].rstrip() + "…"
-
-    msgs, novos = [], set()
-    for it in reversed(itens):  # mais antigo primeiro
-        if it["ID"] <= st["item_seed"] or it["ID"] in alertados or not _arsesp_no_escopo(it):
+    # Páginas seguintes da tabela de documentos (as contribuições entram no fim).
+    fila = []
+    for it in itens:
+        if not it["paginas"]:
             continue
-        novos.add(it["ID"])
-        alertados.add(it["ID"])
-        if "Audi" in (it.get("TipoItem") or ""):
-            quando = f"Audiência em {_brt(it.get('DataDeAbertura'), hora=True)}"
-        else:
-            quando = f"Contribuições: {_brt(it.get('DataDeAbertura'))} a {_brt(it.get('DataDeEncerramento'))}"
-        msgs.append((f"💧 ARSESP · {_rotulo(it)}", f"{_assunto(it, 300)}\n{quando}", _link(it)))
+        p = st["pags"].get(it["id"]) or {}
+        limite = ARSESP_PAGS_RECENTE_H if (it["fim"] or hoje) >= recente else ARSESP_PAGS_ANTIGA_H
+        if p.get("n") != max(it["paginas"]) or _horas_desde(p.get("em")) >= limite:
+            fila.append(((it["fim"] or hoje) < recente, p.get("em") or "", it["id"]))
+    completas = set()
+    for _, _, i in sorted(fila)[:ARSESP_PAGS_POR_RUN]:
+        it = next(x for x in itens if x["id"] == i)
+        try:
+            it["docs"] = arsesp.completa_docs(it, s)
+            completas.add(i)
+        except arsesp.Fora as e:
+            print(f"::warning::ARSESP: {str(e)[:150]}")
 
-    grupos = {}
-    for doc_id, pai, titulo, lista in sorted(docs):
-        if doc_id > st.get(lista, 0):
-            grupos.setdefault(pai, []).append((titulo or "(sem título)").strip())
-    for pai, titulos in grupos.items():
-        it = por_id.get(pai)
-        # Doc de CP/AP nova nesta run já vem coberto pelo alerta de "nova".
-        if not it or pai in novos or not _arsesp_no_escopo(it):
+    msgs = []
+    for it in sorted(itens, key=lambda i: (i["numero"][-4:], i["numero"], i["sigla"])):  # mais antiga primeiro
+        i, antes = it["id"], st["itens"].get(it["id"])
+        vistos = set(st["vistos"].get(i, []))
+        guardar = (it["fim"] or hoje) >= recente or i in fixadas
+        # Páginas que já existiam na semente e ainda não tinham sido lidas: em silêncio.
+        semeia_pags = i in completas and bool((st["pags"].get(i) or {}).get("pend"))
+        guardados = {d["k"]: d for d in (antes or {}).get("docs", [])}
+        docs, novos = [], []
+        for d in it["docs"]:
+            novo = d["k"][:8] not in vistos
+            g = guardados.get(d["k"]) or {}
+            data = g.get("data") or (arsesp.criado_em(d, s) if guardar or (novo and not seed) else None)
+            silencioso = bool(g.get("silencioso")) if not novo else semeia_pags or (seed and (data or "") <= corte)
+            if novo and not silencioso:
+                novos.append(d["t"])
+            docs.append({"k": d["k"], "t": d["t"][:200], "u": d["u"], "data": data or (None if silencioso else hoje),
+                         **({"silencioso": True} if silencioso else {})})
+        # Leitura só da 1ª página: mantém os documentos das outras, já conhecidos.
+        docs += [d for k, d in guardados.items() if k not in {x["k"] for x in docs}]
+        st["vistos"][i] = sorted(vistos | {d["k"][:8] for d in docs})
+        if i in completas:
+            st["pags"][i] = {"em": iso, "n": max(it["paginas"])}
+        elif seed and it["paginas"]:
+            st["pags"][i] = {"em": None, "n": max(it["paginas"]), "pend": True}
+        nova = antes is None and (not seed or (bool(docs) and len(novos) == len(docs)))
+        datas = [d["data"][:10] for d in docs if d.get("data")]
+        st["itens"][i] = {k: it[k] for k in ("id", "sigla", "numero", "area", "assunto", "inicio", "fim", "hora", "link")}
+        st["itens"][i].update(publicado=(antes or {}).get("publicado") or it["inicio"] or min(datas, default=None),
+                              docs=docs if guardar else [])
+        if not _arsesp_no_escopo(it):
             continue
-        n = len(titulos)
-        lista = "\n".join(f"• {t[:100]}" for t in titulos[:6]) + (f"\n…e mais {n - 6}" if n > 6 else "")
-        msgs.append((f"📎 ARSESP · {_rotulo(it)} · {n} documento{'s' if n > 1 else ''} novo{'s' if n > 1 else ''}",
-                     f"{_assunto(it, 120)}\n{lista}", _link(it)))
+
+        br = lambda d: f"{d[8:10]}/{d[5:7]}/{d[:4]}" if d else "?"
+        rotulo = f"{'Audiência' if it['sigla'] == 'AP' else 'Consulta'} Pública nº {it['numero']}"
+        if nova:
+            quando = (f"Audiência em {br(it['fim'])}" + (f" {it['hora']}" if it["hora"] else "") if it["sigla"] == "AP"
+                      else f"Contribuições: {br(it['inicio'])} a {br(it['fim'])}")
+            msgs.append((f"💧 ARSESP · {rotulo}", f"{_corta(it['assunto'], 300)}\n{quando}", it["link"]))
+        elif novos:
+            n = len(novos)
+            lista = "\n".join(f"• {t[:100]}" for t in novos[:6]) + (f"\n…e mais {n - 6}" if n > 6 else "")
+            msgs.append((f"📎 ARSESP · {rotulo} · {n} documento{'s' if n > 1 else ''} novo{'s' if n > 1 else ''}",
+                         f"{_corta(it['assunto'], 120)}\n{lista}", it["link"]))
 
     if not dry:
         for title, body, link in msgs[:PUSH_CAP_PER_RUN]:
             notify.send(title, body, click=link, tags=["droplet"], equipe=True)
 
-    state["arsesp"] = {"item_seed": st["item_seed"], "alertados": sorted(alertados),
-                       "doc_cp": max(st.get("doc_cp", 0), topo["doc_cp"]),
-                       "doc_ap": max(st.get("doc_ap", 0), topo["doc_ap"])}
-    print(f"[arsesp] {len(itens)} itens, {len(docs)} docs lidos, {len(msgs)} alertas")
+    # Só o ano corrente e o anterior (e as fixadas): os mais velhos saem do state.
+    for i in [i for i in st["itens"] if int(i[-4:]) < ano - 1 and i not in fixadas]:
+        for parte in ("itens", "vistos", "pags"):
+            st[parte].pop(i, None)
+    st["lido_em"] = iso
+    state["arsesp"] = st
+    print(f"[arsesp] {len(lidos)} consultas lidas, {len(itens)} de saneamento, {len(completas)} com mais páginas, "
+          f"{len(msgs)} alertas" + (" (seed silencioso)" if seed else ""))
     return len(msgs)
 
 
@@ -1366,7 +1394,12 @@ def alert_aneel_noticias(state: dict, dry: bool) -> int:
 #     nos 900 acórdãos de out-nov/2026 foi o único). Publica com alguns dias de
 #     atraso em relação à sessão; consultado de hora em hora.
 TCU_PAUTA_FILE = Path("tcu_pauta.json")
-TCU_ACORDAOS_API = "https://dados-abertos.apps.tcu.gov.br/api/acordao/recupera-acordaos?inicio=0&quantidade=600"
+# Arquivo anual de acórdãos (dados abertos). A API de acórdãos limita acessos por IP
+# e não respondeu ao Actions nenhuma vez entre 13/11 e 29/12/2026.
+TCU_ACORDAOS_CSV = ("https://sites.tcu.gov.br/dados-abertos/jurisprudencia/arquivos/"
+                    "acordao-completo/acordao-completo-{ano}.csv")
+TCU_ACORDAO_LINK = ("https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22{key}%22/"
+                    "DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false")
 TCU_LINK = ("https://pesquisa.apps.tcu.gov.br/documento/processo/*/NUMEROSOMENTENUMEROS%253A{}/"
             "DTAUTUACAOORDENACAO%2520desc%252C%2520NUMEROCOMZEROS%2520desc/0")
 
@@ -1396,12 +1429,47 @@ def _tcu_watch() -> list:
     return out
 
 
+def _tcu_acordaos(ano: int, desde: str, mod_lido: str) -> tuple:
+    """(acórdãos do ano com sessão a partir de `desde`, Last-Modified do arquivo).
+    O arquivo tem ~400MB, do acórdão mais novo para o mais antigo: lê em fluxo e para
+    na data de corte (~60MB, 10s). Lista vazia se o arquivo não mudou desde a última
+    leitura, ou se o do ano ainda não existe (janeiro)."""
+    import csv
+
+    csv.field_size_limit(10 ** 8)  # relatório e voto vêm inteiros na linha
+    url, cab = TCU_ACORDAOS_CSV.format(ano=ano), {"User-Agent": "Mozilla/5.0"}
+    r = requests.head(url, timeout=30, headers=cab, allow_redirects=True)
+    if r.status_code == 404 and not mod_lido and datetime.now(timezone.utc).month <= 2:
+        return [], None
+    r.raise_for_status()
+    mod = r.headers.get("Last-Modified") or ""
+    if mod and mod == mod_lido:
+        return [], mod
+    out = []
+    with requests.get(url, timeout=60, headers=cab, stream=True) as r:
+        r.raise_for_status()
+        linhas = csv.reader((l.decode("utf-8", "replace") + "\n" for l in r.iter_lines(chunk_size=1 << 18)), delimiter="|")
+        campos = next(linhas, [])
+        if not {"KEY", "PROC", "TITULO", "SUMARIO", "DATASESSAO"} <= set(campos):
+            raise FonteFora(f"acórdãos do TCU {ano}: arquivo sem as colunas esperadas")
+        for linha in linhas:
+            a = dict(zip(campos, linha))
+            d = a.get("DATASESSAO") or ""
+            if f"{d[6:10]}-{d[3:5]}-{d[:2]}" < desde:
+                break
+            out.append({k: a.get(k) or "" for k in ("KEY", "PROC", "TITULO", "SUMARIO", "DATASESSAO", "NUMACORDAO",
+                                                    "ANOACORDAO", "COLEGIADO", "RELATOR")})
+    if not out and not mod_lido:
+        raise FonteFora(f"acórdãos do TCU {ano}: arquivo sem acórdão desde {desde}")
+    return out, mod
+
+
 def alert_tcu(state: dict, dry: bool) -> int:
     """Sessão de julgamento e acórdão novo dos processos TCU acompanhados.
 
     State['tcu'] = {"sessoes": [tc|data|colegiado], "acordaos": {key: info do
     acórdão reconhecido (o Monitor Regulatório mostra)}, "acordaos_em": ISO da
-    última consulta}. Sem state, só semeia (nada do que já existe alerta)."""
+    última consulta, "acordaos_mod": {ano: data do arquivo já lido}}. Sem state, só semeia (nada do que já existe alerta)."""
     watch = _tcu_watch()
     if not watch:
         return 0
@@ -1424,57 +1492,56 @@ def alert_tcu(state: dict, dry: bool) -> int:
             msgs.append((f"⚖️ TCU · {w['apelido']}",
                          f"Sessão de julgamento no {s.get('colegiado') or 'TCU'} em {dia}\n"
                          f"TC {w['tc']}" + (f" · relator(a): {s['relator']}" if s.get("relator") else "")
-                         + "\nO acórdão aparece nos dados abertos do TCU alguns dias depois.", w["link"]))
+                         + "\nO acórdão aparece nos dados abertos do TCU algumas semanas depois.", w["link"]))
 
-    # Acórdãos: de hora em hora (a lista de ~600 cobre ~10 dias de sessões). Ficam
-    # em semente até a 1ª leitura que DER CERTO: se o TCU recusar a conexão na
-    # 1ª run (acontece), o acórdão antigo não pode virar alerta na seguinte.
-    com_termos = [w for w in watch if w["termos"]]
+    # Acórdãos: olha de hora em hora se o arquivo do ano mudou (o TCU atualiza de
+    # tempos em tempos, não todo dia). Ficam em semente até a 1ª leitura que DER
+    # CERTO: acórdão antigo não pode virar alerta na leitura seguinte.
     seed_ac = seed or not st.get("acordaos_em")
-    if com_termos and (seed_ac or _horas_desde(st.get("acordaos_em")) >= 0.95):
-        # O webservice limita acessos por IP e o IP do Actions é compartilhado:
-        # HTTP 429 acontece (11/11/2026, 1ª run). 429 é passageiro: tenta de
-        # novo depois de 20s e, se persistir, só vira "fonte fora" após 24h sem
-        # leitura (a lista de 600 acórdãos cobre ~10 dias, então nada se perde).
-        lista, erro = [], None
-        for tentativa in range(2):
-            try:
-                r = requests.get(TCU_ACORDAOS_API, timeout=120, headers={"User-Agent": "Mozilla/5.0"})
-                r.raise_for_status()
-                lista, erro = r.json(), None
-                break
-            except Exception as e:
-                erro = e
-                if "429" not in str(e) or tentativa:
-                    break
-                time.sleep(20)
-        agora_iso = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    if seed_ac or _horas_desde(st.get("acordaos_em")) >= 0.95:
+        agora = datetime.now(timezone.utc)
+        mods, lista, erro = dict(st.get("acordaos_mod") or {}), [], None
+        # Folga de 60 dias: o acórdão entra no arquivo semanas depois da sessão (o de
+        # 25/12/2026 ia até 02/12). O que já foi reconhecido está em "acordaos" e não
+        # repete. Na troca da API pelo arquivo, 21 dias: antes disso a API já tinha lido.
+        lido = st.get("acordaos_lido")
+        base = datetime.fromisoformat(lido or st.get("acordaos_em") or agora.isoformat())
+        desde = (base - timedelta(days=60 if lido else 21)).strftime("%Y-%m-%d")
+        try:
+            for ano in [agora.year] + ([agora.year - 1] if agora.month <= 2 else []):
+                achados, mod = _tcu_acordaos(ano, desde, mods.get(str(ano)))
+                lista += achados
+                if mod:
+                    mods[str(ano)] = mod
+        except Exception as e:
+            erro = e
         if erro is None:
-            st["acordaos_em"] = agora_iso
+            st["acordaos_em"] = agora.isoformat(timespec="seconds")
+            if lista:
+                st["acordaos_lido"] = st["acordaos_em"]
+            st["acordaos_mod"] = mods
             st.pop("acordaos_falha_desde", None)
         else:
-            desde = st.setdefault("acordaos_falha_desde", agora_iso)
-            if "429" in str(erro) and _horas_desde(desde) <= 24:
-                print(f"::warning::acórdãos do TCU: limite de acessos (429); tenta no próximo ciclo")
-            else:
-                falha = f"acórdãos do TCU: {erro}"
+            st.setdefault("acordaos_falha_desde", agora.isoformat(timespec="seconds"))
+            falha, lista = f"acórdãos do TCU: {erro}", []
         for a in lista:
-            key = a.get("key")
+            key = a["KEY"]
             if not key or key in acordaos:
                 continue
-            texto = _sem_acento(f"{a.get('titulo') or ''} {a.get('sumario') or ''}")
-            w = next((w for w in com_termos if any(t in texto for t in w["termos"])), None)
+            texto = _sem_acento(f"{a['TITULO']} {a['SUMARIO']}")
+            w = next((w for w in watch if w["tc"] in a["PROC"]), None) or \
+                next((w for w in watch if any(t in texto for t in w["termos"])), None)
             if not w:
                 continue
-            acordaos[key] = {"tc": w["tc"], "titulo": a.get("titulo"), "numero": a.get("numeroAcordao"),
-                             "ano": a.get("anoAcordao"), "colegiado": a.get("colegiado"), "data": a.get("dataSessao"),
-                             "relator": (a.get("relator") or "").title(), "sumario": (a.get("sumario") or "")[:700],
-                             "url": a.get("urlAcordao"), "visto_em": datetime.now(timezone.utc).isoformat(timespec="seconds")}
+            info = {"tc": w["tc"], "titulo": a["TITULO"], "numero": a["NUMACORDAO"], "ano": a["ANOACORDAO"],
+                    "colegiado": a["COLEGIADO"], "data": a["DATASESSAO"], "relator": a["RELATOR"].title(),
+                    "sumario": a["SUMARIO"][:700], "url": TCU_ACORDAO_LINK.format(key=key),
+                    "visto_em": agora.isoformat(timespec="seconds")}
+            acordaos[key] = info
             if seed_ac:
                 continue
-            msgs.append((f"⚖️ TCU · {w['apelido']}: Acórdão {a.get('numeroAcordao')}/{a.get('anoAcordao')} ({a.get('colegiado')})",
-                         f"Sessão de {a.get('dataSessao')} · relator(a): {(a.get('relator') or '').title()}\n"
-                         f"{(a.get('sumario') or '')[:450]}", a.get("urlAcordao") or w["link"]))
+            msgs.append((f"⚖️ TCU · {w['apelido']}: Acórdão {info['numero']}/{info['ano']} ({info['colegiado']})",
+                         f"Sessão de {info['data']} · relator(a): {info['relator']}\n{info['sumario'][:450]}", info["url"]))
 
     if not dry:
         for title, body, link in msgs[:PUSH_CAP_PER_RUN]:

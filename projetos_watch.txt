@@ -12,8 +12,8 @@
 # TCU). Peças e andamentos do TCU não têm acesso automático (o site do TCU
 # bloqueia robôs): para recebê-los, use o Push do TCU na página do processo.
 # Alertas no Telegram: SÓ os processos do TCU (sessão de julgamento e acórdão
-# novo). O webservice de acórdãos não traz o nº do processo: o acórdão é
-# reconhecido pelos termos da 4ª coluna no sumário. As CPs do MME não alertam.
+# novo). O acórdão é reconhecido pelo nº do processo ou pelos termos da 4ª coluna
+# no sumário; o arquivo do TCU sai semanas depois da sessão. As CPs do MME não alertam.
 # Para parar de acompanhar, apague a linha (ou comece com #).
 
 MME | 218 | Contabilização dupla no MCP e ofertas de quantidade
