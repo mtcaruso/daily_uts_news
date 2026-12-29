@@ -1,12 +1,6 @@
 {
-  "last_updated": "2026-12-29T07:00:31.692499-03:00",
+  "last_updated": "2026-12-29T07:30:53.111970-03:00",
   "items": {
-    "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQY2lyNDBwV2dLaEVZR293X2YwOFNuc1lQVXNHZEN1ZWpLT3o4RC1CQ3RHem92Z0Q1eVNyR1cxMDFoTzRQUDBmclA1cGk5NUFVVzJXZ3ZvUkFZeE9wUnJ0dl9RV1gxX0dGdUhGYTJkVWRyOUdUX3pid0xOYndnVktEMlJWMUJvaE1yQ2VvMFE3NzZtOUdGbS1EYkN0N01yelJubkl2bmwyMTNQVjlnZW14UnAyQ2ROcW54b0NnTkZuX0JabzRGUEJGbi1RMzFEQjQ4S2NweTdvM2I?oc=5": {
-      "title": "Índia e EUA fecham acordo comercial com tarifa de 17% sobre indianos e promessa de compras - Folha de S.Paulo",
-      "summary": "A **Índia** e os **EUA** fecharam um acordo comercial provisório, com tarifa-base de **17%** sobre produtos indianos, visando dobrar o comércio bilateral para **US$ 500 bilhões** até 2030. O acordo, negociado pelos presidentes **Donald Trump** e **Narendra Modi**, prevê redução de tarifas indianas sobre produtos americanos e aceleração de compras, incluindo aviões da **Boeing**. A análise jurídica deve levar cerca de dois a dois meses e meio.",
-      "source": "",
-      "added_at": "2026-12-15T07:10:07.928673-03:00"
-    },
     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMGhEYUZYTzgwWDBGd2poUy16azJyTjhKYlZxanp0RnRaejNURTVPVHAtcC1Sd29PZFBSRm1GRFNidTFPYkVEM0NmQ01JQnhfTGR3ZlpMZ29Wd3hyOEliTnVUbDVKSVEtVmhCNFlDOTFiQThRU0xBa3ExQXpWZ2FBU0NEd1ZqanBjS2ZGUHRIdmJUTVpmSjhkaDBCWHNxLUZSNkI1SGpwY3JPd1Z3bEgwNmlucERydm05REpKRlBJekhxZ9IBwgFBVV95cUxOMGhEYUZYTzgwWDBGd2poUy16azJyTjhKYlZxanp0RnRaejNURTVPVHAtcC1Sd29PZFBSRm1GRFNidTFPYkVEM0NmQ01JQnhfTGR3ZlpMZ29Wd3hyOEliTnVUbDVKSVEtVmhCNFlDOTFiQThRU0xBa3ExQXpWZ2FBU0NEd1ZqanBjS2ZGUHRIdmJUTVpmSjhkaDBCWHNxLUZSNkI1SGpwY3JPd1Z3bEgwNmlucERydm05REpKRlBJekhxZw?oc=5": {
       "title": "No G20, Lula defende multilateralismo e critica tarifaço - Valor Econômico",
       "summary": "O Presidente **Lula** criticou guerras e \"tarifaços\" na cúpula do **G20** em Miami, defendendo o multilateralismo e a estabilidade econômica. Ele ressaltou a importância da previsibilidade e confiança para o crescimento, defendendo o fortalecimento da **Organização Mundial do Comércio**.",
@@ -4551,13 +4545,29 @@
       "source": "",
       "added_at": "2026-12-28T23:54:25.568718-03:00",
       "error": "no_article",
-      "attempts": 2
+      "attempts": 3
     },
     "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWlYtalVod3VEU0ZTQkxpTFNUQTQ3M1Yzc2dVWWhKMmVfR0xjOHBGLXhlUnd1S0dsVGRXZTJTVkJkU0VEUFRtejdPUXpybzk2NzdISmdKdUNPdzBqM1Q5VVZTdUNsVGVncHljU0FlS003a3FYVUhlejBpMThSc196Y2xBT1lxUnltMGtrS2pxa3hhZnM2d3EyeEY1QTBPVEhpT1I1b3dGWHFXV1dNTVVmSFUzVDc2UG8?oc=5": {
       "title": "Petróleo, soja e carro elétrico puxam troca recorde com China - Valor Econômico",
       "summary": "O comércio entre Brasil e China atingiu um recorde histórico de janeiro a novembro de 2026, superando todo o ano de 2025. O aumento foi impulsionado principalmente por exportações de petróleo e soja, e importações de carros elétricos chineses, que já representam **10%** de todas as importações brasileiras.",
       "source": "",
       "added_at": "2026-12-29T07:00:31.684981-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVzJ2QXFnREplb1hQZk9BWHhReHlmMXdvbm5LVlFsWGxKdFp0ZkhYaUNVdmI2VTZybmI1cTE4aDVNZXNUdFNrUUZmR2p3Z2RVTnJzUGwtUDFVWU1WOFByZkZNUmhVUHk4M21VVDF0M0JtZXZ3UUlqOUJCV2RvaDNZdFdiTjNTelBLanhmS0loby1kcEU2SlpkcmFzRXBQcHFEWFRJTjFaX0VuVzNXX1NvRlpoczBidw?oc=5": {
+      "title": "Governo quer exportar energia eólica e solar para reduzir cortes - CanalEnergia",
+      "summary": null,
+      "source": "",
+      "added_at": "2026-12-29T07:30:50.108389-03:00",
+      "error": "no_article",
+      "attempts": 1
+    },
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQa0ZLSFNzN1JSQWRQdHhCRFRTeUsycHRJdklFT3hNVVFZWkQxWVRIRmk4cXVVNC1tZm5ZNHZXVW44VHgwVlotNXZJTE00ZXU4UGh6UDROOUZKT2JESV9PR2pjT21FNlE0c0p3NHpwOXdVOGlFZkVPcDJrUW81SUV3RU5VZTdFVTF0N0JUdWpjVE5SM1E0bW9FMEluWEJyWFhEdkE4S0g2YjVhVC1tUGtqcw?oc=5": {
+      "title": "Projetos de data center mobilizam Legislativos de 20 Estados - CanalEnergia",
+      "summary": null,
+      "source": "",
+      "added_at": "2026-12-29T07:30:52.811563-03:00",
+      "error": "no_article",
+      "attempts": 1
     }
   }
 }
