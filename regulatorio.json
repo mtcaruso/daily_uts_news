@@ -1,14 +1,14 @@
 {
- "gerado_em": "2026-12-28T23:06:00-03:00",
+ "gerado_em": "2026-12-29T00:03:09-03:00",
  "fontes": {
   "ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-28T23:06:00-03:00",
+   "lido_em": "2026-12-29T00:03:09-03:00",
    "listagem_pc": "2026-12-28T17:45:14.057847-03:00"
   },
   "MME": {
    "ok": true,
-   "lido_em": "2026-12-28T23:06:00-03:00"
+   "lido_em": "2026-12-29T00:03:09-03:00"
   },
   "ARSESP": {
    "ok": false,
@@ -18,15 +18,15 @@
   },
   "ANP": {
    "ok": true,
-   "lido_em": "2026-12-28T23:00:01-03:00"
+   "lido_em": "2026-12-29T00:01:03-03:00"
   },
   "ARSAE": {
    "ok": true,
-   "lido_em": "2026-12-28T23:06:00-03:00"
+   "lido_em": "2026-12-29T00:03:09-03:00"
   },
   "Pauta ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-28T23:06:00-03:00"
+   "lido_em": "2026-12-29T00:03:09-03:00"
   },
   "SEI": {
    "ok": false,
@@ -35,7 +35,7 @@
   },
   "Projetos MME": {
    "ok": true,
-   "lido_em": "2026-12-28T23:06:00-03:00"
+   "lido_em": "2026-12-29T00:03:09-03:00"
   },
   "TCU": {
    "ok": true,
@@ -664,6 +664,34 @@
    "link": "https://antigo.aneel.gov.br/consultas-publicas",
    "docs": [],
    "fonte": "DOU"
+  },
+  {
+   "id": "mme-cp-10246",
+   "orgao": "MME",
+   "tipo": "Consulta Pública",
+   "sigla": "CP",
+   "numero": "10246",
+   "tema": "Resolução CGIEE- MEPS Refrigeradores Comerciais",
+   "inicio": "2026-12-29",
+   "fim": "2027-02-24",
+   "situacao": "aberta",
+   "setor": "energia",
+   "area": "SNTEP/DIEE",
+   "link": "https://consultas-publicas.mme.gov.br/",
+   "docs": [
+    {
+     "k": "mme46050",
+     "t": "Minuta Resolução Índices Mínimos Refrigeradores Comerciais"
+    },
+    {
+     "k": "mme46051",
+     "t": "Relatorio AIR MEPS Refrigeradores Comerciais vCP"
+    },
+    {
+     "k": "mme46052",
+     "t": "SEI 1373093 Nota Tecnica 21"
+    }
+   ]
   },
   {
    "id": "aneel-cp-045-2026",
@@ -3297,6 +3325,18 @@
  "pauta_aberturas": [],
  "eventos": [
   {
+   "uid": "882184d4bc2c",
+   "dia": "2026-12-29",
+   "hora": null,
+   "orgao": "MME",
+   "tipo": "aberta",
+   "titulo": "CP 10246 aberta",
+   "detalhe": "Resolução CGIEE- MEPS Refrigeradores Comerciais · contribuições até 24/02",
+   "link": "https://consultas-publicas.mme.gov.br/",
+   "ref": "mme-cp-10246",
+   "visto_em": "2026-12-29T00:03:09-03:00"
+  },
+  {
    "uid": "fa0ef4d4e8ff",
    "dia": "2026-12-24",
    "hora": "08:43",
@@ -5216,18 +5256,6 @@
    "link": "https://antigo.aneel.gov.br/tomadas-de-subsidios",
    "ref": "aneel-ts-030-2026",
    "visto_em": "2026-11-10T17:20:08-03:00"
-  },
-  {
-   "uid": "b046c8c0786e",
-   "dia": "2026-09-29",
-   "hora": null,
-   "orgao": "SEI",
-   "tipo": "resultado",
-   "titulo": "Enel SP: caducidade da concessão (contrato 162/2008): Parcialmente Deliberado",
-   "detalhe": "17/2026 - RPC de 29/09 · Despacho 3811 · A Diretoria, por unanimidade, decidiu conhecer do Pedido de Reconsideração interposto pela Enel Distribuição São Paulo – Enel SP contra o Despacho nº 3.303/2026, para, no mérito, negar-lhe provimento. Houve sustentação oral por parte do Sr. Hugo Lamin, representante da Enel Distribuição São Paulo – Enel SP. A manifestação foi realizada por vídeo, nos termos do art. 45, § 4º, da Norma de Organizaç…",
-   "link": null,
-   "ref": "sei:sei_80e06207cb",
-   "visto_em": "2026-11-11T09:24:21-03:00"
   }
  ]
 }
