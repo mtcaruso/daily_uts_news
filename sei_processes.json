@@ -6,6 +6,8 @@
     "ntfy_enabled": true,
     "added_at": "2026-05-26T10:00:00",
     "andamentos_seen": [
+      "586f765bfb23",
+      "3d6581d1107b",
       "18f4898a6045",
       "4475bf9a2a01",
       "4e1ba99f0e9b",
@@ -635,12 +637,24 @@
       "886182a5b5b2",
       "3283160d7e6f"
     ],
-    "andamento_count": 628,
-    "documento_count": 501,
+    "andamento_count": 630,
+    "documento_count": 502,
     "processo": "48500.032821/2025-67",
     "tipo": "Leilão de Geração: Reserva de Capacidade",
-    "last_check_at": "2026-12-22T14:59:33.027895-03:00",
+    "last_check_at": "2026-12-29T15:21:11.814110-03:00",
     "last_andamentos_top10": [
+      {
+        "datahora": "28/12/2026 11:36",
+        "unidade": "CPL",
+        "descricao": "Processo recebido na unidade",
+        "hash": "586f765bfb23"
+      },
+      {
+        "datahora": "28/12/2026 11:02",
+        "unidade": "CPL",
+        "descricao": "Processo remetido pela unidade SEL",
+        "hash": "3d6581d1107b"
+      },
       {
         "datahora": "22/12/2026 10:31",
         "unidade": "GAB V - WMF",
@@ -688,21 +702,19 @@
         "unidade": "GAB V - WMF",
         "descricao": "Reabertura do processo na unidade",
         "hash": "0cc080b7149b"
-      },
-      {
-        "datahora": "07/12/2026 16:48",
-        "unidade": "GAB - APOIO",
-        "descricao": "Reabertura do processo na unidade",
-        "hash": "4e82eabce32e"
-      },
-      {
-        "datahora": "02/12/2026 09:06",
-        "unidade": "GAB IV - GNSJ",
-        "descricao": "Processo 48500.034088/2026-04 anexado",
-        "hash": "3ead58fc877d"
       }
     ],
     "last_documentos_top10": [
+      {
+        "protocolo": "0540479",
+        "tipo": "Registro de Reunião 51",
+        "data": "24/12/2026",
+        "data_inclusao": "24/12/2026",
+        "unidade": "SEL",
+        "link": null,
+        "unidade_nome": "Secretaria de Leilões",
+        "restrito": true
+      },
       {
         "protocolo": "0528027",
         "tipo": "Extrato da Decisão da Diretoria",
@@ -790,16 +802,6 @@
         "data_inclusao": "26/11/2026",
         "unidade": "SGE - PUBLICAÇÃO",
         "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzMstuPfiqrP0o08PMI2YtnY1xT5MQfFpg7NJPg6zBB4S5Fc9h1CX88TC0E2q3pI93Xikni1AY8kd5RslKZicmoe",
-        "unidade_nome": "(Somente encaminhamento de processos para publicação de atos oficiais)",
-        "restrito": false
-      },
-      {
-        "protocolo": "0514921",
-        "tipo": "Extrato da Decisão da Diretoria",
-        "data": "26/11/2026",
-        "data_inclusao": "26/11/2026",
-        "unidade": "SGE - PUBLICAÇÃO",
-        "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzMIrY1CH-p9G0PR3nHw2whU4T1ZMM_hORMor7sf0ZgbxaYH6GPFR4HXSMaXXtcpGEVy24KfuHF-XR3niuHFYpit",
         "unidade_nome": "(Somente encaminhamento de processos para publicação de atos oficiais)",
         "restrito": false
       }
@@ -1305,7 +1307,8 @@
       "0525351",
       "0526213",
       "0527087",
-      "0528027"
+      "0528027",
+      "0540479"
     ]
   },
   {
@@ -1356,7 +1359,7 @@
     "documento_count": 15,
     "processo": "48500.906080/2022-16",
     "tipo": "Regulação da Geração: Normatização",
-    "last_check_at": "2026-12-22T14:59:35.482428-03:00",
+    "last_check_at": "2026-12-29T15:21:14.313800-03:00",
     "last_andamentos_top10": [
       {
         "datahora": "22/05/2026 15:54",
@@ -1583,7 +1586,7 @@
     "documento_count": 31,
     "processo": "48500.902708/2024-76",
     "tipo": "Regulação da Geração: Tratativas sobre Programas e Contas Setoriais",
-    "last_check_at": "2026-12-22T14:59:37.919103-03:00",
+    "last_check_at": "2026-12-29T15:21:16.881227-03:00",
     "last_andamentos_top10": [
       {
         "datahora": "15/12/2025 18:59",
@@ -1789,6 +1792,8 @@
     "ntfy_enabled": true,
     "added_at": "2026-05-26T13:58:14.887896",
     "andamentos_seen": [
+      "7b29d139c941",
+      "afcead24eee5",
       "cb7f3b50a61d",
       "ae89fad637f8",
       "c489ddf994b5",
@@ -2078,12 +2083,24 @@
       "c31381418947",
       "3b6d0240376f"
     ],
-    "andamento_count": 288,
-    "documento_count": 156,
+    "andamento_count": 290,
+    "documento_count": 157,
     "processo": "48500.904885/2020-63",
     "tipo": "Regulação da Geração: Normatização",
-    "last_check_at": "2026-12-22T14:59:44.433511-03:00",
+    "last_check_at": "2026-12-29T15:21:37.673137-03:00",
     "last_andamentos_top10": [
+      {
+        "datahora": "23/12/2026 11:23",
+        "unidade": "STD",
+        "descricao": "Processo recebido na unidade",
+        "hash": "7b29d139c941"
+      },
+      {
+        "datahora": "23/12/2026 08:45",
+        "unidade": "STD",
+        "descricao": "Processo remetido pela unidade SGE - PUBLICAÇÃO",
+        "hash": "afcead24eee5"
+      },
       {
         "datahora": "22/12/2026 11:16",
         "unidade": "GAB IV - GNSJ",
@@ -2131,21 +2148,19 @@
         "unidade": "GAB - APOIO",
         "descricao": "Conclusão do processo na unidade",
         "hash": "82f3c6772bf0"
-      },
-      {
-        "datahora": "19/11/2026 09:15",
-        "unidade": "GAB - APOIO",
-        "descricao": "Reabertura do processo na unidade",
-        "hash": "f957fa2fe27f"
-      },
-      {
-        "datahora": "16/11/2026 12:18",
-        "unidade": "GAB - APOIO",
-        "descricao": "Conclusão do processo na unidade",
-        "hash": "c3f0cd6e4679"
       }
     ],
     "last_documentos_top10": [
+      {
+        "protocolo": "0537693",
+        "tipo": "Extrato da Decisão da Diretoria",
+        "data": "22/12/2026",
+        "data_inclusao": "22/12/2026",
+        "unidade": "SGE - PUBLICAÇÃO",
+        "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzND7ecIj4GyBzL6LcWMuASeQGOPsHLapk4HdoCrJoy0Q6rsB3v41qCleeen6HF1K1FloU3XEWcSRwQFTfC7uF95",
+        "unidade_nome": "(Somente encaminhamento de processos para publicação de atos oficiais)",
+        "restrito": false
+      },
       {
         "protocolo": "0532823",
         "tipo": "Resolução Normativa 1194",
@@ -2235,16 +2250,6 @@
         "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzMTaRcdtXFIbEFjP-93TMgrzHnoVe2RgTKmJjIrsitksbD5d0fI1c61Blr72aE5LCCakumQntRWfI7tzoltQhmP",
         "unidade_nome": "Superintendência de Regulação Dos Serviços de Transmissão e Distribuição de Energia Elétrica",
         "restrito": false
-      },
-      {
-        "protocolo": "0520006",
-        "tipo": "Memorando 417",
-        "data": "01/12/2026",
-        "data_inclusao": "01/12/2026",
-        "unidade": "SCE",
-        "link": null,
-        "unidade_nome": "Superintendência de Concessões, Permissões e Autorizações dos Serviços de Energia Elétrica",
-        "restrito": true
       }
     ],
     "documentos_protocolos": [
@@ -2403,7 +2408,8 @@
       "0532823",
       "0533533",
       "0533194",
-      "0533199"
+      "0533199",
+      "0537693"
     ]
   },
   {
@@ -2484,9 +2490,6 @@
       "e11215c40e49",
       "f00fc51ee456",
       "8820a1130ae5",
-      "63c985922401",
-      "afc9ff68975d",
-      "97f5fcfa59bb",
       "acafa9d0111f",
       "58cd60b96475",
       "1cc37bde989d",
@@ -2732,9 +2735,9 @@
       "9f629a4b2ea6",
       "8c900c294043"
     ],
-    "andamento_count": 316,
+    "andamento_count": 313,
     "documento_count": 239,
-    "last_check_at": "2026-12-22T14:59:48.483796-03:00",
+    "last_check_at": "2026-12-29T15:21:41.951410-03:00",
     "last_andamentos_top10": [
       {
         "datahora": "16/12/2026 15:09",
@@ -3194,7 +3197,7 @@
     ],
     "andamento_count": 17,
     "documento_count": 14,
-    "last_check_at": "2026-12-22T14:59:53.991574-03:00",
+    "last_check_at": "2026-12-29T15:21:44.422682-03:00",
     "last_andamentos_top10": [
       {
         "datahora": "21/12/2026 17:15",
@@ -3452,7 +3455,7 @@
     ],
     "andamento_count": 64,
     "documento_count": 74,
-    "last_check_at": "2026-12-22T14:59:56.662410-03:00",
+    "last_check_at": "2026-12-29T15:22:03.466505-03:00",
     "last_andamentos_top10": [
       {
         "datahora": "03/12/2026 14:45",
