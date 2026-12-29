@@ -1,44 +1,44 @@
 {
- "gerado_em": "2026-12-29T15:34:13-03:00",
+ "gerado_em": "2026-12-29T16:04:09-03:00",
  "fontes": {
   "ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-29T15:34:13-03:00",
-   "listagem_pc": "2026-12-29T15:28:51.588409-03:00"
+   "lido_em": "2026-12-29T16:04:09-03:00",
+   "listagem_pc": "2026-12-29T15:59:08.517065-03:00"
   },
   "MME": {
    "ok": true,
-   "lido_em": "2026-12-29T15:34:13-03:00"
+   "lido_em": "2026-12-29T16:04:09-03:00"
   },
   "ARSESP": {
-   "ok": false,
-   "erro": "Expecting value: line 1 column 1 (char 0)",
-   "lido_em": "2026-12-22T16:02:56-03:00",
-   "desde": "2026-12-22T16:17:58-03:00"
+   "ok": true,
+   "lido_em": "2026-12-29T16:04:09-03:00"
   },
   "ANP": {
    "ok": true,
-   "lido_em": "2026-12-29T15:32:05-03:00"
+   "lido_em": "2026-12-29T16:03:08-03:00"
   },
   "ARSAE": {
    "ok": true,
-   "lido_em": "2026-12-29T15:34:13-03:00"
+   "lido_em": "2026-12-29T16:04:09-03:00"
   },
   "Pauta ANEEL": {
-   "ok": true,
-   "lido_em": "2026-12-29T15:34:13-03:00"
+   "ok": false,
+   "erro": "HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /api/3/action/datastore_search?resource_id=43386a8b-4781-44ec-a082-fa7fdfe33186&limit=400&sort=DatReunia",
+   "lido_em": "2026-12-29T15:34:13-03:00",
+   "desde": "2026-12-29T16:04:09-03:00"
   },
   "SEI": {
    "ok": true,
-   "lido_em": "2026-12-29T15:30:15.179110-03:00"
+   "lido_em": "2026-12-29T15:59:55.305458-03:00"
   },
   "Projetos MME": {
    "ok": true,
-   "lido_em": "2026-12-29T15:34:13-03:00"
+   "lido_em": "2026-12-29T16:04:09-03:00"
   },
   "TCU": {
    "ok": true,
-   "lido_em": "2026-12-29T15:09:47-03:00"
+   "lido_em": "2026-12-29T15:55:18-03:00"
   }
  },
  "consultas": [
@@ -306,54 +306,63 @@
    "tipo": "Consulta Pública",
    "sigla": "CP",
    "numero": "18/2026",
-   "tema": "Dispõe sobre a atualização do Manual de Controle Patrimonial e das Tabelas de Referências, Codificações e Atributos Técnicos, aplicáveis às empresas do setor de saneamento básico reguladas pela ARSESP",
+   "tema": "Dispõe sobre a atualização do Manual de Controle Patrimonial e das Tabelas de Referências, Codificações e Atributos Técnicos, aplicáveis às empresas do setor de saneamento básico reguladas pela ARSESP.",
    "inicio": "2026-12-04",
    "fim": "2027-01-05",
    "situacao": "aberta",
    "setor": "saneamento",
    "audiencia": null,
    "publicado": "2026-12-04",
-   "link": "https://www.arsesp.sp.gov.br/SitePages/DetalhesACPublicas.aspx?idItemC=198",
+   "link": "https://www.arsesp.sp.gov.br/arsesp/transparencia/participacao_social/consulta_publica/2026#Z7_MGD4GA0151VOD0M8CAGFLE6CR6",
    "docs": [
     {
-     "k": "arsesp8418",
+     "k": "arsesp014bce60",
      "t": "Aviso de CP 18/2026",
-     "data": "2026-12-04"
+     "u": "https://www.arsesp.sp.gov.br/dx/api/dam/v1/collections/7130971c-69f6-4273-a311-97cf25087939/items/014bce60-4869-40ca-a5d8-819a9c661ac8/renditions/f76f7c25-1dfe-4227-b788-4f1e9066cc88?binary=true",
+     "data": "2026-12-04",
+     "silencioso": true
     },
     {
-     "k": "arsesp8419",
+     "k": "arsesp3ca37c65",
      "t": "Regulamento CP 18/2026",
-     "data": "2026-12-04"
+     "u": "https://www.arsesp.sp.gov.br/dx/api/dam/v1/collections/7130971c-69f6-4273-a311-97cf25087939/items/3ca37c65-b0c3-48aa-90bb-96b70bfb68f4/renditions/9cf30a9f-7adb-41d9-88ad-4265c559a244?binary=true",
+     "data": "2026-12-03",
+     "silencioso": true
     },
     {
-     "k": "arsesp8420",
-     "t": "Relatório de Análise de Impacto Regulatório (AIR)",
-     "data": "2026-12-04"
+     "k": "arsespad679365",
+     "t": "Formulário para Contribuições CP 18/2026",
+     "u": "https://www.arsesp.sp.gov.br/dx/api/dam/v1/collections/7130971c-69f6-4273-a311-97cf25087939/items/ad679365-03e2-4fc2-8cc0-17ada258f46e/renditions/813b7d92-db17-48ed-9d89-77e3c11e52b5?binary=true",
+     "data": "2026-12-03",
+     "silencioso": true
     },
     {
-     "k": "arsesp8421",
-     "t": "Formulário para envio de contribuições à CP 18/2026",
-     "data": "2026-12-04"
-    },
-    {
-     "k": "arsesp8422",
-     "t": "Anexo Nota Técnica - UAR - Atributos Técnicos (arquivo em excel)",
-     "data": "2026-12-04"
-    },
-    {
-     "k": "arsesp8423",
-     "t": "Nota Técnica Preliminar: TABELAS DE REFERÊNCIA, CODIFICAÇÕES E ATRIBUTOS TÉCNICOS DO MANUAL DE CONTROLE PATRIMONIAL DO SETOR DE SANEAMENTO BÁSICO PARA EMPRESAS…",
-     "data": "2026-12-04"
-    },
-    {
-     "k": "arsesp8424",
+     "k": "arsespa7cb0167",
      "t": "Nota Técnica Preliminar: MANUAL DE CONTROLE PATRIMONIAL DO SETOR DE SANEAMENTO BÁSICO PARA EMPRESAS REGULADAS PELA ARSESP",
-     "data": "2026-12-04"
+     "u": "https://www.arsesp.sp.gov.br/dx/api/dam/v1/collections/7130971c-69f6-4273-a311-97cf25087939/items/a7cb0167-2941-463b-a4a4-ccd8cedc318a/renditions/b80f3124-6814-4a31-a85e-ca6bee9004ed?binary=true",
+     "data": "2026-12-03",
+     "silencioso": true
     },
     {
-     "k": "arsesp8425",
-     "t": "Minuta de Deliberação",
-     "data": "2026-12-04"
+     "k": "arsesp68484bdd",
+     "t": "Nota Técnica Preliminar: TABELAS DE REFERÊNCIA, CODIFICAÇÕES E ATRIBUTOS TÉCNICOS DO MANUAL DE CONTROLE PATRIMONIAL DO SETOR DE SANEAMENTO BÁSICO PARA EMPRESAS…",
+     "u": "https://www.arsesp.sp.gov.br/dx/api/dam/v1/collections/7130971c-69f6-4273-a311-97cf25087939/items/68484bdd-7b1e-44f7-8d44-2ea63fca7c5e/renditions/1ad39ad0-bee3-4194-ac3e-1d7c29527e3e?binary=true",
+     "data": "2026-12-03",
+     "silencioso": true
+    },
+    {
+     "k": "arsespf2493c60",
+     "t": "Anexo Nota Técnica - UAR - Atributos Técnicos (arquivo em excel)",
+     "u": "https://www.arsesp.sp.gov.br/dx/api/dam/v1/collections/7130971c-69f6-4273-a311-97cf25087939/items/f2493c60-ddf6-4d13-bd23-ddadb1008fb0/renditions/f719a780-5815-4f3f-8c49-884672de709f?binary=true",
+     "data": "2026-12-03",
+     "silencioso": true
+    },
+    {
+     "k": "arsesp00e9a3ed",
+     "t": "Relatório de Análise de Impacto Regulatório (AIR)",
+     "u": "https://www.arsesp.sp.gov.br/dx/api/dam/v1/collections/7130971c-69f6-4273-a311-97cf25087939/items/00e9a3ed-0cbc-4b14-ada3-5bb1682bb384/renditions/2a4a0134-2d01-4bf5-a13a-e521fa3e99db?binary=true",
+     "data": "2026-12-03",
+     "silencioso": true
     }
    ]
   },
@@ -1302,7 +1311,7 @@
    "numero": "48500.032821/2025-67",
    "tipo": "Leilão de Geração: Reserva de Capacidade",
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?wt7h6hFBI_9S3DJjGLl0dpQiiSEQL4RcICP821UP_Zu3te9Mz8pMgdSFPXZPRHsDc8jMQ17erGYJfOcrc-boqx36eC8gk5R8M9ege_5_uteiv5bhHCUJRjHAMcTv0Bn_",
-   "lido_em": "2026-12-29T15:28:55.929766-03:00",
+   "lido_em": "2026-12-29T15:59:21.073326-03:00",
    "documentos": [
     {
      "data": "2026-12-24",
@@ -1579,7 +1588,7 @@
    "numero": "48500.906080/2022-16",
    "tipo": "Regulação da Geração: Normatização",
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?0TxMIY7suxqYeS0_-bnQRzBgPmJAHdOAenqaRd0Bw6N_JHI13VRarriyPP9VduBLW_dPwMCTHY8Ir2IGWKTLaMN8JVK-1-UHcPawEitVkiuoC9E-UYoeXKJRnr7olPMl",
-   "lido_em": "2026-12-29T15:28:58.302055-03:00",
+   "lido_em": "2026-12-29T15:59:23.541889-03:00",
    "documentos": [
     {
      "data": "2025-04-17",
@@ -1802,7 +1811,7 @@
    "numero": "48500.902708/2024-76",
    "tipo": "Regulação da Geração: Tratativas sobre Programas e Contas Setoriais",
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?z3-naSmpl6_63qczD0vsEegOjw-LCorm020SWqclP62HKAZ52m_NOA3XovV2mCyVF59RvlCdEV6BmAE9PzKZ4gs20sfR2gPdfywmn7_Dcd203eFbMe5fksCoDMrWWXQs",
-   "lido_em": "2026-12-29T15:29:15.919108-03:00",
+   "lido_em": "2026-12-29T15:59:25.986803-03:00",
    "documentos": [
     {
      "data": "2025-12-09",
@@ -2007,7 +2016,7 @@
    "numero": "48500.904885/2020-63",
    "tipo": "Regulação da Geração: Normatização",
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?z3-naSmpl6_63qczD0vsEegOjw-LCorm020SWqclP62HKAZ52m_NOA3XovV2mCyVF59RvlCdEV6BmAE9PzKZ4qCnRIGB4NqjaOt7Lc-WVtAaTTMdlrs4ML5ibbixneIs",
-   "lido_em": "2026-12-29T15:29:19.583604-03:00",
+   "lido_em": "2026-12-29T15:59:37.769287-03:00",
    "documentos": [
     {
      "data": "2026-12-22",
@@ -2284,7 +2293,7 @@
    "numero": "48500.900375/2019-83",
    "tipo": "Participação Pública: Consulta Pública",
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?z3-naSmpl6_63qczD0vsEegOjw-LCorm020SWqclP62HKAZ52m_NOA3XovV2mCyVF59RvlCdEV6BmAE9PzKZ4jrRCBX9KJd_Tc-8HyV58im8HRB2Hv-NnlX3gLH-XUWs",
-   "lido_em": "2026-12-29T15:21:41.951410-03:00",
+   "lido_em": "2026-12-29T15:59:50.321260-03:00",
    "documentos": [
     {
      "data": "2026-12-15",
@@ -2732,7 +2741,7 @@
    "numero": "48500.906028/2021-89",
    "tipo": "Regulação da Distribuição: Normatização",
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?0TxMIY7suxqYeS0_-bnQRzBgPmJAHdOAenqaRd0Bw6N_JHI13VRarriyPP9VduBLW_dPwMCTHY8Ir2IGWKTLaN6NHXuybNjmzn1mz8xjJSyHR82t8tMUza3olNQUCsE9",
-   "lido_em": "2026-12-29T15:29:57.321588-03:00",
+   "lido_em": "2026-12-29T15:59:52.641462-03:00",
    "documentos": [
     {
      "data": "2026-12-21",
@@ -2928,7 +2937,7 @@
    "numero": "48500.900599/2019-95",
    "tipo": "Gestão Tarifária: Distribuição - Revisão Tarifária Extraordinária - RTE",
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?0TxMIY7suxqYeS0_-bnQRzBgPmJAHdOAenqaRd0Bw6N_JHI13VRarriyPP9VduBLW_dPwMCTHY8Ir2IGWKTLaPCpQ_Wr8Tb55r3U3cZ2Bj0SN_mEwLi9QuIM2TEhkL08",
-   "lido_em": "2026-12-29T15:30:15.179110-03:00",
+   "lido_em": "2026-12-29T15:59:55.305458-03:00",
    "documentos": [
     {
      "data": "2026-12-04",
@@ -3288,7 +3297,7 @@
     "tipo": "Relatório de acompanhamento",
     "natureza": "CONTROLE EXTERNO"
    },
-   "pauta_lida_em": "2026-12-29T15:09:47-03:00"
+   "pauta_lida_em": "2026-12-29T15:55:18-03:00"
   },
   {
    "id": "programa-universalizasp",
@@ -3310,12 +3319,12 @@
    "tipo_projeto": "ARSESP",
    "apelido": "Fator X do saneamento (Sabesp, ação regulatória FSR-03)",
    "numero": "CP 17/2026 + AP 07/2026",
-   "link": "https://www.arsesp.sp.gov.br/SitePages/DetalhesACPublicas.aspx?idItemC=197",
+   "link": "https://www.arsesp.sp.gov.br/arsesp/transparencia/participacao_social/consulta_publica/2026#Z7_MGD4GA015PDOD0MG5TBOBEB2J6",
    "grupo": "Saneamento",
    "situacao": "encerrada",
    "fim": "2026-11-23",
    "tema": "Proposta de metodologia de cálculo do compartilhamento de ganhos de eficiência (Fator X) para as empresas reguladas de Saneamento Básico (Ação Regulatória FSR-03).",
-   "audiencia": "19/11 10h00",
+   "audiencia": "19/11",
    "audiencia_dia": "2026-11-19",
    "n_docs": 16,
    "ult_doc": "2026-11-24"
