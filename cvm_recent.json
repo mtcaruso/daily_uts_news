@@ -1,6 +1,24 @@
 {
-  "last_updated": "2026-12-29T05:30:46.408924-03:00",
+  "last_updated": "2026-12-29T13:46:25.137318-03:00",
   "items": [
+    {
+      "cnpj_short": "01830-9",
+      "empresa_nome": "EQUATORIAL PARA DISTRIBUIDORA DE ENERGIA S.A.",
+      "categoria": "Comunicado ao Mercado",
+      "tipo": "Aquisição/Alienação de Participação Acionária Relevante",
+      "especie": "Declaração de Aquisição de Participação Acionária Relevante",
+      "data_referencia": "20261229 29/12/2026",
+      "data_entrega": "20261229 29/12/2026 09:57",
+      "status": "Ativo",
+      "versao": "1",
+      "modalidade": "AP",
+      "assunto": "",
+      "protocolo": "1605186",
+      "link_pdf": "https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1605186",
+      "empresa_label": "Equatorial",
+      "codigo_cvm": "18309",
+      "first_seen": "2026-12-29T16:46:00.028561"
+    },
     {
       "cnpj_short": "01837-6",
       "empresa_nome": "ISA ENERGIA BRASIL S.A",
