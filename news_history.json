@@ -1,12 +1,6 @@
 {
-  "last_updated": "2026-12-29T07:30:53.111970-03:00",
+  "last_updated": "2026-12-29T08:01:12.287014-03:00",
   "items": {
-    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMGhEYUZYTzgwWDBGd2poUy16azJyTjhKYlZxanp0RnRaejNURTVPVHAtcC1Sd29PZFBSRm1GRFNidTFPYkVEM0NmQ01JQnhfTGR3ZlpMZ29Wd3hyOEliTnVUbDVKSVEtVmhCNFlDOTFiQThRU0xBa3ExQXpWZ2FBU0NEd1ZqanBjS2ZGUHRIdmJUTVpmSjhkaDBCWHNxLUZSNkI1SGpwY3JPd1Z3bEgwNmlucERydm05REpKRlBJekhxZ9IBwgFBVV95cUxOMGhEYUZYTzgwWDBGd2poUy16azJyTjhKYlZxanp0RnRaejNURTVPVHAtcC1Sd29PZFBSRm1GRFNidTFPYkVEM0NmQ01JQnhfTGR3ZlpMZ29Wd3hyOEliTnVUbDVKSVEtVmhCNFlDOTFiQThRU0xBa3ExQXpWZ2FBU0NEd1ZqanBjS2ZGUHRIdmJUTVpmSjhkaDBCWHNxLUZSNkI1SGpwY3JPd1Z3bEgwNmlucERydm05REpKRlBJekhxZw?oc=5": {
-      "title": "No G20, Lula defende multilateralismo e critica tarifaço - Valor Econômico",
-      "summary": "O Presidente **Lula** criticou guerras e \"tarifaços\" na cúpula do **G20** em Miami, defendendo o multilateralismo e a estabilidade econômica. Ele ressaltou a importância da previsibilidade e confiança para o crescimento, defendendo o fortalecimento da **Organização Mundial do Comércio**.",
-      "source": "",
-      "added_at": "2026-12-15T07:40:21.505551-03:00"
-    },
     "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNGp3M3JfNTRWV3ZrSlNYTW5kQzVyTjFLdGpOZWVCcVdONGNFS2lRYWprNWtmSTlvaTduUEd0NldnZF9HbXRHaHBveEpKc0hwV21aR2dRVHFNd2NweE8wS3F1TXdMUDBFRERURXlUdF9hWktrZDdTcVFrWUtSNFJwZUFtRnJMclFhUEY3ZXdRcGthb2tvT2VLV3pIMW1BRVdqamVWZVU4TnBuRE8xTDdjelZ1WdIBwgFBVV95cUxOMGhEYUZYTzgwWDBGd2poUy16azJyTjhKYlZxanp0RnRaejNURTVPVHAtcC1Sd29PZFBSRm1GRFNidTFPYkVEM0NmQ01JQnhfTGR3ZlpMZ29Wd3hyOEliTnVUbDVKSVEtVmhCNFlDOTFiQThRU0xBa3ExQXpWZ2FBU0NEd1ZqanBjS2ZGUHRIdmJUTVpmSjhkaDBCWHNxLUZSNkI1SGpwY3JPd1Z3bEgwNmlucERydm05REpKRlBJekhxZw?oc=5": {
       "title": "No G20, Lula defende multilateralismo e critica tarifaço - Valor Econômico",
       "summary": "O Presidente Lula, em cúpula do G20, defendeu o multilateralismo e criticou guerras e \"tarifaços\", associando-os a instabilidade econômica. Ele também mencionou que a companhia recebeu cerca de **R$ 28 bilhões** em programas de subvenção a combustíveis.",
@@ -4545,7 +4539,7 @@
       "source": "",
       "added_at": "2026-12-28T23:54:25.568718-03:00",
       "error": "no_article",
-      "attempts": 3
+      "attempts": 4
     },
     "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWlYtalVod3VEU0ZTQkxpTFNUQTQ3M1Yzc2dVWWhKMmVfR0xjOHBGLXhlUnd1S0dsVGRXZTJTVkJkU0VEUFRtejdPUXpybzk2NzdISmdKdUNPdzBqM1Q5VVZTdUNsVGVncHljU0FlS003a3FYVUhlejBpMThSc196Y2xBT1lxUnltMGtrS2pxa3hhZnM2d3EyeEY1QTBPVEhpT1I1b3dGWHFXV1dNTVVmSFUzVDc2UG8?oc=5": {
       "title": "Petróleo, soja e carro elétrico puxam troca recorde com China - Valor Econômico",
@@ -4568,6 +4562,12 @@
       "added_at": "2026-12-29T07:30:52.811563-03:00",
       "error": "no_article",
       "attempts": 1
+    },
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWlYtalVod3VEU0ZTQkxpTFNUQTQ3M1Yzc2dVWWhKMmVfR0xjOHBGLXhlUnd1S0dsVGRXZTJTVkJkU0VEUFRtejdPUXpybzk2NzdISmdKdUNPdzBqM1Q5VVZTdUNsVGVncHljU0FlS003a3FYVUhlejBpMThSc196Y2xBT1lxUnltMGtrS2pxa3hhZnM2d3EyeEY1QTBPVEhpT1I1b3dGWHFXV1dNTVVmSFUzVDc2UG_SAcYBQVVfeXFMTjVmbExoU20wa3Y0cHE1cjY3SnNkUjZLMkktWi00MFRhNnZreVJiLTdZQ2RNOTE0Y0ZRckVzV21JaUk3d2x5TW5PZFJVN1owMmJaVGJDdk5kcm4yZ3UtUnF1ZC1XRkNZeGh3ajFTb0FWbDFNS2YzR0RCMjVmVHNRdnlrOW91QWNoQXdUMmxwRWtiazdLMndwRXZDckdpcTdOeFZWZ0xWX1NlZm1Wb3R5djRGZzgwbF9NV2dHUjc4R2N3M0JwNnZ3?oc=5": {
+      "title": "Petróleo, soja e carro elétrico puxam troca recorde com China - Valor Econômico",
+      "summary": "O comércio entre Brasil e China atingiu um recorde histórico de janeiro a novembro de 2026, superando todo o ano de 2025. O crescimento foi impulsionado principalmente por petróleo, soja e carros elétricos. A gestora mantém uma visão 'cautelosamente construtiva' sobre o real, mas a valorização sustentada em 2027 dependerá da confiança nas perspectivas fiscais do Brasil.",
+      "source": "",
+      "added_at": "2026-12-29T08:01:12.280157-03:00"
     }
   }
 }
