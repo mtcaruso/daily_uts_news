@@ -1,48 +1,6 @@
 {
-  "last_updated": "2026-12-29T08:01:12.287014-03:00",
+  "last_updated": "2026-12-29T08:31:39.040107-03:00",
   "items": {
-    "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNGp3M3JfNTRWV3ZrSlNYTW5kQzVyTjFLdGpOZWVCcVdONGNFS2lRYWprNWtmSTlvaTduUEd0NldnZF9HbXRHaHBveEpKc0hwV21aR2dRVHFNd2NweE8wS3F1TXdMUDBFRERURXlUdF9hWktrZDdTcVFrWUtSNFJwZUFtRnJMclFhUEY3ZXdRcGthb2tvT2VLV3pIMW1BRVdqamVWZVU4TnBuRE8xTDdjelZ1WdIBwgFBVV95cUxOMGhEYUZYTzgwWDBGd2poUy16azJyTjhKYlZxanp0RnRaejNURTVPVHAtcC1Sd29PZFBSRm1GRFNidTFPYkVEM0NmQ01JQnhfTGR3ZlpMZ29Wd3hyOEliTnVUbDVKSVEtVmhCNFlDOTFiQThRU0xBa3ExQXpWZ2FBU0NEd1ZqanBjS2ZGUHRIdmJUTVpmSjhkaDBCWHNxLUZSNkI1SGpwY3JPd1Z3bEgwNmlucERydm05REpKRlBJekhxZw?oc=5": {
-      "title": "No G20, Lula defende multilateralismo e critica tarifaço - Valor Econômico",
-      "summary": "O Presidente Lula, em cúpula do G20, defendeu o multilateralismo e criticou guerras e \"tarifaços\", associando-os a instabilidade econômica. Ele também mencionou que a companhia recebeu cerca de **R$ 28 bilhões** em programas de subvenção a combustíveis.",
-      "source": "",
-      "added_at": "2026-12-15T08:10:52.647959-03:00"
-    },
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWGVWUFJ1OXFZdU51eHNGLUVVdG8xZ0JnMHpnTWwydjd0VDFOSExXOGcxT0EyMmtmTnNrLW1IV2ZpcWN0bUlWOHQ3RHlxZ2JOQ2FVMmc1WlpZVFdROGNRSVMzS19FZDJqaV9hTDE1aFdKNTU1TV9XRTB0S3lBNEh2RDRXSWw3amdfNm1fLXVKeVg2bW9nWFVscTJveUZPN3NQa0E?oc=5": {
-      "title": "2027: o primeiro ano de uma mudança de longo prazo - CanalEnergia",
-      "summary": "O ano de **2027** é apontado como o início de uma grande evolução no setor de energia brasileiro, impulsionado pela renovação de concessões, abertura do mercado livre e digitalização.",
-      "source": "",
-      "added_at": "2026-12-15T08:10:52.648001-03:00"
-    },
-    "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTjZwVDRaNHVWMFhVQXRsVzZCS1liejY4c084dExNOFZsRDBDZ1doZUlUc1M1bndmUkttRGplemwxSFVQRzhzaWJZYzBnajB0bktXMFhERTRiZWFzRFFMQm1XSElmdEd3YkZTbmtzZmJlcngyNXA2cktSZ281eWhVcWFOSkphb2poNl9MdUFEUERGekxseThCMXBocUs0VU5iVzBhRzBnbjMtVW5CRG9CeWZ3?oc=5": {
-      "title": "Geração: boas expectativas, mas dever de casa precisa ser feito - CanalEnergia",
-      "summary": "A geração de energia no Brasil tem boas expectativas de expansão, com a recuperação econômica e os LRCAPs como vetores. No entanto, a renovação de concessões hidrelétricas e a modernização do modelo de preço são pontos de atenção.",
-      "source": "",
-      "added_at": "2026-12-15T08:10:52.648011-03:00"
-    },
-    "https://news.google.com/rss/articles/CBMirwFBVV95cUxNamIzaldFaFB0N0w0YzVRYzJ1cTI4a2w0YnZ2VmN3RHBlRTV3Xzg0VHRZNjJ1ZzlQamhQc0hBR3NVYkZ0OWhLTHc5LTF0QVpycEdzRjZMOW5YeXBfYmdDZ0hJb2gtMmhweGhGalRjdTkwbWFaUWxNZ0hHM3c0Wm9CXzNRQWltUmFERExjNlBmOVJ5OW4yWGZSb1U3V1h2YVc2QkVsUTR2dHFBNWt2NE5F?oc=5": {
-      "title": "Distribuição busca equilíbrio entre investimentos e tarifas - CanalEnergia",
-      "summary": "O setor de distribuição de energia busca equilibrar investimentos em modernização de redes com as tarifas, enquanto a abertura do mercado livre e a revisão de subsídios pautam a agenda das concessionárias a partir de **2027**.",
-      "source": "",
-      "added_at": "2026-12-15T08:10:52.648017-03:00"
-    },
-    "https://news.google.com/rss/articles/CBMitgFBVV95cUxNV2gzclVzVnBpMjJhLVpUTDVraGhsU2l3NUE4TlB6Y3JXM19FYWdSWUhtMWU2ckl4U2YwZlFtYm1oVzdJYk4zXzRMOV9HRFdTUVFqa1JvTU1GNlpJZlZ3RmVQOGJ2bjR5ZGRVZWFpRUg2YlFKX3NhYnZqQTNXalhwN2Q0SmhFUUJMYzlkeDBra0I5QkhMa04xWXVJR3ZjOEhYOERHcm9abG9Zc0ttOE5ZSzE1WHR3UQ?oc=5": {
-      "title": "Transmissão: setor se prepara para novo ciclo de expansão em 2027 - CanalEnergia",
-      "summary": "O setor de transmissão de energia se prepara para um novo ciclo de expansão em **2027**, sob o governo Lula. Pontos-chave incluem a retomada de leilões, entraves na cadeia de suprimentos, juros altos e riscos ambientais.",
-      "source": "",
-      "added_at": "2026-12-15T08:10:52.648027-03:00"
-    },
-    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS3RjaEF2U09NSjVsUkxXWTlIbWllZVpxbDd0SzRLRnRZaDNZQkNXbGl6T01IWXpVckRLbWVRSWU0MV95RFFiYlVHMVgxOURrcEdsTWJqYnJKVVFpNzFUdloxUnJTa0habklZM21vekhBaEVoSzlHWXhmWXhNWEJiRE9RQ0NpQWhSdkczRWVxQlMzSGl6endjWWV4QTZRaHV5YzJULWl2NDg?oc=5": {
-      "title": "Agenda nao ficará restrita à abertura de mercado a partir de 2027 - CanalEnergia",
-      "summary": "A partir de 2027, a agenda do setor elétrico brasileiro não se limitará à abertura de mercado, mas também abordará segurança de mercado, sinalização econômica e ações regulatórias da **Aneel**.",
-      "source": "",
-      "added_at": "2026-12-15T08:10:57.935440-03:00"
-    },
-    "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRGFPalNjXzFhQ2FZYWhHd3RGOHJsRjJZU0laTFhnNVpicDFNRWtUZ3IzUEhGeGlTWEQxcDEweXVKcDA0czZXNWpwNWE2T0hUd0lfTkZiTHlCZThab3gtUHQ4Y0s5WUp3VGN0MmIxSFlxUllLdC1pX2JGcVdiRXpwMUNiN3NKRl9sU29Uc3g0QnhOdkhHN0ZOZjJUaXZtdFFYbzVDVGFLd3NNbDRw?oc=5": {
-      "title": "Bolognesi negocia acordo para viabilizar novo leilão do GSF - MegaWhat",
-      "summary": "O grupo **Bolognesi** negocia com a União e a **Aneel** um acordo para viabilizar um novo leilão do GSF e quitar uma dívida de **R$ 337 milhões** no mercado de curto prazo de energia.",
-      "source": "",
-      "added_at": "2026-12-15T08:10:57.935479-03:00"
-    },
     "https://news.google.com/rss/articles/CBMixgFBVV95cUxOakNjZmVaSGFUVmJjYlBjUTFiVW80ZFN1aXRlTTFvQlFIQ1JGZW9qYW5SM25PZzl6amlXU2luUlNOTUtBcDJPSHVlOXBpdHI4R0lyOXFMRzZTMWZIeVNyZzRTZ0NBdFUxQnJBTmlUWWZUOFZ6TGZCcUVDS0Vnc1ZzT1JnMDQwWnZubVVTZlJjVGhMQjBRSkRFUWdLT3o5TnpVNHl2cFB3M0tNdHMwaG1uNTM1eUlGV1czQTk0dkNmOWlINlN4TUE?oc=5": {
       "title": "Frente de Consumidores cobra de Lula promessa de redução da tarifa de Itaipu - CanalEnergia",
       "summary": "A Frente de Consumidores pressiona o Presidente Lula a cumprir a promessa de reduzir a tarifa da **Itaipu**. A cobrança ocorre em **dezembro de 2026**, com a expectativa de impacto na conta de luz.",
@@ -4561,13 +4519,27 @@
       "source": "",
       "added_at": "2026-12-29T07:30:52.811563-03:00",
       "error": "no_article",
-      "attempts": 1
+      "attempts": 2
     },
     "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWlYtalVod3VEU0ZTQkxpTFNUQTQ3M1Yzc2dVWWhKMmVfR0xjOHBGLXhlUnd1S0dsVGRXZTJTVkJkU0VEUFRtejdPUXpybzk2NzdISmdKdUNPdzBqM1Q5VVZTdUNsVGVncHljU0FlS003a3FYVUhlejBpMThSc196Y2xBT1lxUnltMGtrS2pxa3hhZnM2d3EyeEY1QTBPVEhpT1I1b3dGWHFXV1dNTVVmSFUzVDc2UG_SAcYBQVVfeXFMTjVmbExoU20wa3Y0cHE1cjY3SnNkUjZLMkktWi00MFRhNnZreVJiLTdZQ2RNOTE0Y0ZRckVzV21JaUk3d2x5TW5PZFJVN1owMmJaVGJDdk5kcm4yZ3UtUnF1ZC1XRkNZeGh3ajFTb0FWbDFNS2YzR0RCMjVmVHNRdnlrOW91QWNoQXdUMmxwRWtiazdLMndwRXZDckdpcTdOeFZWZ0xWX1NlZm1Wb3R5djRGZzgwbF9NV2dHUjc4R2N3M0JwNnZ3?oc=5": {
       "title": "Petróleo, soja e carro elétrico puxam troca recorde com China - Valor Econômico",
       "summary": "O comércio entre Brasil e China atingiu um recorde histórico de janeiro a novembro de 2026, superando todo o ano de 2025. O crescimento foi impulsionado principalmente por petróleo, soja e carros elétricos. A gestora mantém uma visão 'cautelosamente construtiva' sobre o real, mas a valorização sustentada em 2027 dependerá da confiança nas perspectivas fiscais do Brasil.",
       "source": "",
       "added_at": "2026-12-29T08:01:12.280157-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUFZvQWlfYmd1RTFvM0ZoSURXSWtUOGxSV1loQy1vV3kwUTVJLUtrc0hmbXk4ZnRfTk9ZYWdnMGJhOE1CamZfMWNUeGhRY3NOY1lxQ2pRUDZNTk1Id3duSHYxWVU2VWlXNlY5UEhYM19POW1scWdQdEthb1k4SlBPaDJsaXN3REJzd3JIclRad29NU1k5dWM5NkdFOEFuVjE4Rnp4aHIyN1BuYmZ4NzBkUUZJeFI2Uml3c3owMzYzT1F4V2Ro?oc=5": {
+      "title": "Pequenos países aceleram eletrificação da frota de carros na América Latina - CanalEnergia",
+      "summary": null,
+      "source": "",
+      "added_at": "2026-12-29T08:31:29.856251-03:00",
+      "error": "no_article",
+      "attempts": 1
+    },
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORkdMbVNYMXkxSDRYMjZIeU8zRUp2WENNeHpXWTcxb1NEWXVxQmxLeEVnX1BJMENRMExlcVlJbmh3QThzSUp1OV9CMjB4SUNmdWtHY3pMRzQwdnNqVEtjck8zT3IxWThEWTJ0cHJFTUFxT1RlNVFLdWdjZmY5Y1JHdU8tZUR5YkctZk9meXM0Vlk1Z21WUzl5TFpWakpaVVlDVlpBUDlLTkZxamU3SGl5NGxsSXhLeEVPakVweF81VUlSZw?oc=5": {
+      "title": "Aneel muda área responsável pelo registro de contratos regulados de energia - MegaWhat",
+      "summary": "A **Aneel** transferiu a responsabilidade pelo registro de contratos de energia regulada da Superintendência de Regulação dos Serviços de Geração e do Mercado de Energia Elétrica (SGM) para a Superintendência de Gestão Tarifária e Regulação Econômica (STR). A mudança, publicada no DOU em 24 de dezembro, visa unificar atividades e otimizar processos internos da agência, sem alterar as obrigações regulatórias dos agentes do setor elétrico.",
+      "source": "",
+      "added_at": "2026-12-29T08:31:39.032581-03:00"
     }
   }
 }
