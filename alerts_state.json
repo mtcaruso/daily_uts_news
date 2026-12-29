@@ -2230,15 +2230,858 @@
     }
   },
   "arsesp": {
-    "item_seed": 409,
-    "alertados": [
-      410,
-      413,
-      415,
-      416
-    ],
-    "doc_cp": 8449,
-    "doc_ap": 1194
+    "itens": {
+      "arsesp-cp-06-2025": {
+        "id": "arsesp-cp-06-2025",
+        "sigla": "CP",
+        "numero": "06/2025",
+        "area": "Saneamento Básico",
+        "assunto": "Dispõe sobre a prestação dos serviços públicos de abastecimento de água e esgotamento sanitário por meio de soluções alternativas e dá outras providências.",
+        "inicio": "2025-07-04",
+        "fim": "2025-08-10",
+        "hora": null,
+        "link": "https://www.arsesp.sp.gov.br/arsesp/transparencia/participacao_social/consulta_publica/2025#Z7_MH1A1C404P4ID067BIQ5B92B84",
+        "publicado": "2025-07-04",
+        "docs": []
+      },
+      "arsesp-cp-07-2025": {
+        "id": "arsesp-cp-07-2025",
+        "sigla": "CP",
+        "numero": "07/2025",
+        "area": "Saneamento Básico",
+        "assunto": "Estabelecer critérios e procedimentos para o ressarcimento de investimentos realizados por empreendedores imobiliários que caracterizem antecipação de obrigações do prestador de serviços públicos de abastecimento de água e/ou esgotamento sanitário.",
+        "inicio": "2025-09-19",
+        "fim": "2025-10-19",
+        "hora": null,
+        "link": "https://www.arsesp.sp.gov.br/arsesp/transparencia/participacao_social/consulta_publica/2025#Z7_MH1A1C404PMHD067D6G7HF8JU7",
+        "publicado": "2025-09-19",
+        "docs": []
+      },
+      "arsesp-cp-09-2025": {
+        "id": "arsesp-cp-09-2025",
+        "sigla": "CP",
+        "numero": "09/2025",
+        "area": "Saneamento Básico",
+        "assunto": "Regulamentação do Indicador de Conformidade da Execução da Reposição de Pavimento –ICERP, previsto no Contrato de Concessão nº 01/2024, celebrado entre a Companhia de SaneamentoBásico do Estado de São Paulo – SABESP e os municípios integrantes da Unidade",
+        "inicio": "2025-09-29",
+        "fim": "2025-10-29",
+        "hora": null,
+        "link": "https://www.arsesp.sp.gov.br/arsesp/transparencia/participacao_social/consulta_publica/2025#Z7_MH1A1C404PMHD067D6G7HF89E7",
+        "publicado": "2025-09-29",
+        "docs": []
+      },
+      "arsesp-cp-10-2025": {
+        "id": "arsesp-cp-10-2025",
+        "sigla": "CP",
+        "numero": "10/2025",
+        "area": "Saneamento Básico",
+        "assunto": "Instituir o “Programa Quadrienal de Pesquisa e Desenvolvimento Tecnológico para aInovação em Serviços de Saneamento Básico - Programa de P&D - ciclo 2026-2029” e o respectivo“Manual de Elaboração e Avaliação do Programa P&D para o ciclo 2026-2029”.",
+        "inicio": "2025-10-13",
+        "fim": "2025-10-27",
+        "hora": null,
+        "link": "https://www.arsesp.sp.gov.br/arsesp/transparencia/participacao_social/consulta_publica/2025#Z7_MH1A1C404PMHD067D6G7HF84F2",
+        "publicado": "2025-10-13",
+        "docs": []
+      },
+      "arsesp-cp-13-2025": {
+        "id": "arsesp-cp-13-2025",
+        "sigla": "CP",
+        "numero": "13/2025",
+        "area": "Saneamento Básico",
+        "assunto": "Dispõe sobre critérios e procedimentos para a classificação de usuários nas categorias tarifárias da Tarifa Social de Água e Esgoto no âmbito da Lei Federal 14.898/2024, aplicável aos serviços públicos, regulados pela ARSESP",
+        "inicio": "2025-10-23",
+        "fim": "2025-11-07",
+        "hora": null,
+        "link": "https://www.arsesp.sp.gov.br/arsesp/transparencia/participacao_social/consulta_publica/2025#Z7_MH1A1C404PMHD067D6G7HF0LS5",
+        "publicado": "2025-10-23",
+        "docs": []
+      },
+      "arsesp-cp-14-2025": {
+        "id": "arsesp-cp-14-2025",
+        "sigla": "CP",
+        "numero": "14/2025",
+        "area": "Saneamento Básico",
+        "assunto": "Disciplina o planejamento preventivo, a aplicação e o acompanhamento das medidas operacionais, para aplicação em função de Faixas de Atuação nos sistemas produtores de abastecimento de água regulados pela ARSESP.",
+        "inicio": "2025-10-24",
+        "fim": "2025-11-22",
+        "hora": null,
+        "link": "https://www.arsesp.sp.gov.br/arsesp/transparencia/participacao_social/consulta_publica/2025#Z7_MH1A1C404PMHD067D6G7HF06N3",
+        "publicado": "2025-10-24",
+        "docs": []
+      },
+      "arsesp-cp-15-2025": {
+        "id": "arsesp-cp-15-2025",
+        "sigla": "CP",
+        "numero": "15/2025",
+        "area": "Saneamento Básico",
+        "assunto": "Instituir o Manual de Fiscalização para Serviços de Abastecimento de Água e Esgotamento Sanitário para os prestadores de serviços regulados pela ARSESP.",
+        "inicio": "2025-10-30",
+        "fim": "2025-11-14",
+        "hora": null,
+        "link": "https://www.arsesp.sp.gov.br/arsesp/transparencia/participacao_social/consulta_publica/2025#Z7_MH1A1C404PMHD067D6G7HF0AN6",
+        "publicado": "2025-10-30",
+        "docs": []
+      },
+      "arsesp-cp-17-2025": {
+        "id": "arsesp-cp-17-2025",
+        "sigla": "CP",
+        "numero": "17/2025",
+        "area": "Saneamento Básico",
+        "assunto": "Agenda Regulatória da Arsesp Biênio 2026/2027.",
+        "inicio": "2025-11-19",
+        "fim": "2025-12-08",
+        "hora": null,
+        "link": "https://www.arsesp.sp.gov.br/arsesp/transparencia/participacao_social/consulta_publica/2025#Z7_MH1A1C404H6AD067HS89GBJ3F5",
+        "publicado": "2025-11-19",
+        "docs": []
+      },
+      "arsesp-cp-18-2025": {
+        "id": "arsesp-cp-18-2025",
+        "sigla": "CP",
+        "numero": "18/2025",
+        "area": "Saneamento Básico",
+        "assunto": "Revisão do Manual de Contabilidade Regulatória e do Plano de Contas Contábeis do Setor de Saneamento para Empresas Reguladas pela Arsesp",
+        "inicio": "2025-11-27",
+        "fim": "2025-12-19",
+        "hora": null,
+        "link": "https://www.arsesp.sp.gov.br/arsesp/transparencia/participacao_social/consulta_publica/2025#Z7_MH1A1C404H6AD067UIALK966P7",
+        "publicado": "2025-11-27",
+        "docs": []
+      },
+      "arsesp-ap-01-2026": {
+        "id": "arsesp-ap-01-2026",
+        "sigla": "AP",
+        "numero": "01/2026",
+        "area": "Saneamento Básico",
+        "assunto": "Proposta de Deliberação Arsesp dispõe sobre a definição de Grandes Usuários e sobre a celebração e a fiscalização de Programas Comerciais e de contratos de abastecimento de água e esgotamento sanitário para Grandes Usuários.",
+        "inicio": null,
+        "fim": "2026-03-12",
+        "hora": null,
+        "link": "https://www.arsesp.sp.gov.br/arsesp/transparencia/participacao_social/audiencia_publica/2026#Z7_MH1A1C404PDAD067HI00ID57T3",
+        "publicado": null,
+        "docs": []
+      },
+      "arsesp-cp-01-2026": {
+        "id": "arsesp-cp-01-2026",
+        "sigla": "CP",
+        "numero": "01/2026",
+        "area": "Saneamento Básico",
+        "assunto": "Apresentar a proposta de Deliberação Arsesp dispõe sobre a definição de Grandes Usuários e sobre a celebração e a fiscalização de Programas Comerciais e de contratos de abastecimento de água e esgotamento sanitário para Grandes Usuários.",
+        "inicio": "2026-02-23",
+        "fim": "2026-03-16",
+        "hora": null,
+        "link": "https://www.arsesp.sp.gov.br/arsesp/transparencia/participacao_social/consulta_publica/2026#Z7_MH1A1C404PDAD067HI00IDL447",
+        "publicado": "2026-02-23",
+        "docs": []
+      },
+      "arsesp-ap-02-2026": {
+        "id": "arsesp-ap-02-2026",
+        "sigla": "AP",
+        "numero": "02/2026",
+        "area": "Saneamento Básico",
+        "assunto": "Proposta de Metodologia do WACC para o Saneamento Básico (Água e Esgoto).",
+        "inicio": null,
+        "fim": "2026-04-02",
+        "hora": null,
+        "link": "https://www.arsesp.sp.gov.br/arsesp/transparencia/participacao_social/audiencia_publica/2026#Z7_MH1A1C4041NHD067RTAGPIH0H2",
+        "publicado": null,
+        "docs": []
+      },
+      "arsesp-cp-02-2026": {
+        "id": "arsesp-cp-02-2026",
+        "sigla": "CP",
+        "numero": "02/2026",
+        "area": "Saneamento Básico",
+        "assunto": "Altera a Deliberação ARSESP nº 106, de 13/11/ 2009, para alterar e dispor sobre critérios e procedimentos relativos à cobrança, aplicação de encargos moratórios, renegociação e parcelamento de débitos nos serviços públicos de abastecimento de água e esgoto",
+        "inicio": "2026-03-06",
+        "fim": "2026-03-20",
+        "hora": null,
+        "link": "https://www.arsesp.sp.gov.br/arsesp/transparencia/participacao_social/consulta_publica/2026#Z7_MH1A1C404H4ID067RTG5661GR7",
+        "publicado": "2026-03-06",
+        "docs": []
+      },
+      "arsesp-cp-03-2026": {
+        "id": "arsesp-cp-03-2026",
+        "sigla": "CP",
+        "numero": "03/2026",
+        "area": "Saneamento Básico",
+        "assunto": "Proposta de Metodologia do WACC para o Saneamento Básico (Água e Esgoto).",
+        "inicio": "2026-03-13",
+        "fim": "2026-04-03",
+        "hora": null,
+        "link": "https://www.arsesp.sp.gov.br/arsesp/transparencia/participacao_social/consulta_publica/2026#Z7_MH1A1C4049UHD067FJMFKD00C4",
+        "publicado": "2026-03-13",
+        "docs": []
+      },
+      "arsesp-ap-04-2026": {
+        "id": "arsesp-ap-04-2026",
+        "sigla": "AP",
+        "numero": "04/2026",
+        "area": "Saneamento Básico",
+        "assunto": "Proposta para a alteração dos artigos 2º, 62, 63 e 64 da Deliberação ARSESP nº 106/2009, para dispor sobre regras de leitura, faturamento e proporcionalização de consumo na prestação de serviço de abastecimento de água e esgotamento sanitário.",
+        "inicio": null,
+        "fim": "2026-05-19",
+        "hora": null,
+        "link": "https://www.arsesp.sp.gov.br/arsesp/transparencia/participacao_social/audiencia_publica/2026#Z7_MH1A1C40415ID06NF3N3E0B8J6",
+        "publicado": null,
+        "docs": []
+      },
+      "arsesp-cp-05-2026": {
+        "id": "arsesp-cp-05-2026",
+        "sigla": "CP",
+        "numero": "05/2026",
+        "area": "Saneamento Básico",
+        "assunto": "Dispõe sobre a Atualização da Metodologia de Certificação Anual dos Investimentos e da nova Metodologia de Valoração pelo Custo de Reposição Depreciado (DRC), para empresas do setor de saneamento básico reguladas pela Arsesp",
+        "inicio": "2026-04-24",
+        "fim": "2026-05-28",
+        "hora": null,
+        "link": "https://www.arsesp.sp.gov.br/arsesp/transparencia/participacao_social/consulta_publica/2026#Z7_MH1A1C40496ID06NTK7EF48HD5",
+        "publicado": "2026-04-24",
+        "docs": []
+      },
+      "arsesp-cp-06-2026": {
+        "id": "arsesp-cp-06-2026",
+        "sigla": "CP",
+        "numero": "06/2026",
+        "area": "Saneamento Básico",
+        "assunto": "Proposta para a alteração dos artigos 2º, 62, 63 e 64 da Deliberação ARSESP nº 106/2009, para dispor sobre regras de leitura, faturamento e proporcionalização de consumo na prestação de serviço de abastecimento de água e esgotamento sanitário.",
+        "inicio": "2026-05-04",
+        "fim": "2026-05-23",
+        "hora": null,
+        "link": "https://www.arsesp.sp.gov.br/arsesp/transparencia/participacao_social/consulta_publica/2026#Z7_MH1A1C40415ID06NF3N3E0B4F0",
+        "publicado": "2026-05-04",
+        "docs": []
+      },
+      "arsesp-ap-07-2026": {
+        "id": "arsesp-ap-07-2026",
+        "sigla": "AP",
+        "numero": "07/2026",
+        "area": "Gás Canalizado",
+        "assunto": "Proposta de metodologia de cálculo do compartilhamento de ganhos de eficiência (Fator X) para as empresas reguladas de Saneamento Básico (Ação Regulatória FSR-03).",
+        "inicio": null,
+        "fim": "2026-11-19",
+        "hora": null,
+        "link": "https://www.arsesp.sp.gov.br/arsesp/transparencia/participacao_social/audiencia_publica/2026#Z7_MGD4GA01598OD0MGMG70MQ3P07",
+        "publicado": "2026-10-23",
+        "docs": [
+          {
+            "k": "969eecc5-b489-47e0-bbd9-173847e45d5e",
+            "t": "Aviso de AP 07/2026",
+            "u": "https://www.arsesp.sp.gov.br/dx/api/dam/v1/collections/edb8e7ee-c58c-416f-b523-107d608bd2a1/items/969eecc5-b489-47e0-bbd9-173847e45d5e/renditions/693f0e89-70bc-4c42-bdb7-03e015f1d2ad?binary=true",
+            "data": "2026-10-23T13:55",
+            "silencioso": true
+          },
+          {
+            "k": "e0e27f62-e627-4e8f-aec9-bac8dde06605",
+            "t": "Regulamento AP 07/2026",
+            "u": "https://www.arsesp.sp.gov.br/dx/api/dam/v1/collections/edb8e7ee-c58c-416f-b523-107d608bd2a1/items/e0e27f62-e627-4e8f-aec9-bac8dde06605/renditions/536bf7d9-abac-43e9-aa96-167552cf647f?binary=true",
+            "data": "2026-11-06T14:53",
+            "silencioso": true
+          },
+          {
+            "k": "9da8d18b-dff2-44a6-9e60-8b5e8026987f",
+            "t": "Aviso de Alteração de data da Audiência Pública 07/2026",
+            "u": "https://www.arsesp.sp.gov.br/dx/api/dam/v1/collections/edb8e7ee-c58c-416f-b523-107d608bd2a1/items/9da8d18b-dff2-44a6-9e60-8b5e8026987f/renditions/61a08a00-9b38-4e47-be09-da8d0e6001cf?binary=true",
+            "data": "2026-11-06T14:33",
+            "silencioso": true
+          },
+          {
+            "k": "5f8f33d9-165a-4627-b484-10c8980844d8",
+            "t": "Regulamento Atualizado da Audiência Pública 07/2026",
+            "u": "https://www.arsesp.sp.gov.br/dx/api/dam/v1/collections/edb8e7ee-c58c-416f-b523-107d608bd2a1/items/5f8f33d9-165a-4627-b484-10c8980844d8/renditions/c7685550-875b-41c7-9a87-8c503d59f1bb?binary=true",
+            "data": "2026-11-06T15:04",
+            "silencioso": true
+          },
+          {
+            "k": "49e0afac-f2c0-4f6e-a646-98a8449f0c01",
+            "t": "Link para a Audiência Pública Nº 07/2026",
+            "u": "https://www.arsesp.sp.gov.br/dx/api/dam/v1/collections/edb8e7ee-c58c-416f-b523-107d608bd2a1/items/49e0afac-f2c0-4f6e-a646-98a8449f0c01/renditions/3203ad19-83a2-4d69-b198-843fb06f1b9a?binary=true",
+            "data": "2026-11-19T12:39",
+            "silencioso": true
+          },
+          {
+            "k": "3630e9f8-ef43-43ea-87d3-fd6399cb49e5",
+            "t": "Apresentação Arsesp",
+            "u": "https://www.arsesp.sp.gov.br/dx/api/dam/v1/collections/edb8e7ee-c58c-416f-b523-107d608bd2a1/items/3630e9f8-ef43-43ea-87d3-fd6399cb49e5/renditions/2fed5363-2f2a-4d88-9aba-fab4caa13600?binary=true",
+            "data": "2026-11-24T09:45",
+            "silencioso": true
+          }
+        ]
+      },
+      "arsesp-cp-10-2026": {
+        "id": "arsesp-cp-10-2026",
+        "sigla": "CP",
+        "numero": "10/2026",
+        "area": "Saneamento Básico",
+        "assunto": "Dispõe sobre a matriz de riscos aplicável aos contratos de prestação dos serviços públicos de abastecimento de água e esgotamento sanitário nos municípios regulados pela ARSESP em observância à Norma de Referência ANA nº 5/2024.",
+        "inicio": "2026-07-02",
+        "fim": "2026-07-16",
+        "hora": null,
+        "link": "https://www.arsesp.sp.gov.br/arsesp/transparencia/participacao_social/consulta_publica/2026#Z7_MH1A1C404HUHD06V42PSAN34L2",
+        "publicado": "2026-07-02",
+        "docs": []
+      },
+      "arsesp-cp-11-2026": {
+        "id": "arsesp-cp-11-2026",
+        "sigla": "CP",
+        "numero": "11/2026",
+        "area": "Saneamento Básico",
+        "assunto": "Institui procedimentos regulatórios para monitoramento e avaliação da universalização, dos indicadores operacionais e da qualidade das informações dos serviços públicos de abastecimento de água e esgotamento sanitário, em aplicação às Normas de Referência ANA nº 08/2024 e nº 09/2024.",
+        "inicio": "2026-07-16",
+        "fim": "2026-07-31",
+        "hora": null,
+        "link": "https://www.arsesp.sp.gov.br/arsesp/transparencia/participacao_social/consulta_publica/2026#Z7_MH1A1C404PUHD06VQV5DA88BN0",
+        "publicado": "2026-07-16",
+        "docs": []
+      },
+      "arsesp-cp-14-2026": {
+        "id": "arsesp-cp-14-2026",
+        "sigla": "CP",
+        "numero": "14/2026",
+        "area": "Saneamento Básico",
+        "assunto": "Regulamenta, no âmbito dos serviços públicos de abastecimento de água regulados pela ARSESP, a Norma de Referência ANA nº 15/2025, aprovada pela Resolução ANA nº 275, de 18 de dezembro de 2025.",
+        "inicio": "2026-10-13",
+        "fim": "2026-11-12",
+        "hora": null,
+        "link": "https://www.arsesp.sp.gov.br/arsesp/transparencia/participacao_social/consulta_publica/2026#Z7_MGD4GA015PDOD0MG5TBOBEB865",
+        "publicado": "2026-10-13",
+        "docs": [
+          {
+            "k": "056194ad-5dff-474a-907b-7b29af358f70",
+            "t": "Aviso de CP 14/2026",
+            "u": "https://www.arsesp.sp.gov.br/dx/api/dam/v1/collections/4b1057fc-c373-428d-80c8-7011b8b6aa4b/items/056194ad-5dff-474a-907b-7b29af358f70/renditions/650e1837-49a8-469e-b02a-28e5ed8f05e2?binary=true",
+            "data": "2026-11-05T10:17",
+            "silencioso": true
+          },
+          {
+            "k": "85d1b938-4e74-4901-96b2-af53ee4e4206",
+            "t": "Regulamento CP 14/2026",
+            "u": "https://www.arsesp.sp.gov.br/dx/api/dam/v1/collections/4b1057fc-c373-428d-80c8-7011b8b6aa4b/items/85d1b938-4e74-4901-96b2-af53ee4e4206/renditions/8ec8c1bc-0612-4519-94c5-9698fec6d9d2?binary=true",
+            "data": "2026-11-05T10:17",
+            "silencioso": true
+          },
+          {
+            "k": "2a4e9d40-029b-4a44-8d20-505931c82db1",
+            "t": "Formulário para envio de contribuições à CP 14/2026",
+            "u": "https://www.arsesp.sp.gov.br/dx/api/dam/v1/collections/4b1057fc-c373-428d-80c8-7011b8b6aa4b/items/2a4e9d40-029b-4a44-8d20-505931c82db1/renditions/a907f4d7-01a9-471d-b344-391ed77dc9a0?binary=true",
+            "data": "2026-11-05T10:18",
+            "silencioso": true
+          },
+          {
+            "k": "e7c7f7fa-42cb-4a8f-9138-a75d137c79d9",
+            "t": "Nota Técnica",
+            "u": "https://www.arsesp.sp.gov.br/dx/api/dam/v1/collections/4b1057fc-c373-428d-80c8-7011b8b6aa4b/items/e7c7f7fa-42cb-4a8f-9138-a75d137c79d9/renditions/e5673eea-aad0-4a35-9edb-561d9863442a?binary=true",
+            "data": "2026-11-05T10:17",
+            "silencioso": true
+          },
+          {
+            "k": "f7f7a191-7f90-48da-8985-dc9aa201da5d",
+            "t": "Minuta da Deliberação",
+            "u": "https://www.arsesp.sp.gov.br/dx/api/dam/v1/collections/4b1057fc-c373-428d-80c8-7011b8b6aa4b/items/f7f7a191-7f90-48da-8985-dc9aa201da5d/renditions/e24764ad-eab4-4765-84e1-c3045009fb8b?binary=true",
+            "data": "2026-11-05T10:17",
+            "silencioso": true
+          },
+          {
+            "k": "3defd2bc-fa2b-4c88-9625-82ba30e3df14",
+            "t": "Formulário BHP",
+            "u": "https://www.arsesp.sp.gov.br/dx/api/dam/v1/collections/4b1057fc-c373-428d-80c8-7011b8b6aa4b/items/3defd2bc-fa2b-4c88-9625-82ba30e3df14/renditions/5248b2bc-641c-49e8-8d9a-35e7f0c2f837?binary=true",
+            "data": "2026-11-05T10:17",
+            "silencioso": true
+          },
+          {
+            "k": "e123bbf4-010c-46d0-b605-0ba357471ad5",
+            "t": "Formulário DPA",
+            "u": "https://www.arsesp.sp.gov.br/dx/api/dam/v1/collections/4b1057fc-c373-428d-80c8-7011b8b6aa4b/items/e123bbf4-010c-46d0-b605-0ba357471ad5/renditions/858f9b6f-6b74-472f-9024-394f7298f493?binary=true",
+            "data": "2026-11-05T10:17",
+            "silencioso": true
+          },
+          {
+            "k": "f54aab19-c37f-4df9-9756-bd1e25c901de",
+            "t": "Formulário PGRCPA",
+            "u": "https://www.arsesp.sp.gov.br/dx/api/dam/v1/collections/4b1057fc-c373-428d-80c8-7011b8b6aa4b/items/f54aab19-c37f-4df9-9756-bd1e25c901de/renditions/e4ab79f3-39e3-485d-9fd7-0ff5d2ea1b33?binary=true",
+            "data": "2026-11-05T10:17",
+            "silencioso": true
+          },
+          {
+            "k": "a64803c9-ea36-40c8-af8c-10addda86a49",
+            "t": "Relatório e Voto",
+            "u": "https://www.arsesp.sp.gov.br/dx/api/dam/v1/collections/4b1057fc-c373-428d-80c8-7011b8b6aa4b/items/a64803c9-ea36-40c8-af8c-10addda86a49/renditions/ff64dcb0-feff-4fb0-94c4-13402caa67b0?binary=true",
+            "data": "2026-11-05T10:17",
+            "silencioso": true
+          },
+          {
+            "k": "a14b72aa-ec69-459b-a00a-e4b06ccd9cfd",
+            "t": "Contribuição Nortech",
+            "u": "https://www.arsesp.sp.gov.br/dx/api/dam/v1/collections/4b1057fc-c373-428d-80c8-7011b8b6aa4b/items/a14b72aa-ec69-459b-a00a-e4b06ccd9cfd/renditions/709b2fd6-f3da-431d-9af7-492fc43c6df7?binary=true",
+            "data": "2026-11-13T15:18",
+            "silencioso": true
+          },
+          {
+            "k": "489a71f9-e915-43f7-85fe-8358e70f6f86",
+            "t": "Contribuição FIESP",
+            "u": "https://www.arsesp.sp.gov.br/dx/api/dam/v1/collections/4b1057fc-c373-428d-80c8-7011b8b6aa4b/items/489a71f9-e915-43f7-85fe-8358e70f6f86/renditions/bfca94eb-79d2-44b8-a9fa-0836edc17e05?binary=true",
+            "data": "2026-11-13T15:20",
+            "silencioso": true
+          },
+          {
+            "k": "2ee384f4-a3f9-4f45-a369-c343ea4ab3be",
+            "t": "Contribuição Tauil e Chequer Sociedade de Advogado",
+            "u": "https://www.arsesp.sp.gov.br/dx/api/dam/v1/collections/4b1057fc-c373-428d-80c8-7011b8b6aa4b/items/2ee384f4-a3f9-4f45-a369-c343ea4ab3be/renditions/5b6399ae-a35b-45e1-a30b-71d4394a18c9?binary=true",
+            "data": "2026-11-13T15:23",
+            "silencioso": true
+          },
+          {
+            "k": "8041ca7a-4142-45ca-98e9-c7329d9633c5",
+            "t": "Contribuição Sabesp",
+            "u": "https://www.arsesp.sp.gov.br/dx/api/dam/v1/collections/4b1057fc-c373-428d-80c8-7011b8b6aa4b/items/8041ca7a-4142-45ca-98e9-c7329d9633c5/renditions/75e9a8cd-18b2-47bb-a78c-8cf21bca19aa?binary=true",
+            "data": "2026-11-13T15:25",
+            "silencioso": true
+          },
+          {
+            "k": "1e4f07ca-ad2d-4c82-96c4-11c224153962",
+            "t": "Aviso de Reabertura e Ampliação do Período de Contribuição da Consulta Pública Nº 14/2026",
+            "u": "https://www.arsesp.sp.gov.br/dx/api/dam/v1/collections/4b1057fc-c373-428d-80c8-7011b8b6aa4b/items/1e4f07ca-ad2d-4c82-96c4-11c224153962/renditions/7f0db963-99ef-46ea-b609-7c05b01ea260?binary=true",
+            "data": "2026-11-16T15:37",
+            "silencioso": true
+          }
+        ]
+      },
+      "arsesp-cp-17-2026": {
+        "id": "arsesp-cp-17-2026",
+        "sigla": "CP",
+        "numero": "17/2026",
+        "area": "Saneamento Básico",
+        "assunto": "Proposta de metodologia de cálculo do compartilhamento de ganhos de eficiência (Fator X) para as empresas reguladas de Saneamento Básico (Ação Regulatória FSR-03).",
+        "inicio": "2026-10-23",
+        "fim": "2026-11-23",
+        "hora": null,
+        "link": "https://www.arsesp.sp.gov.br/arsesp/transparencia/participacao_social/consulta_publica/2026#Z7_MGD4GA015PDOD0MG5TBOBEB2J6",
+        "publicado": "2026-10-23",
+        "docs": [
+          {
+            "k": "5d8089b3-7b60-463b-a54e-d66a6e4dcfcf",
+            "t": "Aviso de CP 17/2026",
+            "u": "https://www.arsesp.sp.gov.br/dx/api/dam/v1/collections/88d64de8-288f-4fd1-b11e-0f42fb21b48d/items/5d8089b3-7b60-463b-a54e-d66a6e4dcfcf/renditions/5d4ba5c3-57cf-41ce-96d0-fc6d0799be96?binary=true",
+            "data": "2026-11-05T11:07",
+            "silencioso": true
+          },
+          {
+            "k": "46b26c46-8be7-4fc0-9460-7def8ae9a3b7",
+            "t": "Regulamento CP 17/2026",
+            "u": "https://www.arsesp.sp.gov.br/dx/api/dam/v1/collections/88d64de8-288f-4fd1-b11e-0f42fb21b48d/items/46b26c46-8be7-4fc0-9460-7def8ae9a3b7/renditions/ae732cde-201c-4605-9538-18233fb797de?binary=true",
+            "data": "2026-11-05T11:07",
+            "silencioso": true
+          },
+          {
+            "k": "fe106780-dc4b-4be7-8ae0-a70273c469fd",
+            "t": "Formulário para envio de contribuições à CP 17/2026",
+            "u": "https://www.arsesp.sp.gov.br/dx/api/dam/v1/collections/88d64de8-288f-4fd1-b11e-0f42fb21b48d/items/fe106780-dc4b-4be7-8ae0-a70273c469fd/renditions/273b1d73-cae4-41a8-8943-04da30d8f244?binary=true",
+            "data": "2026-11-05T11:07",
+            "silencioso": true
+          },
+          {
+            "k": "7a592287-ce2f-49db-8e12-d12432b8c3ad",
+            "t": "Nota Técnica Preliminar",
+            "u": "https://www.arsesp.sp.gov.br/dx/api/dam/v1/collections/88d64de8-288f-4fd1-b11e-0f42fb21b48d/items/7a592287-ce2f-49db-8e12-d12432b8c3ad/renditions/4a218b09-fbb7-454f-9f40-77c5281f69fb?binary=true",
+            "data": "2026-11-05T11:07",
+            "silencioso": true
+          },
+          {
+            "k": "8a5e50fb-8e5a-4dc0-bf54-1569cd5e85d0",
+            "t": "Procalt Fator X (Saneamento Básico)",
+            "u": "https://www.arsesp.sp.gov.br/dx/api/dam/v1/collections/88d64de8-288f-4fd1-b11e-0f42fb21b48d/items/8a5e50fb-8e5a-4dc0-bf54-1569cd5e85d0/renditions/d3ca3ede-e796-4e57-a3c1-80dba3fca1c6?binary=true",
+            "data": "2026-11-05T11:07",
+            "silencioso": true
+          },
+          {
+            "k": "70bdf9af-1e62-4d8a-9652-e203449dac08",
+            "t": "Aviso de Prorrogação da CP 17/2026",
+            "u": "https://www.arsesp.sp.gov.br/dx/api/dam/v1/collections/88d64de8-288f-4fd1-b11e-0f42fb21b48d/items/70bdf9af-1e62-4d8a-9652-e203449dac08/renditions/db9cb536-6fcf-4e21-9010-b174ff798ca8?binary=true",
+            "data": "2026-11-06T12:12",
+            "silencioso": true
+          },
+          {
+            "k": "ebbed858-2756-48da-897e-b2ba6f30a4de",
+            "t": "Regulamento - Prorrogação do prazo para envio de Contribuições da CP 17/2026",
+            "u": "https://www.arsesp.sp.gov.br/dx/api/dam/v1/collections/88d64de8-288f-4fd1-b11e-0f42fb21b48d/items/ebbed858-2756-48da-897e-b2ba6f30a4de/renditions/280fb416-ff8b-46d0-bf29-e41cbedcee23?binary=true",
+            "data": "2026-11-06T12:12",
+            "silencioso": true
+          },
+          {
+            "k": "2006255a-6b4b-4ea3-843b-b16cfe9d3c11",
+            "t": "Contribuição ABIQUIM",
+            "u": "https://www.arsesp.sp.gov.br/dx/api/dam/v1/collections/88d64de8-288f-4fd1-b11e-0f42fb21b48d/items/2006255a-6b4b-4ea3-843b-b16cfe9d3c11/renditions/d7ef3ff6-d871-41d5-b685-fbbece1b68a8?binary=true",
+            "data": "2026-11-24T09:57",
+            "silencioso": true
+          },
+          {
+            "k": "f249c59a-6e19-40da-9395-2170cbc79ca6",
+            "t": "Contribuição FIESP",
+            "u": "https://www.arsesp.sp.gov.br/dx/api/dam/v1/collections/88d64de8-288f-4fd1-b11e-0f42fb21b48d/items/f249c59a-6e19-40da-9395-2170cbc79ca6/renditions/86bb1644-177e-47f5-ad2c-fb9739353d59?binary=true",
+            "data": "2026-11-24T09:57",
+            "silencioso": true
+          },
+          {
+            "k": "edfe406b-ef25-4c87-bad4-a8c4a754ecaf",
+            "t": "Contribuição Marcus Vinicius Cardoso Barbosa Sociedade de Advogados",
+            "u": "https://www.arsesp.sp.gov.br/dx/api/dam/v1/collections/88d64de8-288f-4fd1-b11e-0f42fb21b48d/items/edfe406b-ef25-4c87-bad4-a8c4a754ecaf/renditions/2c0f54be-349f-4bf3-97ac-735474f04e21?binary=true",
+            "data": "2026-11-24T09:57",
+            "silencioso": true
+          }
+        ]
+      },
+      "arsesp-cp-18-2026": {
+        "id": "arsesp-cp-18-2026",
+        "sigla": "CP",
+        "numero": "18/2026",
+        "area": "Saneamento Básico",
+        "assunto": "Dispõe sobre a atualização do Manual de Controle Patrimonial e das Tabelas de Referências, Codificações e Atributos Técnicos, aplicáveis às empresas do setor de saneamento básico reguladas pela ARSESP.",
+        "inicio": "2026-12-04",
+        "fim": "2027-01-05",
+        "hora": null,
+        "link": "https://www.arsesp.sp.gov.br/arsesp/transparencia/participacao_social/consulta_publica/2026#Z7_MGD4GA0151VOD0M8CAGFLE6CR6",
+        "publicado": "2026-12-04",
+        "docs": [
+          {
+            "k": "014bce60-4869-40ca-a5d8-819a9c661ac8",
+            "t": "Aviso de CP 18/2026",
+            "u": "https://www.arsesp.sp.gov.br/dx/api/dam/v1/collections/7130971c-69f6-4273-a311-97cf25087939/items/014bce60-4869-40ca-a5d8-819a9c661ac8/renditions/f76f7c25-1dfe-4227-b788-4f1e9066cc88?binary=true",
+            "data": "2026-12-04T09:11",
+            "silencioso": true
+          },
+          {
+            "k": "3ca37c65-b0c3-48aa-90bb-96b70bfb68f4",
+            "t": "Regulamento CP 18/2026",
+            "u": "https://www.arsesp.sp.gov.br/dx/api/dam/v1/collections/7130971c-69f6-4273-a311-97cf25087939/items/3ca37c65-b0c3-48aa-90bb-96b70bfb68f4/renditions/9cf30a9f-7adb-41d9-88ad-4265c559a244?binary=true",
+            "data": "2026-12-03T12:41",
+            "silencioso": true
+          },
+          {
+            "k": "ad679365-03e2-4fc2-8cc0-17ada258f46e",
+            "t": "Formulário para Contribuições CP 18/2026",
+            "u": "https://www.arsesp.sp.gov.br/dx/api/dam/v1/collections/7130971c-69f6-4273-a311-97cf25087939/items/ad679365-03e2-4fc2-8cc0-17ada258f46e/renditions/813b7d92-db17-48ed-9d89-77e3c11e52b5?binary=true",
+            "data": "2026-12-03T12:41",
+            "silencioso": true
+          },
+          {
+            "k": "a7cb0167-2941-463b-a4a4-ccd8cedc318a",
+            "t": "Nota Técnica Preliminar: MANUAL DE CONTROLE PATRIMONIAL DO SETOR DE SANEAMENTO BÁSICO PARA EMPRESAS REGULADAS PELA ARSESP",
+            "u": "https://www.arsesp.sp.gov.br/dx/api/dam/v1/collections/7130971c-69f6-4273-a311-97cf25087939/items/a7cb0167-2941-463b-a4a4-ccd8cedc318a/renditions/b80f3124-6814-4a31-a85e-ca6bee9004ed?binary=true",
+            "data": "2026-12-03T12:41",
+            "silencioso": true
+          },
+          {
+            "k": "68484bdd-7b1e-44f7-8d44-2ea63fca7c5e",
+            "t": "Nota Técnica Preliminar: TABELAS DE REFERÊNCIA, CODIFICAÇÕES E ATRIBUTOS TÉCNICOS DO MANUAL DE CONTROLE PATRIMONIAL DO SETOR DE SANEAMENTO BÁSICO PARA EMPRESAS REGULADAS PELA ARSESP",
+            "u": "https://www.arsesp.sp.gov.br/dx/api/dam/v1/collections/7130971c-69f6-4273-a311-97cf25087939/items/68484bdd-7b1e-44f7-8d44-2ea63fca7c5e/renditions/1ad39ad0-bee3-4194-ac3e-1d7c29527e3e?binary=true",
+            "data": "2026-12-03T12:41",
+            "silencioso": true
+          },
+          {
+            "k": "f2493c60-ddf6-4d13-bd23-ddadb1008fb0",
+            "t": "Anexo Nota Técnica - UAR - Atributos Técnicos (arquivo em excel)",
+            "u": "https://www.arsesp.sp.gov.br/dx/api/dam/v1/collections/7130971c-69f6-4273-a311-97cf25087939/items/f2493c60-ddf6-4d13-bd23-ddadb1008fb0/renditions/f719a780-5815-4f3f-8c49-884672de709f?binary=true",
+            "data": "2026-12-03T12:41",
+            "silencioso": true
+          },
+          {
+            "k": "00e9a3ed-0cbc-4b14-ada3-5bb1682bb384",
+            "t": "Relatório de Análise de Impacto Regulatório (AIR)",
+            "u": "https://www.arsesp.sp.gov.br/dx/api/dam/v1/collections/7130971c-69f6-4273-a311-97cf25087939/items/00e9a3ed-0cbc-4b14-ada3-5bb1682bb384/renditions/2a4a0134-2d01-4bf5-a13a-e521fa3e99db?binary=true",
+            "data": "2026-12-03T12:41",
+            "silencioso": true
+          }
+        ]
+      }
+    },
+    "vistos": {
+      "arsesp-cp-06-2025": [
+        "1873daed",
+        "597bc2bd",
+        "758a752b",
+        "775c0db1",
+        "8938a671",
+        "93da5755",
+        "99d4b81d",
+        "b5a524bc",
+        "d280dfcb",
+        "fd9b567b"
+      ],
+      "arsesp-cp-07-2025": [
+        "5c0502b9",
+        "8114198a",
+        "9df5ed5d",
+        "a379c383",
+        "ba542d21",
+        "d3ee18e0",
+        "d5165737",
+        "e27897db"
+      ],
+      "arsesp-cp-09-2025": [
+        "12c161b6",
+        "1d8f9b48",
+        "26ece46b",
+        "4fe810c9",
+        "792242eb",
+        "8465fdaf",
+        "89aba22b",
+        "965465b8",
+        "ef7dc24d"
+      ],
+      "arsesp-cp-10-2025": [
+        "02b47b80",
+        "06a9b2e5",
+        "26bbf46d",
+        "3adca8aa",
+        "422a3011",
+        "4539d959",
+        "7014ea8c",
+        "ad92fe24",
+        "ec2e3e00"
+      ],
+      "arsesp-cp-13-2025": [
+        "50382581",
+        "54743235",
+        "6c57fbf7",
+        "8057a999",
+        "90fd3bcc",
+        "ab197d57",
+        "cd196957",
+        "f0766e5e",
+        "f1c96ebc"
+      ],
+      "arsesp-cp-14-2025": [
+        "0eddda2c",
+        "242d1cd3",
+        "46e743a1",
+        "62b22da7",
+        "636cbba7",
+        "6dd0b55c",
+        "7df0602e",
+        "dc7aad8d",
+        "f3a34b7a"
+      ],
+      "arsesp-cp-15-2025": [
+        "1329cf07",
+        "14abbbe0",
+        "1578d33a",
+        "441751fb",
+        "871f916c",
+        "90f6ed26",
+        "bcb4824d",
+        "f08cec8d",
+        "f603f860",
+        "f9ad93d4"
+      ],
+      "arsesp-cp-17-2025": [
+        "0b12f28d",
+        "543e028a",
+        "5789db01",
+        "5e0da6b6",
+        "877d519a",
+        "9957cceb",
+        "9cd14505",
+        "a34be849",
+        "b6857c9a",
+        "cc4f8384"
+      ],
+      "arsesp-cp-18-2025": [
+        "21351c9c",
+        "3a513f7c",
+        "3f819a8f",
+        "523a84d5",
+        "9a58f2a1",
+        "a3dbed7a",
+        "ad824fb9",
+        "ada00680",
+        "b764dfb5",
+        "e8e872b1"
+      ],
+      "arsesp-ap-01-2026": [
+        "02470f85",
+        "14f717a8",
+        "1a994268",
+        "2197e952",
+        "375a0c1f",
+        "91f69b5b",
+        "bdbc25e1",
+        "d61e8460"
+      ],
+      "arsesp-cp-01-2026": [
+        "056f60ab",
+        "0ecf0570",
+        "199d7755",
+        "509526be",
+        "677ec540",
+        "93683ed0",
+        "93926714",
+        "a49b1a87",
+        "c266c135"
+      ],
+      "arsesp-ap-02-2026": [
+        "0da38da8",
+        "599fbbd2",
+        "c420103b",
+        "fdb61019"
+      ],
+      "arsesp-cp-02-2026": [
+        "34bf49ef",
+        "3ae64d7b",
+        "4c4fd06f",
+        "503991fe",
+        "85983596",
+        "8675047f",
+        "8cbe327b",
+        "e7c70b22",
+        "f4b110f4",
+        "fafb00e8"
+      ],
+      "arsesp-cp-03-2026": [
+        "05812bab",
+        "1caa371a",
+        "396d98db",
+        "90ce3c91",
+        "ab6a3887",
+        "d2039a62",
+        "f926c9a6",
+        "fa042493"
+      ],
+      "arsesp-ap-04-2026": [
+        "31c65471",
+        "4bd5b2fe",
+        "7dbbc182",
+        "ab6fcfe7"
+      ],
+      "arsesp-cp-05-2026": [
+        "16ffeda2",
+        "1ab9d3a1",
+        "2cd9c348",
+        "3271ff44",
+        "4457adc1",
+        "50dad8ef",
+        "60bf54e8",
+        "677ab326",
+        "84decd97",
+        "942d3674",
+        "96359f91",
+        "ba7d55b2",
+        "e068f9f2",
+        "f693859c",
+        "fcb0902e"
+      ],
+      "arsesp-cp-06-2026": [
+        "4627e1dd",
+        "56a56353",
+        "76aa1844",
+        "aad2ff65",
+        "ab5f9334",
+        "b1f91ea0",
+        "be11ad3e",
+        "cfe4010d",
+        "d62cc12a"
+      ],
+      "arsesp-ap-07-2026": [
+        "3630e9f8",
+        "49e0afac",
+        "5f8f33d9",
+        "969eecc5",
+        "9da8d18b",
+        "e0e27f62"
+      ],
+      "arsesp-cp-10-2026": [
+        "15f7341b",
+        "24806ee7",
+        "66d96770",
+        "6c5c6526",
+        "82d796c2",
+        "a3afacf7",
+        "b303e2f3",
+        "ef6beac6"
+      ],
+      "arsesp-cp-11-2026": [
+        "0d1230d0",
+        "3285e1aa",
+        "3a1514c1",
+        "4779003a",
+        "967821f4",
+        "99a44c42",
+        "e5b65e6a"
+      ],
+      "arsesp-cp-14-2026": [
+        "056194ad",
+        "1e4f07ca",
+        "2a4e9d40",
+        "2ee384f4",
+        "3defd2bc",
+        "489a71f9",
+        "8041ca7a",
+        "85d1b938",
+        "a14b72aa",
+        "a64803c9",
+        "e123bbf4",
+        "e7c7f7fa",
+        "f54aab19",
+        "f7f7a191"
+      ],
+      "arsesp-cp-17-2026": [
+        "2006255a",
+        "46b26c46",
+        "5d8089b3",
+        "70bdf9af",
+        "7a592287",
+        "8a5e50fb",
+        "ebbed858",
+        "edfe406b",
+        "f249c59a",
+        "fe106780"
+      ],
+      "arsesp-cp-18-2026": [
+        "00e9a3ed",
+        "014bce60",
+        "3ca37c65",
+        "68484bdd",
+        "a7cb0167",
+        "ad679365",
+        "f2493c60"
+      ]
+    },
+    "pags": {
+      "arsesp-cp-06-2025": {
+        "em": null,
+        "n": 4,
+        "pend": true
+      },
+      "arsesp-cp-13-2025": {
+        "em": null,
+        "n": 2,
+        "pend": true
+      },
+      "arsesp-cp-15-2025": {
+        "em": null,
+        "n": 2,
+        "pend": true
+      },
+      "arsesp-cp-17-2025": {
+        "em": null,
+        "n": 2,
+        "pend": true
+      },
+      "arsesp-cp-18-2025": {
+        "em": null,
+        "n": 2,
+        "pend": true
+      },
+      "arsesp-cp-05-2026": {
+        "em": "2026-12-29T18:57:52+00:00",
+        "n": 2
+      },
+      "arsesp-cp-14-2026": {
+        "em": "2026-12-29T18:57:52+00:00",
+        "n": 2
+      }
+    },
+    "ant_em": "2026-12-29T18:57:52+00:00",
+    "lido_em": "2026-12-29T18:57:52+00:00"
   },
   "arsae": {
     "mod": {
@@ -4441,11 +5284,6 @@
     "TCU · sessões e acórdãos": {
       "desde": "2026-11-13T14:39:19+00:00",
       "erro": "acórdãos do TCU: Expecting value: line 1 column 1 (char 0)",
-      "avisado": "2026-12-29"
-    },
-    "ARSESP": {
-      "desde": "2026-12-22T19:12:04+00:00",
-      "erro": "API do SharePoint: Expecting value: line 1 column 1 (char 0)",
       "avisado": "2026-12-29"
     }
   },
