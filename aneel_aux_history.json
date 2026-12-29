@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28T17:45:14.057847-03:00",
+  "last_updated": "2026-12-29T00:37:04.336764-03:00",
   "items": {
     "partic_ap_007_2026": {
       "type": "partic_ap",
@@ -2521,6 +2521,20 @@
       "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/ano-novo-comeca-com-bandeira-tarifaria-verde-em-janeiro",
       "summary": "A **ANEEL** anunciou que a bandeira tarifária em janeiro de **2027** será **verde**, sem custo adicional para os consumidores. Isso se deve às condições favoráveis de geração de energia e aos níveis dos reservatórios.",
       "added_at": "2026-12-24T02:52:58.472868-03:00"
+    },
+    "partic_mme_cp_10246": {
+      "type": "partic_mme_cp",
+      "title": "Consulta Pública MME nº 10246",
+      "date": null,
+      "link": "https://consultas-publicas.mme.gov.br/home/consulta/10246",
+      "summary": "Regulamenta índices mínimos de eficiência energética para refrigeradores comerciais. Define critérios e metas para o setor.",
+      "added_at": "2026-12-29T00:37:03.836446-03:00",
+      "objeto": "Estabelece a regulamentaçao específica de índices mínimos de eficiência energética de refrigeradores comerciais",
+      "deadline": "24/02/2027",
+      "start_date": "29/12/2026",
+      "fonte": "MME",
+      "sei_processo": "48360.000447/2026-63",
+      "first_seen": "2026-12-29T00:37:03.836466-03:00"
     }
   }
 }
