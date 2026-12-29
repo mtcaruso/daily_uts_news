@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T08:02:27.239261-03:00",
+  "last_updated": "2026-12-29T09:03:28.089989-03:00",
   "items": {
     "portarias_portaria-mme-n-1-2026": {
       "category": "portarias",
@@ -6314,6 +6314,62 @@
       "added_at": "2026-12-24T10:33:16.799078-03:00",
       "summarized_at": "2026-12-24T10:33:28.313304-03:00",
       "notified_at": "2026-12-24T10:33:36.179371-03:00"
+    },
+    "portarias_portaria-mme-n-192-2026": {
+      "category": "portarias",
+      "label": "Portaria MME",
+      "slug": "portaria-mme-n-192-2026",
+      "title": "Portaria MME nº 192/2026",
+      "url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-mme-n-192-2026.pdf/view",
+      "pdf_url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-mme-n-192-2026.pdf",
+      "date_modified": "29/12/2026",
+      "ementa": "Designa em caráter excepcional, GUSTAVO SANTOS MASILI, matrícula SIAPE nº 4663022, para exercer o encargo de substituto eventual do Diretor do Departamento de Transformação e Tecnologia Mineral da Secretaria Nacional de Geologia, Mineração e Transformação Mineral, código FCE 1.15, no período de 31 de dezembro de 2026 a 23 de janeiro de 2027, em razão dos impedimentos legais ou regulamentares do titular e do substituto eventual.",
+      "summary": "Designa **GUSTAVO SANTOS MASILI** como substituto eventual do Diretor do Departamento de Transformação e Tecnologia Mineral, no período de **31/12/2026** a **23/01/2027**.",
+      "added_at": "2026-12-29T09:02:38.411217-03:00",
+      "summarized_at": "2026-12-29T09:02:49.915853-03:00",
+      "notify_skipped": "pessoal"
+    },
+    "portarias_portaria-mme-n-953-2026": {
+      "category": "portarias",
+      "label": "Portaria MME",
+      "slug": "portaria-mme-n-953-2026",
+      "title": "Portaria MME nº 953/2026",
+      "url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-mme-n-953-2026.pdf/view",
+      "pdf_url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-mme-n-953-2026.pdf",
+      "date_modified": "29/12/2026",
+      "ementa": "Altera a Portaria MME nº 884, de 19 de novembro de 2025, que dispõe sobre a remuneração da Empresa Brasileira de Administração de Petróleo e Gás Natural S.A. - Pré-Sal Petróleo S.A. - PPSA.",
+      "summary": "Altera a Portaria MME nº 884/2025, ajustando a remuneração da **Pré-Sal Petróleo S.A. - PPSA**.",
+      "added_at": "2026-12-29T09:02:38.411217-03:00",
+      "summarized_at": "2026-12-29T09:02:54.773934-03:00",
+      "notified_at": "2026-12-29T09:03:12.809597-03:00"
+    },
+    "portarias_portaria-mme-n-955-2026": {
+      "category": "portarias",
+      "label": "Portaria MME",
+      "slug": "portaria-mme-n-955-2026",
+      "title": "Portaria MME nº 955/2026",
+      "url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-mme-n-955-2026.pdf/view",
+      "pdf_url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-mme-n-955-2026.pdf",
+      "date_modified": "29/12/2026",
+      "ementa": "Regulamenta, no âmbito do Ministério de Minas e Energia, as ações de desenvolvimento de pessoas previstas na Portaria MME nº 922, de 30 de junho de 2026, e estabelece procedimentos para implementação da Política Nacional de Desenvolvimento de Pessoas - PNDP.",
+      "summary": "Regulamenta ações de desenvolvimento de pessoas e estabelece procedimentos para a Política Nacional de Desenvolvimento de Pessoas (PNDP) no MME.",
+      "added_at": "2026-12-29T09:02:38.411217-03:00",
+      "summarized_at": "2026-12-29T09:02:59.643720-03:00",
+      "notified_at": "2026-12-29T09:03:20.421958-03:00"
+    },
+    "portarias_portaria-normativa-mme-n-150-2026": {
+      "category": "portarias",
+      "label": "Portaria MME",
+      "slug": "portaria-normativa-mme-n-150-2026",
+      "title": "Portaria Normativa MME nº 150/2026",
+      "url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-normativa-mme-n-150-2026.pdf/view",
+      "pdf_url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-normativa-mme-n-150-2026.pdf",
+      "date_modified": "29/12/2026",
+      "ementa": "Altera a Portaria Normativa MME nº 115, de 23 de julho de 2025, que estabelece diretrizes para a otimização do uso de geração de energia elétrica inflexível proveniente de usinas termelétricas no Sistema Interligado Nacional - SIN em cenário de excedentes energéticos.",
+      "summary": "Otimiza uso de termelétricas inflexíveis no SIN em cenários de excedentes energéticos, alterando a Portaria Normativa MME nº **115/2025**.",
+      "added_at": "2026-12-29T09:02:38.411217-03:00",
+      "summarized_at": "2026-12-29T09:03:04.566491-03:00",
+      "notified_at": "2026-12-29T09:03:28.089780-03:00"
     }
   },
   "first_run_done": true
