@@ -1,12 +1,6 @@
 {
-  "last_updated": "2026-12-30T08:01:37.953121-03:00",
+  "last_updated": "2026-12-30T08:30:27.903892-03:00",
   "items": {
-    "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSUZHWWVaX2JlNU1pZTAyTUtYLUFOZXZqSVRVZHJDcFZqbmtWUFJjbzVDblQtb0JoQjQyMFItWFVvM2RFbWRtRldVNDdHUGhNQ3ZGcW1wVE1Kdkdwam1zU0czTXZOckJOQWRpbHhHbWlDN2F0ZE5DTld0ZWxDeVBJa20tLXh3MjRKOEFMLWlHV2pXXzZXUEk0UWI2dzMyQXJmZ0U0WktPUEZwbEVJ0gG7AUFVX3lxTE1JSlVLUnhKTGstU01FTHdrMkZDbGl5eU1tTkFlRnlneE1DUENVeXpJd1R1QUc5Q3hoSHBsM0ZnRHdIUXAwSUdZcENOODUxVFJjMnEyZlJKMWEyWGpjdmdhLVJwc0FrNXlYUC0wVkFFOFhGYm5YUDV0TEhDME1EOG94NHBmNU9LSlJCb2YzV204MHI5OHd5LVpyVzFORFNYanVxLWJmSXhpRzBYeThtS3J3U21wVEk3ZVVOdk0?oc=5": {
-      "title": "Prefeito do Rio defende concessão do Santos Dumont - Valor Econômico",
-      "summary": "O prefeito do Rio, Eduardo Cavaliere, defenderá junto ao presidente Lula a concessão do aeroporto Santos Dumont. O objetivo é viabilizar investimentos no terminal, que tem limite de **6,5 milhões** de passageiros/ano, e consolidar o sistema aeroportuário da cidade após o leilão do Galeão em março.",
-      "source": "",
-      "added_at": "2026-12-16T08:02:09.630643-03:00"
-    },
     "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVzlVRmFCMFg4Xy1uY1dSNW9TYVVHRWlJU1NWd09NLXN0cmdDajdOZFhTU011SlRoay1UMHBkY1dRSk1PdjcxWTNvajh2S3FkX3U1WE1NODZZZVhhWVpNeHlJbGVLQndsMmExY2p5QkN1UkVpRk84NFBpMkNXYVdoZDJueTJrTWR5WjlucXZCMmRVWXZ4cFFhTFptVTQ2UDJRM09NSExyTVpBbnRzbkI1ZXBB?oc=5": {
       "title": "Coluna Giro Energia: Cepel conquista credenciamento na Embrapii - CanalEnergia",
       "summary": null,
@@ -4475,7 +4469,7 @@
       "source": "",
       "added_at": "2026-12-30T07:00:56.253105-03:00",
       "error": "no_article",
-      "attempts": 3
+      "attempts": 4
     },
     "https://news.google.com/rss/articles/CBMipAFBVV95cUxNT0NxZUptTDk4ZlNmLWZTbUoyaGpyY25FUkQ3aDd2cXpzcFJwU25RSGRQSElHYmZwWk1hSkJ3YUEwcmpvYVc4dXp5NDl3VmU2R3JqYU9LTmJ5bmlmLVo1eWJhQ21CSms2VkdwdGJ3SG1ucTlpeFd4d3c1ajVRdWUxQ3NqdWV1cDZLU3FOMTBNVzZ1ZTkxRXZpdzZ6Z1F1RXVweFl3cdIBswFBVV95cUxQcDZoR1RtV01HVHFpb2YySWRpaTlib2g5UWJrLUQtVFJsS3Y0UzNkSWVOU3l1M0Z3WmNwNTNjVkFaaUhiQ0xzdmZpM3JIbm9nbU56WGFQMTN5SXNQSDJtOEdXX0dVMFVkcWZIdGUySnRweFVIVXFKZURmd29XSFdsY2N0anBjRXFRRWNWZF9rMTI4cEVUdlBjVWhhRUk1LUhhT1dNdDh6OTJlN3FvZGlrRzRSZw?oc=5": {
       "title": "Pragmatismo comercial para enfrentar barreiras tarifárias - Valor Econômico",
@@ -4538,6 +4532,14 @@
       "added_at": "2026-12-30T07:31:22.796169-03:00",
       "error": "no_article",
       "attempts": 1
+    },
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOVhSaXNsdHJ0ejI2ZGd2Ylc5VFI4ajNpeDBzR2JOOS1TT0hNMk5TWk4tSWZpZ2dGaXFhcmJPX3N4ZUxFOGxuWnBheEh1QU8tMDhfeGl1UVVzTWE4VGdpZ3NJaXdlNmU4eHZ3UUhIampkRFAtQjJnbk1hTWk5aGowdENLbThuRndTd3JZWEItOVNHNmVqaVdzVzFUeFFOWllOSEdHb2gzcmdfSmIyNVhTc2Z2Wl8waHAtMG5IaFZhSEPSAc8BQVVfeXFMUE5rbTBXX0NEbW5HN1lIa1hOUFVuVnZNYWd2LVVIMDVDeEtrVi1ERzhlR3piTEVRaTJuYXRiSUFtVmNCM3AxdUREd3JkaFJZQ2FTRVotY0JQZVV2VGc4MjN2RVZJQjMwTklNME56X2w1MTNSamNVem1UNnBDWXFSblBaZ2ZUS3hSanBOYWZnTVVWalB3MkRiWldid1lnbU12bHJUUXZHUmZUUGYyc2FDWXVmWUNoenhabDk5VzcwRFhUeXRscWw1eFRqYWg0eVNv?oc=5": {
+      "title": "Aegea aprova cisão dos negócios de manejo de resíduos sólidos urbanos - Valor Econômico",
+      "summary": "A Aegea informou que seus acionistas aprovaram a cisão parcial relacionada à integralidade dos negócios de manejo de resíduos sólidos urbanos para a Regenera Participações. Com os agentes atentos à possibilidade de novos aumentos de juros nos Estados Unidos, as sinalizações contidas no documento tendem a movimentar os preços na renda fixa, bolsas e câmbio a nível global Stoxx 600 (+0,24%), Dax…",
+      "source": "",
+      "added_at": "2026-12-30T08:30:27.893037-03:00",
+      "summary_source": "extractive",
+      "reresume_attempts": 1
     }
   }
 }
