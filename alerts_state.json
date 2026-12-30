@@ -3113,7 +3113,7 @@
       }
     },
     "ant_em": "2026-12-30T05:03:57+00:00",
-    "lido_em": "2026-12-30T05:03:57+00:00"
+    "lido_em": "2026-12-30T05:08:54+00:00"
   },
   "arsae": {
     "mod": {
@@ -5309,7 +5309,11 @@
     "inlabs-24796063",
     "inlabs-24796781",
     "inlabs-24794464",
-    "inlabs-24797510"
+    "inlabs-24797510",
+    "inlabs-24812414",
+    "inlabs-24812413",
+    "inlabs-24809371",
+    "inlabs-24812412"
   ],
   "sei_parado": "2026-12-29",
   "saude": {},
@@ -5324,7 +5328,7 @@
     "partic_cp_040_2026": "obter subsídios e informações com vistas à regulamentação do fim do desconto na TUSD/TUST aos consumidores, em razão do disposto no § 14 do art. 26 da Lei nº 9.427/1996, inserido pela Lei nº 15.269/2025",
     "partic_cp_041_2026": "obter subsídios para avaliar o Plano de Ação apresentado pela Âmbar Energia Amazonas S.A., relativo aos itens I a III da Subcláusula Segunda da Cláusula Quarta do Terceiro Termo Aditivo ao Contrato de Concessão nº 001/2019-ANEEL",
     "partic_cp_033_2026": "obter subsídios para o aprimoramento do Módulo 3 do Procedimentos de Distribuição de Energia Elétrica no Sistema Elétrico Nacional - PRODIST para estabelecimento de requisitos de observabilidade, operabilidade e controlabilidade dos Recursos Energéticos Distribuídos (REDs), bem como do Relatório de ",
-    "partic_ts_043_2026": "obter contribuições para revisão do Submódulo 2.10 - Requisitos técnicos mínimos para a conexão às instalações de transmissão dos Procedimentos de Rede (Requisitos) e os demais submódulos por ele afetados",
+    "partic_ts_043_2026": "obter contribuições para revisão do Submódulo 2.10 - Requisitos técnicos mínimos para a conexão às instalações de transmissão dos Procedimentos de Rede (Requisitos) e os demais submódulos por ele afetado. Período para envio: O prazo para contribuição foi prorrogado até 18/01/2027. Permanecem inalter",
     "partic_cp_042_2026": "receber contribuições sobre a Análise de Impacto Regulatório e a minuta de Resolução Normativa relativas ao tratamento do excesso de geração da Micro e Minigeração Distribuída apurado na contabilização da carga das distribuidoras",
     "partic_cp_044_2026": "receber contribuições para a minuta de resolução autorizativa que autoriza o Operador Nacional do Sistema Elétrico (ONS) a desenvolver, em ambiente regulatório experimental (sandbox regulatório), o Mecanismo de Acionamento Intermediado (MAI) para despacho dos Recursos Energéticos Distribuídos (RED)",
     "partic_ts_044_2026": "obter subsídios para o aprimoramento da proposta de Norma de Organização sobre Capacitação e Gestão do Conhecimento dos Conselhos de Consumidores",
@@ -5729,7 +5733,6 @@
     }
   },
   "aneel_dou_dias": {
-    "2026-12-10 DO3": "fim",
     "2026-12-10 DO3E": "fim",
     "2026-12-11 DO3": "fim",
     "2026-12-11 DO3E": "fim",
@@ -5768,7 +5771,8 @@
     "2026-12-28 DO3": "fim",
     "2026-12-28 DO3E": "fim",
     "2026-12-29 DO3": "fim",
-    "2026-12-29 DO3E": "fim"
+    "2026-12-29 DO3E": "fim",
+    "2026-12-30 DO3": "fim"
   },
   "anp_cp": {
     "cps": {
