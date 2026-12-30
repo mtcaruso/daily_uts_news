@@ -1,31 +1,30 @@
 {
- "gerado_em": "2026-12-30T08:37:11-03:00",
+ "gerado_em": "2026-12-30T08:52:04-03:00",
  "fontes": {
   "ANEEL": {
-   "ok": false,
-   "lido_em": "2026-12-30T08:37:11-03:00",
-   "listagem_pc": "2026-12-30T03:00:02.710320-03:00",
-   "erro": "ANEEL · DOU Seção 3: DOU Seção 3 (INLABS): HTTPSConnectionPool(host='inlabs.in.gov.br', port=443): Ma"
+   "ok": true,
+   "lido_em": "2026-12-30T08:52:04-03:00",
+   "listagem_pc": "2026-12-30T03:00:02.710320-03:00"
   },
   "MME": {
    "ok": true,
-   "lido_em": "2026-12-30T08:37:11-03:00"
+   "lido_em": "2026-12-30T08:52:04-03:00"
   },
   "ARSESP": {
    "ok": true,
-   "lido_em": "2026-12-30T08:37:11-03:00"
+   "lido_em": "2026-12-30T08:52:04-03:00"
   },
   "ANP": {
    "ok": true,
-   "lido_em": "2026-12-30T08:35:43-03:00"
+   "lido_em": "2026-12-30T08:50:51-03:00"
   },
   "ARSAE": {
    "ok": true,
-   "lido_em": "2026-12-30T08:37:11-03:00"
+   "lido_em": "2026-12-30T08:52:04-03:00"
   },
   "Pauta ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-30T08:37:11-03:00"
+   "lido_em": "2026-12-30T08:52:04-03:00"
   },
   "SEI": {
    "ok": true,
@@ -33,7 +32,7 @@
   },
   "Projetos MME": {
    "ok": true,
-   "lido_em": "2026-12-30T08:37:11-03:00"
+   "lido_em": "2026-12-30T08:52:04-03:00"
   },
   "TCU": {
    "ok": true,
