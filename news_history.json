@@ -1,24 +1,6 @@
 {
-  "last_updated": "2026-12-30T13:34:02.397547-03:00",
+  "last_updated": "2026-12-30T14:02:16.584868-03:00",
   "items": {
-    "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSUp6TnVjUklhZjlScHdHRC10RHktQUFraERQRHNvelJrdUpJZjh5Yk1jcjVWZUlZUjE0UDhKdHZSeU1iUmEteDVkNmYxSC1PcTh6alBOVnBnOXVtT05GN2gzbWVUdS1KZ2hmRVAyZG9fVUIzdFpQZW9kTmp1S2lZaV8waWJwbXBBSjNpbGpyYVlPYzVLNG1oYU9QeXNWR1pHY01SV2l6LTVXNFdfUlVxOU96OWx0aWNhVDVxY1EzeGtwd3RSaXlkYkxXSDA5RFlRWmFCR2JfZjc3ZGVyam9ITA?oc=5": {
-      "title": "Petrobras propõe reajuste abaixo da inflação pela primeira vez em 12 anos - Folha de S.Paulo",
-      "summary": "A **Petrobras** propôs um reajuste salarial de **5,73%** para seus funcionários, abaixo da inflação de **9,53%** (IPCA). Sindicatos, como o Sindipetro-RJ, rejeitaram a proposta e ameaçam greve, pedindo um reajuste de **18%**. A empresa enfrenta crise financeira devido à queda do petróleo e à Operação Lava Jato.",
-      "source": "",
-      "added_at": "2026-12-16T13:48:32.341789-03:00"
-    },
-    "https://news.google.com/rss/articles/CBMikwFBVV95cUxObTJnY3dFY2ItZF9oUWoxY3hxQ1VmVkRmcW1kUmE1NmVwaklrX1ZtTUpvMDhqempUaXkxd1hkTTFlbWZLTGNnTnF2Mk5YQ3N6SXE2QXMyZDBMMUdxOXFWLU9jNzNYZ2p0dm0yNmoyYlhQbGhiVENJcFNJNVNGQm42RDBuV1ZWM0VEQnRDSVZMc3ZnRWs?oc=5": {
-      "title": "ANA aprova inclusão de drenagem em contratos de saneamento - Agência iNFRA",
-      "summary": "A **ANA** (Agência Nacional de Águas e Saneamento Básico) aprovou a inclusão de serviços de drenagem e manejo de águas pluviais em contratos de saneamento. A decisão visa padronizar instrumentos negociais e abre um novo mercado bilionário, atualmente gerido por prefeituras. A norma (NR) aprovada busca uniformizar o setor, com diretrizes nacionais e participação das ERIs (Entidades Reguladoras Infranacionais).",
-      "source": "",
-      "added_at": "2026-12-16T13:48:32.341836-03:00"
-    },
-    "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbzhQbWUxN2l0RVktbXVXRElWZVVLOHQybTh1Y0VBSjlKOTBtNXNRdnh0Q3VZOTlmRkNmVzVVN3ROdjJzZ2d2MXVDcE1jakJlaXphWDF1UVZ3RzZkVVV6alo4cl9XSjhWTlFzdHdha0NkOFl0UXJ6WUZjaXZXSmVQTlZmR3UwSDN1SXlVMm40d1d6U29SbU44Q1VJQjBRd3dSUmZERkZrQQ?oc=5": {
-      "title": "iNFRAideias: Taesa defende critério técnico em relicitações de transmissão - Agência iNFRA",
-      "summary": "O CEO da **Taesa**, Rinaldo Pecchio Jr., defende que critérios técnicos sejam considerados em relicitações de concessões de transmissão de energia. Ele argumenta que a qualidade técnica dos ativos existentes deve ser preservada, e que grandes deságios são improváveis em leilões de ativos já em operação. A **ANEEL** está discutindo o tema.",
-      "source": "",
-      "added_at": "2026-12-16T13:48:32.341847-03:00"
-    },
     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRDEweWdiNmtoN3hOcnk1bk1GT3Rud251TXNlVExSQzlmUDZMa09lVzdLM2FrMGJLQ0lFWmFPdFc3RnFlYXlGSXNHWk5iT1NzUUpIRU9Ya3pxc1JJM1NLcDJ4aHE4YmdEZkp0VndMWWFZUXd3cmotYWZjeHQ4dUtQYzFYYTlvWkJSUGxUakhIUF85cGxHU0lFNm9uWm15X3ZobF9Pbk90YXFsa2p0UUpJdHR4TGZtSlBXTG1mVFowMVdHMFk?oc=5": {
       "title": "Tarcísio diz que ‘há quem queira difamar’ a Sabesp após denúncias de contaminação - Estadão",
       "summary": null,
@@ -4485,7 +4467,7 @@
       "source": "",
       "added_at": "2026-12-30T11:32:24.823117-03:00",
       "error": "no_article",
-      "attempts": 5
+      "attempts": 6
     },
     "https://news.google.com/rss/articles/CBMixgFBVV95cUxNT3Y1aWE1MWVha1JGRnBadDJ4WUEwWWhrYmljeGlHaGFFMmlrOFpudkhvVXh1QTBIWjFHbEZjSlpxUmdsNDk0cTBLZExfNVJyTWd0eGtybm9VY2hvQk55ZXh1bFBIdVpzTUYxMHhnTjBHQjQ4OEQ1U2VPRmVRaWFTSnR2TndMckRuX0w2N2RYN1pNTjJ0UzViZk1FT1labGlIWHA5UEZkc1hRNHJKeFMxVWdQcy1iNmEwOFpnY0t3SlBjNUZGVVE?oc=5": {
       "title": "Desembargador mantém suspensão do leilão de Jacareacanga - CanalEnergia",
@@ -4546,6 +4528,12 @@
       "summary": "A **LG Electronics Brasil** lançou o Freezer Horizontal B305 Inverter, de **291 litros**, com Compressor Inverter e classificação energética A. O modelo visa otimizar a conservação de alimentos e a eficiência energética para pequenos negócios, com recursos como controle de temperatura de 8 níveis e revestimento interno resistente à corrosão.",
       "source": "",
       "added_at": "2026-12-30T13:34:02.392471-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxPblVBMFZWelRneldjMEloVGcwZVJPZ25ZbWN6dWFJaXpKWWFBc3Q2cWktV0lBRVp0TUxjQVdaWUZHZTRDdGtRTGpMdUpXOVg3Um1LNC1RYzRDejl5V2hJNGlSbVdZQzdtVnoxN1d4N1owWUc0OTBXS1prdjdqTm9Nc3hZc0kyRDZxUVVMck9oSDdHNDFMaVZzSHBTbFVXQTYyb2JOdEViR1lNYmZpVEFiMTgwd2JZVUY2eDQtT0E1NkVmdnAtZFHSAdQBQVVfeXFMT1M3bExiZ0owWkZNdXlVWmZxOVdoNmxreW5SWW1MTWZaRjBSUWQtNnRiNHJmNy1ZNkVEXzdvSUV0Wm1TNVdfcDRER1ExYi1WMzNrZklaOTVRdXB6aGwzbno3Q01KZTg3YWo0eHdDODM3S1YzM0sxWXh0YmY5blo2b0h3VW5iazdGYWhPelJvODhZdzItdWVWNmpYZkVhQjdERnFYSVVvUzZrV1pmODFybG12OHlBRjNiQlhQWFBMY0ExOHlMS002YmdWcjJGbnVmYm14aW0?oc=5": {
+      "title": "S&P atribui nota de crédito global ‘B’ e perspectiva estável à Raízen Energia - Valor Econômico",
+      "summary": "A **S&P Global Ratings** atribuiu rating global 'B' e rating nacional 'brA-' com perspectiva estável à **Raízen Energia**, após sua reestruturação financeira. A nova empresa, focada em açúcar, etanol e bioenergia, terá cerca de **R$ 9 bilhões** em dívida e alavancagem projetada de 2x Ebitda em 2027. A agência alerta para consumo de caixa de **R$ 1,5 a R$ 1,8 bilhão** anuais e aponta riscos como produtividade agrícola, El Niño e governança.",
+      "source": "",
+      "added_at": "2026-12-30T14:02:16.579460-03:00"
     }
   }
 }
