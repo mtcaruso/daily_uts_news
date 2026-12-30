@@ -1,38 +1,38 @@
 {
- "gerado_em": "2026-12-30T13:17:56-03:00",
+ "gerado_em": "2026-12-30T14:18:44-03:00",
  "fontes": {
   "ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-30T13:17:56-03:00",
-   "listagem_pc": "2026-12-30T03:00:02.710320-03:00"
+   "lido_em": "2026-12-30T14:18:44-03:00",
+   "listagem_pc": "2026-12-30T14:03:05.652583-03:00"
   },
   "MME": {
    "ok": true,
-   "lido_em": "2026-12-30T13:17:56-03:00"
+   "lido_em": "2026-12-30T14:18:44-03:00"
   },
   "ARSESP": {
    "ok": true,
-   "lido_em": "2026-12-30T13:17:56-03:00"
+   "lido_em": "2026-12-30T14:18:44-03:00"
   },
   "ANP": {
    "ok": true,
-   "lido_em": "2026-12-30T13:05:45-03:00"
+   "lido_em": "2026-12-30T14:06:35-03:00"
   },
   "ARSAE": {
    "ok": true,
-   "lido_em": "2026-12-30T13:17:56-03:00"
+   "lido_em": "2026-12-30T14:18:44-03:00"
   },
   "Pauta ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-30T13:17:56-03:00"
+   "lido_em": "2026-12-30T14:18:44-03:00"
   },
   "SEI": {
    "ok": true,
-   "lido_em": "2026-12-29T15:59:55.305458-03:00"
+   "lido_em": "2026-12-30T14:03:38.991172-03:00"
   },
   "Projetos MME": {
    "ok": true,
-   "lido_em": "2026-12-30T13:17:56-03:00"
+   "lido_em": "2026-12-30T14:18:44-03:00"
   },
   "TCU": {
    "ok": true,
@@ -269,21 +269,6 @@
    "fonte": "listagem"
   },
   {
-   "id": "aneel-ts-043-2026",
-   "orgao": "ANEEL",
-   "tipo": "Tomada de Subsídios",
-   "sigla": "TS",
-   "numero": "043/2026",
-   "tema": "Revisão do Submódulo 2.10 – Requisitos técnicos mínimos para a conexão às instalações de transmissão dos Procedimentos de Rede (Requisitos) e os demais submódulos por ele afetados.",
-   "inicio": "2026-11-09",
-   "fim": "2026-12-24",
-   "situacao": "encerrada",
-   "setor": "energia",
-   "link": "https://antigo.aneel.gov.br/tomadas-de-subsidios",
-   "docs": [],
-   "fonte": "listagem"
-  },
-  {
    "id": "aneel-cp-042-2026",
    "orgao": "ANEEL",
    "tipo": "Consulta Pública",
@@ -376,6 +361,21 @@
    "situacao": "aberta",
    "setor": "energia",
    "link": "https://antigo.aneel.gov.br/consultas-publicas",
+   "docs": [],
+   "fonte": "listagem"
+  },
+  {
+   "id": "aneel-ts-043-2026",
+   "orgao": "ANEEL",
+   "tipo": "Tomada de Subsídios",
+   "sigla": "TS",
+   "numero": "043/2026",
+   "tema": "Revisão do Submódulo 2.10 – Requisitos técnicos mínimos para a conexão às instalações de transmissão dos Procedimentos de Rede (Requisitos) e os demais submódulos por ele afetados.",
+   "inicio": "2026-11-09",
+   "fim": "2027-01-18",
+   "situacao": "aberta",
+   "setor": "energia",
+   "link": "https://antigo.aneel.gov.br/tomadas-de-subsidios",
    "docs": [],
    "fonte": "listagem"
   },
@@ -1309,15 +1309,24 @@
    "numero": "48500.032821/2025-67",
    "tipo": "Leilão de Geração: Reserva de Capacidade",
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?wt7h6hFBI_9S3DJjGLl0dpQiiSEQL4RcICP821UP_Zu3te9Mz8pMgdSFPXZPRHsDc8jMQ17erGYJfOcrc-boqx36eC8gk5R8M9ege_5_uteiv5bhHCUJRjHAMcTv0Bn_",
-   "lido_em": "2026-12-29T15:59:21.073326-03:00",
+   "lido_em": "2026-12-30T14:03:11.463548-03:00",
    "documentos": [
+    {
+     "data": "2026-12-30",
+     "tipo": "Nota Técnica 31",
+     "unidade": "CPL",
+     "unidade_nome": "Comissão Permanente de Leilões",
+     "protocolo": "0539675",
+     "link": null,
+     "anexado": false
+    },
     {
      "data": "2026-12-24",
      "tipo": "Registro de Reunião 51",
      "unidade": "SEL",
      "unidade_nome": "Secretaria de Leilões",
      "protocolo": "0540479",
-     "link": null,
+     "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzObjCRSPnpEgjnGaELypNBxN1hpR7KTq1b-yC19vGJH6G0S6KMqkLnrja88F9Rqu6H55vCFBbXATAq_2ASwkRrB",
      "anexado": false
     },
     {
@@ -1357,6 +1366,15 @@
      "anexado": false
     },
     {
+     "data": "2026-12-09",
+     "tipo": "Leilão de Geração: Reserva de Capacidade",
+     "unidade": "PROTOCOLO-GERAL",
+     "unidade_nome": "Protocolo-Geral",
+     "protocolo": "48500.035937/2026-39",
+     "link": null,
+     "anexado": true
+    },
+    {
      "data": "2026-12-08",
      "tipo": "Relatório Registro de reunião 49",
      "unidade": "SEL",
@@ -1375,34 +1393,40 @@
      "anexado": false
     },
     {
-     "data": "2026-12-07",
-     "tipo": "Memória",
-     "unidade": "GAB - APOIO",
-     "unidade_nome": "Gabinete de Apoio à Diretoria",
-     "protocolo": "0524915",
-     "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzNGJkRHCjl_GmAO9o4Bs3-EUNt0AUidiuSyP3vbnHJ-XdahPPsSIs6x8DtuozyhVXZnaJsRwvdGe0M189fYlvUH",
-     "anexado": false
-    },
-    {
-     "data": "2026-11-27",
-     "tipo": "Recibo",
-     "unidade": "GAB IV - GNSJ",
-     "unidade_nome": "Gabinete de Assessoramento ao Diretor Gentil Nogueira de Sá Junior",
-     "protocolo": "0516916",
-     "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzMuwHh8-LbZHopbaXaaa3izQUe0JbZquyThIMDRlHDwsspZ18ucBNdSJ8Vgj6ewXfLhzJ6Mb2Z6l7AaYW9XE3MS",
-     "anexado": false
-    },
-    {
-     "data": "2026-11-26",
-     "tipo": "Extrato da Decisão da Diretoria",
-     "unidade": "SGE - PUBLICAÇÃO",
-     "unidade_nome": "(Somente encaminhamento de processos para publicação de atos oficiais)",
-     "protocolo": "0514643",
-     "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzMstuPfiqrP0o08PMI2YtnY1xT5MQfFpg7NJPg6zBB4S5Fc9h1CX88TC0E2q3pI93Xikni1AY8kd5RslKZicmoe",
-     "anexado": false
+     "data": "2026-12-08",
+     "tipo": "Leilão de Geração: Reserva de Capacidade",
+     "unidade": "PROTOCOLO-GERAL",
+     "unidade_nome": "Protocolo-Geral",
+     "protocolo": "48500.035755/2026-68",
+     "link": null,
+     "anexado": true
     }
    ],
    "andamentos": [
+    {
+     "data": "2026-12-30",
+     "hora": "12:59",
+     "unidade": "GAB IV - GNSJ",
+     "descricao": "Processo remetido pela unidade CPL",
+     "hash": "80a3c73f1d01",
+     "rotina": true
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "11:20",
+     "unidade": "CPL",
+     "descricao": "Processo 48500.035937/2026-39 anexado",
+     "hash": "27bfde7471a6",
+     "rotina": true
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "11:17",
+     "unidade": "CPL",
+     "descricao": "Processo 48500.035755/2026-68 anexado",
+     "hash": "2d15c5af193a",
+     "rotina": true
+    },
     {
      "data": "2026-12-28",
      "hora": "11:36",
@@ -1457,30 +1481,6 @@
      "unidade": "SGE - PUBLICAÇÃO",
      "descricao": "Reabertura do processo na unidade",
      "hash": "1858d456caef",
-     "rotina": true
-    },
-    {
-     "data": "2026-12-08",
-     "hora": "16:48",
-     "unidade": "GAB - APOIO",
-     "descricao": "Conclusão do processo na unidade",
-     "hash": "08743201795b",
-     "rotina": true
-    },
-    {
-     "data": "2026-12-08",
-     "hora": "09:45",
-     "unidade": "SEL",
-     "descricao": "Reabertura do processo na unidade",
-     "hash": "0cdc9a316a79",
-     "rotina": true
-    },
-    {
-     "data": "2026-12-08",
-     "hora": "09:06",
-     "unidade": "GAB V - WMF",
-     "descricao": "Reabertura do processo na unidade",
-     "hash": "0cc080b7149b",
      "rotina": true
     }
    ],
@@ -1576,8 +1576,8 @@
      "decisao": "A Diretoria, por unanimidade, decidiu ratificar a decisão proferida no 9º Circuito Deliberativo Público Ordinário de 2026 (item 1), realizado em 9 de junho de 2026, no sentido de: (i) homologar o resultado e adjudicar o objeto do Leilão nº 2/2026-ANEEL, denominado Leilão de Reserva de Capacidade na forma de Potência de 2026 – LRCAP de 2026 – UTEs a Gás Natural, Carvão Mineral e UHEs, às proponent…"
     }
    ],
-   "n_documentos": 502,
-   "n_andamentos": 630,
+   "n_documentos": 505,
+   "n_andamentos": 633,
    "grupo": "Geração e transmissão"
   },
   {
@@ -1586,7 +1586,7 @@
    "numero": "48500.906080/2022-16",
    "tipo": "Regulação da Geração: Normatização",
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?0TxMIY7suxqYeS0_-bnQRzBgPmJAHdOAenqaRd0Bw6N_JHI13VRarriyPP9VduBLW_dPwMCTHY8Ir2IGWKTLaMN8JVK-1-UHcPawEitVkiuoC9E-UYoeXKJRnr7olPMl",
-   "lido_em": "2026-12-29T15:59:23.541889-03:00",
+   "lido_em": "2026-12-30T14:03:23.258303-03:00",
    "documentos": [
     {
      "data": "2025-04-17",
@@ -1809,7 +1809,7 @@
    "numero": "48500.902708/2024-76",
    "tipo": "Regulação da Geração: Tratativas sobre Programas e Contas Setoriais",
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?z3-naSmpl6_63qczD0vsEegOjw-LCorm020SWqclP62HKAZ52m_NOA3XovV2mCyVF59RvlCdEV6BmAE9PzKZ4gs20sfR2gPdfywmn7_Dcd203eFbMe5fksCoDMrWWXQs",
-   "lido_em": "2026-12-29T15:59:25.986803-03:00",
+   "lido_em": "2026-12-30T14:03:25.732465-03:00",
    "documentos": [
     {
      "data": "2025-12-09",
@@ -2014,7 +2014,7 @@
    "numero": "48500.904885/2020-63",
    "tipo": "Regulação da Geração: Normatização",
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?z3-naSmpl6_63qczD0vsEegOjw-LCorm020SWqclP62HKAZ52m_NOA3XovV2mCyVF59RvlCdEV6BmAE9PzKZ4qCnRIGB4NqjaOt7Lc-WVtAaTTMdlrs4ML5ibbixneIs",
-   "lido_em": "2026-12-29T15:59:37.769287-03:00",
+   "lido_em": "2026-12-30T14:03:29.409266-03:00",
    "documentos": [
     {
      "data": "2026-12-22",
@@ -2291,7 +2291,7 @@
    "numero": "48500.900375/2019-83",
    "tipo": "Participação Pública: Consulta Pública",
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?z3-naSmpl6_63qczD0vsEegOjw-LCorm020SWqclP62HKAZ52m_NOA3XovV2mCyVF59RvlCdEV6BmAE9PzKZ4jrRCBX9KJd_Tc-8HyV58im8HRB2Hv-NnlX3gLH-XUWs",
-   "lido_em": "2026-12-29T15:59:50.321260-03:00",
+   "lido_em": "2026-12-30T14:03:33.854642-03:00",
    "documentos": [
     {
      "data": "2026-12-15",
@@ -2739,7 +2739,7 @@
    "numero": "48500.906028/2021-89",
    "tipo": "Regulação da Distribuição: Normatização",
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?0TxMIY7suxqYeS0_-bnQRzBgPmJAHdOAenqaRd0Bw6N_JHI13VRarriyPP9VduBLW_dPwMCTHY8Ir2IGWKTLaN6NHXuybNjmzn1mz8xjJSyHR82t8tMUza3olNQUCsE9",
-   "lido_em": "2026-12-29T15:59:52.641462-03:00",
+   "lido_em": "2026-12-30T14:03:36.197106-03:00",
    "documentos": [
     {
      "data": "2026-12-21",
@@ -2935,7 +2935,7 @@
    "numero": "48500.900599/2019-95",
    "tipo": "Gestão Tarifária: Distribuição - Revisão Tarifária Extraordinária - RTE",
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?0TxMIY7suxqYeS0_-bnQRzBgPmJAHdOAenqaRd0Bw6N_JHI13VRarriyPP9VduBLW_dPwMCTHY8Ir2IGWKTLaPCpQ_Wr8Tb55r3U3cZ2Bj0SN_mEwLi9QuIM2TEhkL08",
-   "lido_em": "2026-12-29T15:59:55.305458-03:00",
+   "lido_em": "2026-12-30T14:03:38.991172-03:00",
    "documentos": [
     {
      "data": "2026-12-04",
@@ -3330,6 +3330,31 @@
  ],
  "pauta_aberturas": [],
  "eventos": [
+  {
+   "uid": "ca17bd2facfd",
+   "dia": "2026-12-30",
+   "hora": "14:18",
+   "orgao": "ANEEL",
+   "tipo": "prazo",
+   "titulo": "TS 043/2026: prazo prorrogado",
+   "detalhe": "24/12 → 18/01 · Revisão do Submódulo 2.10 – Requisitos técnicos mínimos para a conexão às instalações de transmissão dos Procedimentos de Rede (Requisitos) e os demais submódulos por ele afetados.",
+   "link": "https://antigo.aneel.gov.br/tomadas-de-subsidios",
+   "ref": "aneel-ts-043-2026",
+   "detectado": true,
+   "visto_em": "2026-12-30T14:18:44-03:00"
+  },
+  {
+   "uid": "639f1d17b27a",
+   "dia": "2026-12-30",
+   "hora": null,
+   "orgao": "SEI",
+   "tipo": "documento",
+   "titulo": "Leilão LRCAP 2025 (geração reserva de capacidade): Nota Técnica 31",
+   "detalhe": "CPL · 48500.032821/2025-67",
+   "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?wt7h6hFBI_9S3DJjGLl0dpQiiSEQL4RcICP821UP_Zu3te9Mz8pMgdSFPXZPRHsDc8jMQ17erGYJfOcrc-boqx36eC8gk5R8M9ege_5_uteiv5bhHCUJRjHAMcTv0Bn_",
+   "ref": "sei:lrcap-2025",
+   "visto_em": "2026-12-30T14:18:44-03:00"
+  },
   {
    "uid": "882184d4bc2c",
    "dia": "2026-12-29",
