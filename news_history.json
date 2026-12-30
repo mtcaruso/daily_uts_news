@@ -1,18 +1,6 @@
 {
-  "last_updated": "2026-12-30T17:03:51.776962-03:00",
+  "last_updated": "2026-12-30T17:34:07.485417-03:00",
   "items": {
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOTNxR3RaM0ZHTnoyT3l2RTg4XzlQbTVOTjFYNU1KRE9LbG1VSFN6LU11d0xBRW5TWWdqV1JJZzRIOXBiUDZoMGV1VjNRd3daM1hZbUNBSm5QMzhtaGdNUzlBOUNPSGdQVUFEdTQtekR0MVFTQkVrRUdBNkdQMnFjOTNWRHI4RXMxNEhSSndCNk5IUlluTEx5UFF4aElic1FRWXc?oc=5": {
-      "title": "Projeto na Câmara cria obrigações em saneamento e mexe no marco legal - Agência iNFRA",
-      "summary": "Um projeto de lei na Câmara dos Deputados (PL 1.922/2022) propõe novas obrigações para empresas de saneamento, como banheiros públicos e ligações gratuitas, e discute revogar parte do marco legal de 2020 que exige licitação para contratação de operadores. O texto, de autoria de deputados de PT, Psol, Rede, PV e PSB, busca reconhecer o saneamento como direito humano e impõe custos adicionais ao setor, que já enfrenta pressões financeiras para atingir metas de universalização até **2033**.",
-      "source": "",
-      "added_at": "2026-12-16T17:18:12.947578-03:00"
-    },
-    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOVluOWdTR2hCdnVjSkw0c3p2akphQ1BJTjhGNXZaN3UxLVQtZ2hxbWx5ZnhIaFNOa3k0dTBsZ1pkbHhUbE9XT0lZVHh0NzZGX3NlV09RSEUyLXI5Vi1sU3g0UUpJOXZXUkxVQ2xEZHpKUVV6Q0dvM0tpNzVoYXFpb1VyeVlQRUtvQllHVHVydklhUmxHenBJMjRjTTZGZS1yNE5CQUZPUjdrYlBiWmRKZUNTWGc2NkpBWlAyTlFHamlLYUk?oc=5": {
-      "title": "Data centers na distribuição podem demandar 6,4 GW até 2036, aponta EPE - MegaWhat",
-      "summary": "A demanda de potência de data centers conectados à distribuição de energia elétrica no Brasil pode atingir **6,4 GW** até **2036**, com consumo anual de **27,3 TWh**, segundo estudo da **EPE**. A maior parte desse consumo (**94,8%**) deve ocorrer no mercado livre de energia, com a região Sudeste/Centro-Oeste concentrando **99,4%** da carga operacional.",
-      "source": "",
-      "added_at": "2026-12-16T17:18:12.947619-03:00"
-    },
     "https://news.google.com/rss/articles/CBMiowFBVV95cUxOX0stZ2R1Q1ZSYzc3MzM1cFV6RTFoTnE0RFdTSDByZDFYOXozYUd6NGNQRlhfNElSc0VtTXBuVnFYaF9rMkhvdF9WVlZfc3JSMjVHU2pVbmpYbnRSYzlHdnVPdVgtLVF2a29QZmI3eThfNTNhb3lBOVVTWk1LWk9zTUltLThYMzlWMGstNDdKUm9fWFpwVTRJZkhRYkd3dVFoWTdZ?oc=5": {
       "title": "EPE lança painel sobre data centers na distribuição - CanalEnergia",
       "summary": "A **EPE** lançou um painel para reunir dados sobre data centers conectados à rede elétrica. A ferramenta abrange informações de consumo, demanda e o número de empreendimentos em operação ou em conexão, com foco na distribuição de energia.",
@@ -4425,7 +4413,7 @@
       "source": "",
       "added_at": "2026-12-30T15:02:04.634776-03:00",
       "error": "no_article",
-      "attempts": 4
+      "attempts": 5
     },
     "https://news.google.com/rss/articles/CBMiugFBVV95cUxPV09JQWZxb3hHV3kyMElnSGtJbzJiMVhTWGVDUVR1X2c4ZWxJbDFfYUVBTmZ1NFVPUU4zV3FOUmdrbzlIZDFUMEhzMFZHZ25lc2tLMzFTbHp1eWhCRUhIU3J3VUFrRlRDblBUSWlVMzNDVUpCZE1LZ1o2MFRfR3R3cTZ6TVBJN1plUEV1cHhDdV9JS2hXUWlHQ3BkSmNZeVZhc2VYVnBWWEh0YklmdUxEUW1qb25hOUN0aWc?oc=5": {
       "title": "Aneel inicia fiscalização na Light por ocorrências no Rio de Janeiro - CanalEnergia",
@@ -4457,7 +4445,7 @@
       "source": "",
       "added_at": "2026-12-30T17:03:47.954008-03:00",
       "error": "no_article",
-      "attempts": 1
+      "attempts": 2
     },
     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdE1xRnVsXzhIVVFmNkFkcWR6cDFYdkpNNzlkc0JtOU9vdGRyeDlpVWlIbWlPdmdQSVZKUGJPazBiWDYzNGxQTjFFSFpzWWhfSEhMZWNCQklwUHFrdG1QanVJNVptUF9OWUo2VHJPdll4eHJ4MW5TZGNvUGJ4T2kzQmszcllEZ2JNX1dhbmVZOVFudUkyRUxEOEh0NnFFdXBHRmdTM2NjRER2OXZENjBZaWpEQ3VlLXVHc09SZ1JXanJtUdIBxwFBVV95cUxPY1IzTjhzVGNCLWJmWjNpdWpJV3pBQzlTM2tQankxTExKRGYtOU1NNl9LUVZ0RVVqZHlBSnhXZ3NSQ3U1YXlyS2ptd1Q1Xy1TV3huRVg5SWw4Wm9QSWR4V1JURUVHV2pYSWVtYnFNRk1xdlJWeGpmWVBUWTVuQWhMdW1oT1pYRlZOWXpabk9FeHBFZHZCOWIybmZsRXFtbl9YcjlLZXJoY2ZfWjh2NlN0WE1BVURhWnZ4Q1VpdUVDUHRCcVl0aUFN?oc=5": {
       "title": "Lei sancionada cria subsídios e pode ser caminho para Tarifa Zero em Minas - Estado de Minas",
