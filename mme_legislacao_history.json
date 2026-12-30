@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T18:04:52.850323-03:00",
+  "last_updated": "2026-12-30T18:44:53.515867-03:00",
   "items": {
     "portarias_portaria-mme-n-1-2026": {
       "category": "portarias",
@@ -6383,8 +6383,8 @@
       "summary": null,
       "added_at": "2026-12-30T18:04:12.214260-03:00",
       "summarized_at": null,
-      "error": "summarize_failed_or_skipped",
-      "notified_at": "2026-12-30T18:04:37.540710-03:00"
+      "notified_at": "2026-12-30T18:04:37.540710-03:00",
+      "error": "summarize_failed_or_skipped"
     },
     "portarias_portaria-normativa-mme-n-151-2026": {
       "category": "portarias",
