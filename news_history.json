@@ -1,20 +1,6 @@
 {
-  "last_updated": "2026-12-29T23:29:14.846568-03:00",
+  "last_updated": "2026-12-29T23:59:33.360785-03:00",
   "items": {
-    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1UdkxBd0s0Ri02cTJZeFpsYlRkVjdUR1A4dWpWY3QyUmttU1pJaGlhS2ppN1ptcjk0TFNxMnJzS2RTSm4yN2d3cWNxcU4zVjVtRU0zWEwwUHpYY1li?oc=5": {
-      "title": "Óleo e Gás - MegaWhat",
-      "summary": null,
-      "source": "",
-      "added_at": "2026-12-15T23:44:20.408972-03:00",
-      "error": "no_article",
-      "attempts": 8
-    },
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTE5SOHN0V2ZOcFh4NGxNX0l6Yi1NYW1FWE9WY3Ftcm9MdXVwNjdIMjFJWWFRVzlmMVp5OE5FVVZ4UmlUR2hNakRtYWJUaDdndlJqc1JTRldOcUQ4WHdxbHduUXlkSGY1ekxqN2llYVJjLVc?oc=5": {
-      "title": "Arquivos transição energética - Agência iNFRA",
-      "summary": "A Agência iNFRA cobriu diversos aspectos da transição energética no Brasil. Destaques incluem o potencial do biometano, o debate sobre infraestrutura sustentável no evento MoveInfra em **14 de dezembro**, e a pesquisa da **CNI** indicando que **42%** dos industriais priorizam fontes renováveis. Também foram discutidos a regulação de sistemas de armazenamento de energia, a prioridade na Câmara para o PL **5.174/2023** que cria fundo para transição energética, e a nova versão do PL que regulamenta hidrogênio verde, com cerca de **240** contribuições recebidas.",
-      "source": "",
-      "added_at": "2026-12-15T23:44:21.727057-03:00"
-    },
     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcW5FMU1pNXc1LXl5cmRDMTU3eGdUaGhET1Y0aGN0blMySDk5UkR6cDM0MFZtRVNLbExvOHZxdUFUamdiWnFRNUNQR21SV0VBMjNHdTlGYUMwcTd4LUFIdmZ5UGZrU3BLQ3B4eGhxNHRrbnRwenA4b0FlZkVLUkRNNnd6djdGbi1QbXI5Vkdvc045cjczczFPdE9mZ3hiWW1neUlCVGdaaXdQMmYtMjBrR1lfSHlBX3RZa3pGeUZuU2VGc0k?oc=5": {
       "title": "Calor leva país ao terceiro recorde de demanda de energia em três semanas - Folha de S.Paulo",
       "summary": "O calor causou o terceiro recorde de demanda de energia elétrica no Brasil em menos de um mês, atingindo **112.186 MW** em 14 de dezembro, segundo o **ONS**. O **El Niño** contribui para as altas temperaturas e a demanda crescente.",
@@ -4536,6 +4522,12 @@
       "summary": "A **Aegea** concluiu uma operação de **R$ 1,5 bilhão** com o fundo **Perfin Infra Delta**, ligado à **Perfin** e ao **Bradesco**. O aporte, com liquidação financeira em **30 de dezembro de 2026**, resulta na entrada do fundo como investidor minoritário indireto na Parsan e Sanco, controladas pela Aegea via holding Vêneto.",
       "source": "",
       "added_at": "2026-12-29T21:28:24.833635-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSC1IdFBKZ19scXBwZ3dNM25BMjFmVHdNOUFQZG1FV1NuVFJDczY0cnJuNVlPdTBpbDRWSzNmZEF1WUJEaDNqM3c5eGE2TzRnamRaNURtT2N6SnFNaUdmMVBCSldrSVV5UjdLajAzZXN2TERtY1czRjdFeXdHY1dYdk1ERDFUb0tRc2xNQlR0QTdETFhhd1hhWExadjd6cUhKZVNadXQyUG5wdkg1dUU0WGlVODB1X1o1dEdGeDF3bEdpZkRH0gHKAUFVX3lxTFBMM2hVNk5rdFVNRzVXME1DT2h1a1BvcER5ZkVUcWtBZDdIRE1GdlJ4eEF2clZ3X1RiT2RtOFpfN05HT1FZcnVEV1dHSkdTYlFkdjZjc0EwVERDekFHVXFUQkZUWjJUY3RLcE10Ujh6SnNVVFdGZkVZUm1ISVdReElacmRyeTZtYkJTMmoxU2N6c2FPYUJrSm9pVzdtUERabzlBNlZpX2tFdnI1dm9LRjdYTG0wNndBeHAtSHBPWDBMRkVzZ216X1RsbEE?oc=5": {
+      "title": "Alcolumbre promulga reajustes salariais para servidores do TCU, MPU, Judiciário e Senado - Estadão",
+      "summary": "O presidente do Senado, Davi Alcolumbre, promulgou reajustes salariais para servidores do Judiciário federal, MPU, CNMP, Senado e TCU. Os aumentos, que haviam sido vetados pelo presidente Lula e rejeitados pelo Congresso, serão implementados em parcelas até 2027/2028/2029, com aumentos que podem superar **R$10 mil** para cargos de topo no Senado e TCU.",
+      "source": "",
+      "added_at": "2026-12-29T23:59:33.350175-03:00"
     }
   }
 }
