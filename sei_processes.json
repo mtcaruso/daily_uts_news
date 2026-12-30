@@ -6,6 +6,9 @@
     "ntfy_enabled": true,
     "added_at": "2026-05-26T10:00:00",
     "andamentos_seen": [
+      "80a3c73f1d01",
+      "27bfde7471a6",
+      "2d15c5af193a",
       "586f765bfb23",
       "3d6581d1107b",
       "18f4898a6045",
@@ -637,12 +640,30 @@
       "886182a5b5b2",
       "3283160d7e6f"
     ],
-    "andamento_count": 630,
-    "documento_count": 502,
+    "andamento_count": 633,
+    "documento_count": 505,
     "processo": "48500.032821/2025-67",
     "tipo": "Leilão de Geração: Reserva de Capacidade",
-    "last_check_at": "2026-12-29T15:59:21.073326-03:00",
+    "last_check_at": "2026-12-30T14:03:11.463548-03:00",
     "last_andamentos_top10": [
+      {
+        "datahora": "30/12/2026 12:59",
+        "unidade": "GAB IV - GNSJ",
+        "descricao": "Processo remetido pela unidade CPL",
+        "hash": "80a3c73f1d01"
+      },
+      {
+        "datahora": "30/12/2026 11:20",
+        "unidade": "CPL",
+        "descricao": "Processo 48500.035937/2026-39 anexado",
+        "hash": "27bfde7471a6"
+      },
+      {
+        "datahora": "30/12/2026 11:17",
+        "unidade": "CPL",
+        "descricao": "Processo 48500.035755/2026-68 anexado",
+        "hash": "2d15c5af193a"
+      },
       {
         "datahora": "28/12/2026 11:36",
         "unidade": "CPL",
@@ -684,36 +705,28 @@
         "unidade": "SGE - PUBLICAÇÃO",
         "descricao": "Reabertura do processo na unidade",
         "hash": "1858d456caef"
-      },
-      {
-        "datahora": "08/12/2026 16:48",
-        "unidade": "GAB - APOIO",
-        "descricao": "Conclusão do processo na unidade",
-        "hash": "08743201795b"
-      },
-      {
-        "datahora": "08/12/2026 09:45",
-        "unidade": "SEL",
-        "descricao": "Reabertura do processo na unidade",
-        "hash": "0cdc9a316a79"
-      },
-      {
-        "datahora": "08/12/2026 09:06",
-        "unidade": "GAB V - WMF",
-        "descricao": "Reabertura do processo na unidade",
-        "hash": "0cc080b7149b"
       }
     ],
     "last_documentos_top10": [
+      {
+        "protocolo": "0539675",
+        "tipo": "Nota Técnica 31",
+        "data": "30/12/2026",
+        "data_inclusao": "30/12/2026",
+        "unidade": "CPL",
+        "link": null,
+        "unidade_nome": "Comissão Permanente de Leilões",
+        "restrito": true
+      },
       {
         "protocolo": "0540479",
         "tipo": "Registro de Reunião 51",
         "data": "24/12/2026",
         "data_inclusao": "24/12/2026",
         "unidade": "SEL",
-        "link": null,
+        "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzObjCRSPnpEgjnGaELypNBxN1hpR7KTq1b-yC19vGJH6G0S6KMqkLnrja88F9Rqu6H55vCFBbXATAq_2ASwkRrB",
         "unidade_nome": "Secretaria de Leilões",
-        "restrito": true
+        "restrito": false
       },
       {
         "protocolo": "0528027",
@@ -756,6 +769,16 @@
         "restrito": false
       },
       {
+        "protocolo": "48500.035937/2026-39",
+        "tipo": "Leilão de Geração: Reserva de Capacidade",
+        "data": "09/12/2026",
+        "data_inclusao": "09/12/2026",
+        "unidade": "PROTOCOLO-GERAL",
+        "link": null,
+        "unidade_nome": "Protocolo-Geral",
+        "restrito": true
+      },
+      {
         "protocolo": "0525351",
         "tipo": "Relatório Registro de reunião 49",
         "data": "27/11/2026",
@@ -776,34 +799,14 @@
         "restrito": false
       },
       {
-        "protocolo": "0524915",
-        "tipo": "Memória",
-        "data": "07/12/2026",
-        "data_inclusao": "07/12/2026",
-        "unidade": "GAB - APOIO",
-        "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzNGJkRHCjl_GmAO9o4Bs3-EUNt0AUidiuSyP3vbnHJ-XdahPPsSIs6x8DtuozyhVXZnaJsRwvdGe0M189fYlvUH",
-        "unidade_nome": "Gabinete de Apoio à Diretoria",
-        "restrito": false
-      },
-      {
-        "protocolo": "0516916",
-        "tipo": "Recibo",
-        "data": "26/11/2026",
-        "data_inclusao": "27/11/2026",
-        "unidade": "GAB IV - GNSJ",
-        "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzMuwHh8-LbZHopbaXaaa3izQUe0JbZquyThIMDRlHDwsspZ18ucBNdSJ8Vgj6ewXfLhzJ6Mb2Z6l7AaYW9XE3MS",
-        "unidade_nome": "Gabinete de Assessoramento ao Diretor Gentil Nogueira de Sá Junior",
-        "restrito": false
-      },
-      {
-        "protocolo": "0514643",
-        "tipo": "Extrato da Decisão da Diretoria",
-        "data": "26/11/2026",
-        "data_inclusao": "26/11/2026",
-        "unidade": "SGE - PUBLICAÇÃO",
-        "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzMstuPfiqrP0o08PMI2YtnY1xT5MQfFpg7NJPg6zBB4S5Fc9h1CX88TC0E2q3pI93Xikni1AY8kd5RslKZicmoe",
-        "unidade_nome": "(Somente encaminhamento de processos para publicação de atos oficiais)",
-        "restrito": false
+        "protocolo": "48500.035755/2026-68",
+        "tipo": "Leilão de Geração: Reserva de Capacidade",
+        "data": "08/12/2026",
+        "data_inclusao": "08/12/2026",
+        "unidade": "PROTOCOLO-GERAL",
+        "link": null,
+        "unidade_nome": "Protocolo-Geral",
+        "restrito": true
       }
     ],
     "documentos_protocolos": [
@@ -1308,7 +1311,10 @@
       "0526213",
       "0527087",
       "0528027",
-      "0540479"
+      "0540479",
+      "48500.035755/2026-68",
+      "48500.035937/2026-39",
+      "0539675"
     ]
   },
   {
@@ -1359,7 +1365,7 @@
     "documento_count": 15,
     "processo": "48500.906080/2022-16",
     "tipo": "Regulação da Geração: Normatização",
-    "last_check_at": "2026-12-29T15:59:23.541889-03:00",
+    "last_check_at": "2026-12-30T14:03:23.258303-03:00",
     "last_andamentos_top10": [
       {
         "datahora": "22/05/2026 15:54",
@@ -1586,7 +1592,7 @@
     "documento_count": 31,
     "processo": "48500.902708/2024-76",
     "tipo": "Regulação da Geração: Tratativas sobre Programas e Contas Setoriais",
-    "last_check_at": "2026-12-29T15:59:25.986803-03:00",
+    "last_check_at": "2026-12-30T14:03:25.732465-03:00",
     "last_andamentos_top10": [
       {
         "datahora": "15/12/2025 18:59",
@@ -2087,7 +2093,7 @@
     "documento_count": 157,
     "processo": "48500.904885/2020-63",
     "tipo": "Regulação da Geração: Normatização",
-    "last_check_at": "2026-12-29T15:59:37.769287-03:00",
+    "last_check_at": "2026-12-30T14:03:29.409266-03:00",
     "last_andamentos_top10": [
       {
         "datahora": "23/12/2026 11:23",
@@ -2737,7 +2743,7 @@
     ],
     "andamento_count": 313,
     "documento_count": 239,
-    "last_check_at": "2026-12-29T15:59:50.321260-03:00",
+    "last_check_at": "2026-12-30T14:03:33.854642-03:00",
     "last_andamentos_top10": [
       {
         "datahora": "16/12/2026 15:09",
@@ -3197,7 +3203,7 @@
     ],
     "andamento_count": 17,
     "documento_count": 14,
-    "last_check_at": "2026-12-29T15:59:52.641462-03:00",
+    "last_check_at": "2026-12-30T14:03:36.197106-03:00",
     "last_andamentos_top10": [
       {
         "datahora": "21/12/2026 17:15",
@@ -3455,7 +3461,7 @@
     ],
     "andamento_count": 64,
     "documento_count": 74,
-    "last_check_at": "2026-12-29T15:59:55.305458-03:00",
+    "last_check_at": "2026-12-30T14:03:38.991172-03:00",
     "last_andamentos_top10": [
       {
         "datahora": "03/12/2026 14:45",

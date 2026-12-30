@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T03:00:02.710320-03:00",
+  "last_updated": "2026-12-30T14:03:05.652583-03:00",
   "items": {
     "partic_ap_007_2026": {
       "type": "partic_ap",
@@ -1530,7 +1530,7 @@
       "summary_source": "extractive",
       "reresume_attempts": 3,
       "objeto": "Obter subsídios para revisão do Submódulo 2.10 – Requisitos técnicos mínimos para a conexão às instalações de transmissão dos Procedimentos de Rede (Requisitos) e os demais submódulos por ele afetados.",
-      "deadline": "24/12/2026",
+      "deadline": "18/01/2027",
       "deadline_source": "detalhe",
       "start_date": "09/11/2026",
       "fonte": "ANEEL",
@@ -2535,6 +2535,14 @@
       "fonte": "MME",
       "sei_processo": "48360.000447/2026-63",
       "first_seen": "2026-12-29T00:37:03.836466-03:00"
+    },
+    "noticia_2026_aneel-comunica-novo-procedimento-para-declaracao-de-operacoes-em-teste-e-comercial": {
+      "type": "noticia",
+      "title": "ANEEL comunica novo procedimento para declaração de operações em teste e comercial",
+      "date": "30/12/2026",
+      "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-comunica-novo-procedimento-para-declaracao-de-operacoes-em-teste-e-comercial",
+      "summary": "A **ANEEL** comunicou que o **ONS** agora emitirá as Declarações para Operação em Teste (DOT) e Comercial (DOC), substituindo despachos anteriores. A mudança, em vigor desde **19/12/2026**, centraliza o processo no sistema **SGIntegração** do **ONS**.",
+      "added_at": "2026-12-30T14:03:05.152240-03:00"
     }
   }
 }

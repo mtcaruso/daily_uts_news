@@ -4,14 +4,24 @@
   "tipo": "Leilão de Geração: Reserva de Capacidade",
   "documentos": [
    {
+    "protocolo": "0539675",
+    "tipo": "Nota Técnica 31",
+    "data": "30/12/2026",
+    "data_inclusao": "30/12/2026",
+    "unidade": "CPL",
+    "link": null,
+    "unidade_nome": "Comissão Permanente de Leilões",
+    "restrito": true
+   },
+   {
     "protocolo": "0540479",
     "tipo": "Registro de Reunião 51",
     "data": "24/12/2026",
     "data_inclusao": "24/12/2026",
     "unidade": "SEL",
-    "link": null,
+    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzObjCRSPnpEgjnGaELypNBxN1hpR7KTq1b-yC19vGJH6G0S6KMqkLnrja88F9Rqu6H55vCFBbXATAq_2ASwkRrB",
     "unidade_nome": "Secretaria de Leilões",
-    "restrito": true
+    "restrito": false
    },
    {
     "protocolo": "0528027",
@@ -54,6 +64,16 @@
     "restrito": false
    },
    {
+    "protocolo": "48500.035937/2026-39",
+    "tipo": "Leilão de Geração: Reserva de Capacidade",
+    "data": "09/12/2026",
+    "data_inclusao": "09/12/2026",
+    "unidade": "PROTOCOLO-GERAL",
+    "link": null,
+    "unidade_nome": "Protocolo-Geral",
+    "restrito": true
+   },
+   {
     "protocolo": "0525351",
     "tipo": "Relatório Registro de reunião 49",
     "data": "27/11/2026",
@@ -72,6 +92,16 @@
     "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzM08VbCgO-pVbOQe2jCWlM6htNyimNiCnoIK5Gi2xOSq4UGcvDELfag5GEnUtq2vEWXwDWF06GC2ZnsfQtNqdm4",
     "unidade_nome": "Comissão Permanente de Leilões",
     "restrito": false
+   },
+   {
+    "protocolo": "48500.035755/2026-68",
+    "tipo": "Leilão de Geração: Reserva de Capacidade",
+    "data": "08/12/2026",
+    "data_inclusao": "08/12/2026",
+    "unidade": "PROTOCOLO-GERAL",
+    "link": null,
+    "unidade_nome": "Protocolo-Geral",
+    "restrito": true
    },
    {
     "protocolo": "0524915",
@@ -5025,6 +5055,24 @@
    }
   ],
   "andamentos": [
+   {
+    "datahora": "30/12/2026 12:59",
+    "unidade": "GAB IV - GNSJ",
+    "descricao": "Processo remetido pela unidade CPL",
+    "hash": "80a3c73f1d01"
+   },
+   {
+    "datahora": "30/12/2026 11:20",
+    "unidade": "CPL",
+    "descricao": "Processo 48500.035937/2026-39 anexado",
+    "hash": "27bfde7471a6"
+   },
+   {
+    "datahora": "30/12/2026 11:17",
+    "unidade": "CPL",
+    "descricao": "Processo 48500.035755/2026-68 anexado",
+    "hash": "2d15c5af193a"
+   },
    {
     "datahora": "28/12/2026 11:36",
     "unidade": "CPL",
