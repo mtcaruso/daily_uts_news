@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T21:49:36.219515-03:00",
+  "last_updated": "2026-12-29T22:54:32.413804-03:00",
   "items": [
     {
       "id": "inlabs-24807699",
@@ -188,6 +188,30 @@
       "content": "RETIFICAÇÃO No Despacho nº 4.583, de 1º de dezembro de 2026, constante nos Processos nºs 48500.011033/2026-18 e 48500.028922/2026-14, publicado no DOU de 02 de dezembro de 2026, seção 1, página 150, v. 164, nº 226, onde se lê \"... (iii) estabelecer que os valores constantes dos Anexos I e II estão referenciados a janeiro de 2025\", leia-se \"... (iii) estabelecer que os valores constantes do Anexo I estão referenciados a dezembro de 2024 e os valores constantes do Anexo II estão referenciados a janeiro de 2025\"; e onde se lê: Anexo I (Revisão do Custo Variável Unitário - CVU) Unidade Novo CVU, referência janeiro de 2025 (R$/MWh) Vigência UTLA 1 501,96 A partir de 1º/04/2026 e até 31/12/2026…",
       "link": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=29/12/2026&jornal=515&pagina=280",
       "summary": "Retifica o Despacho nº 4.583, de 1º de dezembro de 2026, para estabelecer que os valores do Anexo I estão referenciados a dezembro de 2024 e os do Anexo II a janeiro de 2025, mantendo os valores e a vigência de 1º de abril de 2026 a 31 de dezembro de 2026 para o Complexo Termelétrico Jorge Lacerda e as unidades UTLA 1, UTLA 2, UTLB e UTLC."
+    },
+    {
+      "id": "inlabs-24807365",
+      "title": "PORTARIA NORMATIVA MME Nº 151, DE 28 DE DEZEMBRO DE 2026",
+      "pubDate": "29/12/2026",
+      "displayDate": "20261229000000",
+      "artType": "Portaria",
+      "orgao": "Gabinete do Ministro",
+      "hierarchy": "Ministério de Minas e Energia/Gabinete do Ministro",
+      "content": "Estabelece diretrizes para a operacionalização do art. 2º da Resolução CNPE nº 1, de 12 de março de 2024, relativas à proposição, à avaliação, à aprovação, à implementação e à divulgação de aprimoramentos nos dados de entrada, nos parâmetros, nas metodologias e nos modelos computacionais utilizados no planejamento da expansão e na definição e no cálculo da garantia física dos empreendimentos de geração de energia elétrica.",
+      "link": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=29/12/2026&jornal=601&pagina=24",
+      "summary": "Estabelece o rito para a proposição, avaliação, aprovação, implementação e divulgação de aprimoramentos nos dados de entrada, parâmetros, metodologias e modelos computacionais utilizados pela EPE e pelo MME no planejamento da expansão e cálculo da garantia física de empreendimentos de geração de energia elétrica. A EPE será responsável por identificar, receber e avaliar propostas, classificar os aprimoramentos em três classes e gerir a implementação, enquanto o MME estabelecerá diretrizes, acompanhará a agenda e ratificará aprovações de aprimoramentos estruturantes."
+    },
+    {
+      "id": "inlabs-24807366",
+      "title": "PORTARIA NORMATIVA MME Nº 152, DE 28 DE DEZEMBRO DE 2026",
+      "pubDate": "29/12/2026",
+      "displayDate": "20261229000000",
+      "artType": "Portaria",
+      "orgao": "Gabinete do Ministro",
+      "hierarchy": "Ministério de Minas e Energia/Gabinete do Ministro",
+      "content": "Estabelece diretrizes para a operacionalização do art. 5º da Resolução CNPE nº 1, de 12 de março de 2024, relativas aos mecanismos de gestão integrada, à cadeia compartilhada de modelos computacionais e ao desenvolvimento coordenado de novos modelos e funcionalidades pela Câmara de Comercialização de Energia Elétrica, pela Empresa de Pesquisa Energética e pelo Operador Nacional do Sistema Elétrico.",
+      "link": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=29/12/2026&jornal=601&pagina=24",
+      "summary": "Estabelece diretrizes para a operacionalização de mecanismos de gestão integrada, cadeia compartilhada de modelos computacionais e desenvolvimento coordenado de novos modelos e funcionalidades pela CCEE, EPE e ONS, em cumprimento ao art. 5º da Resolução CNPE nº 1, de 12 de março de 2024. Os processos setoriais abrangidos incluem planejamento da expansão, definição e cálculo da garantia física, planejamento e programação da operação e formação do preço de curto prazo."
     },
     {
       "id": "inlabs-24801440",
@@ -15700,7 +15724,7 @@
       "summary": "A Aneel homologou a Diferença Mensal de Receita (DMR) referente à Tarifa Social de Energia Elétrica e os repasses da Conta de Desenvolvimento Energético (CDE) pela CCEE para agosto de 2026. O despacho detalha os valores a serem repassados às distribuidoras, com a íntegra disponível no site da Aneel."
     }
   ],
-  "cura_em": "2026-12-29T21:49:33-03:00",
+  "cura_em": "2026-12-29T22:54:29-03:00",
   "email_tentativa": "2026-12-29T07:03:05-03:00",
   "email_enviado": "2026-12-29",
   "retro_biometano": "fim"
