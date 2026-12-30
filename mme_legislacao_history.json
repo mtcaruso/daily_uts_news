@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T17:04:36.467309-03:00",
+  "last_updated": "2026-12-30T18:04:52.850323-03:00",
   "items": {
     "portarias_portaria-mme-n-1-2026": {
       "category": "portarias",
@@ -6370,6 +6370,49 @@
       "added_at": "2026-12-29T09:02:38.411217-03:00",
       "summarized_at": "2026-12-29T09:03:04.566491-03:00",
       "notified_at": "2026-12-29T09:03:28.089780-03:00"
+    },
+    "portarias_portaria-mme-n-191-2026": {
+      "category": "portarias",
+      "label": "Portaria MME",
+      "slug": "portaria-mme-n-191-2026",
+      "title": "Portaria MME nº 191/2026",
+      "url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-mme-n-191-2026.pdf/view",
+      "pdf_url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-mme-n-191-2026.pdf",
+      "date_modified": "30/12/2026",
+      "ementa": "Altera a Portaria MME nº 167, de 20 de outubro de 2026.",
+      "summary": null,
+      "added_at": "2026-12-30T18:04:12.214260-03:00",
+      "summarized_at": null,
+      "error": "summarize_failed_or_skipped",
+      "notified_at": "2026-12-30T18:04:37.540710-03:00"
+    },
+    "portarias_portaria-normativa-mme-n-151-2026": {
+      "category": "portarias",
+      "label": "Portaria MME",
+      "slug": "portaria-normativa-mme-n-151-2026",
+      "title": "Portaria Normativa MME nº 151/2026",
+      "url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-normativa-mme-n-151-2026.pdf/view",
+      "pdf_url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-normativa-mme-n-151-2026.pdf",
+      "date_modified": "30/12/2026",
+      "ementa": "Estabelece diretrizes para a operacionalização do art. 2º da Resolução CNPE nº 1, de 12 de março de 2024, relativas à proposição, à avaliação, à aprovação, à implementação e à divulgação de aprimoramentos nos dados de entrada, nos parâmetros, nas metodologias e nos modelos computacionais utilizados no planejamento da expansão e na definição e no cálculo da garantia física dos empreendimentos de geração de energia elétrica.",
+      "summary": "Estabelece diretrizes para aprimoramentos em dados, parâmetros, metodologias e modelos computacionais no planejamento da expansão e cálculo da garantia física de empreendimentos de geração de energia elétrica, conforme **Resolução CNPE nº 1/2024**.",
+      "added_at": "2026-12-30T18:04:12.214260-03:00",
+      "summarized_at": "2026-12-30T18:04:24.314881-03:00",
+      "notified_at": "2026-12-30T18:04:45.236617-03:00"
+    },
+    "portarias_portaria-normativa-mme-n-152-2026": {
+      "category": "portarias",
+      "label": "Portaria MME",
+      "slug": "portaria-normativa-mme-n-152-2026",
+      "title": "Portaria Normativa MME nº 152/2026",
+      "url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-normativa-mme-n-152-2026.pdf/view",
+      "pdf_url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-normativa-mme-n-152-2026.pdf",
+      "date_modified": "30/12/2026",
+      "ementa": "Estabelece diretrizes para a operacionalização do art. 5º da Resolução CNPE nº 1, de 12 de março de 2024, relativas aos mecanismos de gestão integrada, à cadeia compartilhada de modelos computacionais e ao desenvolvimento coordenado de novos modelos e funcionalidades pela Câmara de Comercialização de Energia Elétrica, pela Empresa de Pesquisa Energética e pelo Operador Nacional do Sistema Elétrico.",
+      "summary": "Estabelece diretrizes para a operacionalização da gestão integrada e desenvolvimento coordenado de modelos computacionais pela **CMEE**, **EPE** e **ONS**. Define a cadeia compartilhada de modelos e novas funcionalidades, conforme art. 5º da **Resolução CNPE nº 1/2024**.",
+      "added_at": "2026-12-30T18:04:12.214260-03:00",
+      "summarized_at": "2026-12-30T18:04:29.369209-03:00",
+      "notified_at": "2026-12-30T18:04:52.850111-03:00"
     }
   },
   "first_run_done": true
