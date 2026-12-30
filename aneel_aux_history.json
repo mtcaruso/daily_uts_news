@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T15:00:39.465353-03:00",
+  "last_updated": "2026-12-30T19:30:36.546060-03:00",
   "items": {
     "partic_ap_007_2026": {
       "type": "partic_ap",
@@ -2543,6 +2543,14 @@
       "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-comunica-novo-procedimento-para-declaracao-de-operacoes-em-teste-e-comercial",
       "summary": "A **ANEEL** comunicou que o **ONS** agora emitirá as Declarações para Operação em Teste (DOT) e Comercial (DOC), substituindo despachos anteriores. A mudança, em vigor desde **19/12/2026**, centraliza o processo no sistema **SGIntegração** do **ONS**.",
       "added_at": "2026-12-30T14:03:05.152240-03:00"
+    },
+    "noticia_2026_aneel-acompanha-medidas-adotadas-pela-light-para-restabelecer-a-energia-no-rio-de-janeiro": {
+      "type": "noticia",
+      "title": "ANEEL acompanha medidas adotadas pela Light para restabelecer a energia no Rio de Janeiro",
+      "date": "30/12/2026",
+      "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-acompanha-medidas-adotadas-pela-light-para-restabelecer-a-energia-no-rio-de-janeiro",
+      "summary": "A **ANEEL** apura responsabilidades e fiscaliza a **Light** por interrupções de energia no Rio de Janeiro, afetando cerca de **4,5 milhões** de consumidores. A distribuidora deve apresentar informações sobre as causas e medidas de restabelecimento até **terça-feira (29)**.",
+      "added_at": "2026-12-30T19:30:36.044832-03:00"
     }
   }
 }
