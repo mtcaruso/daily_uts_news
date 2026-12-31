@@ -1,18 +1,6 @@
 {
-  "last_updated": "2026-12-31T12:35:37.808706-03:00",
+  "last_updated": "2026-12-31T13:05:55.440065-03:00",
   "items": {
-    "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQbzVDNlJlUEV2TzNldEVfWmtiUzRJS2phaEpzYVFra1c2bWpSSW9qUThMb2hVaE50WG1qOVFKeTUxSTBTM0RaS1VEVmVQYVBMRk0tU014eWI0a29zZ0xTSHlTWnlYcGNIM1VWTjFlLXh4NDRRa2U0bnZabGtZUWtGeHFSVGRqMDFZRUg4Q0RNTGtySjU4ZTA4QXQwYkVPaHVqVlBRcFdVbnFxMFU1eXlKVEdvNW9fM0EtOTdTOXBSbm9ZcE05YUtJbzA1eW9KaDhOTmFYaktnT2pFQVBsMmZHd3JRS2pHRXFROURNYnN4R19TZTJSYmVjS1A5cw?oc=5": {
-      "title": "Sem concorrentes, consórcio leva Corredor Minas-Rio em primeiro leilão de ferrovia de cargas em cinco anos - c-level.folha.uol.com.br",
-      "summary": "O **Consórcio Logístico Integrado Minas Angra**, formado por **Aliseo**, **Tpar** e **Raff Infra**, arrematou o primeiro lote do Corredor Ferroviário Minas-Rio por **R$ 300 mil**. O consórcio terá autorização para operar o trecho de **626 km** por **99 anos**, sendo responsável pela recuperação e modernização, com o objetivo de iniciar um novo modelo de autorização ferroviária.",
-      "source": "",
-      "added_at": "2026-12-17T12:55:04.785031-03:00"
-    },
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMmRDOEd0S05sV3ZQNFBmZVVvVW9VUVU1bHo2YXY5T1Ytbk5ReFdiTVlEalRRN2lCMFpHcG9iYi12YmlibjNhYUdaZy1Qa3BVbEZqT1hrZ0lTeWV5d3NrOTFiUklBSXNoSFpiWWQxUFNQM1IzTW5tdloxQUVWSVNaQXBWTFc5cmV2dXl1Z2I0UERjYnB6NFVoM1Qyd2lkWEdEWVE?oc=5": {
-      "title": "ONS dá mais prazo para distribuidoras implantarem cortes na GD - MegaWhat",
-      "summary": "O **ONS** adiou os prazos para implantação do corte automático de geração distribuída (GD) pelas distribuidoras. A primeira etapa, que abrange **3 GW**, foi estendida para **15 de janeiro de 2027**, e a conclusão para **31 de março de 2027**, atendendo a pedidos do setor.",
-      "source": "",
-      "added_at": "2026-12-17T12:55:04.785072-03:00"
-    },
     "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPMk91R3RkMlFhUkVTU1l2Q3BZMUdNTFRVT1VxUXJmRC1mX1NDVzBGMS1GTTdvTE9rX0o1cnRld0k3MElaMXJVaGZhOGk1STNpQUpDNWc4ZkQ2dXZrQkVFOVJnNm1YcGdZZ1hoRVcwTHd5ZVVqeW9GdXgtdExnd1FyOUpOSnB4LXNMc0ZqTnlBYnZFNWNIYkl1TnhtMlJFdlUwQk0yYWlDelpmeUYxRHVSTy1vTTJ2anRpTFNTU0JvSVU5TFBmZ0RjSmFFMmFjVFQzeUVUZEVPeEdTOU92TFpybXNTSdIB8gFBVV95cUxQSVZPWjhkdWxqZ1ZSUTBVbmtBbUtnZ2phYzJhbW5sMmdHTDAzUGl1bC1nTVdmbmdXTnFBSjFickM1b1QwOXZBNzhLQjRLdWxNNm1RMWFTQ2Q0ZmxWUkhBQmxORmlpckNtd2dJV3JwdkhHT2xyNElISjJnNEJrc0dYdnU5d3hNbTNJVFdqWUpYVGVDbERQbEpteDBuQ1h4cE9vSlBoVF9KOGdWVlRFdk9nYlFpZDY1bTJoaFpzV1VWQWJwcktOSmwxbEVTWnBVbmNWdXV0RWVablpSYzVBcFMxc05EbnVjZ2ZITGxkRWtReXQtUQ?oc=5": {
       "title": "Chip H200, da Nvidia, é o mais avançado que os EUA venderão à China, mas limite aumentará, diz Bessent - Valor Econômico",
       "summary": "O secretário do Tesouro dos EUA, Scott Bessent, afirmou que os EUA não venderão à China chips de IA mais avançados que o **H200** da **Nvidia**, mas que esse limite pode aumentar. Washington busca restringir o acesso da China a semicondutores avançados desde 2022 por receio de fortalecimento militar. A **Nvidia** confirmou investimento de **US$ 22,6 bilhões** em nova fábrica no Texas.",
@@ -4191,13 +4179,19 @@
       "source": "",
       "added_at": "2026-12-31T12:35:32.346629-03:00",
       "error": "no_article",
-      "attempts": 1
+      "attempts": 2
     },
     "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQYXdXbnJIeVMwMWRSbmc5Uy1zVzdudlZ3YXpsSFNSVXZ5NXlaT21kMy1CQjdrSlVOUFZ0dC1FdXFMODRKb1djNWNCN0tiS1pYRC1oR1JiVklNT3g2NmFxTnNtR3JTcVZIMHBPbU1kY3VPYlhtcTZGVnA0Q1FjZkZEeDBfTHhnTWZtcE9KbDVjTVQ3VFVPLXRDSFNCb2RfSXRPQy1YNVpESHM0OGpxcHdVXzMydzVDMTM5clZ6U2s4ZlhrYmhxRHBJNGpNbXVCS1JtUnpONmNjdjZVdTZNVHFERw?oc=5": {
       "title": "Empresas de energia eólica offshore ameaçam cancelar ou adiar projetos europeus - c-level.folha.uol.com.br",
       "summary": "Grandes projetos de energia eólica offshore na Europa, incluindo os da **BP** e **TotalEnergies**, correm risco de cancelamento ou adiamento devido ao aumento de custos. Mais de **32 GW** de capacidade licenciada desde 2019 estão em risco, ameaçando as metas de energia renovável da UE. Empresas como **SSE** e **JERA Nex BP** enfrentam atrasos e custos crescentes, com alguns projetos adiados para **2034**.",
       "source": "",
       "added_at": "2026-12-31T12:35:37.803938-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQUUNGYW1wZ005UnJnSWk2NmlLOHRxRjZ0dnJFSUR0WlFDdTJZdHpUcmREcDhaVUxBWHF4dlQ3N3doaUd5UldPUEktRXQyTEF6aWJFY21JTXRKN0dwZDJMamJDaUltNjZUaWQ3QjRqUWRtUTdRMEl4eEhBRDA0YXNrcFRNX3NmVE4xRUYxUVcyc3JWaUtpbFlxRXNmTU5rTldMQU5KVUxFSENXTWhnQWdDclpFTjB4R2plcnliNGpJWFkzQU5fN3FjV2lNemZkeU5rQlFIR2VycTIxOEpTY0JtVDg3UjdyNnN3Tm5oQkRZXzlnZ9IBgAJBVV95cUxPVFl5UkY4MV80RUxlbEh2RWU1VDZRcWQzQnJXUDRfYy00M0oyVU1rRDk0cDJfYlpnLTg5X0t0Wl8yajZONEU1T3R0VHlDaUI3YmFmazVaaGhrdTNFTFlaSU1tU25sMnZ0aC1FSnhxMmtNZVJMMmt5UXpsSHJHNEFrWGNqU3JFN1RFaVB6Tk5BZDRHQjdXbmNqckt3bndIY2pwWi12X09OOTBsc2NtdExfRG1QRjdHSWJscGNKSlBBVmRacmxoc3FpbWFieHpWQWhSNFl1bm9OZm40SzFBRnMyZGN0NlpET3JlbFRMSlM0dnluVTk3bms0YzJxWlhFSmdn?oc=5": {
+      "title": "Análise: Da energia solar à suposta espionagem, como a pressão dos EUA afeta as relações entre China e Cuba - Valor Econômico",
+      "summary": "A pressão dos **EUA**, liderada por **Donald Trump**, ameaça as relações entre **China** e **Cuba**. Os EUA alegam que a China opera estações de espionagem na ilha e realizaram bombardeios em Havana. A **China** tem investido em energia solar (**35 MW** e **85 MW**) e telecomunicações em Cuba, mas a crise econômica cubana e as sanções americanas dificultam os pagamentos e a continuidade dos projetos.",
+      "source": "",
+      "added_at": "2026-12-31T13:05:55.436185-03:00"
     }
   }
 }
