@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T17:44:45.467405-03:00",
+  "last_updated": "2026-12-31T18:48:45.748841-03:00",
   "items": [
     {
       "id": "inlabs-24818875",
@@ -195,6 +195,44 @@
       "content": "RETIFICAÇÃO Na Portaria nº 7.216, de 18 de dezembro de 2026, constante no Processo nº 48500.035901/2026-55, publicada no DOU nº 242, de 24 de dezembro de 2026, seção 1, página 83; Onde se lê:\" PORTARIA Nº 7.216, DE 18 DE DEZMEBRO DE 2026\" Leia-se: \"PORTARIA Nº 7.216, DE 18 DE DEZEMBRO DE 2026\". A íntegra da Portaria, consta dos autos e está disponível no endereço eletrônico legislacao.aneel.gov.br",
       "link": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=31/12/2026&jornal=515&pagina=317",
       "summary": "Retifica a data de publicação da Portaria nº 7.216 para 18 de dezembro de 2026, corrigindo um erro de digitação na versão original."
+    },
+    {
+      "id": "inlabs-24815818",
+      "title": "PORTARIA INTERMINISTERIAL MME/MMA/MRE Nº 8, DE 29 DE DEZEMBRO DE 2026",
+      "pubDate": "31/12/2026",
+      "displayDate": "20261231000000",
+      "artType": "Portaria Interministerial",
+      "orgao": "Gabinete do Ministro",
+      "hierarchy": "Ministério de Minas e Energia/Gabinete do Ministro",
+      "content": "Aprova o Plano de Ação Nacional para a Mineração Artesanal e em Pequena Escala - PAN-MAPE de Ouro, no âmbito da Convenção de Minamata sobre Mercúrio.",
+      "link": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=31/12/2026&jornal=602&pagina=74",
+      "summary": "Aprova o Plano de Ação Nacional para a Mineração Artesanal e em Pequena Escala - PAN-MAPE de Ouro, com prazo de até doze anos a partir de 1º de janeiro de 2027, para eliminar o uso de mercúrio na atividade. O plano será monitorado pelo GT-Minamata e coordenado operacionalmente pelo Ministério de Minas e Energia e pelo Ministério do Meio Ambiente e Mudança do Clima."
+    },
+    {
+      "id": "inlabs-24818303",
+      "title": "PORTARIA MME Nº 958, DE 30 DE DEZEMBRO DE 2026",
+      "pubDate": "31/12/2026",
+      "displayDate": "20261231000000",
+      "artType": "Portaria",
+      "orgao": "Gabinete do Ministro",
+      "hierarchy": "Ministério de Minas e Energia/Gabinete do Ministro",
+      "content": "Aprova do Plano Decenal de Expansão de Energia 2036 - PDE 2036.",
+      "link": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=31/12/2026&jornal=602&pagina=75",
+      "summary": "Aprova o Plano Decenal de Expansão de Energia 2036 - PDE 2036, determinando que a Secretaria Nacional de Transição Energética e Planejamento coordene sua elaboração em articulação com outras secretarias do MME e a EPE."
+    },
+    {
+      "id": "inlabs-24819153",
+      "title": "PORTARIA MME Nº 959, DE 30 DE DEZEMBRO DE 2026",
+      "pubDate": "31/12/2026",
+      "displayDate": "20261231000000",
+      "artType": "Portaria",
+      "orgao": "Gabinete do Ministro",
+      "hierarchy": "Ministério de Minas e Energia/Gabinete do Ministro",
+      "content": "Prorroga, pelo prazo de trinta anos, a Concessão de Uso de Bem Público para exploração do potencial de energia hidráulica no Rio Pardo, Município de Muniz Freire, Estado do Espírito Santo, relativa à Usina Hidrelétrica denominada UHE Muniz Freire, outorgada à Samarco Mineração S.A., convertendo-a em Autorização para Autoprodução de Energia Elétrica, em razão de decisão liminar proferida no Mandado de Segurança nº 6125385-82.2026.4.06.3800.",
+      "link": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=31/12/2026&jornal=602&pagina=75",
+      "summary": "Prorroga, pelo prazo de trinta anos, a Concessão de Uso de Bem Público para exploração do potencial de energia hidráulica no Rio Pardo, Município de Muniz Freire, Estado do Espírito Santo, relativa à Usina Hidrelétrica denominada UHE Muniz Freire, outorgada à Samarco Mineração S.A., convertendo-a em Autorização para Autoprodução de Energia Elétrica, em razão de decisão liminar proferida no Mandado de Segurança nº 6125385-82.2026.4.06.3800.",
+      "summary_source": "extractive",
+      "reresume_attempts": 3
     },
     {
       "id": "inlabs-24811338",
