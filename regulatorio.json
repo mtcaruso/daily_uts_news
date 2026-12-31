@@ -1,30 +1,30 @@
 {
- "gerado_em": "2026-12-31T03:10:54-03:00",
+ "gerado_em": "2026-12-31T03:25:15-03:00",
  "fontes": {
   "ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-31T03:10:54-03:00",
+   "lido_em": "2026-12-31T03:25:15-03:00",
    "listagem_pc": "2026-12-31T03:01:12.990492-03:00"
   },
   "MME": {
    "ok": true,
-   "lido_em": "2026-12-31T03:10:54-03:00"
+   "lido_em": "2026-12-31T03:25:15-03:00"
   },
   "ARSESP": {
    "ok": true,
-   "lido_em": "2026-12-31T03:10:54-03:00"
+   "lido_em": "2026-12-31T03:25:15-03:00"
   },
   "ANP": {
    "ok": true,
-   "lido_em": "2026-12-31T03:09:20-03:00"
+   "lido_em": "2026-12-31T03:24:18-03:00"
   },
   "ARSAE": {
    "ok": true,
-   "lido_em": "2026-12-31T03:10:54-03:00"
+   "lido_em": "2026-12-31T03:25:15-03:00"
   },
   "Pauta ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-31T03:10:54-03:00"
+   "lido_em": "2026-12-31T03:25:15-03:00"
   },
   "SEI": {
    "ok": true,
@@ -32,7 +32,7 @@
   },
   "Projetos MME": {
    "ok": true,
-   "lido_em": "2026-12-31T03:10:54-03:00"
+   "lido_em": "2026-12-31T03:25:15-03:00"
   },
   "TCU": {
    "ok": true,
@@ -417,6 +417,21 @@
    "link": "https://antigo.aneel.gov.br/consultas-publicas",
    "docs": [],
    "fonte": "listagem"
+  },
+  {
+   "id": "aneel-ts-046-2026",
+   "orgao": "ANEEL",
+   "tipo": "Tomada de Subsídios",
+   "sigla": "TS",
+   "numero": "046/2026",
+   "tema": "Aprimoramento da metodologia de apuração mensal transitória dos subsídios custeados pela CDE e dos indicadores de qualidade das informações declaradas no SAMP",
+   "inicio": null,
+   "fim": "2027-01-29",
+   "situacao": "aberta",
+   "setor": "energia",
+   "link": "https://antigo.aneel.gov.br/tomadas-de-subsidios",
+   "docs": [],
+   "fonte": "DOU"
   },
   {
    "id": "mme-cp-10243",
@@ -3279,6 +3294,19 @@
  ],
  "pauta_aberturas": [],
  "eventos": [
+  {
+   "uid": "5063e812a934",
+   "dia": "2026-12-31",
+   "hora": "03:25",
+   "orgao": "ANEEL",
+   "tipo": "aberta",
+   "titulo": "TS 046/2026 aberta",
+   "detalhe": "Aprimoramento da metodologia de apuração mensal transitória dos subsídios custeados pela CDE e dos indicadores de qualidade das informações declaradas no SAMP · contribuições até 29/01",
+   "link": "https://antigo.aneel.gov.br/tomadas-de-subsidios",
+   "ref": "aneel-ts-046-2026",
+   "detectado": true,
+   "visto_em": "2026-12-31T03:25:15-03:00"
+  },
   {
    "uid": "ca17bd2facfd",
    "dia": "2026-12-30",
