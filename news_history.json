@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T08:01:50.915369-03:00",
+  "last_updated": "2026-12-31T08:32:05.732315-03:00",
   "items": {
     "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONE9rdU1Wa2NWZjRuQUtoTVp4SE1QTGowZkV0cTllUS1jTXdFLWV4ejl5YVpxQ2kyTUdTTmdFOHNUWVJrNEMxN1Z2M29hWGpPMFF3U0VyMzhRelg3aXlJTjJ3djRFNFFxcHhSUXZYNWJXcUhmNXo1M2JxRGpOZXNQc2Nsd282eTRCQksyZ2RzSEVXTzJTR0Q3WUt2VWVGYkpLM2U1LXUtQUo0WHowSHo0azJlR0tqT18xZXVnTTdXWWl3QTk0ZWdGd2FmM0tqVGNPM1Q1T1NseFlRVW1FZ2p0cDYyaHcxZw?oc=5": {
       "title": "Reino Unido acusa Rússia de ataque cibernético ao setor energético e anuncia sanções; Kremlin nega - Estadão",
@@ -4314,6 +4314,22 @@
       "summary": null,
       "source": "",
       "added_at": "2026-12-31T08:01:49.927992-03:00",
+      "error": "no_article",
+      "attempts": 1
+    },
+    "https://news.google.com/rss/articles/CBMizgFBVV95cUxQN0xRMHp4SmkyNVMxQnJiR3hfTmJmT0w3cmxiellEdnBpcVVDN3NuSnNkX1VkbG4tcVZRZGRSbGlaeGZIdF9LM251eFp0bGZCbUhvYjVUN3Q3NDJpZTFmaUFFLVUxdUQzX3MtYTRSbzlwMVBpQnJMZEpvXzdqOVBNQXkwU1pGYmVwbGs5akdaUW1KVUpISko5YXVCejAzSFpCQ1didGJXOGtuUzZMaThKaU1USU9SbVAxS1kxaGl3MjNCQ2ZGQ0plakNSeXJpUdIB3AFBVV95cUxNeEwtV21fYzk4ZTEyb2ZJQ0RWa0FqQWpyYnpfWGlob1FGNUxObjFjNVJLdl9HM0trYlpObm8tSWxOdDdDTWlaaVRNVmthOXFyRzJuNDh0MHBRSkxGVVZKTEJ6SmVPVURnSUpjVFhTUlNwR2VKbzQwZy1pbVJPTjA2NVVwaGxlWk80ZjZTQzlseXVNVXc5c0RJX1ViVmhqdHBXa1paX0pzc3h5VzQ0Z2NHVFlMYUV4dUtQdkFGUGNHWHU2eHZ4eU1VRndSbDAzTHVIczduVE13RmVDQ2Zj?oc=5": {
+      "title": "Trump anuncia tarifa de importação de 15% sobre cobre refinado - Valor Econômico",
+      "summary": null,
+      "source": "",
+      "added_at": "2026-12-31T08:32:01.512247-03:00",
+      "error": "no_article",
+      "attempts": 1
+    },
+    "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOOTJDblJlZ3o2M0pCcU96YlBZLUM3TmJ0dC0zNWc2ZGtGanNzQm5PUFVSMS1jc2hNcFZUWmpjMU1vcGtxem5MdFgwYndfU3pDRG1FVEE4bzNKZ3NKYXVWc2NUc2VXWmFtaGNqNWJ0eWpvMVZndGFkVVhBNmZ2VDh2aDdybzdTbUk2NEdmZDFxQ0kzU0ZFeG9tdkMwczhCS250NEtPZnhjRDVvSGhvX21OT3NzYXpHSUpWb1UxSmRoQWI4MllySUhEa1ppdVFaS1Q2V05iSHY0QzV3YjRaOGZITg?oc=5": {
+      "title": "Volkswagen anuncia retorno do Up elétrico para encarar o BYD Dolphin Mini - Estadão",
+      "summary": null,
+      "source": "",
+      "added_at": "2026-12-31T08:32:05.431860-03:00",
       "error": "no_article",
       "attempts": 1
     }
