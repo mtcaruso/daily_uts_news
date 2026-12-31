@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T07:03:11.134755-03:00",
+  "last_updated": "2026-12-31T08:02:08.140581-03:00",
   "items": {
     "portarias_portaria-mme-n-1-2026": {
       "category": "portarias",
@@ -6413,6 +6413,48 @@
       "added_at": "2026-12-30T18:04:12.214260-03:00",
       "summarized_at": "2026-12-30T18:04:29.369209-03:00",
       "notified_at": "2026-12-30T18:04:52.850111-03:00"
+    },
+    "portarias_portaria-mme-n-194-2026": {
+      "category": "portarias",
+      "label": "Portaria MME",
+      "slug": "portaria-mme-n-194-2026",
+      "title": "Portaria MME nº 194/2026",
+      "url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-mme-n-194-2026.pdf/view",
+      "pdf_url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-mme-n-194-2026.pdf",
+      "date_modified": "31/12/2026",
+      "ementa": "Designa em caráter excepcional, KELLY DOS SANTOS PENGA, matrícula SIAPE nº 1018375, para exercer, no período de 6 a 15 de janeiro de 2027, o encargo de substituta eventual do Coordenador-Geral de Recursos Hídricos do Departamento de Desempenho da Operação do Sistema Elétrico, da Secretaria Nacional de Energia Elétrica, código FCE 1.13, em razão da função encontrar-se vaga e dos impedimentos legais ou regulamentares do substituto eventual.",
+      "summary": "Designa **KELLY DOS SANTOS PENGA** como substituta eventual do Coordenador-Geral de Recursos Hídricos, de **06/01/2027** a **15/01/2027**.",
+      "added_at": "2026-12-31T08:01:38.482868-03:00",
+      "summarized_at": "2026-12-31T08:01:50.439156-03:00",
+      "notify_skipped": "pessoal"
+    },
+    "portarias_portaria-mme-n-195-2026": {
+      "category": "portarias",
+      "label": "Portaria MME",
+      "slug": "portaria-mme-n-195-2026",
+      "title": "Portaria MME nº 195/2026",
+      "url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-mme-n-195-2026.pdf/view",
+      "pdf_url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-mme-n-195-2026.pdf",
+      "date_modified": "31/12/2026",
+      "ementa": "Designa ANDERSON BARRETO ARRUDA, matrícula SIAPE nº 2334897, e JOÃO MARCOS PIRES CAMARGO, matrícula SIAPE nº 3492759, para nesta ordem e sucessivamente, exercerem o encargo de substitutos eventuais do Cargo Comissionado Executivo de Secretário Nacional de Geologia, Mineração e Transformação Mineral, código CCE 1.17, nos afastamentos, impedimentos legais ou regulamentares do titular e na vacância do cargo.",
+      "summary": "Designa **ANDERSON BARRETO ARRUDA** e **JOÃO MARCOS PIRES CAMARGO** como substitutos eventuais do Secretário Nacional de Geologia, Mineração e Transformação Mineral.",
+      "added_at": "2026-12-31T08:01:38.482868-03:00",
+      "summarized_at": "2026-12-31T08:01:55.232280-03:00",
+      "notify_skipped": "pessoal"
+    },
+    "portarias_portaria-mme-n-956-2026": {
+      "category": "portarias",
+      "label": "Portaria MME",
+      "slug": "portaria-mme-n-956-2026",
+      "title": "Portaria MME nº 956/2026",
+      "url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-mme-n-956-2026.pdf/view",
+      "pdf_url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-mme-n-956-2026.pdf",
+      "date_modified": "31/12/2026",
+      "ementa": "Fica divulgada, para Consulta Pública, documentação com proposta de ato normativo que estabelece diretrizes para o cumprimento do disposto no inciso IV do caput do art. 6º do Decreto nº 12.068, de 20 de junho de 2024, relativo aos compromissos das concessionárias de distribuição de energia elétrica para a promoção da inclusão energética, a redução de perdas não técnicas, a regularização da prestação do serviço público em áreas de vulnerabilidade socioeconômica e o desenvolvimento tecnológico para a redução da pobreza energética, e dispõe sobre a aplicação dos recursos de Ultrapassagem de Demanda, Excedente de Reativos e Outras Receitas, de que trata o § 2º do art. 6º do referido Decreto.",
+      "summary": "Divulga documentação para Consulta Pública com diretrizes para concessionárias de distribuição de energia elétrica sobre inclusão energética, redução de perdas, regularização em áreas vulneráveis e desenvolvimento tecnológico. Estabelece a aplicação de recursos de Ultrapassagem de Demanda, Excedente de Reativos e Outras Receitas.",
+      "added_at": "2026-12-31T08:01:38.482868-03:00",
+      "summarized_at": "2026-12-31T08:02:00.158307-03:00",
+      "notified_at": "2026-12-31T08:02:08.140364-03:00"
     }
   },
   "first_run_done": true
