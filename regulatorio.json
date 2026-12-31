@@ -1,30 +1,30 @@
 {
- "gerado_em": "2026-12-30T23:58:36-03:00",
+ "gerado_em": "2026-12-31T00:10:31-03:00",
  "fontes": {
   "ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-30T23:58:36-03:00",
+   "lido_em": "2026-12-31T00:10:31-03:00",
    "listagem_pc": "2026-12-30T20:31:11.772283-03:00"
   },
   "MME": {
    "ok": true,
-   "lido_em": "2026-12-30T23:58:36-03:00"
+   "lido_em": "2026-12-31T00:10:31-03:00"
   },
   "ARSESP": {
    "ok": true,
-   "lido_em": "2026-12-30T23:58:36-03:00"
+   "lido_em": "2026-12-31T00:10:31-03:00"
   },
   "ANP": {
    "ok": true,
-   "lido_em": "2026-12-30T23:52:44-03:00"
+   "lido_em": "2026-12-31T00:07:45-03:00"
   },
   "ARSAE": {
    "ok": true,
-   "lido_em": "2026-12-30T23:58:36-03:00"
+   "lido_em": "2026-12-31T00:10:31-03:00"
   },
   "Pauta ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-30T23:58:36-03:00"
+   "lido_em": "2026-12-31T00:10:31-03:00"
   },
   "SEI": {
    "ok": true,
@@ -32,7 +32,7 @@
   },
   "Projetos MME": {
    "ok": true,
-   "lido_em": "2026-12-30T23:58:36-03:00"
+   "lido_em": "2026-12-31T00:10:31-03:00"
   },
   "TCU": {
    "ok": true,
@@ -40,57 +40,6 @@
   }
  },
  "consultas": [
-  {
-   "id": "aneel-cp-033-2026",
-   "orgao": "ANEEL",
-   "tipo": "Consulta Pública",
-   "sigla": "CP",
-   "numero": "033/2026",
-   "tema": "Aprimoramento do Módulo 3 do PRODIST para requisitos de observabilidade, operabilidade e controlabilidade de REDs, incluindo AIR para interoperabilidade do parque existente.",
-   "inicio": "2026-09-10",
-   "fim": "2026-11-30",
-   "situacao": "encerrada",
-   "setor": "energia",
-   "link": "https://antigo.aneel.gov.br/consultas-publicas",
-   "docs": [],
-   "fonte": "listagem"
-  },
-  {
-   "id": "mme-cp-237",
-   "orgao": "MME",
-   "tipo": "Consulta Pública",
-   "sigla": "CP",
-   "numero": "237",
-   "tema": "Coleta de contribuições para subsidiar a elaboração de diagnóstico nacional sobre a infraestrutura de recarga de veículos elétricos e sua integração às redes de energia elétrica.",
-   "inicio": "2026-10-23",
-   "fim": "2026-11-30",
-   "situacao": "encerrada",
-   "setor": "energia",
-   "area": "SNTEP/DEMOB",
-   "link": "https://consultas-publicas.mme.gov.br/",
-   "docs": [
-    {
-     "k": "mme15979",
-     "t": "Nota Técnica nº 01/2026/DEMOB/SNTEP – Perguntas Orientadoras"
-    },
-    {
-     "k": "mme15981",
-     "t": "Formulário de Contribuições"
-    },
-    {
-     "k": "mme15982",
-     "t": "Portaria Abertura da Consulta Pública DOU"
-    },
-    {
-     "k": "mme16017",
-     "t": "Orientações"
-    },
-    {
-     "k": "mme26037",
-     "t": "Portaria Prorrogação da Consulta Pública DOU"
-    }
-   ]
-  },
   {
    "id": "aneel-ts-040-2026",
    "orgao": "ANEEL",
@@ -5167,150 +5116,6 @@
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzPN1v9Qo4e5m0NM1MXmrt80Hz2_wGsDEskVs1K6p_UY3U_uk08A3D56c0f8aHRH-nOJTmCC97G8LIt34WLPrbjA",
    "ref": "sei:sei_a3c744a071",
    "visto_em": "2026-11-10T17:27:11-03:00"
-  },
-  {
-   "uid": "7050bcd76da5",
-   "dia": "2026-10-01",
-   "hora": null,
-   "orgao": "SEI",
-   "tipo": "documento",
-   "titulo": "Curtailment - Inclusão de EVT: 3 documentos novos",
-   "detalhe": "Memória (GAB - APOIO) · Memória (GAB - APOIO) · Memorando 92 (GAB IV - GNSJ)",
-   "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?z3-naSmpl6_63qczD0vsEegOjw-LCorm020SWqclP62HKAZ52m_NOA3XovV2mCyVF59RvlCdEV6BmAE9PzKZ4jrRCBX9KJd_Tc-8HyV58im8HRB2Hv-NnlX3gLH-XUWs",
-   "ref": "sei:sei_a3c744a071",
-   "visto_em": "2026-11-10T17:27:11-03:00"
-  },
-  {
-   "uid": "86d82fe15106",
-   "dia": "2026-10-01",
-   "hora": null,
-   "orgao": "ANEEL",
-   "tipo": "aberta",
-   "titulo": "TS 031/2026 aberta",
-   "detalhe": "Definição de limites de continuidade DEC e FEC para a Dcelt Distribuidora Catarinense de Energia Elétrica S/A. · contribuições até 30/10",
-   "link": "https://antigo.aneel.gov.br/tomadas-de-subsidios",
-   "ref": "aneel-ts-031-2026",
-   "visto_em": "2026-11-10T17:20:08-03:00"
-  },
-  {
-   "uid": "5f47ac2b077b",
-   "dia": "2026-10-01",
-   "hora": null,
-   "orgao": "ANEEL",
-   "tipo": "aberta",
-   "titulo": "TS 032/2026 aberta",
-   "detalhe": "Estabelecimento dos limites de continuidade DEC e FEC para a Empresa Força e Luz João Cesa LTDA (EFLJC). · contribuições até 30/10",
-   "link": "https://antigo.aneel.gov.br/tomadas-de-subsidios",
-   "ref": "aneel-ts-032-2026",
-   "visto_em": "2026-11-10T17:20:08-03:00"
-  },
-  {
-   "uid": "1964015b4a51",
-   "dia": "2026-10-01",
-   "hora": null,
-   "orgao": "ANEEL",
-   "tipo": "aberta",
-   "titulo": "TS 033/2026 aberta",
-   "detalhe": "Estabelecimento dos limites de continuidade DEC e FEC para a Energisa Sul-Sudeste. · contribuições até 30/10",
-   "link": "https://antigo.aneel.gov.br/tomadas-de-subsidios",
-   "ref": "aneel-ts-033-2026",
-   "visto_em": "2026-11-10T17:20:08-03:00"
-  },
-  {
-   "uid": "49f85ff4db6c",
-   "dia": "2026-10-01",
-   "hora": null,
-   "orgao": "ANEEL",
-   "tipo": "aberta",
-   "titulo": "TS 034/2026 aberta",
-   "detalhe": "Estabelecimento dos limites de continuidade DEC e FEC para a Pacto Energia PR (2027-2031). · contribuições até 30/10",
-   "link": "https://antigo.aneel.gov.br/tomadas-de-subsidios",
-   "ref": "aneel-ts-034-2026",
-   "visto_em": "2026-11-10T17:20:08-03:00"
-  },
-  {
-   "uid": "62eb76b1d382",
-   "dia": "2026-10-01",
-   "hora": null,
-   "orgao": "ANEEL",
-   "tipo": "aberta",
-   "titulo": "CP 035/2026 aberta",
-   "detalhe": "Definição de critérios e metodologia para extensão de prazo de concessões de geração hidrelétrica, visando amortização de investimentos e aproveitamento ótimo do potencial hidráulico, conforme § 7º do art. 26 da Lei nº 9.427/1996. · contribuições até 30/10",
-   "link": "https://antigo.aneel.gov.br/consultas-publicas",
-   "ref": "aneel-cp-035-2026",
-   "visto_em": "2026-11-10T17:20:08-03:00"
-  },
-  {
-   "uid": "ccd522b542e8",
-   "dia": "2026-10-01",
-   "hora": null,
-   "orgao": "ANEEL",
-   "tipo": "aberta",
-   "titulo": "TS 035/2026 aberta",
-   "detalhe": "Estabelecimento dos limites de continuidade DEC e FEC da Neoenergia Brasília para 2027-2031. · contribuições até 30/10",
-   "link": "https://antigo.aneel.gov.br/tomadas-de-subsidios",
-   "ref": "aneel-ts-035-2026",
-   "visto_em": "2026-11-10T17:20:08-03:00"
-  },
-  {
-   "uid": "7e3b7519547c",
-   "dia": "2026-10-01",
-   "hora": null,
-   "orgao": "ANEEL",
-   "tipo": "aberta",
-   "titulo": "TS 036/2026 aberta",
-   "detalhe": "Estabelecimento dos limites de continuidade DEC e FEC da Energisa Minas Rio (EMR) para 2027-2031. · contribuições até 30/10",
-   "link": "https://antigo.aneel.gov.br/tomadas-de-subsidios",
-   "ref": "aneel-ts-036-2026",
-   "visto_em": "2026-11-10T17:20:08-03:00"
-  },
-  {
-   "uid": "2e6c8a4c6a30",
-   "dia": "2026-10-01",
-   "hora": null,
-   "orgao": "ANEEL",
-   "tipo": "aberta",
-   "titulo": "TS 037/2026 aberta",
-   "detalhe": "Estabelecimento dos limites de continuidade DEC e FEC para a CHESP. Definição de metas de qualidade para a distribuidora. · contribuições até 30/10",
-   "link": "https://antigo.aneel.gov.br/tomadas-de-subsidios",
-   "ref": "aneel-ts-037-2026",
-   "visto_em": "2026-11-10T17:20:08-03:00"
-  },
-  {
-   "uid": "6dc5b9dc653f",
-   "dia": "2026-10-01",
-   "hora": null,
-   "orgao": "ANEEL",
-   "tipo": "aberta",
-   "titulo": "TS 038/2026 aberta",
-   "detalhe": "Estabelecimento dos limites de continuidade DEC e FEC para a Copel Distribuição S.A. (COPEL-DIS). · contribuições até 30/10",
-   "link": "https://antigo.aneel.gov.br/tomadas-de-subsidios",
-   "ref": "aneel-ts-038-2026",
-   "visto_em": "2026-11-10T17:20:08-03:00"
-  },
-  {
-   "uid": "022c3ae7e572",
-   "dia": "2026-10-01",
-   "hora": null,
-   "orgao": "ANEEL",
-   "tipo": "aberta",
-   "titulo": "TS 039/2026 aberta",
-   "detalhe": "Estabelecimento dos limites de continuidade DEC e FEC para a EFLUL. · contribuições até 30/10",
-   "link": "https://antigo.aneel.gov.br/tomadas-de-subsidios",
-   "ref": "aneel-ts-039-2026",
-   "visto_em": "2026-11-10T17:20:08-03:00"
-  },
-  {
-   "uid": "3e7ce235bba6",
-   "dia": "2026-10-01",
-   "hora": null,
-   "orgao": "ANEEL",
-   "tipo": "aberta",
-   "titulo": "TS 030/2026 aberta",
-   "detalhe": "Aprimoramento da Base de Dados Geográfica da Distribuidora (BDGD) para aderência ao MCPSE e Manual de Dados da SFF v.1.3. · contribuições até 16/11",
-   "link": "https://antigo.aneel.gov.br/tomadas-de-subsidios",
-   "ref": "aneel-ts-030-2026",
-   "visto_em": "2026-11-10T17:20:08-03:00"
   }
  ]
 }
