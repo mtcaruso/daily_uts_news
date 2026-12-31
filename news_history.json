@@ -1,32 +1,6 @@
 {
-  "last_updated": "2026-12-31T13:36:13.156825-03:00",
+  "last_updated": "2026-12-31T14:06:34.586274-03:00",
   "items": {
-    "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOG1SM3dqb0RSRk81el9USXJidC04cTcwaXhHRFB0MXFTX2M3MTZoVWJ0cWdvcUNZSjhuN1dXVUpYdzNqTFNVWGkxSGNTRWlZbFdyZVBLVndBVy1DS0xVZGJDSFJ3dUlRVXhpZ3BTZGptc3pZR2JMbXhFT2V5UV81Y0h5X0E5TTJiZ3NGdG8zYkNRWWRuazRPWEU1REZjXzhfT3IzSVZsU3lyenJhUmRXZG1TOTBOMVdKRjJxR29xZVVNYWZlWXFMVFJR?oc=5": {
-      "title": "CPFL: Expectativa é de melhora do indicador de inadimplência no 4º trimestre, diz CEO - Estadão",
-      "summary": null,
-      "source": "",
-      "added_at": "2026-12-17T13:55:51.609329-03:00",
-      "error": "no_article",
-      "attempts": 8
-    },
-    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONWdvZnAybkVTcGpyeDJBTEFUc1ZQQ0xFM0tkazFvVk42ZThoaE5zd1hrZENTeFVISGRySGZ0S195R0x1amtLVHFwVk4yQVF1TmZJYTBYMzk2SExHbExlemh5QlZQNDF1Qm5fRVJqT296azlIaUE5XzJELVVpTU9NMkhPTjlscjREMjBfUXJraEh2MElCZDRwYUthUlhGclBnTElaaHF3aTc5QVpMT3RmN1ZPLXpNQjFLOHJWZWlyT1I?oc=5": {
-      "title": "Domingão Tarifa Zero - Estadão Expresso São Paulo",
-      "summary": "O programa Domingão Tarifa Zero da Prefeitura de São Paulo, que oferece gratuidade no transporte público aos domingos e feriados, completou três anos e já transportou **453 milhões** de passageiros. A iniciativa, implementada em dezembro de 2023, aumentou a demanda em até **38%** em comparação com o período anterior, com **2,94 milhões** de passageiros transportados no último domingo.",
-      "source": "",
-      "added_at": "2026-12-17T13:55:59.755435-03:00"
-    },
-    "https://news.google.com/rss/articles/CBMitgFBVV95cUxPS1JXYmc1eEM4cS03MHI4V09TWDZScEk5T0JvTXB1U3JqRXM4eW9reVB0elpDb0NqSS0zM2cwcDlUYWxINVFFaUhFTjdFeHd2NXo4cEFGZW9LTXNpMkkwX1ZoYlZqdVZ1dmotSmhjallOUlBoOElVS3V5NWl5aVRKVHFzdmZ5RGpkNWt4UUM0NUxKU2pjVkJCNGl4YVN5TmZxN0tpOE5MdVlkYlJ5X1lwbV9UX1puZw?oc=5": {
-      "title": "Verão do El Niño deve favorecer hídricas no Sul e Sudeste, e eólica no Nordeste - MegaWhat",
-      "summary": "O verão com El Niño deve trazer chuvas acima da média no Sul e Sudeste, favorecendo a geração hidrelétrica, enquanto o Nordeste terá clima mais seco, beneficiando a geração eólica. A **Nottus** prevê que o El Niño, um dos mais fortes já registrados, deve persistir até o outono de 2027, com ondas de calor mais frequentes no Norte e Nordeste.",
-      "source": "",
-      "added_at": "2026-12-17T13:55:59.755469-03:00"
-    },
-    "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOWtObGI5NHpCY0g3T1NnNEctVURkTHJISWFENzJ1RjVkRkttakgyWVNpcVBkdk5SZlZSWDV5OWNsZTh6U2luRnN4WmVrY0ZibTkxS2lRMzFnZ0w1SnhGTWMzVG9sSnEwSzRDWl9ROEtualU3cmZhYkVieUhNRm5TNW1CNWFuRDZ0bFh2ZXJyRkJ5YXQyY2RMNUgwMzh0RGhxUjlQTnVBbkUwcGlHd2xNR21GOXdPeEtFQnhaNEc1U0hyZVVYaGc?oc=5": {
-      "title": "UHE Colíder volta a estágio normal de atenção, mais de um ano após entrar em alerta - MegaWhat",
-      "summary": "A hidrelétrica **Colíder** (300 MW), da **Axia Energia**, voltou ao estágio normal de atenção após mais de um ano em alerta. A barragem, localizada no rio Teles Pires (MT), teve problemas em drenos identificados em agosto de 2023, mas intervenções realizadas pela empresa normalizaram a segurança, conforme comunicado à **Aneel**.",
-      "source": "",
-      "added_at": "2026-12-17T13:55:59.755476-03:00"
-    },
     "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOVZEaTNrQ0FSRUQ4TmxxNHVINHpURnd0dVNZZ3VvT3o3TkRoenZJSHlNSWRLZ2l4T0ZUczF6OTBEUmdmS1VlWmUyOXhtWkpPVEhlTFBZRmQ5dTdRME80d3UzTVR5czJ5SzdyRUhNQi10ZG9GbFlzV19aTHF4Y1RhdzZFM1p0ck1ZNHNvQWpGVi1BQ08wdVZYZWI2N2FoRXFqWTRJ?oc=5": {
       "title": "GT para estudar política de SMRs encerra atividades - CanalEnergia",
       "summary": null,
@@ -4117,11 +4091,9 @@
     },
     "https://news.google.com/rss/articles/CBMid0FVX3lxTE1RdUw0clFTNmlFYUlHSFZLMWZxZU14MHQxSjFJMXg3OU9qS19iX3lDUFlJTGh1UHYtNmd1NzZJbzJMSFNNUjI3aHB2cjVQQTFUY0lFWDR2ZjdiTzIyN3RBNEJjWlRjMUNZZXdBMmNOTTlURG5kNGM4?oc=5": {
       "title": "Arquivos Compartilhamento de postes - Agência iNFRA",
-      "summary": null,
+      "summary": "A **Aneel** adiou novamente a decisão sobre a regulamentação do compartilhamento de postes entre empresas de energia e telecomunicações, após pedido de vista da diretora **Agnes Costa**. Sindicatos e os Ministérios das Comunicações e de Minas e Energia criticaram a extinção de um processo anterior sobre o tema, alegando fragilidade nos argumentos da agência.",
       "source": "",
-      "added_at": "2026-12-31T08:01:49.927992-03:00",
-      "error": "no_article",
-      "attempts": 1
+      "added_at": "2026-12-31T08:01:49.927992-03:00"
     },
     "https://news.google.com/rss/articles/CBMizgFBVV95cUxQN0xRMHp4SmkyNVMxQnJiR3hfTmJmT0w3cmxiellEdnBpcVVDN3NuSnNkX1VkbG4tcVZRZGRSbGlaeGZIdF9LM251eFp0bGZCbUhvYjVUN3Q3NDJpZTFmaUFFLVUxdUQzX3MtYTRSbzlwMVBpQnJMZEpvXzdqOVBNQXkwU1pGYmVwbGs5akdaUW1KVUpISko5YXVCejAzSFpCQ1didGJXOGtuUzZMaThKaU1USU9SbVAxS1kxaGl3MjNCQ2ZGQ0plakNSeXJpUdIB3AFBVV95cUxNeEwtV21fYzk4ZTEyb2ZJQ0RWa0FqQWpyYnpfWGlob1FGNUxObjFjNVJLdl9HM0trYlpObm8tSWxOdDdDTWlaaVRNVmthOXFyRzJuNDh0MHBRSkxGVVZKTEJ6SmVPVURnSUpjVFhTUlNwR2VKbzQwZy1pbVJPTjA2NVVwaGxlWk80ZjZTQzlseXVNVXc5c0RJX1ViVmhqdHBXa1paX0pzc3h5VzQ0Z2NHVFlMYUV4dUtQdkFGUGNHWHU2eHZ4eU1VRndSbDAzTHVIczduVE13RmVDQ2Zj?oc=5": {
       "title": "Trump anuncia tarifa de importação de 15% sobre cobre refinado - Valor Econômico",
@@ -4180,6 +4152,18 @@
       "summary": "Companhias aéreas americanas, como **American Airlines** e **Delta Air Lines**, pediram ao governo dos EUA para não impor uma tarifa de 10% sobre aeronaves da **Embraer**. Elas alertam que a medida elevaria custos em mais de **US$ 120 milhões** e poderia comprometer entregas de jatos regionais.",
       "source": "",
       "added_at": "2026-12-31T13:36:13.152088-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWkd0TlhqLUhUYTZjQWJPbWVsNGFWQ2JEUm1EcUV2SU1tYm1SbWRiN0h6YXdLLTB2N3hpOHFPQ3Bkb3BfNEwweGw4Z2tBMkJlVHlqaS1JQTdLUDN0b2ZiOE9rR01RbXRkMzVIRU9BY3o5R1RISWpnekVPX3VtRjRmQlNQWktHZWdsbzNnazkwSEtZTUt4NXMzXy1WTHZQcTZRQ2JGa09peWUtYkdQLUJoSHhsWUV4TXVaR2sxNWhR0gHDAUFVX3lxTE9lMlg0ODNidlZhUmg2dkp4RWR0bTV3dVUxWGZSU0VGMEQzUk5lSDZzbGozbTRBU3VzVVBLMU5SRDN6WWs0bVctTkJFMmJtVHlRRV91a29sWElqY3dlem9sZ3NiZ1lWSHFBd1N3M1MtTnFoUXFWT3pVTHVoazUwMTl6eFBtMnRhTVMyV3JHS2pUYmxoWm1YY2dGVEYzcW8ycjlCVDFUano4UjEyN0trTWM3dlhqNVVyeHZkT1Fzd1RidU9Lbw?oc=5": {
+      "title": "Leilões de transmissão de energia em 2027 podem atrair investimentos de R$ 50 bilhões - Estadão",
+      "summary": "O governo brasileiro prevê **R$ 50 bilhões** em investimentos para três leilões de transmissão de energia em 2027, com destaque para um bipolo de **R$ 26 bilhões** ligando o Nordeste ao Sul. A **Aneel** e a **Abrate** esperam atrair investidores nacionais e estrangeiros, impulsionados por revisões de regras e pela necessidade de escoar energia renovável.",
+      "source": "",
+      "added_at": "2026-12-31T14:06:34.581874-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTFB5aWQxTXNReFJidzlkOTJMOG0ydllvZXhjYy1PR2ZGcHRMY2VEaFFGdm1SemtzQ09hd0p2TzlkNG1IbHc3QzZ2QmJFM2hHWWlQZnZ1YUlPMEk3U2ZhWkJpY3RqT0FDN1JURnp3Z2RoWXA?oc=5": {
+      "title": "Arquivos caducidade da Enel SP - Agência iNFRA",
+      "summary": "A **Aneel** está analisando a possibilidade de caducidade da concessão da **Enel SP** devido a falhas na prestação do serviço, com a decisão prevista para retornar à pauta da diretoria em fevereiro. O diretor-geral **Sandoval Feitosa** reiterou o pedido para votar o processo, que pode levar à caducidade e não intervenção na empresa.",
+      "source": "",
+      "added_at": "2026-12-31T14:06:34.581920-03:00"
     }
   }
 }
