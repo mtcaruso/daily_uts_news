@@ -1,30 +1,30 @@
 {
- "gerado_em": "2026-12-31T10:21:23-03:00",
+ "gerado_em": "2026-12-31T11:03:07-03:00",
  "fontes": {
   "ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-31T10:21:23-03:00",
+   "lido_em": "2026-12-31T11:03:07-03:00",
    "listagem_pc": "2026-12-31T03:01:12.990492-03:00"
   },
   "MME": {
    "ok": true,
-   "lido_em": "2026-12-31T10:21:23-03:00"
+   "lido_em": "2026-12-31T11:03:07-03:00"
   },
   "ARSESP": {
    "ok": true,
-   "lido_em": "2026-12-31T10:21:23-03:00"
+   "lido_em": "2026-12-31T11:03:07-03:00"
   },
   "ANP": {
    "ok": true,
-   "lido_em": "2026-12-31T10:10:24-03:00"
+   "lido_em": "2026-12-31T10:55:32-03:00"
   },
   "ARSAE": {
    "ok": true,
-   "lido_em": "2026-12-31T10:21:23-03:00"
+   "lido_em": "2026-12-31T11:03:07-03:00"
   },
   "Pauta ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-31T10:21:23-03:00"
+   "lido_em": "2026-12-31T11:03:07-03:00"
   },
   "SEI": {
    "ok": true,
@@ -32,7 +32,7 @@
   },
   "Projetos MME": {
    "ok": true,
-   "lido_em": "2026-12-31T10:21:23-03:00"
+   "lido_em": "2026-12-31T11:03:07-03:00"
   },
   "TCU": {
    "ok": true,
@@ -634,6 +634,38 @@
    "link": "https://antigo.aneel.gov.br/consultas-publicas",
    "docs": [],
    "fonte": "DOU"
+  },
+  {
+   "id": "mme-cp-10247",
+   "orgao": "MME",
+   "tipo": "Consulta Pública",
+   "sigla": "CP",
+   "numero": "10247",
+   "tema": "Proposta de diretrizes para a promoção da inclusão energética e a redução de perdas não técnicas pelas concessionárias de distribuição, e para a aplicação dos respectivos recursos, nos termos do art. 6º, caput, inciso IV, e § 2º, do Decreto nº 12.068, de 2024.",
+   "inicio": "2026-12-31",
+   "fim": "2027-02-15",
+   "situacao": "aberta",
+   "setor": "energia",
+   "area": "SNEE/DPSE",
+   "link": "https://consultas-publicas.mme.gov.br/",
+   "docs": [
+    {
+     "k": "mme46053",
+     "t": "SEI 1370285 Minuta Interna"
+    },
+    {
+     "k": "mme46054",
+     "t": "SEI 1342686 Nota Tecnica 11"
+    },
+    {
+     "k": "mme46055",
+     "t": "SEI 1370275 Nota Tecnica 12"
+    },
+    {
+     "k": "mme46056",
+     "t": "PORTARIA MME Nº 956, DE 29 DE DEZEMBRO DE 2026 - PORTARIA MME Nº 956, DE 29 DE DEZEMBRO DE 2026 - DOU - Imprensa Nacional"
+    }
+   ]
   },
   {
    "id": "mme-cp-10246",
@@ -3306,6 +3338,18 @@
    "ref": "aneel-ts-046-2026",
    "detectado": true,
    "visto_em": "2026-12-31T03:25:15-03:00"
+  },
+  {
+   "uid": "7132dbed71fc",
+   "dia": "2026-12-31",
+   "hora": null,
+   "orgao": "MME",
+   "tipo": "aberta",
+   "titulo": "CP 10247 aberta",
+   "detalhe": "Proposta de diretrizes para a promoção da inclusão energética e a redução de perdas não técnicas pelas concessionárias de distribuição, e para a aplicação dos respectivos recursos, nos termos do art. 6º, caput, inciso IV, e § 2º, do Decreto nº 12.068, de 2024. · contribuições até 15/02",
+   "link": "https://consultas-publicas.mme.gov.br/",
+   "ref": "mme-cp-10247",
+   "visto_em": "2026-12-31T11:03:07-03:00"
   },
   {
    "uid": "ca17bd2facfd",
