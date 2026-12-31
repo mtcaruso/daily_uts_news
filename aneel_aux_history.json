@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T03:01:12.990492-03:00",
+  "last_updated": "2026-12-31T14:49:38.567919-03:00",
   "items": {
     "partic_ap_007_2026": {
       "type": "partic_ap",
@@ -2551,6 +2551,20 @@
       "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-acompanha-medidas-adotadas-pela-light-para-restabelecer-a-energia-no-rio-de-janeiro",
       "summary": "A **ANEEL** apura responsabilidades e fiscaliza a **Light** por interrupções de energia no Rio de Janeiro, afetando cerca de **4,5 milhões** de consumidores. A distribuidora deve apresentar informações sobre as causas e medidas de restabelecimento até **terça-feira (29)**.",
       "added_at": "2026-12-30T19:30:36.044832-03:00"
+    },
+    "partic_mme_cp_10247": {
+      "type": "partic_mme_cp",
+      "title": "Consulta Pública MME nº 10247",
+      "date": null,
+      "link": "https://consultas-publicas.mme.gov.br/home/consulta/10247",
+      "summary": "Diretrizes para inclusão energética e redução de perdas não técnicas na distribuição de energia elétrica. Aplicação de recursos para atingir esses objetivos.",
+      "added_at": "2026-12-31T14:49:38.067743-03:00",
+      "objeto": "Consulta pública sobre diretrizes e aplicação de recursos para inclusão energética e redução de perdas não técnicas na distribuição de energia elétrica.",
+      "deadline": "15/02/2027",
+      "start_date": "31/12/2026",
+      "fonte": "MME",
+      "sei_processo": "48370.000285/2026-44",
+      "first_seen": "2026-12-31T14:49:38.067758-03:00"
     }
   }
 }
