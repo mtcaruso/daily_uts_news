@@ -3120,7 +3120,7 @@
       }
     },
     "ant_em": "2026-12-31T05:34:09+00:00",
-    "lido_em": "2026-12-31T06:14:09+00:00"
+    "lido_em": "2026-12-31T06:19:09+00:00"
   },
   "arsae": {
     "mod": {
@@ -4908,7 +4908,8 @@
       "partic_ts_042_2026",
       "partic_ts_043_2026",
       "partic_ts_044_2026",
-      "partic_ts_045_2026"
+      "partic_ts_045_2026",
+      "partic_ts_046_2026"
     ],
     "prazos": {
       "partic_ts_039_2026": "30/10/2026",
@@ -4954,7 +4955,8 @@
       "partic_cp_051_2026": "11/02/2027",
       "partic_cp_052_2026": "28/01/2027",
       "partic_cp_053_2026": "25/01/2027",
-      "partic_cp_054_2026": "12/01/2027"
+      "partic_cp_054_2026": "12/01/2027",
+      "partic_ts_046_2026": "29/01/2027"
     },
     "prazos_listagem": {
       "partic_ts_039_2026": "30/10/2026",
@@ -5328,7 +5330,9 @@
     "inlabs-24812414",
     "inlabs-24812413",
     "inlabs-24809371",
-    "inlabs-24812412"
+    "inlabs-24812412",
+    "inlabs-24816936",
+    "inlabs-24819470"
   ],
   "sei_parado": "2026-12-29",
   "saude": {},
@@ -5359,7 +5363,8 @@
     "partic_cp_051_2026": "obter subsídios sobre a minuta de Resolução Normativa que contém a proposta de aprimoramento da metodologia e dos procedimentos de cálculo de perdas na distribuição elétrica previstos no Módulo 7 dos Procedimentos de Distribuição de Energia Elétrica no Sistema Elétrico Nacional - PRODIST, além de aj",
     "partic_cp_052_2026": "Obter subsídios para aprimorar a proposta referente a Revisão Tarifária Periódica da Light Serviços de Eletricidade S.A., a vigorar a partir de 22 de março de 2027",
     "partic_cp_053_2026": "obter subsídios sobre a proposta de alteração do art. 57-A da Resolução Normativa nº 875, de 2020",
-    "partic_cp_054_2026": "obter subsídios para a alteração da Resolução Normativa nº 1.125/2025, com escopo restrito à proposta constante da minuta de resolução normativa anexa e da Nota Técnica nº 180/2026-STD/ANEEL"
+    "partic_cp_054_2026": "obter subsídios para a alteração da Resolução Normativa nº 1.125/2025, com escopo restrito à proposta constante da minuta de resolução normativa anexa e da Nota Técnica nº 180/2026-STD/ANEEL",
+    "partic_ts_046_2026": "Obter subsídios para aprimoramento da metodologia de apuração mensal transitória dos subsídios custeados pela CDE e dos indicadores de qualidade das informações declaradas no SAMP"
   },
   "sei_pauta": {
     "21/2026 - RPO|48500032821202567|Prorrogação do prazo de pedido de vista referente ao Recurso": "resultado",
@@ -5748,7 +5753,6 @@
     }
   },
   "aneel_dou_dias": {
-    "2026-12-11 DO3": "fim",
     "2026-12-11 DO3E": "fim",
     "2026-12-12 DO3": "fim",
     "2026-12-12 DO3E": "fim",
@@ -5787,7 +5791,8 @@
     "2026-12-29 DO3": "fim",
     "2026-12-29 DO3E": "fim",
     "2026-12-30 DO3": "fim",
-    "2026-12-30 DO3E": "fim"
+    "2026-12-30 DO3E": "fim",
+    "2026-12-31 DO3": "fim"
   },
   "anp_cp": {
     "cps": {
