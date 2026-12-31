@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T14:49:38.567919-03:00",
+  "last_updated": "2026-12-31T20:26:24.014587-03:00",
   "items": {
     "partic_ap_007_2026": {
       "type": "partic_ap",
@@ -2565,6 +2565,14 @@
       "fonte": "MME",
       "sei_processo": "48370.000285/2026-44",
       "first_seen": "2026-12-31T14:49:38.067758-03:00"
+    },
+    "noticia_2026_aneel-realizara-fiscalizacao-presencial-no-rio-de-janeiro-entre-os-dias-5-e-7-de-janeiro-de-2027": {
+      "type": "noticia",
+      "title": "ANEEL realizará fiscalização presencial no Rio de Janeiro entre os dias 5 e 7 de janeiro de 2027",
+      "date": "31/12/2026",
+      "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-realizara-fiscalizacao-presencial-no-rio-de-janeiro-entre-os-dias-5-e-7-de-janeiro-de-2027",
+      "summary": "A **ANEEL** realizará fiscalização presencial no Rio de Janeiro de **5 a 7 de janeiro de 2027** para avaliar as medidas da **Light** após interrupções de energia. A **Light**, que atende **4,5 milhões de consumidores** em **37 municípios**, deverá apresentar plano de contingência e informações sobre obras e equipes.",
+      "added_at": "2026-12-31T20:26:23.514261-03:00"
     }
   }
 }
