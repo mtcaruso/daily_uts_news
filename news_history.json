@@ -1,20 +1,6 @@
 {
-  "last_updated": "2026-12-31T23:08:20.048584-03:00",
+  "last_updated": "2026-12-31T23:38:32.148197-03:00",
   "items": {
-    "https://news.google.com/rss/articles/CBMihwFBVV95cUxNX1hDeDJ1ZzNBS0EycnR6aUJlVFBMQmJJVE5rUG12NTYxcUhSZGhGM1ZSZnJfa2plU3Y1YXl6eWVUb3JwdDRQREZfdl9paVJZSHdfZW83T0hBUVAxT3lscEptRkdjc1FqVXFBS0FIM3RpWklva3FvX2NVbUJzcVNlbXZpZ3pqYnM?oc=5": {
-      "title": "Copasa: Fundos Perfin atingem participação de 19,82% - Estadão",
-      "summary": null,
-      "source": "",
-      "added_at": "2026-12-17T23:26:13.945638-03:00",
-      "error": "no_article",
-      "attempts": 8
-    },
-    "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNUFo1TFJlTUdZblY3LXdaQUtkOVF2b3RSTG1ab3ZUSDBxYmxQSGNMRGczSllBZHl3RlcyU3hwTGNBeEVJX19VNmZ6cjlmTXpKMU1SWTRCaGZ3dXloN3BHUlgwR2ljTERFMXZSUjlNOVRBaDNNWDE5OG1kLS1NTTN2UlRxd2JnbXNFNXN6X2hPbTN4UWI4R3BrUDJvTTdVVF9ueUZOd3Zzb19XVGhzNlhZQTQ0bFdRMV9JaFhINERwUkhHQ3AxSk9PY0RFVDk4c3lSNXFaLWJHZ2JwWHVHMC1CRnhIV1FwbDlMWjg4SUVtQnY?oc=5": {
-      "title": "Governo prepara nova política para atrair data centers e visa regiões com excedente de energia renovável - Valor Econômico",
-      "summary": "O **Governo Federal** prepara uma nova política para atrair data centers, com foco em regiões com excedente de energia renovável, visando reduzir o 'curtailment' (desperdício de energia). A **Política Nacional de Data Centers** deve ser instituída por decreto no **segundo trimestre de 2027**, complementando o **Redata**. O **Ministério das Comunicações** já identificou mais de 20 localidades no Nordeste e estuda incentivos via **Fust** para descentralizar a infraestrutura.",
-      "source": "",
-      "added_at": "2026-12-17T23:26:25.288270-03:00"
-    },
     "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNUFo1TFJlTUdZblY3LXdaQUtkOVF2b3RSTG1ab3ZUSDBxYmxQSGNMRGczSllBZHl3RlcyU3hwTGNBeEVJX19VNmZ6cjlmTXpKMU1SWTRCaGZ3dXloN3BHUlgwR2ljTERFMXZSUjlNOVRBaDNNWDE5OG1kLS1NTTN2UlRxd2JnbXNFNXN6X2hPbTN4UWI4R3BrUDJvTTdVVF9ueUZOd3Zzb19XVGhzNlhZQTQ0bFdRMV9JaFhINERwUkhHQ3AxSk9PY0RFVDk4c3lSNXFaLWJHZ2JwWHVHMC1CRnhIV1FwbDlMWjg4SUVtQnbSAf8BQVVfeXFMT0ZEQWJIYXFvdkhzejBkTFpjMFctZlNsdkxKREh6cldENXRCNDEycnU5c2JaX0ZVbHRuMUxPMmh6ejYxV3UtYVd6TDI0NGo4X09IaUpRT2lZNTVPaE5SbnVBWTlRSGJTc3hpZEhhZWxfZ2hKUDFhUUlNbjhLY0lCME1CdVd6dmplb0VjaTJidzFZU0g2bTc3Um9vNGdhVFRHd0FQcV9EZnFtSU03cXlER01xREx1dURjVUpXRUVLRk9wUzB1ZFZQeWN6NVJIRUh2b00xUXlJSm5jRnBUVTRZWDZFc1RJTUdEb1RZRmhXYk5TNXlOYnlnUklvZlRNaGpv?oc=5": {
       "title": "Governo prepara nova política para atrair data centers e visa regiões com excedente de energia renovável - Valor Econômico",
       "summary": "O **Governo Federal** prepara uma nova política para atrair data centers, focando em regiões com excedente de energia renovável para otimizar o uso da eletricidade. A iniciativa, que visa complementar o **Redata**, deve ser instituída por decreto no **segundo trimestre de 2027**, com o **Ministério das Comunicações** já identificando mais de 20 localidades no Nordeste.",
@@ -3867,7 +3853,7 @@
       "source": "",
       "added_at": "2026-12-31T19:37:41.979081-03:00",
       "error": "no_article",
-      "attempts": 7
+      "attempts": 8
     },
     "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdHdmSG5sSHQ2RGk0T2VjaVdMdG0tQVlabkg1WS0wZkNweDQzRUhGdTRuN2VlLWFkdVlTVWo4bGVZQll5MklLS2NRTndLazNUX1pUUHhjYVhIWGdaQ3JfajRmYmhKWExQWFhSQzM5a1BQTEFnQXEwRU5UTVB5eHpscjRzSmVjejRSSUxqXzhPNXhzeUpsYV9hWHlYSEp4VkpZdWwzTFJEN2NSbE9iZFlITE9UZ1R4QjZiYWdtdG1wVFdyVlFKbXFjdFcxdlR6ZkpJTl9hV3J2LWprUE93cU5ESlpmYk1CRGUwVXN2c9IB-wFBVV95cUxON005OGUxTFJWT2xXNXFBdGpOa2d2OEtraVFTVmdhZjFBSXM5VDlOcXRiT1NYcEh2SFR1VmNOUWd3eXV5YU1kTkM3QTY0T2hTM2NmUF9GMEp6b0RFZHREWTdtdHZUNlJhb253ako1emNCVF9KeHVqcVJveC15UWx2RkpESEpqUHEwUWxQUEhQaGpQeG5rTlc1SGhZdnJJVm0zcDdfZnlic18xUVRZMVVMbmZ6b0Q4ME1rWi1abGZueU5rMndEVmdmalRWX1FwMkdSeFo4SnlBNkRIOFh4aHVyb0hIMjJWRmJGdUlUcnI4TkRGWlkyOVM2QkNpUQ?oc=5": {
       "title": "Senacon, Aneel e Procons cobram concessionárias do RJ e RS pelas interrupções no fornecimento de energia - Valor Econômico",
