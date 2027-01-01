@@ -1,26 +1,6 @@
 {
-  "last_updated": "2027-01-01T18:42:17.323791-03:00",
+  "last_updated": "2027-01-01T19:12:30.989527-03:00",
   "items": {
-    "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTzVxNFFXak56YVFnNFZRYVN5OEJCbUJnUmkzYUR0WFhhMGU5Y0pVOGZ6M19GNW50TVpoRmQtUktNMlJPemliS19haV9hRVZvOGRKdmpTOHhCRUkzRjRvZXUtRXJmZklzMTBtckpCNUM1TS0xMjZVZVp4dDZUaVV0R1QyU0xsX3NMWUVNTzNsbnpEUHkzY1Vpb2tITVlSZDVXc2pWaXRlVFA5RmJLM01oU3dOTkRTcl9tMUR2dmtR?oc=5": {
-      "title": "Câmara aprova divisão de custo de sistemas de baterias na conta de luz - CanalEnergia",
-      "summary": null,
-      "source": "",
-      "added_at": "2026-12-18T18:57:29.655781-03:00",
-      "error": "no_article",
-      "attempts": 8
-    },
-    "https://news.google.com/rss/articles/CBMib0FVX3lxTFA2dl9xMmExV1RxQzBnNVgwYkszZWxXeFE2QTN1d0kyUmRDOGpYZU40WjJFQUJxYTJxdmJTSlVORkFkVDB3enF6cFYxbVRXSTF6d3NFc2oyT3JwQ2hNQnphV0FITmI3WTJ5aGk1d2dONA?oc=5": {
-      "title": "Arquivos geração hidrelétrica - Agência iNFRA",
-      "summary": "A **Engie Brasil**, maior produtora privada de energia, notificou clientes sobre a entrega de energia abaixo do mínimo de flexibilidade previsto, disponibilizando apenas o consumo efetivo. A comunicação ocorreu no início de outubro.",
-      "source": "",
-      "added_at": "2026-12-18T18:57:30.862684-03:00"
-    },
-    "https://news.google.com/rss/articles/CBMirgFBVV95cUxPa3d5Um0yb25aM3ZTcmgzSEhNV0RHaEFWYmM0dVhyOUIweXZVNU9iaTE4R1NIZTJQOWVDN0dLdFI1YnJjQW9mRUFqb1d5MXpGeGIzVEo1eUtYQVVmVkRMclBMWWNpZkZGUzh1Z2RKV3pnU2N5amctYTNSczZJako1RURjTWtWUnp6TXJqU2hYZjYyb015Z29NMllmUHduaXRvdGd0QW5nekNqTkdqTmc?oc=5": {
-      "title": "ONS: carga do SIN deverá terminar dezembro com aumento de 6,2% - CanalEnergia",
-      "summary": "O **ONS** prevê que a carga do Sistema Interligado Nacional (SIN) termine dezembro com um aumento de **6,2%**. Os reservatórios do Sudeste devem fechar o mês com 56,5% de volume.",
-      "source": "",
-      "added_at": "2026-12-18T18:57:30.862729-03:00"
-    },
     "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNHFRd29ZNEg2WU05Ymd6UWJ5OFNTaVRWNkhvYkJzbGczX2p0c2RkUUN1cGNMUDlCdVdrVkRveUk1R24tN2wwZ09ZNFdHV2I5YUFmUjB3bnlqTjJXVXZyeXdhV2N2bmF6X0hkN0RaTFV0SkJfb0VLUUNfaE5mWDNkd01JckkyRFhjRG9EQTVQaDM4TENndVgyWmNUTS0?oc=5": {
       "title": "Axia vende 540 MW médios no Leilão de Energia Existente A-1, a R$ 2,7 bi - Estadão",
       "summary": null,
@@ -3526,6 +3506,14 @@
       "summary": "O reajuste de benefícios do **INSS** acima do salário mínimo em 2027, a partir de janeiro, ainda não tem percentual definido, mas será conhecido em **12 de janeiro**. O piso previdenciário terá alta de **7,53%**, para **R$ 1.743**, considerando inflação e crescimento do PIB de 2025. Cerca de **70,8%** dos **41 milhões** de beneficiários recebem o piso.",
       "source": "",
       "added_at": "2027-01-01T18:12:07.464300-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSEpLaGtVeXpfTVZOWTVkV0lkeDN2NWhqMkxISlhxZW1hSnpSSUtlTHhNYkFiSmx2ZzdIa29GRHg5QW9RZkdfREV6OHlNNmViUVlSczU4OXRfdGZJSURpTmIzTVFvU2R3eTBNcjRsX2htbVFsUVRnSF9qSXdITDNZREFDNTE2eTNTZWtSYkJOWTIzSkJkN1dXS1EyR1BnX0s5RFg4Ymd2c293dHliSHNoMThXRWZKZGxJcDh5WFctclRHZF9oaDN1eDJPV2l1SVFPM1c0dU4yQQ?oc=5": {
+      "title": "Governo renova concessão da Enel Ceará, mas futuro da empresa em SP segue em aberto após apagões - Estadão",
+      "summary": null,
+      "source": "",
+      "added_at": "2027-01-01T19:12:30.689121-03:00",
+      "error": "no_article",
+      "attempts": 1
     }
   }
 }
