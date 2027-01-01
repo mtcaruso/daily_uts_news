@@ -1,26 +1,26 @@
 {
- "gerado_em": "2026-12-31T23:11:05-03:00",
+ "gerado_em": "2027-01-01T00:11:17-03:00",
  "fontes": {
   "ANEEL": {
    "ok": true,
-   "lido_em": "2026-12-31T23:11:05-03:00",
+   "lido_em": "2027-01-01T00:11:17-03:00",
    "listagem_pc": "2026-12-31T20:26:24.014587-03:00"
   },
   "MME": {
    "ok": true,
-   "lido_em": "2026-12-31T23:11:05-03:00"
+   "lido_em": "2027-01-01T00:11:17-03:00"
   },
   "ARSESP": {
    "ok": true,
-   "lido_em": "2026-12-31T23:11:05-03:00"
+   "lido_em": "2027-01-01T00:11:17-03:00"
   },
   "ANP": {
    "ok": true,
-   "lido_em": "2026-12-31T22:59:09-03:00"
+   "lido_em": "2026-12-31T23:59:09-03:00"
   },
   "ARSAE": {
    "ok": true,
-   "lido_em": "2026-12-31T23:11:05-03:00"
+   "lido_em": "2027-01-01T00:11:17-03:00"
   },
   "Pauta ANEEL": {
    "ok": false,
@@ -35,7 +35,7 @@
   },
   "Projetos MME": {
    "ok": true,
-   "lido_em": "2026-12-31T23:11:05-03:00"
+   "lido_em": "2027-01-01T00:11:17-03:00"
   },
   "TCU": {
    "ok": true,
@@ -5177,18 +5177,6 @@
    "titulo": "Curtailment - Inclusão de EVT: Deliberado",
    "detalhe": "20/2026 - RPO de 06/10 · Resolução Normativa 1170 · A Diretoria, por maioria, acompanhando o voto da Diretora-Relatora, Agnes Maria de Aragão da Costa, incorporando as sugestões trazidas no voto-vista do Diretor Gentil Nogueira de Sá Júnior, e vencido o Diretor Fernando Luiz Mosna Ferreira da Silva, decidiu: (i) encerrar a Terceira Fase da Consulta Pública nº 45/2019, instituída com vistas a colher subsídios e informações adicionais para o aprimor…",
    "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?z3-naSmpl6_63qczD0vsEegOjw-LCorm020SWqclP62HKAZ52m_NOA3XovV2mCyVF59RvlCdEV6BmAE9PzKZ4jrRCBX9KJd_Tc-8HyV58im8HRB2Hv-NnlX3gLH-XUWs",
-   "ref": "sei:sei_a3c744a071",
-   "visto_em": "2026-11-10T17:27:11-03:00"
-  },
-  {
-   "uid": "9dd72b96d53c",
-   "dia": "2026-10-02",
-   "hora": null,
-   "orgao": "SEI",
-   "tipo": "documento",
-   "titulo": "Curtailment - Inclusão de EVT: Memorando 152",
-   "detalhe": "SGM · 48500.900375/2019-83",
-   "link": "https://sei.aneel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?yPDszXhdoNcWQHJaQlHJmJIqCNXRK_Sh2SMdn1U-tzPN1v9Qo4e5m0NM1MXmrt80Hz2_wGsDEskVs1K6p_UY3U_uk08A3D56c0f8aHRH-nOJTmCC97G8LIt34WLPrbjA",
    "ref": "sei:sei_a3c744a071",
    "visto_em": "2026-11-10T17:27:11-03:00"
   }
