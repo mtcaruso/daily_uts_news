@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T08:00:44.217484-03:00",
+  "last_updated": "2027-01-01T08:30:58.570607-03:00",
   "items": {
     "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWEEyZjFEMFNvVHhoZVMyUVpIV1BrVmQwWHlrbU1mejFySHNJRTQyakw3OUNvRTNfVEthenpZVnN6QzRNSUNEV2lqdFg1WGtmQktsWlllMFFZVEpCZTEwa0poeDFKMFJQRi1jdjNzQXBwdjRpb0c0WTQ0T19TZ083SndiTFVhTk5DOUFVS2ZGTmVSLTRrMExUTGFlclZBdHg5bldWRlJ3Q3VIOXNLaVJiSGwzM1BhNzFHLXgzN3RWajUta0xuNFpv0gHMAUFVX3lxTFBLZ2xRbURKSzZ5T1RtMG8wdHA2dmdBVTBINFJqcFh4VFFEaEFIMlByejJUR0tIMUZBakRHZ2o3YnMycnpnS3NyTG41dl9sVlFHWW1nWS1abE1kcG1FNG5HblFqZWk3TS01QXl5eVdsUEtKT05ueFYxX0paVnd0Z0FGUmNQdmFTOWJtS3o0WW55YjFaNGpiNDM2V2FSSnJHQkg3THk3S2ZhbmFGUWg4VWRhSGl5YTlQc24yWklBMTlWWEt3VTBqOWRZaFpwSA?oc=5": {
       "title": "Menor SUV do mundo é elétrico pode e virar até picape ou buggy - Estadão",
@@ -3781,7 +3781,15 @@
       "source": "",
       "added_at": "2027-01-01T07:00:19.549272-03:00",
       "error": "no_article",
-      "attempts": 3
+      "attempts": 4
+    },
+    "https://news.google.com/rss/articles/CBMizwFBVV95cUxPLW9rbFBtLVhYdDhzSldNNUNEYWFRZC1oY1ZNNXlJaklQbG1ZTXhkb3hET0lMN05GbTlyWl96OG4wMFlVLUZ4ajMyZ1ZYUHBMWmhiYnB2dGlyY0FrSGYtai1DUFJUVFNJQUpsLW81eGRma0RLLU9RTDBXakIwaXc1THhTQjVNaHJFMFBMcmJxUDZSV05OQWNKLVdSeXNubnZOcThYUFRSVG5WMl94NFM5QzFPajNadmtJUmRaWG5HMktxMUk0dzNUbk9aZkV4Slk?oc=5": {
+      "title": "Bateria de bicicleta elétrica causa incêndio em apartamento da Lapa, zona oeste de SP - Estadão",
+      "summary": null,
+      "source": "",
+      "added_at": "2027-01-01T08:30:58.270196-03:00",
+      "error": "no_article",
+      "attempts": 1
     }
   }
 }
