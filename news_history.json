@@ -1,24 +1,6 @@
 {
-  "last_updated": "2026-12-31T22:09:01.325462-03:00",
+  "last_updated": "2026-12-31T22:39:23.676639-03:00",
   "items": {
-    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSUlQOUZST0ZnMlJwMExGckRwLVVKZnlzQUxpQWpqaXR5dGFoX3c4bnNaRkNURVlFQmplZ1U2Qmt6bFNXTFdYcEx2aEkwNXhuNVZ3LTRWNzVrSEExWGNCSk1NYTN5QXh6LVllN2FlWHZHQ2JBbmtRQ3Q5aFY1a0hNbVZzZjZManMwRkRCNWdRT3dzUU5GLWhqTi12dEliT1JKUzlGMmZodzHSAa4BQVVfeXFMTTdFQW83Ukh6RFJkeFdLQUFBWVp3M0c3T25FcEpDbmpWMmNRemVheDlPODRPRHhGMnlCRWxoRVlqRm8zanBNcHFHbTNrbGthZGtRRXNOMlBHS0R3bnp1d00waUlmLXp5cG9oTHViV1VRakE1T3JXNVRmT0VuZDZhbHcxeXFaZWJwRmczdllTVEZkSEhmMWc5M1BQSVJUSmh4SEQxRm9sUWIwR0pjVF9B?oc=5": {
-      "title": "Leitora volta a cobrar a Sabesp por vazamento de água - Estadão",
-      "summary": "A leitora Maria Isabel da Silva Leme voltou a cobrar a **Sabesp** por um vazamento de água em um poço de inspeção na Rua Pascoal Vita, que já durava mais de dez dias. A **Sabesp** enviou uma nova equipe, identificou o vazamento na rede e concluiu o reparo no mesmo dia, sem impactos no abastecimento.",
-      "source": "",
-      "added_at": "2026-12-17T22:25:31.860641-03:00"
-    },
-    "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd3ByOUhHTzA5ejREN0dFWVVlNzNUTm8tVTBXNlZLUDRJRWprYUYyZmhQeDhPNjhNSHZBenFkS1JsZld0WTBxN2pYVy04TFVNemdHNkRJMEhkdS1wdVIxTG9TSGhJaURUSUdDSTRURkE5ZENLNTVBODlrOGY2dGl6QVZtRjhVTG1SUlFNR2xUUUoyWjRNcmhiN01LdlpnMHVNOFk4?oc=5": {
-      "title": "CPFL aprova assinatura de termo para compensação por cortes de geração - Agência iNFRA",
-      "summary": "A **CPFL** aprovou a assinatura de um termo para compensação por cortes de geração. O órgão envolvido é a própria **CPFL**.",
-      "source": "",
-      "added_at": "2026-12-17T22:25:31.860684-03:00"
-    },
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5YNW9MdDJ3MlY1TF9xVHUwOUhMTmNZNnl0eFNmcGx2TnVIZ2Fab3RTNGE3S2l4ajFFR29kMnFFaWp1M3NrUWxKVHBiaFhrdjhtRHJWLXoycXROTEdObWtmbkJ4QnVKZw?oc=5": {
-      "title": "Arquivos biomassa concentrada - Agência iNFRA",
-      "summary": "O Conselho de Administração da **Sanepar** aprovou a criação de uma SPE (Sociedade de Propósito Específico) para implantação e exploração de uma biofazenda. A SPE será formada com as empresas Phytorestore S.A.S. e Eren Biogás.",
-      "source": "",
-      "added_at": "2026-12-17T22:25:31.860692-03:00"
-    },
     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYUFzOW9sSG5IY1QzVHdzSkdvanBvSi1PU3c2RW5jX1RTcHo5ZEo5ajdXZUxBaWtDWjVHdGRNTzZURmhteVEzUEd0TG1idGNVYnFyOTFlVm9wbFJzU2FRTHZ6RmJ4cUdKZWl2dDB4ZUxMNm55akF5bnVsbHNBR0trNUVtM3VwckpPSEIyV29ZUkp6RjRhalFqTnJrSnFmY3RxdXN4ZW9rdEZfbHkxYzB0N1BvV0ZHNFYw?oc=5": {
       "title": "Mercado livre de energia ainda aguarda regras da nova etapa | Empresas - Valor Econômico",
       "summary": "A **Lei de Modernização do Setor Elétrico** permitirá a migração de pequenos comércios e indústrias para o **mercado livre de energia** a partir do fim de **2027**. O setor aguarda a publicação das regras para essa nova etapa, que possibilita a escolha do fornecedor de eletricidade e negociação de contratos com valores potencialmente menores.",
@@ -3891,13 +3873,19 @@
       "source": "",
       "added_at": "2026-12-31T19:37:41.979081-03:00",
       "error": "no_article",
-      "attempts": 6
+      "attempts": 7
     },
     "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdHdmSG5sSHQ2RGk0T2VjaVdMdG0tQVlabkg1WS0wZkNweDQzRUhGdTRuN2VlLWFkdVlTVWo4bGVZQll5MklLS2NRTndLazNUX1pUUHhjYVhIWGdaQ3JfajRmYmhKWExQWFhSQzM5a1BQTEFnQXEwRU5UTVB5eHpscjRzSmVjejRSSUxqXzhPNXhzeUpsYV9hWHlYSEp4VkpZdWwzTFJEN2NSbE9iZFlITE9UZ1R4QjZiYWdtdG1wVFdyVlFKbXFjdFcxdlR6ZkpJTl9hV3J2LWprUE93cU5ESlpmYk1CRGUwVXN2c9IB-wFBVV95cUxON005OGUxTFJWT2xXNXFBdGpOa2d2OEtraVFTVmdhZjFBSXM5VDlOcXRiT1NYcEh2SFR1VmNOUWd3eXV5YU1kTkM3QTY0T2hTM2NmUF9GMEp6b0RFZHREWTdtdHZUNlJhb253ako1emNCVF9KeHVqcVJveC15UWx2RkpESEpqUHEwUWxQUEhQaGpQeG5rTlc1SGhZdnJJVm0zcDdfZnlic18xUVRZMVVMbmZ6b0Q4ME1rWi1abGZueU5rMndEVmdmalRWX1FwMkdSeFo4SnlBNkRIOFh4aHVyb0hIMjJWRmJGdUlUcnI4TkRGWlkyOVM2QkNpUQ?oc=5": {
       "title": "Senacon, Aneel e Procons cobram concessionárias do RJ e RS pelas interrupções no fornecimento de energia - Valor Econômico",
       "summary": "A **Senacon**, **Aneel** e **Procons** do RJ e RS cobraram as concessionárias **Light** e **Equatorial** por falhas no fornecimento de energia. Órgãos exigiram agilidade na retomada, atendimento eficiente e comunicação transparente, após aumento de **172%** nas reclamações contra a **Light** no RJ, com **38.509** unidades afetadas.",
       "source": "",
       "added_at": "2026-12-31T21:08:27.809750-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9paElEUGppZFFtcGpiYkVxS3lNaGhIbE45ZXNrQmFvLXpyLWp1SkZKU08zaUVRYmVkdk0wbUE2dEF2Y0I5cllqaGtvYkxkRVVGWjdVczQzOVlzRkx2dnZ5dw?oc=5": {
+      "title": "AUREN ENERGIA S/A – Fato Relevante - Estadão RI",
+      "summary": "A **Auren Energia S/A** divulgou um fato relevante. A notícia não contém detalhes sobre o conteúdo do fato relevante, apenas a data de publicação e atualização.",
+      "source": "",
+      "added_at": "2026-12-31T22:39:23.670668-03:00"
     }
   }
 }
