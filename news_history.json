@@ -1,30 +1,6 @@
 {
-  "last_updated": "2027-01-01T10:40:43.624287-03:00",
+  "last_updated": "2027-01-01T11:11:05.757617-03:00",
   "items": {
-    "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPbkpaQ1pZLThUQTF3TWd0VGVrQUNqdGNtRENmcmd3MXp1c1Q3Um1lTlhjVEY5c3lSYzJ0OXhZQWM2bWVGWFBpYldMNXVQdmlWQnRrVGJnLUE3ZVJfeVBFUkRqWmxKc0RLSUZJUy1iaEVLeVVuV0dlT2Fkb21sVDcxTW8wSm9IVUppOFVqc2E4MERpQ1hzV2NPLVk3RzU4Tjl0QmhvN1dDX0hXYWx3alQyY1JvMzNoRkxJOXRVTVoycVYxSHFEQUpETGJKM1Z6ZXdQdFgwYWJXckNvX1V2Nm1WN0VB0gHwAUFVX3lxTE16bEhDLUJ6WS0xRmNHYkZiS0x4WlVQT0ZTTF9XZ2hxcENzNDllSm01Y3BfcVM5Xy1xcWczYnh4R1F4R0V4T1hDT1p6T1dMRHB0ZTczd21mMmw3X25kN0FBcFdwbXpiN2MwMEZjbXA2aXBlQi05bE5FeWo1d1FVUDZya0pFS0VWR0VzVmFyaEJMZGZBakRsSHpUcXBfWVpacDBBOVNyVzJMZU1iWkpkMnZWb1M3ejZIUWFmZmdfTUQ1NGlVczB4REx6OVRNVlFzR1prRU1kREVwdnFmT0o3bTg5cmN3VmI1Qk9aWnBVRDlNLQ?oc=5": {
-      "title": "Leilão Rodovia: BTG estreia no setor de concessões ao arrematar Rota Dois de Julho, na Bahia - Valor Econômico",
-      "summary": "O **BTG** estreou no setor de concessões ao arrematar a rodovia Rota Dois de Julho, na Bahia, com um desconto de **19,45%** na tarifa de pedágio. O contrato de 30 anos prevê **R$ 14,3 bilhões** em investimentos e o banco superou um consórcio formado por Odebrecht, Mota Engil e Galápagos.",
-      "source": "",
-      "added_at": "2026-12-18T11:06:37.434325-03:00"
-    },
-    "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYWpFaGFsVlVPYnhkbTNXbGJrd3F6Sk9tWlh5ejZlSmx2emlVVmNoenItR2dQc2RBWGR4cHNzX2RCNU5NZ2diUEVvSWZYd0lybnNMZUlreFJHX01sUS1tU3p5aEdWT3NubFdjUnZ4VnFFSzlHdTFiUEpuYlBuc3BmZVBBVFF1SndCeUdwVVZzVkVUUDNwZkhFSGJzSzRuVGw4WUEwbGpRc1NOZnNvekJWTnllMFRTZFZna3NMdlZSNlJGVkxuOWl3bVlUUmktUUM4WmRLeEtkNTd2Z3l5emc?oc=5": {
-      "title": "Tarifa de ônibus em SP iria a R$ 6,34 com repasse integral do custo da escala 5x2, diz SPTrans - Folha de S.Paulo",
-      "summary": "A tarifa de ônibus em São Paulo pode subir para **R$ 6,34** (aumento de **19,6%**) se a prefeitura não cobrir o custo adicional da nova escala de trabalho 5x2, segundo a **SPTrans**. A prefeitura já destina **R$ 7,8 bilhões** em subsídios, e o custo adicional estimado é de **R$ 1 bilhão** por ano.",
-      "source": "",
-      "added_at": "2026-12-18T11:06:37.434385-03:00"
-    },
-    "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWEEyZjFEMFNvVHhoZVMyUVpIV1BrVmQwWHlrbU1mejFySHNJRTQyakw3OUNvRTNfVEthenpZVnN6QzRNSUNEV2lqdFg1WGtmQktsWlllMFFZVEpCZTEwa0poeDFKMFJQRi1jdjNzQXBwdjRpb0c0WTQ0T19TZ083SndiTFVhTk5DOUFVS2ZGTmVSLTRrMExUTGFlclZBdHg5bldWRlJ3Q3VIOXNLaVJiSGwzM1BhNzFHLXgzN3RWajUta0xuNFpv?oc=5": {
-      "title": "Menor SUV do mundo é elétrico pode e virar até picape ou buggy - Estadão",
-      "summary": "A empresa **Micro** anunciou o Microverdi, o menor SUV do mundo, que será elétrico e terá versões que podem virar picape ou buggy. O modelo mede **2,93 m** de comprimento e terá autonomia de até **200 km**. A produção na Itália começa em **2027**, com preço inicial inferior a **15 mil euros**.",
-      "source": "",
-      "added_at": "2026-12-18T11:06:37.434396-03:00"
-    },
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdENLZGdqanZNRmpRY3MwZUtZU1pFRGxzUUxueGZVWEVBbjVfbnpxZVR1cU13S2RQX0NRdkRqTXpVRXhHdWJmS19WV0tyRDRlYzQyRXNsd1oxUmhxNDRzVFFZRGMyMlFXRmZUcHMwcVRERWR0N0QtQ05PNXFSMFJrZXhtU1pHMmZWM3c4S01YTnl2U0FtYmhFQmJKVVhCaDFNZkE?oc=5": {
-      "title": "BTG leva concessão da Rota 2 de Julho com desconto de 19,45% no pedágio - Agência iNFRA",
-      "summary": "O **BTG**, através da Warehouse Infra Rodovias S.A., venceu o leilão da concessão da Rota 2 de Julho (BA) com um desconto de **19,45%** no pedágio. O projeto abrange **653,3 km** de rodovias e prevê investimentos de quase **R$ 15 bilhões**.",
-      "source": "",
-      "added_at": "2026-12-18T11:06:37.434403-03:00"
-    },
     "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMnlDVjdwem5yYWZ2WmJsX3E2RnFuYzRZeF9BaVNOcjdHeG5ldk5FblhtOWdsb3pxeEwtdkRZRnVNT3RBd0wxa1I1bzRLNWFHSlF5MlZPVXJPSGZyWE1PaGttZHZDUm9EREYzU0s4ZFdqRHRlV21vamhneGlodElOR21QRGF1LVB2NWM2Z0x2a0lZVDR5bDJWcENhWUh2b0dlTU1vUnlLbzA5Vm9Bai1DRE50NVhXWEk?oc=5": {
       "title": "Conselho da CPFL autoriza assinatura de compensação de curtailment - CanalEnergia",
       "summary": "O conselho de administração da **CPFL** autorizou a assinatura de um acordo para compensação de curtailment. A empresa aderiu aos termos para ressarcimento de suas usinas eólicas, com valores a serem calculados conforme cronograma da Portaria 140. A decisão foi tomada em 18 de dezembro de 2026.",
@@ -3685,7 +3661,7 @@
       "source": "",
       "added_at": "2027-01-01T07:00:19.549272-03:00",
       "error": "no_article",
-      "attempts": 6
+      "attempts": 7
     },
     "https://news.google.com/rss/articles/CBMizwFBVV95cUxPLW9rbFBtLVhYdDhzSldNNUNEYWFRZC1oY1ZNNXlJaklQbG1ZTXhkb3hET0lMN05GbTlyWl96OG4wMFlVLUZ4ajMyZ1ZYUHBMWmhiYnB2dGlyY0FrSGYtai1DUFJUVFNJQUpsLW81eGRma0RLLU9RTDBXakIwaXc1THhTQjVNaHJFMFBMcmJxUDZSV05OQWNKLVdSeXNubnZOcThYUFRSVG5WMl94NFM5QzFPajNadmtJUmRaWG5HMktxMUk0dzNUbk9aZkV4Slk?oc=5": {
       "title": "Bateria de bicicleta elétrica causa incêndio em apartamento da Lapa, zona oeste de SP - Estadão",
@@ -3693,7 +3669,7 @@
       "source": "",
       "added_at": "2027-01-01T08:30:58.270196-03:00",
       "error": "no_article",
-      "attempts": 5
+      "attempts": 6
     },
     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU1hkVkFjZDA5cXRNVzJobHd1Vk42Z19PODFEOWQxQzJtVkhWNmk2UnpncHhvZC1UdkJ6bFI4dElFWmRuNTJvN1NjbnFiOEVLVENNcV9tV3RiYjNGS3ZMeC12UFRjTmlBUi1IM0ZRQllIVDQzbExRVW13a3h1eWdYc0N6UDhOZ3h4SkVxbWR4bnh4ZmtNUU5idUVvWW00SVJIaE9weVFIaFlSUDlnMnJvT1NzUWJqcEpJLTZwMk5nOHZtalk?oc=5": {
       "title": "EUA elevam tarifa sobre carros canadenses e intensificam guerra comercial - Folha de S.Paulo",
@@ -3712,6 +3688,12 @@
       "summary": "A **COELCE** divulgou um comunicado em **31/12/2026** sobre informações relevantes, sem detalhar o conteúdo específico na prévia da notícia.",
       "source": "",
       "added_at": "2027-01-01T10:10:27.141619-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZEk4eTZFdjV4NEUzYTU0VTRsQ3NyUmtHSDA2T3IyeFljSkVpbGl0XzVMUkVoLVZ4SWkzb3JkNnE5SlNKRWdJckNaSEZ3TS1CY0FUQmFnR3o5OWU3UjBpc1JTbzdLdG9NU3VsR0ZTVERpSDJMdmNabHpycFN1VlBWZFFZZ3VzYUNvT2llU0w0NWtWc2tpYmEwNGZtZFhnRzU2X0NmallVVkpEcnNrakJLTlRHRElCa3FXWm1yZURvREh3VmNoaFhLWNIB1wFBVV95cUxQanRRSU0xSnhEMERIRE54S3pIUnVHb000THgxRTZ0dWlDX3huOW9McWNDWVVmWV9pZTZuTzZwSFh2UDVQUExRZmFPbm44cFotcGMtZm5pTmtzUWlhU2YxRTJwcUg1LUlhcDdzamVySVFFekEwVFhzSFVyMk5wOEFBTEZ1R245ekhObHRIQ0hQenBlajExeXNub0RMa0JxTzJfcDRzeklBT0NZVkloMmZjVmVuVFdHWHdSd2M4anJ1Vm1GRnRSenMydmt3VzB0Q3JOSHpvWnVvNA?oc=5": {
+      "title": "Aneel marca fiscalização presencial no Rio de Janeiro após quedas de energia - Valor Econômico",
+      "summary": "A **Aneel** realizará fiscalização presencial na área de concessão da **Light** no Rio de Janeiro entre 5 e 7 de janeiro, após falhas no fornecimento de energia que afetaram milhares de pessoas durante onda de calor no fim de dezembro de 2026. A agência vai apurar responsabilidades e avaliar a prestação do serviço pela distribuidora.",
+      "source": "",
+      "added_at": "2027-01-01T11:11:05.752533-03:00"
     }
   }
 }
