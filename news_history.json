@@ -1,14 +1,6 @@
 {
-  "last_updated": "2027-01-01T09:01:13.194266-03:00",
+  "last_updated": "2027-01-01T09:31:30.327264-03:00",
   "items": {
-    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRHV0bTZWeDBYYnV6RVJmVWFiN3pyWE5rWG5XdTNLZ3U2VXBtSkVuSVluTFlGdlRoMDF4OTktTnJWWml0bnZITHZNSy1vT0h2WW5weDBGbXFjTWU3VWtqSTFuUmxSRDhCODVIVTlNUTd0c3E3MFhrSWlSbVBraWxKM0VncFZkR0p0a0FBNUV4MWFBeWxfSERWeURoN0JCTWVxT3dvTGx4WlZmZTd6U1VwQ0lncFpRLXVWMkVxTFdSaEN4cmJyXzB5TUR1U3FfRlZuQ2RDNw?oc=5": {
-      "title": "Eneva fecha acordo com a Vports Autoridade Portuária para implantação do projeto ‘Hub Sudeste’ - Estadão",
-      "summary": null,
-      "source": "",
-      "added_at": "2026-12-18T09:03:20.999666-03:00",
-      "error": "no_article",
-      "attempts": 8
-    },
     "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZmd1eVREcEgxNUZYZ0t2OUtRaXBndDlVUU1oeFg0dHZaQkg4ZElwaFdHODRsT2swa2ItMmhFWjlwenVIU0tlSGE0MkNxN3g2NWlGTFNVVnRGWG5YWkhfT2VyRlZGOWhncEItV3RwRVdlWEQxVDFZTWRLaUtVUlljT29IVzVWa0pTQ2I1cXY5ejh5OUVBX2x4N2RNVHg3ajJyZlAwZlF3dzFiYW0tVXNRcWRybjRDZU9DUVZiNFd4emTSAc8BQVVfeXFMTVVfczhfRV8xVkExWDZ4TlZKQVBlY3V1di1HeFQ3UlllVzV4ZW1LSWhELS1wZkVxN3BwaE5wNzdrYmFnY0hDWUIxUlo3SVNTSWJybzdUaG1qXzQtZ2ZuaURqSVA1VEQtaDQwR2JMWXVpS2xIRThZUXVIc1JHNURfZllqOTJBZGthTDIwRGx1R2ZiQVdjZC0zU2hoOVgtd19XUnlBNG9ueDg1LXBVS000QWVsVm1BbDRnYkRocmNlcklnMFRndUdkZk94Sm5tRTdn?oc=5": {
       "title": "Aneel aperta cerco a usinas solares alteradas sem aviso - Valor Econômico",
       "summary": "A **Aneel** abriu consulta pública em 22 de abril de 2026 para endurecer regras e penalizar usinas solares de micro e minigeração distribuída com potência aumentada sem aviso. Um relatório do **ONS** sugere que até **14 GW** podem estar irregulares, e inspeções iniciais da **Aneel** indicam irregularidades em **59%** dos sistemas, com **88 MW** já confirmados.",
@@ -3763,7 +3755,7 @@
       "source": "",
       "added_at": "2027-01-01T07:00:19.549272-03:00",
       "error": "no_article",
-      "attempts": 4
+      "attempts": 5
     },
     "https://news.google.com/rss/articles/CBMizwFBVV95cUxPLW9rbFBtLVhYdDhzSldNNUNEYWFRZC1oY1ZNNXlJaklQbG1ZTXhkb3hET0lMN05GbTlyWl96OG4wMFlVLUZ4ajMyZ1ZYUHBMWmhiYnB2dGlyY0FrSGYtai1DUFJUVFNJQUpsLW81eGRma0RLLU9RTDBXakIwaXc1THhTQjVNaHJFMFBMcmJxUDZSV05OQWNKLVdSeXNubnZOcThYUFRSVG5WMl94NFM5QzFPajNadmtJUmRaWG5HMktxMUk0dzNUbk9aZkV4Slk?oc=5": {
       "title": "Bateria de bicicleta elétrica causa incêndio em apartamento da Lapa, zona oeste de SP - Estadão",
@@ -3771,7 +3763,19 @@
       "source": "",
       "added_at": "2027-01-01T08:30:58.270196-03:00",
       "error": "no_article",
-      "attempts": 2
+      "attempts": 3
+    },
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU1hkVkFjZDA5cXRNVzJobHd1Vk42Z19PODFEOWQxQzJtVkhWNmk2UnpncHhvZC1UdkJ6bFI4dElFWmRuNTJvN1NjbnFiOEVLVENNcV9tV3RiYjNGS3ZMeC12UFRjTmlBUi1IM0ZRQllIVDQzbExRVW13a3h1eWdYc0N6UDhOZ3h4SkVxbWR4bnh4ZmtNUU5idUVvWW00SVJIaE9weVFIaFlSUDlnMnJvT1NzUWJqcEpJLTZwMk5nOHZtalk?oc=5": {
+      "title": "EUA elevam tarifa sobre carros canadenses e intensificam guerra comercial - Folha de S.Paulo",
+      "summary": "Os **Estados Unidos** elevaram as tarifas sobre veículos e peças automotivas do **Canadá** de 25% para **35%**, reacendendo uma guerra comercial. A medida, que visa proteger a indústria automotiva americana, entra em vigor em uma semana e afeta montadoras como **Toyota** e **Honda**. O primeiro-ministro canadense, **Mark Carney**, criticou o aumento, classificando-o como violação do USMCA e prometendo resposta.",
+      "source": "",
+      "added_at": "2027-01-01T09:31:30.320865-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQakU2NEp6UkEwVHJLNlIxQkQwY0VlenJta2dyNTlLR0dOYVFyNjBlOWFMTktXcENzM2FFa0pZTGg4NkFwNnhvbks3VEJiZ0pVbWZQLUVXRTFVdGgzaUVVQlJMZWIzSWJ0ZGw4U2VRT29nR1BKbDVTWG5GMGF3N3Vlc19kRFlDQzMtX29ZWFB3Mm5CZHVtdkJudjN2Q2R6ZlVjSDdsNV9oMFVtOUh3SUF0WEdWOE54LUw20gG-AUFVX3lxTE80OGlONEg3d3pGZkNDWTkwWTFFTHRpaXdxQWhQZkVYSFp0UWVYa2xJNlR5eHpFcURMakNodldKZ18tOUlRaFBJZ0tScWNYUmNZVnE0VkszVkRTUW8tUjJFLWpmNnd3SkVXRkVqY0E0bi1XQ29aTjZQRVA0c2ZieThhV2tzNlpMTHluckh0U09zN0NmQkFsRFR1THVGc1cwZ0xhVW9Gd1pBellkMGhyVEhDZHZwaWdYRnJtVk9NVWc?oc=5": {
+      "title": "MG: ferro elétrico esquecido provoca incêndio e devasta apartamentos - Estado de Minas",
+      "summary": "Um incêndio em um imóvel misto em Cambuquira, **Minas Gerais**, na noite de **31 de dezembro**, destruiu parcialmente um apartamento. A causa provável foi um ferro elétrico esquecido ligado na tomada pela proprietária. Os **Bombeiros** combateram as chamas por cerca de uma hora e interditaram preventivamente os apartamentos superiores, sem registro de vítimas.",
+      "source": "",
+      "added_at": "2027-01-01T09:31:30.320916-03:00"
     }
   }
 }
