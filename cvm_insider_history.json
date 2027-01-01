@@ -1,29 +1,13 @@
 {
-  "last_updated": "2026-12-31T15:57:22.018383-03:00",
+  "last_updated": "2027-01-01T15:59:10.971601-03:00",
   "years_covered": [
-    2024,
     2025,
-    2026
+    2026,
+    2027
   ],
   "n_companies": 13,
   "by_company": {
     "Alupar": {
-      "2024-06": {
-        "buy_brl": 8721.0,
-        "sell_brl": 0.0,
-        "net_brl": 8721.0,
-        "buy_qty": 900,
-        "sell_qty": 0,
-        "n_trades_buy": 1,
-        "n_trades_sell": 0,
-        "by_cargo": {
-          "Controlador ou Vinculado": {
-            "buy_brl": 8721.0,
-            "sell_brl": 0.0,
-            "net_brl": 8721.0
-          }
-        }
-      },
       "2025-02": {
         "buy_brl": 0.0,
         "sell_brl": 373.92,
@@ -57,217 +41,7 @@
         }
       }
     },
-    "Auren": {
-      "2024-09": {
-        "buy_brl": 0.0,
-        "sell_brl": 60054.2,
-        "net_brl": -60054.2,
-        "buy_qty": 0,
-        "sell_qty": 5195,
-        "n_trades_buy": 0,
-        "n_trades_sell": 1,
-        "by_cargo": {
-          "Conselho Fiscal ou Vinculado": {
-            "buy_brl": 0.0,
-            "sell_brl": 60054.2,
-            "net_brl": -60054.2
-          }
-        }
-      },
-      "2026-10": {
-        "buy_brl": 0.0,
-        "sell_brl": 0.0,
-        "net_brl": 0.0,
-        "buy_qty": 0,
-        "sell_qty": 10000,
-        "n_trades_buy": 0,
-        "n_trades_sell": 1,
-        "by_cargo": {
-          "Órgão Estatutário ou Vinculado": {
-            "buy_brl": 0.0,
-            "sell_brl": 0.0,
-            "net_brl": 0.0
-          }
-        }
-      }
-    },
     "Cemig": {
-      "2024-01": {
-        "buy_brl": 18636689.0,
-        "sell_brl": 5690413.0,
-        "net_brl": 12946276.0,
-        "buy_qty": 1242900,
-        "sell_qty": 492500,
-        "n_trades_buy": 10,
-        "n_trades_sell": 6,
-        "by_cargo": {
-          "Conselho de Administração ou Vinculado": {
-            "buy_brl": 18636689.0,
-            "sell_brl": 5690413.0,
-            "net_brl": 12946276.0
-          }
-        }
-      },
-      "2024-02": {
-        "buy_brl": 5227500.0,
-        "sell_brl": 3954537.0,
-        "net_brl": 1272963.0,
-        "buy_qty": 348500,
-        "sell_qty": 348500,
-        "n_trades_buy": 9,
-        "n_trades_sell": 9,
-        "by_cargo": {
-          "Conselho de Administração ou Vinculado": {
-            "buy_brl": 5227500.0,
-            "sell_brl": 3954537.0,
-            "net_brl": 1272963.0
-          }
-        }
-      },
-      "2024-03": {
-        "buy_brl": 14092800.0,
-        "sell_brl": 12177200.0,
-        "net_brl": 1915600.0,
-        "buy_qty": 980000,
-        "sell_qty": 980000,
-        "n_trades_buy": 4,
-        "n_trades_sell": 4,
-        "by_cargo": {
-          "Conselho de Administração ou Vinculado": {
-            "buy_brl": 14092800.0,
-            "sell_brl": 12177200.0,
-            "net_brl": 1915600.0
-          }
-        }
-      },
-      "2024-04": {
-        "buy_brl": 2609980.0,
-        "sell_brl": 2271210.0,
-        "net_brl": 338770.0,
-        "buy_qty": 178600,
-        "sell_qty": 178600,
-        "n_trades_buy": 3,
-        "n_trades_sell": 3,
-        "by_cargo": {
-          "Conselho de Administração ou Vinculado": {
-            "buy_brl": 2609980.0,
-            "sell_brl": 2271210.0,
-            "net_brl": 338770.0
-          }
-        }
-      },
-      "2024-05": {
-        "buy_brl": 9867782.0,
-        "sell_brl": 8045590.0,
-        "net_brl": 1822192.0,
-        "buy_qty": 788500,
-        "sell_qty": 788500,
-        "n_trades_buy": 10,
-        "n_trades_sell": 10,
-        "by_cargo": {
-          "Conselho de Administração ou Vinculado": {
-            "buy_brl": 9867782.0,
-            "sell_brl": 8045590.0,
-            "net_brl": 1822192.0
-          }
-        }
-      },
-      "2024-06": {
-        "buy_brl": 6293675.0,
-        "sell_brl": 2619944.0,
-        "net_brl": 3673731.0,
-        "buy_qty": 510600,
-        "sell_qty": 257600,
-        "n_trades_buy": 13,
-        "n_trades_sell": 8,
-        "by_cargo": {
-          "Conselho de Administração ou Vinculado": {
-            "buy_brl": 6293675.0,
-            "sell_brl": 2619944.0,
-            "net_brl": 3673731.0
-          }
-        }
-      },
-      "2024-07": {
-        "buy_brl": 452958.0,
-        "sell_brl": 2719500.0,
-        "net_brl": -2266542.0,
-        "buy_qty": 36500,
-        "sell_qty": 245000,
-        "n_trades_buy": 2,
-        "n_trades_sell": 1,
-        "by_cargo": {
-          "Conselho de Administração ou Vinculado": {
-            "buy_brl": 452958.0,
-            "sell_brl": 2719500.0,
-            "net_brl": -2266542.0
-          }
-        }
-      },
-      "2024-08": {
-        "buy_brl": 4860352.0,
-        "sell_brl": 4124063.0,
-        "net_brl": 736289.0,
-        "buy_qty": 353500,
-        "sell_qty": 353500,
-        "n_trades_buy": 4,
-        "n_trades_sell": 4,
-        "by_cargo": {
-          "Conselho de Administração ou Vinculado": {
-            "buy_brl": 4860352.0,
-            "sell_brl": 4124063.0,
-            "net_brl": 736289.0
-          }
-        }
-      },
-      "2024-09": {
-        "buy_brl": 1121101.0,
-        "sell_brl": 0.0,
-        "net_brl": 1121101.0,
-        "buy_qty": 79100,
-        "sell_qty": 0,
-        "n_trades_buy": 3,
-        "n_trades_sell": 0,
-        "by_cargo": {
-          "Conselho de Administração ou Vinculado": {
-            "buy_brl": 1121101.0,
-            "sell_brl": 0.0,
-            "net_brl": 1121101.0
-          }
-        }
-      },
-      "2024-10": {
-        "buy_brl": 4730101.0,
-        "sell_brl": 0.0,
-        "net_brl": 4730101.0,
-        "buy_qty": 333000,
-        "sell_qty": 0,
-        "n_trades_buy": 14,
-        "n_trades_sell": 0,
-        "by_cargo": {
-          "Conselho de Administração ou Vinculado": {
-            "buy_brl": 4730101.0,
-            "sell_brl": 0.0,
-            "net_brl": 4730101.0
-          }
-        }
-      },
-      "2024-12": {
-        "buy_brl": 8862400.0,
-        "sell_brl": 0.0,
-        "net_brl": 8862400.0,
-        "buy_qty": 611200,
-        "sell_qty": 0,
-        "n_trades_buy": 4,
-        "n_trades_sell": 0,
-        "by_cargo": {
-          "Conselho de Administração ou Vinculado": {
-            "buy_brl": 8862400.0,
-            "sell_brl": 0.0,
-            "net_brl": 8862400.0
-          }
-        }
-      },
       "2025-01": {
         "buy_brl": 52136915.0,
         "sell_brl": 0.0,
@@ -366,22 +140,6 @@
       }
     },
     "Copasa": {
-      "2024-04": {
-        "buy_brl": 59370.0,
-        "sell_brl": 0.0,
-        "net_brl": 59370.0,
-        "buy_qty": 3000,
-        "sell_qty": 0,
-        "n_trades_buy": 1,
-        "n_trades_sell": 0,
-        "by_cargo": {
-          "Conselho de Administração ou Vinculado": {
-            "buy_brl": 59370.0,
-            "sell_brl": 0.0,
-            "net_brl": 59370.0
-          }
-        }
-      },
       "2025-01": {
         "buy_brl": 0.0,
         "sell_brl": 0.0,
@@ -485,43 +243,6 @@
       }
     },
     "Copel": {
-      "2024-05": {
-        "buy_brl": 284575.0,
-        "sell_brl": 0.0,
-        "net_brl": 284575.0,
-        "buy_qty": 33000,
-        "sell_qty": 0,
-        "n_trades_buy": 6,
-        "n_trades_sell": 0,
-        "by_cargo": {
-          "Diretor ou Vinculado": {
-            "buy_brl": 284575.0,
-            "sell_brl": 0.0,
-            "net_brl": 284575.0
-          }
-        }
-      },
-      "2024-06": {
-        "buy_brl": 4954294.0,
-        "sell_brl": 0.0,
-        "net_brl": 4954294.0,
-        "buy_qty": 614600,
-        "sell_qty": 0,
-        "n_trades_buy": 14,
-        "n_trades_sell": 0,
-        "by_cargo": {
-          "Conselho de Administração ou Vinculado": {
-            "buy_brl": 4854995.0,
-            "sell_brl": 0.0,
-            "net_brl": 4854995.0
-          },
-          "Diretor ou Vinculado": {
-            "buy_brl": 99299.0,
-            "sell_brl": 0.0,
-            "net_brl": 99299.0
-          }
-        }
-      },
       "2025-05": {
         "buy_brl": 0.0,
         "sell_brl": 4471834.0,
@@ -577,75 +298,6 @@
       }
     },
     "Eletrobras": {
-      "2024-05": {
-        "buy_brl": 111118.5,
-        "sell_brl": 0.0,
-        "net_brl": 111118.5,
-        "buy_qty": 2980,
-        "sell_qty": 0,
-        "n_trades_buy": 4,
-        "n_trades_sell": 0,
-        "by_cargo": {
-          "Conselho Fiscal ou Vinculado": {
-            "buy_brl": 111118.5,
-            "sell_brl": 0.0,
-            "net_brl": 111118.5
-          }
-        }
-      },
-      "2024-06": {
-        "buy_brl": 57985.0,
-        "sell_brl": 0.0,
-        "net_brl": 57985.0,
-        "buy_qty": 1650,
-        "sell_qty": 0,
-        "n_trades_buy": 2,
-        "n_trades_sell": 0,
-        "by_cargo": {
-          "Conselho Fiscal ou Vinculado": {
-            "buy_brl": 50025.0,
-            "sell_brl": 0.0,
-            "net_brl": 50025.0
-          },
-          "Diretor ou Vinculado": {
-            "buy_brl": 7960.0,
-            "sell_brl": 0.0,
-            "net_brl": 7960.0
-          }
-        }
-      },
-      "2024-07": {
-        "buy_brl": 81890.0,
-        "sell_brl": 0.0,
-        "net_brl": 81890.0,
-        "buy_qty": 2000,
-        "sell_qty": 0,
-        "n_trades_buy": 2,
-        "n_trades_sell": 0,
-        "by_cargo": {
-          "Conselho de Administração ou Vinculado": {
-            "buy_brl": 81890.0,
-            "sell_brl": 0.0,
-            "net_brl": 81890.0
-          }
-        }
-      },
-      "2024-09": {
-        "buy_brl": 23135.0,
-        "sell_brl": 0.0,
-        "net_brl": 23135.0,
-        "buy_qty": 500,
-        "sell_qty": 0,
-        "n_trades_buy": 1,
-        "n_trades_sell": 0,
-        "by_cargo": {
-          "Conselho de Administração ou Vinculado": {
-            "buy_brl": 23135.0,
-            "sell_brl": 0.0,
-            "net_brl": 23135.0
-          }
-        }
-      },
       "2025-01": {
         "buy_brl": 19420.0,
         "sell_brl": 0.0,
@@ -997,101 +649,6 @@
       }
     },
     "Energisa": {
-      "2024-01": {
-        "buy_brl": 21970.52,
-        "sell_brl": 0.0,
-        "net_brl": 21970.52,
-        "buy_qty": 312,
-        "sell_qty": 0,
-        "n_trades_buy": 3,
-        "n_trades_sell": 0,
-        "by_cargo": {
-          "Conselho Fiscal ou Vinculado": {
-            "buy_brl": 21851.0,
-            "sell_brl": 0.0,
-            "net_brl": 21851.0
-          },
-          "Diretor ou Vinculado": {
-            "buy_brl": 119.52,
-            "sell_brl": 0.0,
-            "net_brl": 119.52
-          }
-        }
-      },
-      "2024-02": {
-        "buy_brl": 15629.08,
-        "sell_brl": 0.0,
-        "net_brl": 15629.08,
-        "buy_qty": 249,
-        "sell_qty": 0,
-        "n_trades_buy": 3,
-        "n_trades_sell": 0,
-        "by_cargo": {
-          "Conselho Fiscal ou Vinculado": {
-            "buy_brl": 14800.0,
-            "sell_brl": 0.0,
-            "net_brl": 14800.0
-          },
-          "Controlador ou Vinculado": {
-            "buy_brl": 829.08,
-            "sell_brl": 0.0,
-            "net_brl": 829.08
-          }
-        }
-      },
-      "2024-04": {
-        "buy_brl": 24120.0,
-        "sell_brl": 0.0,
-        "net_brl": 24120.0,
-        "buy_qty": 300,
-        "sell_qty": 0,
-        "n_trades_buy": 1,
-        "n_trades_sell": 0,
-        "by_cargo": {
-          "Conselho Fiscal ou Vinculado": {
-            "buy_brl": 24120.0,
-            "sell_brl": 0.0,
-            "net_brl": 24120.0
-          }
-        }
-      },
-      "2024-06": {
-        "buy_brl": 68908.92,
-        "sell_brl": 0.0,
-        "net_brl": 68908.92,
-        "buy_qty": 1599,
-        "sell_qty": 0,
-        "n_trades_buy": 4,
-        "n_trades_sell": 0,
-        "by_cargo": {
-          "Conselho Fiscal ou Vinculado": {
-            "buy_brl": 65065.97,
-            "sell_brl": 0.0,
-            "net_brl": 65065.97
-          },
-          "Controlador ou Vinculado": {
-            "buy_brl": 3842.95,
-            "sell_brl": 0.0,
-            "net_brl": 3842.95
-          }
-        }
-      },
-      "2024-08": {
-        "buy_brl": 4789.57,
-        "sell_brl": 0.0,
-        "net_brl": 4789.57,
-        "buy_qty": 331,
-        "sell_qty": 0,
-        "n_trades_buy": 1,
-        "n_trades_sell": 0,
-        "by_cargo": {
-          "Conselho de Administração ou Vinculado": {
-            "buy_brl": 4789.57,
-            "sell_brl": 0.0,
-            "net_brl": 4789.57
-          }
-        }
-      },
       "2025-06": {
         "buy_brl": 62582.61,
         "sell_brl": 0.0,
@@ -1238,54 +795,6 @@
       }
     },
     "Eneva": {
-      "2024-06": {
-        "buy_brl": 0.0,
-        "sell_brl": 957138.0,
-        "net_brl": -957138.0,
-        "buy_qty": 0,
-        "sell_qty": 74571,
-        "n_trades_buy": 0,
-        "n_trades_sell": 2,
-        "by_cargo": {
-          "Diretor ou Vinculado": {
-            "buy_brl": 0.0,
-            "sell_brl": 957138.0,
-            "net_brl": -957138.0
-          }
-        }
-      },
-      "2024-07": {
-        "buy_brl": 0.0,
-        "sell_brl": 4641283.0,
-        "net_brl": -4641283.0,
-        "buy_qty": 0,
-        "sell_qty": 362404,
-        "n_trades_buy": 0,
-        "n_trades_sell": 2,
-        "by_cargo": {
-          "Diretor ou Vinculado": {
-            "buy_brl": 0.0,
-            "sell_brl": 4641283.0,
-            "net_brl": -4641283.0
-          }
-        }
-      },
-      "2024-08": {
-        "buy_brl": 0.0,
-        "sell_brl": 3767020.0,
-        "net_brl": -3767020.0,
-        "buy_qty": 0,
-        "sell_qty": 300000,
-        "n_trades_buy": 0,
-        "n_trades_sell": 1,
-        "by_cargo": {
-          "Diretor ou Vinculado": {
-            "buy_brl": 0.0,
-            "sell_brl": 3767020.0,
-            "net_brl": -3767020.0
-          }
-        }
-      },
       "2025-02": {
         "buy_brl": 2166016.86,
         "sell_brl": 1892293.0,
@@ -1576,22 +1085,6 @@
       }
     },
     "Engie": {
-      "2024-05": {
-        "buy_brl": 4960.59,
-        "sell_brl": 0.0,
-        "net_brl": 4960.59,
-        "buy_qty": 111,
-        "sell_qty": 0,
-        "n_trades_buy": 1,
-        "n_trades_sell": 0,
-        "by_cargo": {
-          "Conselho Fiscal ou Vinculado": {
-            "buy_brl": 4960.59,
-            "sell_brl": 0.0,
-            "net_brl": 4960.59
-          }
-        }
-      },
       "2025-01": {
         "buy_brl": 521519.49,
         "sell_brl": 0.0,
@@ -1610,181 +1103,6 @@
       }
     },
     "Equatorial": {
-      "2024-01": {
-        "buy_brl": 211500.0,
-        "sell_brl": 2443504.0,
-        "net_brl": -2232004.0,
-        "buy_qty": 6000,
-        "sell_qty": 69100,
-        "n_trades_buy": 1,
-        "n_trades_sell": 5,
-        "by_cargo": {
-          "Diretor ou Vinculado": {
-            "buy_brl": 211500.0,
-            "sell_brl": 2443504.0,
-            "net_brl": -2232004.0
-          }
-        }
-      },
-      "2024-02": {
-        "buy_brl": 0.0,
-        "sell_brl": 492040.2,
-        "net_brl": -492040.2,
-        "buy_qty": 0,
-        "sell_qty": 13665,
-        "n_trades_buy": 0,
-        "n_trades_sell": 7,
-        "by_cargo": {
-          "Diretor ou Vinculado": {
-            "buy_brl": 0.0,
-            "sell_brl": 492040.2,
-            "net_brl": -492040.2
-          }
-        }
-      },
-      "2024-04": {
-        "buy_brl": 0.0,
-        "sell_brl": 453219.88,
-        "net_brl": -453219.88,
-        "buy_qty": 0,
-        "sell_qty": 14016,
-        "n_trades_buy": 0,
-        "n_trades_sell": 5,
-        "by_cargo": {
-          "Diretor ou Vinculado": {
-            "buy_brl": 0.0,
-            "sell_brl": 453219.88,
-            "net_brl": -453219.88
-          }
-        }
-      },
-      "2024-05": {
-        "buy_brl": 0.0,
-        "sell_brl": 19974.5,
-        "net_brl": -19974.5,
-        "buy_qty": 0,
-        "sell_qty": 650,
-        "n_trades_buy": 0,
-        "n_trades_sell": 1,
-        "by_cargo": {
-          "Diretor ou Vinculado": {
-            "buy_brl": 0.0,
-            "sell_brl": 19974.5,
-            "net_brl": -19974.5
-          }
-        }
-      },
-      "2024-07": {
-        "buy_brl": 0.0,
-        "sell_brl": 35774225.08,
-        "net_brl": -35774225.08,
-        "buy_qty": 0,
-        "sell_qty": 1164529,
-        "n_trades_buy": 0,
-        "n_trades_sell": 11,
-        "by_cargo": {
-          "Diretor ou Vinculado": {
-            "buy_brl": 0.0,
-            "sell_brl": 35774225.08,
-            "net_brl": -35774225.08
-          }
-        }
-      },
-      "2024-08": {
-        "buy_brl": 2124600.0,
-        "sell_brl": 4288791.24,
-        "net_brl": -2164191.24,
-        "buy_qty": 60000,
-        "sell_qty": 121305,
-        "n_trades_buy": 2,
-        "n_trades_sell": 9,
-        "by_cargo": {
-          "Conselho de Administração ou Vinculado": {
-            "buy_brl": 0.0,
-            "sell_brl": 19901.7,
-            "net_brl": -19901.7
-          },
-          "Diretor ou Vinculado": {
-            "buy_brl": 2124600.0,
-            "sell_brl": 4268889.54,
-            "net_brl": -2144289.54
-          }
-        }
-      },
-      "2024-09": {
-        "buy_brl": 0.0,
-        "sell_brl": 3448710.84,
-        "net_brl": -3448710.84,
-        "buy_qty": 0,
-        "sell_qty": 109141,
-        "n_trades_buy": 0,
-        "n_trades_sell": 8,
-        "by_cargo": {
-          "Conselho de Administração ou Vinculado": {
-            "buy_brl": 0.0,
-            "sell_brl": 332520.95,
-            "net_brl": -332520.95
-          },
-          "Diretor ou Vinculado": {
-            "buy_brl": 0.0,
-            "sell_brl": 3116189.89,
-            "net_brl": -3116189.89
-          }
-        }
-      },
-      "2024-10": {
-        "buy_brl": 1642015.68,
-        "sell_brl": 4417810.45,
-        "net_brl": -2775794.77,
-        "buy_qty": 1511925,
-        "sell_qty": 134881,
-        "n_trades_buy": 4,
-        "n_trades_sell": 14,
-        "by_cargo": {
-          "Diretor ou Vinculado": {
-            "buy_brl": 1642015.68,
-            "sell_brl": 4417810.45,
-            "net_brl": -2775794.77
-          }
-        }
-      },
-      "2024-11": {
-        "buy_brl": 0.0,
-        "sell_brl": 6983921.6,
-        "net_brl": -6983921.6,
-        "buy_qty": 0,
-        "sell_qty": 213120,
-        "n_trades_buy": 0,
-        "n_trades_sell": 11,
-        "by_cargo": {
-          "Conselho de Administração ou Vinculado": {
-            "buy_brl": 0.0,
-            "sell_brl": 39696.0,
-            "net_brl": -39696.0
-          },
-          "Diretor ou Vinculado": {
-            "buy_brl": 0.0,
-            "sell_brl": 6944225.6,
-            "net_brl": -6944225.6
-          }
-        }
-      },
-      "2024-12": {
-        "buy_brl": 0.0,
-        "sell_brl": 344513.11,
-        "net_brl": -344513.11,
-        "buy_qty": 0,
-        "sell_qty": 12200,
-        "n_trades_buy": 0,
-        "n_trades_sell": 4,
-        "by_cargo": {
-          "Diretor ou Vinculado": {
-            "buy_brl": 0.0,
-            "sell_brl": 344513.11,
-            "net_brl": -344513.11
-          }
-        }
-      },
       "2025-01": {
         "buy_brl": 0.0,
         "sell_brl": 2917891.0,
@@ -2233,222 +1551,7 @@
         }
       }
     },
-    "Light": {
-      "2024-02": {
-        "buy_brl": 16472.0,
-        "sell_brl": 0.0,
-        "net_brl": 16472.0,
-        "buy_qty": 2900,
-        "sell_qty": 0,
-        "n_trades_buy": 1,
-        "n_trades_sell": 0,
-        "by_cargo": {
-          "Conselho Fiscal ou Vinculado": {
-            "buy_brl": 16472.0,
-            "sell_brl": 0.0,
-            "net_brl": 16472.0
-          }
-        }
-      },
-      "2024-08": {
-        "buy_brl": 0.0,
-        "sell_brl": 0.0,
-        "net_brl": 0.0,
-        "buy_qty": 8300,
-        "sell_qty": 0,
-        "n_trades_buy": 1,
-        "n_trades_sell": 0,
-        "by_cargo": {
-          "Diretor ou Vinculado": {
-            "buy_brl": 0.0,
-            "sell_brl": 0.0,
-            "net_brl": 0.0
-          }
-        }
-      },
-      "2026-03": {
-        "buy_brl": 666439.28,
-        "sell_brl": 0.0,
-        "net_brl": 666439.28,
-        "buy_qty": 137500,
-        "sell_qty": 0,
-        "n_trades_buy": 2,
-        "n_trades_sell": 0,
-        "by_cargo": {
-          "Diretor ou Vinculado": {
-            "buy_brl": 666439.28,
-            "sell_brl": 0.0,
-            "net_brl": 666439.28
-          }
-        }
-      },
-      "2026-04": {
-        "buy_brl": 2366619.2,
-        "sell_brl": 0.0,
-        "net_brl": 2366619.2,
-        "buy_qty": 442000,
-        "sell_qty": 0,
-        "n_trades_buy": 13,
-        "n_trades_sell": 0,
-        "by_cargo": {
-          "Diretor ou Vinculado": {
-            "buy_brl": 2366619.2,
-            "sell_brl": 0.0,
-            "net_brl": 2366619.2
-          }
-        }
-      },
-      "2026-05": {
-        "buy_brl": 5075430.0,
-        "sell_brl": 0.0,
-        "net_brl": 5075430.0,
-        "buy_qty": 1269700,
-        "sell_qty": 0,
-        "n_trades_buy": 8,
-        "n_trades_sell": 0,
-        "by_cargo": {
-          "Diretor ou Vinculado": {
-            "buy_brl": 5075430.0,
-            "sell_brl": 0.0,
-            "net_brl": 5075430.0
-          }
-        }
-      },
-      "2026-06": {
-        "buy_brl": 239919.53,
-        "sell_brl": 146317.17,
-        "net_brl": 93602.36,
-        "buy_qty": 161542,
-        "sell_qty": 54042,
-        "n_trades_buy": 4,
-        "n_trades_sell": 9,
-        "by_cargo": {
-          "Conselho de Administração ou Vinculado": {
-            "buy_brl": 125419.53,
-            "sell_brl": 146317.17,
-            "net_brl": -20897.64
-          },
-          "Diretor ou Vinculado": {
-            "buy_brl": 114500.0,
-            "sell_brl": 0.0,
-            "net_brl": 114500.0
-          }
-        }
-      },
-      "2026-10": {
-        "buy_brl": 458215.0,
-        "sell_brl": 0.0,
-        "net_brl": 458215.0,
-        "buy_qty": 166000,
-        "sell_qty": 0,
-        "n_trades_buy": 1,
-        "n_trades_sell": 0,
-        "by_cargo": {
-          "Diretor ou Vinculado": {
-            "buy_brl": 458215.0,
-            "sell_brl": 0.0,
-            "net_brl": 458215.0
-          }
-        }
-      },
-      "2026-11": {
-        "buy_brl": 9090511.0,
-        "sell_brl": 0.0,
-        "net_brl": 9090511.0,
-        "buy_qty": 3200000,
-        "sell_qty": 0,
-        "n_trades_buy": 5,
-        "n_trades_sell": 0,
-        "by_cargo": {
-          "Diretor ou Vinculado": {
-            "buy_brl": 9090511.0,
-            "sell_brl": 0.0,
-            "net_brl": 9090511.0
-          }
-        }
-      }
-    },
     "Neoenergia": {
-      "2024-03": {
-        "buy_brl": 6521.08,
-        "sell_brl": 0.0,
-        "net_brl": 6521.08,
-        "buy_qty": 305,
-        "sell_qty": 0,
-        "n_trades_buy": 2,
-        "n_trades_sell": 0,
-        "by_cargo": {
-          "Conselho de Administração ou Vinculado": {
-            "buy_brl": 6521.08,
-            "sell_brl": 0.0,
-            "net_brl": 6521.08
-          }
-        }
-      },
-      "2024-04": {
-        "buy_brl": 0.0,
-        "sell_brl": 6179.3,
-        "net_brl": -6179.3,
-        "buy_qty": 0,
-        "sell_qty": 305,
-        "n_trades_buy": 0,
-        "n_trades_sell": 1,
-        "by_cargo": {
-          "Conselho de Administração ou Vinculado": {
-            "buy_brl": 0.0,
-            "sell_brl": 6179.3,
-            "net_brl": -6179.3
-          }
-        }
-      },
-      "2024-07": {
-        "buy_brl": 0.0,
-        "sell_brl": 311605.31,
-        "net_brl": -311605.31,
-        "buy_qty": 0,
-        "sell_qty": 17154,
-        "n_trades_buy": 0,
-        "n_trades_sell": 10,
-        "by_cargo": {
-          "Diretor ou Vinculado": {
-            "buy_brl": 0.0,
-            "sell_brl": 311605.31,
-            "net_brl": -311605.31
-          }
-        }
-      },
-      "2024-08": {
-        "buy_brl": 0.0,
-        "sell_brl": 328780.0,
-        "net_brl": -328780.0,
-        "buy_qty": 0,
-        "sell_qty": 17000,
-        "n_trades_buy": 0,
-        "n_trades_sell": 2,
-        "by_cargo": {
-          "Diretor ou Vinculado": {
-            "buy_brl": 0.0,
-            "sell_brl": 328780.0,
-            "net_brl": -328780.0
-          }
-        }
-      },
-      "2024-12": {
-        "buy_brl": 0.0,
-        "sell_brl": 1196074.0,
-        "net_brl": -1196074.0,
-        "buy_qty": 0,
-        "sell_qty": 58200,
-        "n_trades_buy": 0,
-        "n_trades_sell": 5,
-        "by_cargo": {
-          "Diretor ou Vinculado": {
-            "buy_brl": 0.0,
-            "sell_brl": 1196074.0,
-            "net_brl": -1196074.0
-          }
-        }
-      },
       "2025-08": {
         "buy_brl": 0.0,
         "sell_brl": 0.0,
@@ -2515,101 +1618,6 @@
       }
     },
     "Sabesp": {
-      "2024-01": {
-        "buy_brl": 76500.0,
-        "sell_brl": 0.0,
-        "net_brl": 76500.0,
-        "buy_qty": 1000,
-        "sell_qty": 0,
-        "n_trades_buy": 1,
-        "n_trades_sell": 0,
-        "by_cargo": {
-          "Conselho de Administração ou Vinculado": {
-            "buy_brl": 76500.0,
-            "sell_brl": 0.0,
-            "net_brl": 76500.0
-          }
-        }
-      },
-      "2024-02": {
-        "buy_brl": 79200.0,
-        "sell_brl": 0.0,
-        "net_brl": 79200.0,
-        "buy_qty": 1000,
-        "sell_qty": 0,
-        "n_trades_buy": 1,
-        "n_trades_sell": 0,
-        "by_cargo": {
-          "Conselho de Administração ou Vinculado": {
-            "buy_brl": 79200.0,
-            "sell_brl": 0.0,
-            "net_brl": 79200.0
-          }
-        }
-      },
-      "2024-05": {
-        "buy_brl": 91195.0,
-        "sell_brl": 0.0,
-        "net_brl": 91195.0,
-        "buy_qty": 1180,
-        "sell_qty": 0,
-        "n_trades_buy": 3,
-        "n_trades_sell": 0,
-        "by_cargo": {
-          "Conselho Fiscal ou Vinculado": {
-            "buy_brl": 91195.0,
-            "sell_brl": 0.0,
-            "net_brl": 91195.0
-          }
-        }
-      },
-      "2024-07": {
-        "buy_brl": 368299.0,
-        "sell_brl": 14771490000.0,
-        "net_brl": -14771121701.0,
-        "buy_qty": 5497,
-        "sell_qty": 220470000,
-        "n_trades_buy": 5,
-        "n_trades_sell": 1,
-        "by_cargo": {
-          "Conselho Fiscal ou Vinculado": {
-            "buy_brl": 37386.0,
-            "sell_brl": 0.0,
-            "net_brl": 37386.0
-          },
-          "Controlador ou Vinculado": {
-            "buy_brl": 0.0,
-            "sell_brl": 14771490000.0,
-            "net_brl": -14771490000.0
-          },
-          "Diretor ou Vinculado": {
-            "buy_brl": 299959.0,
-            "sell_brl": 0.0,
-            "net_brl": 299959.0
-          },
-          "Órgão Estatutário ou Vinculado": {
-            "buy_brl": 30954.0,
-            "sell_brl": 0.0,
-            "net_brl": 30954.0
-          }
-        }
-      },
-      "2024-08": {
-        "buy_brl": 0.0,
-        "sell_brl": 129272.0,
-        "net_brl": -129272.0,
-        "buy_qty": 0,
-        "sell_qty": 1300,
-        "n_trades_buy": 0,
-        "n_trades_sell": 1,
-        "by_cargo": {
-          "Diretor ou Vinculado": {
-            "buy_brl": 0.0,
-            "sell_brl": 129272.0,
-            "net_brl": -129272.0
-          }
-        }
-      },
       "2025-02": {
         "buy_brl": 0.0,
         "sell_brl": 60700.0,
@@ -2862,6 +1870,127 @@
             "buy_brl": 0.0,
             "sell_brl": 19180.0,
             "net_brl": -19180.0
+          }
+        }
+      }
+    },
+    "Auren": {
+      "2026-10": {
+        "buy_brl": 0.0,
+        "sell_brl": 0.0,
+        "net_brl": 0.0,
+        "buy_qty": 0,
+        "sell_qty": 10000,
+        "n_trades_buy": 0,
+        "n_trades_sell": 1,
+        "by_cargo": {
+          "Órgão Estatutário ou Vinculado": {
+            "buy_brl": 0.0,
+            "sell_brl": 0.0,
+            "net_brl": 0.0
+          }
+        }
+      }
+    },
+    "Light": {
+      "2026-03": {
+        "buy_brl": 666439.28,
+        "sell_brl": 0.0,
+        "net_brl": 666439.28,
+        "buy_qty": 137500,
+        "sell_qty": 0,
+        "n_trades_buy": 2,
+        "n_trades_sell": 0,
+        "by_cargo": {
+          "Diretor ou Vinculado": {
+            "buy_brl": 666439.28,
+            "sell_brl": 0.0,
+            "net_brl": 666439.28
+          }
+        }
+      },
+      "2026-04": {
+        "buy_brl": 2366619.2,
+        "sell_brl": 0.0,
+        "net_brl": 2366619.2,
+        "buy_qty": 442000,
+        "sell_qty": 0,
+        "n_trades_buy": 13,
+        "n_trades_sell": 0,
+        "by_cargo": {
+          "Diretor ou Vinculado": {
+            "buy_brl": 2366619.2,
+            "sell_brl": 0.0,
+            "net_brl": 2366619.2
+          }
+        }
+      },
+      "2026-05": {
+        "buy_brl": 5075430.0,
+        "sell_brl": 0.0,
+        "net_brl": 5075430.0,
+        "buy_qty": 1269700,
+        "sell_qty": 0,
+        "n_trades_buy": 8,
+        "n_trades_sell": 0,
+        "by_cargo": {
+          "Diretor ou Vinculado": {
+            "buy_brl": 5075430.0,
+            "sell_brl": 0.0,
+            "net_brl": 5075430.0
+          }
+        }
+      },
+      "2026-06": {
+        "buy_brl": 239919.53,
+        "sell_brl": 146317.17,
+        "net_brl": 93602.36,
+        "buy_qty": 161542,
+        "sell_qty": 54042,
+        "n_trades_buy": 4,
+        "n_trades_sell": 9,
+        "by_cargo": {
+          "Conselho de Administração ou Vinculado": {
+            "buy_brl": 125419.53,
+            "sell_brl": 146317.17,
+            "net_brl": -20897.64
+          },
+          "Diretor ou Vinculado": {
+            "buy_brl": 114500.0,
+            "sell_brl": 0.0,
+            "net_brl": 114500.0
+          }
+        }
+      },
+      "2026-10": {
+        "buy_brl": 458215.0,
+        "sell_brl": 0.0,
+        "net_brl": 458215.0,
+        "buy_qty": 166000,
+        "sell_qty": 0,
+        "n_trades_buy": 1,
+        "n_trades_sell": 0,
+        "by_cargo": {
+          "Diretor ou Vinculado": {
+            "buy_brl": 458215.0,
+            "sell_brl": 0.0,
+            "net_brl": 458215.0
+          }
+        }
+      },
+      "2026-11": {
+        "buy_brl": 9090511.0,
+        "sell_brl": 0.0,
+        "net_brl": 9090511.0,
+        "buy_qty": 3200000,
+        "sell_qty": 0,
+        "n_trades_buy": 5,
+        "n_trades_sell": 0,
+        "by_cargo": {
+          "Diretor ou Vinculado": {
+            "buy_brl": 9090511.0,
+            "sell_brl": 0.0,
+            "net_brl": 9090511.0
           }
         }
       }
