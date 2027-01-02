@@ -2860,12 +2860,12 @@
         "n": 2
       },
       "arsesp-cp-14-2026": {
-        "em": "2027-01-02T12:03:24+00:00",
+        "em": "2027-01-02T13:18:46+00:00",
         "n": 2
       }
     },
-    "ant_em": "2027-01-02T13:00:07+00:00",
-    "lido_em": "2027-01-02T13:00:07+00:00"
+    "ant_em": "2027-01-02T13:18:46+00:00",
+    "lido_em": "2027-01-02T13:18:46+00:00"
   },
   "arsae": {
     "mod": {
@@ -5505,7 +5505,7 @@
         "universalizasp governo de sp abre consulta publica para programa que m",
         "universalizasp sao caetano do sul pode receber r 119 1 milhoes em inve"
       ],
-      "lido_em": "2027-01-02T12:05:49+00:00",
+      "lido_em": "2027-01-02T13:21:21+00:00",
       "apelido": "UniversalizaSP: novos blocos de saneamento em SP"
     }
   },
@@ -5715,11 +5715,11 @@
       },
       "anp-cp-16-2025": {
         "bio": true,
-        "det": "2027-01-02T09:22:26-03:00"
+        "det": "2027-01-02T10:18:37-03:00"
       },
       "anp-cp-15-2025": {
         "bio": true,
-        "det": "2027-01-02T09:22:26-03:00"
+        "det": "2027-01-02T10:18:37-03:00"
       }
     },
     "bio": {
@@ -6099,7 +6099,7 @@
         "visto_em": "2026-12-14"
       }
     },
-    "lido_em": "2027-01-02T10:00:05-03:00",
-    "tentativa_em": "2027-01-02T10:00:05-03:00"
+    "lido_em": "2027-01-02T10:18:37-03:00",
+    "tentativa_em": "2027-01-02T10:18:37-03:00"
   }
 }
