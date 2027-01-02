@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-02T10:46:07.210135-03:00",
+  "last_updated": "2027-01-02T11:16:20.235635-03:00",
   "items": {
     "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZm4xWmZ3M1QyQ1NQeVNOaHpDbG1uNHJHUllJa0UtT3llUF9YcEZDcWZoRDV3c0ZNaG9McU9oYng2TzZZVVZaa3hhSlhuVnJPSjlzckQ0b0VBMVI4emdLcmVIWjEzbjlwaXZXM1FLa09YRE5LaENVUTlFNnpzZy1CYmUxUERaMFZUYTNYSDB4Y1pBbzhRR0lpQWN4bEx6VWJ6WnhDeG1Dak5Hbm5vTWJlN2gxN29MQWg2OTBqUw?oc=5": {
       "title": "Fios soltos e emaranhados de cabos tomam ruas de São Paulo - 04/12/2026 - Cotidiano - UOL",
@@ -3445,7 +3445,7 @@
       "source": "",
       "added_at": "2027-01-02T09:15:07.672758-03:00",
       "error": "no_article",
-      "attempts": 4
+      "attempts": 5
     },
     "https://news.google.com/rss/articles/CBMiywFBVV95cUxNeDA1Nnc0OC1lWHRqYTBYMmNIUkFnem5zV3oySlZXMFd3d3V3YXYwLU5PanlFVHNpOENWQWp0ejJzQnVDa1dMWnpVSXFMeV9jOFhJLXhhRDZvNUdteHVodXVPN2VwQ2pXOUY2aVJZMWdlM1dEdWNNN090Z2J1Rmozc05QQmVlcGlxSHNEeVVaSnZqOFpOeE1MZ0FVRkZrWDlCbHpNTjBSZ2wtRHRmbW5vUnViRTh2Q0hpbTE2cVFiWlZ3R3pWMklXbVlEUdIB0AFBVV95cUxOLW1MeG9jMEliN3F5M2JpbVczZ0thdlhJWXhNS3VoSzR1MTVZdzZQVUMtemJ1cW9YbEs3SmlZVE1hOFhiVTVaRTg2RzBuVFNnbV9QOVp5MXQ2RTZqbFNzcnlTMHU1aVVsZ3JiMHk1eTgzdTZ4VXUyYkZ3akJCdWMxMDIyQVpWWWlyTHdNbXFnQ290SzBsTmwtZEN1R0UxeXhlRjNLMHlLamZLV3RKMjZjdHJDYmE2OFd4SlJqdWtSeXljRFVzNHNxZWltMG9YNDR0?oc=5": {
       "title": "Proibir carros elétricos chineses não vai ajudar as fabricantes dos EUA - Estadão",
@@ -3458,6 +3458,14 @@
       "summary": "A startup **Slate Auto**, com investimento de **Jeff Bezos**, iniciou a produção de uma picape elétrica por **US$ 24.950**, quase 80% mais barata que a Cybertruck da **Tesla** de Elon Musk. A produção começou em dezembro de 2023 na fábrica de Indiana, com metas de produção anual de 150 mil veículos e entregas previstas a partir de julho de 2027.",
       "source": "",
       "added_at": "2027-01-02T10:15:50.122790-03:00"
+    },
+    "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVktVV2ZoTC1IRUxPTkVkR2hWTVBqSnF0eHJjTjBCcU53eWxBLU16d0Q3VTFZRTAxbFloeE9zX1lNUUMydDBiV3NpdHBJY2hyclc2NjNaemhDaXZCTnF6Q1pLcUIzUVVCdHVWc1JMU1dSd1YzcThrR3o4LXNEbWVNelh2ZzlvTGduUXVycm1MQ2hVQ0otVjU3YVltRVlRWFRJTGhJZEY1Q2tiTVNaNEFUY2lORFd6OFJUMUJQMFN3cTcyNEEwa1B0LVdUQWRsZjlCcnQtQjE2UnTSAd4BQVVfeXFMT2R4YlRwQ2IzREdwUmtQUEFBVC1NS1E0c25Md25mdXBFTlNTMEQwb19vRVlsUDZWbjJ5MnlQelhwRF8yWUhhQ0RxOG1waktkZTM0U0pLSjh0WVBFUzNtY2lCa3B0U2JiUUZzdjh0bDFvYWJuclV6bnFoVGVrcG1hYWs3S3NlN2Fpb0hMTVNEcC1rdmswMkppWEFscWpHb2pqd1AwSFJLRnlVQlBnOGNESnpTSXduUkRWVDhvbzhFUzFXMXJTQXE2bGIxM25ydTFoT3U4NU92N19UVEZUMzBB?oc=5": {
+      "title": "Renault estuda elétricos com extensor de alcance para rodar mais de 1.000 km - Estadão",
+      "summary": null,
+      "source": "",
+      "added_at": "2027-01-02T11:16:18.174645-03:00",
+      "error": "no_article",
+      "attempts": 1
     }
   }
 }
